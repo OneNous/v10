@@ -64,7 +64,7 @@
     "prettier": "^3.8.1",
     "prettier-plugin-astro": "^0.14.1",
     "rollup-plugin-visualizer": "^6.0.5",
-    "sonda": "^0.10.2",
+    "sonda": "^0.11.1",
     "typescript": "^5.9.3",
     "vitest": "^2.1.9"
   },
