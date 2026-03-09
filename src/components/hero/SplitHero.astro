@@ -1,0 +1,89 @@
+---
+import { Image } from "astro:assets";
+import type { ImageMetadata } from "astro";
+
+interface Props {
+  subtitle: string;
+  title: string;
+  description: string;
+  image: ImageMetadata;
+  imageAlt?: string;
+  riveUrl?: string;
+}
+
+const {
+  subtitle,
+  title,
+  description,
+  image,
+  imageAlt = "",
+  riveUrl,
+} = Astro.props;
+---
+
+<section class="section">
+  <div color-mode="dark" class="padding-section">
+    <div class="h-h-spacer-8"></div>
+    <div class="h-h-spacer-4 hide-on-tablet"></div>
+    <aside class="container-small">
+      <div data-hero="" class="grid-1-1">
+        <div class="col-50 is-first flex-center">
+          <div class="flex-section left-align hero__section">
+            <div class="flex-gap-0-25">
+              <div class="subtitle opacity-30">(</div>
+              <div class="subtitle">{subtitle}</div>
+              <div class="subtitle opacity-30">)</div>
+            </div>
+            <div class="flex-vertical flex-gap-1-5">
+              <h1>{title}</h1>
+              <div class="section_mobile-image">
+                <Image
+                  src={image}
+                  alt={imageAlt}
+                  loading="eager"
+                  decoding="async"
+                  format="webp"
+                  quality={80}
+                />
+              </div>
+              <p>{description}</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-50 is-image">
+          {
+            riveUrl ? (
+              <div
+                class="rive-home-hero"
+                data-rive-url={riveUrl}
+                data-rive-state-machine="State Machine 1"
+                data-rive-artboard="Artboard"
+                data-rive-autoplay="true"
+                data-rive-is-touch-scroll-enabled="false"
+                data-rive-automatically-handle-events="false"
+                data-rive-fit="cover"
+                data-rive-alignment="center"
+                data-animation-type="rive"
+              >
+                <canvas style="height: 100%; width: 100%" />
+              </div>
+            ) : (
+              <Image
+                src={image}
+                alt={imageAlt}
+                loading="eager"
+                decoding="async"
+                fetchpriority="high"
+                class="image__static"
+                format="webp"
+                quality={80}
+              />
+            )
+          }
+        </div>
+      </div>
+    </aside>
+    <div class="h-h-spacer-4 hide-on-tablet"></div>
+    <div class="h-h-spacer-4"></div>
+  </div>
+</section>

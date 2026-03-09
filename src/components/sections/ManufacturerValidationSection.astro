@@ -1,0 +1,146 @@
+---
+import SectionHeader from "@components/shared/SectionHeader.astro";
+---
+
+<section class="section">
+  <div color-mode="grey" class="padding-section">
+    <div class="h-h-spacer-4"></div>
+    <aside class="container-small">
+      <SectionHeader
+        subtitle="Third-Party Validation"
+        heading='Manufacturers Acknowledge the <span class="text-brand-accent">Corrosion Risk</span>'
+        description="Every major HVAC manufacturer either explicitly warns about corrosion or excludes it from warranty coverage. This isn't CoilShield's claim—it's direct from manufacturer documentation."
+        maxWidth="80ch"
+        headingClass="text-center"
+        descriptionClass="text-center"
+      />
+      <div class="h-h-spacer-3"></div>
+      <div class="h-h-spacer-2 hide-on-tablet"></div>
+
+      <!-- Combined single-column layout - all cards stacked without gaps -->
+      <div class="flex-vertical" data-animate="fade-in-small">
+        <!-- Installation Manual Warnings Section -->
+        <div class="flex-vertical flex-gap-1-5">
+          <h3 class="heading-style-h4">Installation Manual Warnings</h3>
+          <p class="p-body">
+            Manufacturers explicitly warn about corrosion risks in their
+            installation manuals:
+          </p>
+        </div>
+
+        <!-- All cards in a single continuous stack with no gaps -->
+        <div class="bento-stack flex-vertical" style="gap: 0;">
+          <!-- Installation Manual Warnings Cards -->
+          <div class="et__card is__bento">
+            <div class="flex-vertical flex-gap-0-75">
+              <h4 class="heading-style-h5">Carrier/Bryant</h4>
+              <blockquote class="p-small">
+                "Take precautions to ensure Aluminum tubes do not come in direct
+                contact or allow for condensate run off with a dissimilar metal.
+                Dissimilar metals can cause galvanic corrosion and possible
+                premature failure."
+              </blockquote>
+            </div>
+          </div>
+
+          <div class="et__card is__bento">
+            <div class="flex-vertical flex-gap-0-75">
+              <h4 class="heading-style-h5">Lennox</h4>
+              <blockquote class="p-small">
+                "When cleaning coil, keep pH of cleaning solution between 5 and
+                9... Corrosive buildup (such as salt) should be cleaned as
+                required but no less than several times per year in coastal
+                environments."
+              </blockquote>
+            </div>
+          </div>
+
+          <div class="et__card is__bento">
+            <div class="flex-vertical flex-gap-0-75">
+              <h4 class="heading-style-h5">Daikin/Goodman/Amana</h4>
+              <blockquote class="p-small">
+                "Even a one-time application of these corrosive chemicals can
+                cause premature aluminum evaporator coil failure. Any cleaners
+                that contain corrosive chemicals including, but not limited to,
+                chlorine and hydroxides, should not be used."
+              </blockquote>
+            </div>
+          </div>
+        </div>
+
+        <!-- Warranty Exclusions Section Header -->
+        <div
+          class="flex-vertical flex-gap-1-5"
+          style="margin-top: 2em; padding-top: 2em;"
+        >
+          <h3 class="heading-style-h4">Warranty Exclusions</h3>
+          <p class="p-body">
+            Yet all manufacturers exclude corrosive environments from warranty
+            coverage:
+          </p>
+        </div>
+
+        <!-- Warranty Exclusions Cards - continue the stack -->
+        <div class="bento-stack flex-vertical" style="gap: 0;">
+          <div class="et__card is__bento">
+            <div class="flex-vertical flex-gap-0-75">
+              <h4 class="heading-style-h5">Carrier/Bryant</h4>
+              <p class="p-small">
+                Excludes: "corrosive environments (rust, etc)"
+              </p>
+            </div>
+          </div>
+
+          <div class="et__card is__bento">
+            <div class="flex-vertical flex-gap-0-75">
+              <h4 class="heading-style-h5">Lennox</h4>
+              <p class="p-small">
+                Excludes: "chlorine, fluorine, salt, urine, fertilizers"
+              </p>
+            </div>
+          </div>
+
+          <div class="et__card is__bento">
+            <div class="flex-vertical flex-gap-0-75">
+              <h4 class="heading-style-h5">Trane/American Standard</h4>
+              <p class="p-small">
+                Requires "Sea Coast Kit" for coastal installations
+              </p>
+            </div>
+          </div>
+
+          <div class="et__card is__bento">
+            <div class="flex-vertical flex-gap-0-75">
+              <h4 class="heading-style-h5">Mitsubishi Electric</h4>
+              <p class="p-small">Excludes: "sea- or salt-water" environments</p>
+            </div>
+          </div>
+
+          <div class="et__card is__bento">
+            <div class="flex-vertical flex-gap-0-75">
+              <h4 class="heading-style-h5">Fujitsu General</h4>
+              <p class="p-small">
+                Excludes: "salt air or spray, chlorine, fluorine, formicary"
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="h-h-spacer-3"></div>
+
+      <!-- Call-to-Action -->
+      <div class="flex-section centered">
+        <div class="flex-vertical flex-gap-1 max-w-70ch">
+          <p class="p-large text-balance">
+            <strong>CoilShield helps prevent coil failure</strong> in aggressive environments—coastal,
+            pool, industrial—using proven cathodic protection. We do not replace or
+            extend manufacturer warranty; we focus on prevention so you can avoid
+            the cost and disruption of premature replacement.
+          </p>
+        </div>
+      </div>
+    </aside>
+    <div class="h-h-spacer-4"></div>
+  </div>
+</section>

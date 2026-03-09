@@ -1,0 +1,90 @@
+/**
+ * Print Stylesheet
+ * Optimized styles for printing pages
+ */
+
+@media print {
+  /* Hide non-essential elements */
+  nav,
+  footer,
+  .cursor,
+  .cursor__wrap,
+  .cookie,
+  .button,
+  .w-button,
+  button,
+  .social__m-wrap,
+  .no-print {
+    display: none !important;
+  }
+
+  /* Page setup */
+  @page {
+    margin: 2cm;
+    size: A4;
+  }
+
+  /* Typography */
+  body {
+    font-size: 12pt;
+    line-height: 1.5;
+    color: #000;
+    background: #fff;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    page-break-after: avoid;
+    color: #000;
+  }
+
+  /* Links */
+  a {
+    color: #000;
+    text-decoration: underline;
+  }
+
+  a[href^="http"]:after {
+    content: " (" attr(href) ")";
+    font-size: 0.9em;
+    color: #666;
+  }
+
+  /* Images */
+  img {
+    max-width: 100% !important;
+    height: auto !important;
+    page-break-inside: avoid;
+  }
+
+  /* Avoid page breaks */
+  .section,
+  .container,
+  article,
+  .main-wrapper {
+    page-break-inside: avoid;
+  }
+
+  /* Print URLs */
+  abbr[title]:after {
+    content: " (" attr(title) ")";
+  }
+
+  /* Hide decorative elements */
+  .separator,
+  .spacer,
+  .section-spacer {
+    display: none;
+  }
+
+  /* Ensure content is visible */
+  * {
+    background: transparent !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+}

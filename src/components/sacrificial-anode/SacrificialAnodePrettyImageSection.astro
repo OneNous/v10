@@ -1,0 +1,131 @@
+---
+type PrettyImageVariant = "base";
+
+interface Props {
+  variant?: PrettyImageVariant;
+}
+
+const { variant = "base" } = Astro.props;
+
+const antennaDeskImg =
+  "/assets/images/graphics/67b5a2cf02a891888ff4796e_AntennaDesk.avif";
+const antennaMobImg =
+  "/assets/images/graphics/67b5a37ebb4c7ab72c4fe05a_AntennaMob.avif";
+---
+
+<section data-pretty-image-variant={variant} class="section">
+  <div color-mode="dark" class="padding-section is-preetier">
+    <div data-animate="clip-in" class="visual__el is-clipin">
+      <img
+        src={antennaDeskImg}
+        alt=""
+        loading="lazy"
+        decoding="async"
+        data-animate="parallax-pure"
+        aria-hidden="true"
+        class="image__full is-desktop"
+      />
+      <img
+        src={antennaMobImg}
+        alt=""
+        loading="lazy"
+        decoding="async"
+        data-animate="parallax-pure"
+        aria-hidden="true"
+        class="image__full is-mobile"
+      />
+    </div>
+    <div class="h-h-spacer-4"></div>
+    <aside class="container-small">
+      <div class="grid-1-1 is-pretty">
+        <div class="col-50">
+          <div class="card__item">
+            <div class="card-blurrer"></div>
+            <div class="flex-section">
+              <div class="flex-vertical flex-gap-1-5">
+                <h2
+                  data-letters-slide-up=""
+                  data-split-words=""
+                  class="heading-style-h3 text-balance"
+                >
+                  Trusted Protection for Your HVAC Investment
+                </h2>
+                <p
+                  line-slide-up=""
+                  data-split-words=""
+                  class="p-body is-stronger text-balance"
+                >
+                  Join thousands of facility managers and homeowners who trust
+                  CoilShield to protect their HVAC systems. Our proven cathodic
+                  protection technology extends coil life and prevents costly
+                  replacements.
+                </p>
+              </div>
+              <div class="flex-gap-0-5 buttons__wrap">
+                <a
+                  data-scramble=""
+                  data-animate=""
+                  data-lenis=""
+                  data-button-variant="primary"
+                  href="/services"
+                  class="button_main w-inline-block"
+                >
+                  <div class="button__text">Shop Now</div>
+                  <div class="h-arrow-wrap">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="100%"
+                      viewBox="0 0 9 10"
+                      fill="none"
+                      class="h-arrow-parent"
+                    >
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="100%"
+                        viewBox="0 0 31 31"
+                        fill="none"
+                        class="arrow is-hidden"
+                      >
+                        <path
+                          fill-rule="evenodd"
+                          clip-rule="evenodd"
+                          d="M18.9493 17.8324L3.43262 17.8324L3.43262 12.2443L18.9493 12.2443L11.2915 4.5865L15.2429 0.63509L26.4851 11.8772C28.2309 13.6231 28.2309 16.4536 26.4851 18.1995L15.1423 29.5425L11.1909 25.5911L18.9493 17.8324Z"
+                          fill="currentColor"></path>
+                      </svg>
+                    </svg>
+                  </div>
+                  <div class="arrow-wrap">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="100%"
+                      viewBox="0 0 9 10"
+                      fill="none"
+                      class="arrow-parent"
+                    >
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="100%"
+                        viewBox="0 0 31 31"
+                        fill="none"
+                        class="arrow"
+                      >
+                        <path
+                          fill-rule="evenodd"
+                          clip-rule="evenodd"
+                          d="M18.9493 17.8324L3.43262 17.8324L3.43262 12.2443L18.9493 12.2443L11.2915 4.5865L15.2429 0.63509L26.4851 11.8772C28.2309 13.6231 28.2309 16.4536 26.4851 18.1995L15.1423 29.5425L11.1909 25.5911L18.9493 17.8324Z"
+                          fill="currentColor"></path>
+                      </svg>
+                    </svg>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-50 is-empty"></div>
+      </div>
+    </aside>
+    <div class="h-h-spacer-4 hide-on-tablet"></div>
+    <div class="h-h-spacer-2 hide-on-desktop"></div>
+  </div>
+</section>

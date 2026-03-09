@@ -1,0 +1,153 @@
+---
+import AuthLayout from "../../layouts/AuthLayout.astro";
+import { siteConfig } from "@config/site";
+
+if (siteConfig.shopAccountUrl) {
+  return Astro.redirect(siteConfig.shopAccountUrl);
+}
+---
+
+<AuthLayout
+  title="Sign Up"
+  description="Create a CoilShield account to track orders and manage your profile"
+>
+  <div class="auth-card">
+    <h1>Create account</h1>
+    <p class="auth-subtitle">
+      Create an account to sync with Shopify and manage your orders.
+    </p>
+
+    <form class="auth-form" id="sign-up-form">
+      <div
+        id="auth-message"
+        class="auth-error"
+        style="display: none;"
+        role="alert"
+      >
+      </div>
+      <div
+        id="auth-success"
+        class="auth-success"
+        style="display: none;"
+        role="status"
+      >
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="you@example.com"
+          required
+          autocomplete="email"
+        />
+      </div>
+
+      <div class="form-group">
+        <label for="password">Password</label>
+        <input
+          type="password"
+          id="password"
+          name="password"
+          placeholder="••••••••"
+          required
+          minlength="6"
+          autocomplete="new-password"
+        />
+        <small style="color: rgba(255,255,255,0.5); font-size: 0.75rem;"
+          >At least 6 characters</small
+        >
+      </div>
+
+      <div class="form-group">
+        <label for="full-name">Full name (optional)</label>
+        <input
+          type="text"
+          id="full-name"
+          name="full_name"
+          placeholder="John Doe"
+          autocomplete="name"
+        />
+      </div>
+
+      <button type="submit" id="submit-btn">Create account</button>
+    </form>
+
+    <div class="auth-divider"></div>
+
+    <p class="auth-links">
+      Already have an account? <a href="/auth/sign-in">Sign in</a>
+    </p>
+  </div>
+
+  <script>
+    import {
+      createSupabaseClient,
+      isSupabaseConfigured,
+    } from "@utils/supabase";
+
+    const form = document.getElementById("sign-up-form") as HTMLFormElement;
+    const messageEl = document.getElementById("auth-message") as HTMLDivElement;
+    const successEl = document.getElementById("auth-success") as HTMLDivElement;
+    const submitBtn = document.getElementById(
+      "submit-btn",
+    ) as HTMLButtonElement;
+
+    const siteUrl = typeof window !== "undefined" ? window.location.origin : "";
+
+    if (form && isSupabaseConfigured()) {
+      form.addEventListener("submit", async (e) => {
+        e.preventDefault();
+        messageEl.style.display = "none";
+        successEl.style.display = "none";
+        messageEl.className = "auth-error";
+        submitBtn.disabled = true;
+
+        const email = (form.querySelector("#email") as HTMLInputElement).value;
+        const password = (form.querySelector("#password") as HTMLInputElement)
+          .value;
+        const fullName = (form.querySelector("#full-name") as HTMLInputElement)
+          .value;
+
+        try {
+          const supabase = createSupabaseClient();
+          const { data, error } = await supabase.auth.signUp({
+            email,
+            password,
+            options: {
+              data: fullName ? { full_name: fullName } : undefined,
+              emailRedirectTo: `${siteUrl}/auth/callback`,
+            },
+          });
+
+          if (error) {
+            messageEl.textContent = error.message;
+            messageEl.style.display = "block";
+            submitBtn.disabled = false;
+            return;
+          }
+
+          if (data.user && !data.session) {
+            successEl.textContent = "Check your email for a confirmation link.";
+            successEl.style.display = "block";
+            form.reset();
+            submitBtn.disabled = false;
+          } else if (data.session) {
+            window.location.href = "/account";
+          }
+        } catch (err) {
+          messageEl.textContent =
+            err instanceof Error ? err.message : "Something went wrong";
+          messageEl.style.display = "block";
+          submitBtn.disabled = false;
+        }
+      });
+    } else if (form) {
+      messageEl.textContent =
+        "Authentication is not configured. Add Supabase env variables.";
+      messageEl.style.display = "block";
+    }
+  </script>
+</AuthLayout>

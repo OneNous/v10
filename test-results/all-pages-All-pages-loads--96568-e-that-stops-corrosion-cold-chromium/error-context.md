@@ -1,0 +1,299 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+    - generic [ref=e2]:
+        - banner:
+            - navigation "Main navigation":
+                - generic [ref=e4]:
+                    - link "CoilShield logo CoilShield" [ref=e5]:
+                        - /url: /
+                        - generic [ref=e6]:
+                            - img "CoilShield logo" [ref=e7]
+                            - generic [ref=e11]: CoilShield
+                    - generic [ref=e12]:
+                        - button "How It Works" [ref=e13]:
+                            - generic [ref=e14]: How It Works
+                            - img [ref=e16]
+                        - button "Products" [ref=e18]:
+                            - generic [ref=e19]: Products
+                            - img [ref=e21]
+                        - button "resources" [ref=e23]:
+                            - generic [ref=e24]: resources
+                            - img [ref=e26]
+                        - link "Shop" [ref=e28]:
+                            - /url: https://shop.coil-shield.com/collections/all
+                            - generic [ref=e29]: Shop
+                    - generic [ref=e30]:
+                        - link "Shopping cart" [ref=e31]:
+                            - /url: https://shop.coil-shield.com/cart
+                            - img [ref=e32]
+                        - link "Account" [ref=e34]:
+                            - /url: https://shop.coil-shield.com/account
+                            - img [ref=e35]
+                - generic [ref=e39]:
+                    - link "Return to top" [ref=e40]:
+                        - /url: "#"
+                        - img [ref=e42]
+                    - button "How It Works" [ref=e44]:
+                        - generic [ref=e45]: How It Works
+                        - img [ref=e47]
+                    - button "Products" [ref=e49]:
+                        - generic [ref=e50]: Products
+                        - img [ref=e52]
+                    - button "resources" [ref=e54]:
+                        - generic [ref=e55]: resources
+                        - img [ref=e57]
+                    - link "Shop" [ref=e59]:
+                        - /url: https://shop.coil-shield.com/collections/all
+                        - generic [ref=e60]: Shop
+        - main [ref=e62]:
+            - complementary [ref=e67]:
+                - generic [ref=e68]:
+                    - generic [ref=e69]:
+                        - link "blog" [ref=e72]:
+                            - /url: /categories/blog
+                            - generic [ref=e73]: blog
+                            - img [ref=e75]:
+                                - img [ref=e76]
+                            - img [ref=e79]:
+                                - img [ref=e80]
+                        - generic [ref=e82]:
+                            - button "Share icons" [ref=e83]:
+                                - generic "Share in X" [ref=e84]:
+                                    - img [ref=e86]
+                                - generic "Share in Likedin" [ref=e88]:
+                                    - img [ref=e90]
+                                - generic "Share in Facebook" [ref=e93]:
+                                    - img [ref=e95]
+                                - generic [ref=e100]:
+                                    - img [ref=e102]
+                                    - img [ref=e109]
+                            - button "Copy URL" [ref=e112]:
+                                - generic [ref=e115]:
+                                    - img [ref=e117]
+                                    - img [ref=e122]
+                    - 'heading "The Science That Stops Corrosion Cold: 200 Years of Proven Technology" [level=1] [ref=e127]'
+                    - generic [ref=e129]:
+                        - generic [ref=e130]:
+                            - generic [ref=e131]: "10"
+                            - generic [ref=e132]: min read
+                        - generic [ref=e133]: /
+                        - generic [ref=e134]: February 4, 2025
+            - complementary [ref=e145]:
+                - generic [ref=e147]:
+                    - generic [ref=e149]:
+                        - heading "The 200-Year Solution" [level=2] [ref=e150]
+                        - paragraph [ref=e151]: "In 1824, a British scientist named Sir Humphry Davy was commissioned by the Royal Navy to solve a problem: copper sheathing on their warships was corroding in seawater, weakening the hulls and costing fortunes in repairs."
+                        - paragraph [ref=e152]:
+                            - text: "His solution was elegant: attach blocks of iron to the copper. The iron would corrode"
+                            - emphasis [ref=e153]: instead of
+                            - text: the copper—sacrificing itself to protect the valuable hull.
+                        - paragraph [ref=e154]:
+                            - text: It worked.
+                            - strong [ref=e155]: Cathodic protection
+                            - text: was born.
+                        - paragraph [ref=e156]: "Two hundred years later, this same technology protects:"
+                        - list [ref=e157]:
+                            - listitem [ref=e158]: Every oil and gas pipeline in the world
+                            - listitem [ref=e159]: Every ship's hull and propeller
+                            - listitem [ref=e160]: Every underground storage tank
+                            - listitem [ref=e161]: Every reinforced concrete bridge in a cold climate
+                            - listitem [ref=e162]: The hot water heater in your garage (that's the "anode rod" you're supposed to replace)
+                        - paragraph [ref=e163]:
+                            - text: The global cathodic protection market exceeds
+                            - strong [ref=e164]: $5 billion annually
+                            - text: . This isn't experimental technology. This isn't theoretical chemistry. This is proven engineering that prevents corrosion on trillions of dollars of infrastructure worldwide.
+                        - heading "How It Works" [level=2] [ref=e165]
+                        - paragraph [ref=e166]: "The science is elegant: if you force electrons onto a metal surface, that metal cannot corrode."
+                        - paragraph [ref=e167]:
+                            - text: Corrosion
+                            - emphasis [ref=e168]: requires
+                            - text: the metal to
+                            - emphasis [ref=e169]: lose
+                            - text: electrons (oxidation). Make the metal gain electrons instead (reduction), and corrosion becomes thermodynamically impossible. The reaction simply cannot proceed.
+                        - heading "Sacrificial Anode Method" [level=2] [ref=e170]
+                        - paragraph [ref=e171]:
+                            - text: Attach a more "active" metal—one that
+                            - emphasis [ref=e172]: wants
+                            - text: to give up electrons more than your protected metal does. Magnesium is perfect for HVAC applications. It has an electrochemical potential of
+                            - strong [ref=e173]: "-1.6 volts"
+                            - text: versus the standard reference, making it strongly "anodic" compared to both aluminum and copper.
+                        - paragraph [ref=e174]: When you connect magnesium to your coil system, the magnesium corrodes instead. Your coil becomes the cathode—the protected electrode. The galvanic corrosion that was attacking your coil now attacks the sacrificial anode instead.
+                        - paragraph [ref=e175]: No power required. No maintenance except eventual anode replacement. The same technology that's protected ships for 200 years.
+                        - heading "Impressed Current Cathodic Protection (ICCP)" [level=2] [ref=e176]
+                        - paragraph [ref=e177]: For larger systems or more aggressive environments, an external power supply drives protective current through an inert anode to the protected structure. This allows precise control of protection levels and works even in challenging conditions where sacrificial systems might struggle.
+                        - paragraph [ref=e178]: Both approaches work. Both are proven. Both have protected billions of dollars in infrastructure for decades.
+                        - paragraph [ref=e179]:
+                            - strong [ref=e180]: CoilShield brings this proven technology to HVAC for the first time.
+                        - heading "The 200-Year Track Record" [level=2] [ref=e181]
+                        - list [ref=e182]:
+                            - listitem [ref=e183]:
+                                - strong [ref=e184]: "1824:"
+                                - text: Sir Humphry Davy demonstrates cathodic protection for the Royal Navy
+                            - listitem [ref=e185]:
+                                - strong [ref=e186]: "1834:"
+                                - text: Michael Faraday establishes the electrochemical principles still used today
+                            - listitem [ref=e187]:
+                                - strong [ref=e188]: "1928:"
+                                - text: First cathodic protection systems installed on U.S. gas pipelines
+                            - listitem [ref=e189]:
+                                - strong [ref=e190]: "1930s-Present:"
+                                - text: Legally mandated for underground fuel storage tanks, oil/gas pipelines, and marine vessels worldwide
+                            - listitem [ref=e191]:
+                                - strong [ref=e192]: "Today:"
+                                - text: Every new ship, every major pipeline, every underground tank, every water heater is protected by the same electrochemical principles CoilShield uses
+                        - paragraph [ref=e193]: The question isn't whether cathodic protection works. That's been settled for 200 years.
+                        - paragraph [ref=e194]: The question is why no one applied it to HVAC coils sooner.
+                        - heading "Self-Regulating Protection" [level=2] [ref=e195]
+                        - paragraph [ref=e196]: "Here's the elegant part: CoilShield's protection activates automatically when the coil is wet—which is exactly when corrosion occurs."
+                        - list [ref=e197]:
+                            - listitem [ref=e198]: Dry coil = no electrolyte = no corrosion = protection not needed
+                            - listitem [ref=e199]: Wet coil = electrolyte present = corrosion possible = protection active
+                        - paragraph [ref=e200]: The system is inherently self-regulating. Protection scales with need.
+                        - heading "Proven on Trillions of Dollars of Infrastructure" [level=2] [ref=e201]
+                        - paragraph [ref=e202]: This isn't experimental technology. This isn't theoretical chemistry. This is proven engineering that prevents corrosion on trillions of dollars of infrastructure worldwide.
+                        - paragraph [ref=e203]: The global cathodic protection market exceeds $5 billion annually. Every new ship, every major pipeline, every underground tank uses the same electrochemical principles CoilShield uses.
+                        - paragraph [ref=e204]:
+                            - strong [ref=e205]: "CoilShield: 200 years of proven technology, now protecting your HVAC coils."
+                        - generic [ref=e206]:
+                            - paragraph [ref=e207]: Was this helpful?
+                            - generic [ref=e208]:
+                                - button "Yes" [ref=e209]
+                                - button "No" [ref=e210]
+                    - generic [ref=e212]:
+                        - generic [ref=e213]:
+                            - generic [ref=e214]: in this article
+                            - generic [ref=e215]:
+                                - generic [ref=e216]: "00"
+                                - generic [ref=e217]: "%"
+                        - generic [ref=e220]:
+                            - link "The 200-Year Solution" [ref=e222]:
+                                - /url: "#the-200-year-solution"
+                            - link "How It Works" [ref=e224]:
+                                - /url: "#how-it-works"
+                            - link "Sacrificial Anode Method" [ref=e226]:
+                                - /url: "#sacrificial-anode-method"
+                            - link "Impressed Current Cathodic Protection (ICCP)" [ref=e228]:
+                                - /url: "#impressed-current-cathodic-protection-(iccp)"
+                            - link "The 200-Year Track Record" [ref=e230]:
+                                - /url: "#the-200-year-track-record"
+                            - link "Self-Regulating Protection" [ref=e232]:
+                                - /url: "#self-regulating-protection"
+                            - link "Proven on Trillions of Dollars of Infrastructure" [ref=e234]:
+                                - /url: "#proven-on-trillions-of-dollars-of-infrastructure"
+                        - generic [ref=e237]:
+                            - generic [ref=e238]: share
+                            - generic [ref=e239]:
+                                - generic [ref=e240]:
+                                    - generic "Share in X" [ref=e241]:
+                                        - img [ref=e243]
+                                    - generic "Share in Linkedin" [ref=e245]:
+                                        - img [ref=e247]
+                                    - generic "Share in Facebook" [ref=e250]:
+                                        - img [ref=e252]
+                                    - button "Share buttons" [ref=e255]:
+                                        - generic [ref=e257]:
+                                            - img [ref=e259]
+                                            - img [ref=e266]
+                                - button "Copy URL" [ref=e269]:
+                                    - generic [ref=e272]:
+                                        - img [ref=e274]
+                                        - img [ref=e279]
+            - contentinfo [ref=e283]:
+                - generic [ref=e284]:
+                    - generic [ref=e288]:
+                        - generic:
+                            - heading [level=2]
+                    - generic [ref=e290]:
+                        - generic [ref=e291]:
+                            - generic [ref=e292]: How It Works
+                            - generic [ref=e293]:
+                                - link "Overview" [ref=e295]:
+                                    - /url: /products/ems
+                                - link "Coil Failure Modes" [ref=e297]:
+                                    - /url: /products/ems/customer-management
+                                - link "Protection Principles" [ref=e299]:
+                                    - /url: /products/ems/product-resource-management
+                                - link "Installation Guide" [ref=e301]:
+                                    - /url: /products/ems/real-time-service-management-control
+                                - link "Technical Specs" [ref=e303]:
+                                    - /url: /products/ems/third-party-integration
+                                - link "Maintenance & Care" [ref=e305]:
+                                    - /url: /products/ems/maintenance
+                        - generic [ref=e306]:
+                            - generic [ref=e307]: Products
+                            - generic [ref=e308]:
+                                - link "Sacrificial Anode" [ref=e310]:
+                                    - /url: /solutions/sacrificial-anode
+                                - link "ICCP Device" [ref=e312]:
+                                    - /url: /solutions/iccp-device
+                                - link "Shop" [ref=e314]:
+                                    - /url: https://shop.coil-shield.com/collections/all
+                        - generic [ref=e315]:
+                            - generic [ref=e316]: Resources
+                            - generic [ref=e317]:
+                                - link "Blog" [ref=e319]:
+                                    - /url: /categories/blog
+                                - link "Reviews" [ref=e321]:
+                                    - /url: /case-studies
+                                - link "FAQ" [ref=e323]:
+                                    - /url: /faq
+                                - link "Newsletter" [ref=e325]:
+                                    - /url: https://shop.coil-shield.com/contact
+                        - generic [ref=e326]:
+                            - generic [ref=e327]: Company
+                            - generic [ref=e328]:
+                                - link "About" [ref=e330]:
+                                    - /url: /about
+                                - link "Contact" [ref=e332]:
+                                    - /url: /contact
+                        - generic [ref=e333]:
+                            - generic [ref=e334]: Legal
+                            - generic [ref=e335]:
+                                - link "Cookie policy" [ref=e337]:
+                                    - /url: /legal/cookie-policy
+                                - link "Privacy policy" [ref=e339]:
+                                    - /url: /legal/privacy-policy
+                                - link "Terms of use" [ref=e341]:
+                                    - /url: /legal/terms-of-use
+                                - link "Sitemap" [ref=e343]:
+                                    - /url: /sitemap
+                    - complementary [ref=e345]:
+                        - generic [ref=e346]:
+                            - generic [ref=e347]:
+                                - heading "Protect Your HVAC Investment." [level=2] [ref=e350]
+                                - generic [ref=e354]:
+                                    - link "CoilShield on X" [ref=e355]:
+                                        - /url: https://x.com/CoilShield
+                                        - img [ref=e357]
+                                    - link "CoilShield on LinkedIn" [ref=e359]:
+                                        - /url: https://www.linkedin.com/company/coilshield/posts/?feedView=all
+                                        - img [ref=e361]
+                                    - link "CoilShield on Facebook" [ref=e364]:
+                                        - /url: https://www.facebook.com/CoilShield
+                                        - img [ref=e366]
+                            - generic [ref=e370]:
+                                - link "CoilShield home" [ref=e371]:
+                                    - /url: /
+                                - link "Design & Dev by Onion" [ref=e372]:
+                                    - /url: https://www.onioncreative.studio/
+    - generic:
+        - paragraph: This is text
+    - text: "* *"
+    - generic [ref=e376]:
+        - button "Menu" [ref=e377]:
+            - img [ref=e379]
+            - generic: Menu
+        - button "Inspect" [ref=e383]:
+            - img [ref=e385]
+            - generic: Inspect
+        - button "Audit" [ref=e387]:
+            - generic [ref=e388]:
+                - img [ref=e389]
+                - img [ref=e392]
+            - generic: Audit
+        - button "Settings" [ref=e395]:
+            - img [ref=e397]
+            - generic: Settings
+```

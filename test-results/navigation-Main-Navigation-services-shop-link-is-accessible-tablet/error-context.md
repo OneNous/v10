@@ -1,0 +1,416 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+    - generic [ref=e2]:
+        - banner [ref=e3]:
+            - navigation "Main navigation" [ref=e4]:
+                - generic [ref=e6]:
+                    - link "Return to top" [ref=e7]:
+                        - /url: "#"
+                        - img [ref=e9]
+                    - button "How It Works" [ref=e11]:
+                        - generic [ref=e12]: How It Works
+                        - img [ref=e14]
+                    - button "Products" [ref=e16]:
+                        - generic [ref=e17]: Products
+                        - img [ref=e19]
+                    - button "resources" [ref=e21]:
+                        - generic [ref=e22]: resources
+                        - img [ref=e24]
+                    - link "Shop" [ref=e26]:
+                        - /url: https://shop.coil-shield.com/collections/all
+                        - generic [ref=e27]: Shop
+                - generic [ref=e30]:
+                    - link "CoilShield logo CoilShield" [ref=e31]:
+                        - /url: /
+                        - generic [ref=e32]:
+                            - img "CoilShield logo" [ref=e33]
+                            - generic [ref=e37]: CoilShield
+                    - generic [ref=e38]:
+                        - link "Shopping cart" [ref=e39]:
+                            - /url: https://shop.coil-shield.com/cart
+                            - img [ref=e40]
+                        - link "Account" [ref=e42]:
+                            - /url: https://shop.coil-shield.com/account
+                            - img [ref=e43]
+                        - button "Open menu"
+        - main [ref=e45]:
+            - complementary [ref=e50]:
+                - generic [ref=e51]:
+                    - generic [ref=e52]:
+                        - generic [ref=e53]: (
+                        - generic [ref=e54]: HVAC CORROSION PROTECTION
+                        - generic [ref=e55]: )
+                    - heading "Protect Your HVAC Coils from Corrosion" [level=1] [ref=e57]
+                    - paragraph [ref=e58]: Your air conditioning system is essential infrastructure. Not optional. Not a luxury. Essential. When your evaporator coil fails from corrosion, everything fails. CoilShield uses proven cathodic protection technology—the same technology protecting ships and pipelines for 200 years—to prevent premature coil failure and extend equipment life by 10+ years.
+                    - generic [ref=e59]:
+                        - link "Browse Products" [ref=e60]:
+                            - /url: /services
+                            - generic [ref=e61]: Browse Products
+                            - img [ref=e63]:
+                                - img [ref=e64]
+                            - img [ref=e67]:
+                                - img [ref=e68]
+                        - link "Learn How It Works" [ref=e70]:
+                            - /url: /solutions/sacrificial-anode
+                            - generic [ref=e71]: Learn How It Works
+                            - img [ref=e73]:
+                                - img [ref=e74]
+                            - img [ref=e77]:
+                                - img [ref=e78]
+            - generic [ref=e80]:
+                - complementary [ref=e83]:
+                    - generic [ref=e84]:
+                        - generic [ref=e85]: The Coil Failure Epidemic
+                        - paragraph [ref=e86]: Evaporator coil failures from corrosion are happening thousands of times per day across North America. This isn't rare. This isn't unusual. This is an epidemic.
+                - generic [ref=e91]:
+                    - list [ref=e93]:
+                        - listitem [ref=e94]:
+                            - generic [ref=e95]:
+                                - img "Coastal Facility"
+                        - listitem [ref=e96]:
+                            - generic [ref=e97]:
+                                - img "Agricultural Operation"
+                            - link "Read study" [ref=e98]:
+                                - /url: /clients/agricultural-operation
+                                - generic [ref=e99]:
+                                    - generic [ref=e100]: Read study
+                                    - img [ref=e102]
+                        - listitem [ref=e104]:
+                            - generic [ref=e105]:
+                                - img "Houston Residential"
+                        - listitem [ref=e106]:
+                            - generic [ref=e107]:
+                                - img "Commercial Portfolio"
+                        - listitem [ref=e108]:
+                            - generic [ref=e109]:
+                                - img "New Construction"
+                        - listitem [ref=e110]:
+                            - generic [ref=e111]:
+                                - img "Hotel Chain"
+                        - listitem [ref=e112]:
+                            - generic [ref=e113]:
+                                - img "Multi-Unit Complex"
+                        - listitem [ref=e114]:
+                            - generic [ref=e115]:
+                                - img "Restaurant Chain"
+                        - listitem [ref=e116]:
+                            - generic [ref=e117]:
+                                - img "Indoor Pool Facility"
+                        - listitem [ref=e118]:
+                            - generic [ref=e119]:
+                                - img "School District"
+                        - listitem [ref=e120]:
+                            - generic [ref=e121]:
+                                - img "Healthcare Facility"
+                            - link "Read study" [ref=e122]:
+                                - /url: /clients/healthcare-facility
+                                - generic [ref=e123]:
+                                    - generic [ref=e124]: Read study
+                                    - img [ref=e126]
+                        - listitem [ref=e128]:
+                            - generic [ref=e129]:
+                                - img "Data Center"
+                        - listitem [ref=e130]:
+                            - generic [ref=e131]:
+                                - img "HVAC Contractor"
+                        - listitem [ref=e132]:
+                            - generic [ref=e133]:
+                                - img "Manufacturing Facility"
+                    - list [ref=e135]:
+                        - listitem [ref=e136]:
+                            - generic [ref=e137]:
+                                - img "Coastal Facility"
+                        - listitem [ref=e138]:
+                            - generic [ref=e139]:
+                                - img "Agricultural Operation"
+                            - link "Read study" [ref=e140]:
+                                - /url: /clients/agricultural-operation
+                                - generic [ref=e141]:
+                                    - generic [ref=e142]: Read study
+                                    - img [ref=e144]
+                        - listitem [ref=e146]:
+                            - generic [ref=e147]:
+                                - img "Houston Residential"
+                        - listitem [ref=e148]:
+                            - generic [ref=e149]:
+                                - img "Commercial Portfolio"
+                        - listitem [ref=e150]:
+                            - generic [ref=e151]:
+                                - img "New Construction"
+                        - listitem [ref=e152]:
+                            - generic [ref=e153]:
+                                - img "Hotel Chain"
+                        - listitem [ref=e154]:
+                            - generic [ref=e155]:
+                                - img "Multi-Unit Complex"
+                        - listitem [ref=e156]:
+                            - generic [ref=e157]:
+                                - img "Restaurant Chain"
+                        - listitem [ref=e158]:
+                            - generic [ref=e159]:
+                                - img "Indoor Pool Facility"
+                        - listitem [ref=e160]:
+                            - generic [ref=e161]:
+                                - img "School District"
+                        - listitem [ref=e162]:
+                            - generic [ref=e163]:
+                                - img "Healthcare Facility"
+                            - link "Read study" [ref=e164]:
+                                - /url: /clients/healthcare-facility
+                                - generic [ref=e165]:
+                                    - generic [ref=e166]: Read study
+                                    - img [ref=e168]
+                        - listitem [ref=e170]:
+                            - generic [ref=e171]:
+                                - img "Data Center"
+                        - listitem [ref=e172]:
+                            - generic [ref=e173]:
+                                - img "HVAC Contractor"
+                        - listitem [ref=e174]:
+                            - generic [ref=e175]:
+                                - img "Manufacturing Facility"
+            - complementary [ref=e179]:
+                - generic [ref=e180]:
+                    - generic [ref=e181]:
+                        - generic [ref=e182]: (
+                        - generic [ref=e183]: The Problem
+                        - generic [ref=e184]: )
+                    - generic [ref=e185]:
+                        - heading "Why Your Coil Is Under Constant Attack" [level=2] [ref=e186]
+                        - paragraph [ref=e187]: "Your evaporator coil faces multiple corrosion threats simultaneously. Most failures result from a combination of these factors:"
+            - complementary [ref=e193]:
+                - generic [ref=e194]:
+                    - generic [ref=e195]:
+                        - generic [ref=e196]: (
+                        - generic [ref=e197]: Third-Party Validation
+                        - generic [ref=e198]: )
+                    - generic [ref=e199]:
+                        - heading "Manufacturers Acknowledge the Corrosion Risk" [level=2] [ref=e200]
+                        - paragraph [ref=e201]: Every major HVAC manufacturer either explicitly warns about corrosion or excludes it from warranty coverage. This isn't CoilShield's claim—it's direct from manufacturer documentation.
+                - paragraph [ref=e206]:
+                    - strong [ref=e207]: CoilShield helps prevent coil failure
+                    - text: in aggressive environments—coastal, pool, industrial—using proven cathodic protection. We do not replace or extend manufacturer warranty; we focus on prevention so you can avoid the cost and disruption of premature replacement.
+            - complementary [ref=e212]:
+                - generic [ref=e213]:
+                    - generic [ref=e214]:
+                        - generic [ref=e215]: (
+                        - generic [ref=e216]: Prevention Beats Replacement
+                        - generic [ref=e217]: )
+                    - generic [ref=e218]:
+                        - heading "The CoilShield Value Proposition" [level=2] [ref=e219]
+                        - paragraph [ref=e220]: It's not about avoiding warranty claims—it's about never needing that warranty claim in the first place. Prevention beats replacement, even when someone else pays for the part. Never spend two weeks without AC. Never write a check for $1,000+ in labor and refrigerant. Never lie awake at 3 AM in a pool of sweat.
+                - generic [ref=e222]:
+                    - generic [ref=e226]:
+                        - generic [ref=e227]:
+                            - heading "Sacrificial Anode System" [level=3] [ref=e228]:
+                                - generic [ref=e229]:
+                                    - text: Sacrificial
+                                    - text: Anode System
+                            - paragraph [ref=e230]: Economical passive protection that prevents coil corrosion with no power required. Magnesium anode has an electrochemical potential of -1.6 volts, making it strongly 'anodic' compared to both aluminum and copper. The same technology that's protected ships for 200 years. Perfect for residential and light commercial applications.
+                        - generic [ref=e232]: "01"
+                    - generic [ref=e241]:
+                        - generic [ref=e242]:
+                            - heading "ICCP Device" [level=3] [ref=e243]:
+                                - generic [ref=e244]: ICCP Device
+                            - paragraph [ref=e245]: Professional-grade active protection with adjustable current and real-time monitoring. For larger systems or more aggressive environments where precise control is essential. Inert titanium anode connects to the refrigerant system. Controller monitors protection levels via reference electrode. Ideal for critical commercial and industrial facilities.
+                        - generic [ref=e247]: "02"
+                    - generic [ref=e256]:
+                        - generic [ref=e257]:
+                            - heading "Easy Installation" [level=3] [ref=e258]:
+                                - generic [ref=e259]: Easy Installation
+                            - paragraph [ref=e260]: Simple installation on the suction line—the large copper pipe that carries cold refrigerant vapor from your evaporator coil back to the outdoor unit. Accessible without disassembling the air handler. No system modifications, no refrigerant handling, no electrical work (for sacrificial systems). Comprehensive guides included.
+                        - generic [ref=e262]: "03"
+                    - generic [ref=e271]:
+                        - generic [ref=e272]:
+                            - heading "10+ Year Protection" [level=3] [ref=e273]:
+                                - generic [ref=e274]: 10+ Year Protection
+                            - paragraph [ref=e275]: Long-lasting protection that extends coil life well beyond typical replacement cycles. Prevent $850-$2,400 in out-of-pocket costs even with warranty coverage. Avoid 1-3 weeks without AC during the hottest part of the year. The same technology protecting trillions of dollars of infrastructure worldwide.
+                        - generic [ref=e277]: "04"
+            - complementary [ref=e287]:
+                - generic [ref=e288]:
+                    - generic [ref=e289]:
+                        - generic [ref=e290]: (
+                        - generic [ref=e291]: The Science That Stops Corrosion Cold
+                        - generic [ref=e292]: )
+                    - generic [ref=e293]:
+                        - heading "200 Years of Proven Technology" [level=2] [ref=e294]
+                        - paragraph [ref=e295]: In 1824, Sir Humphry Davy solved copper ship hull corrosion by attaching blocks of iron. The iron corroded instead of the copper—sacrificing itself to protect the valuable hull. Two hundred years later, this same technology protects every oil pipeline, every ship's hull, and now your HVAC coils. The global cathodic protection market exceeds $5 billion annually.
+                - generic [ref=e297]:
+                    - generic [ref=e299]:
+                        - generic [ref=e302]:
+                            - heading "Passive Protection" [level=3] [ref=e303]:
+                                - generic [ref=e304]: Passive Protection
+                            - paragraph [ref=e305]: Sacrificial anode systems work automatically with no power required. Magnesium anode has an electrochemical potential of -1.6 volts, making it strongly 'anodic' compared to both aluminum and copper. When you connect magnesium to your coil system, the magnesium corrodes instead.
+                        - generic [ref=e308]:
+                            - heading "Active Control" [level=3] [ref=e309]:
+                                - strong [ref=e311]: Active Control
+                            - paragraph [ref=e312]: ICCP systems provide precise, adjustable protection with real-time monitoring. External power supply drives protective current through an inert anode, allowing precise control of protection levels. Works even in challenging conditions where sacrificial systems might struggle.
+                    - generic [ref=e314]:
+                        - generic [ref=e317]:
+                            - heading "Self-Regulating Protection" [level=3] [ref=e318]:
+                                - strong [ref=e320]: Self-Regulating Protection
+                            - paragraph [ref=e321]: CoilShield's protection activates automatically when the coil is wet—which is exactly when corrosion occurs. Dry coil = no electrolyte = no corrosion = protection not needed. Wet coil = electrolyte present = corrosion possible = protection active. The system is inherently self-regulating.
+                        - generic [ref=e324]:
+                            - heading "10+ Year Lifespan" [level=3] [ref=e325]:
+                                - strong [ref=e327]: 10+ Year Lifespan
+                            - paragraph [ref=e328]: Long-lasting protection that extends coil life well beyond typical replacement cycles. The same technology protecting trillions of dollars of infrastructure worldwide. Every new ship, every major pipeline, every underground tank uses the same electrochemical principles.
+                    - generic [ref=e330]:
+                        - generic [ref=e333]:
+                            - heading "Easy Installation" [level=3] [ref=e334]:
+                                - strong [ref=e336]: Easy Installation
+                            - paragraph [ref=e337]: Installs on the suction line—accessible without disassembling the air handler. No system modifications, no refrigerant handling, no electrical work (for sacrificial systems). Straightforward for any qualified HVAC technician.
+                        - generic [ref=e340]:
+                            - heading "Proven Technology" [level=3] [ref=e341]:
+                                - strong [ref=e343]: Proven Technology
+                            - paragraph [ref=e344]: The global cathodic protection market exceeds $5 billion annually. This isn't experimental technology. This isn't theoretical chemistry. This is proven engineering that prevents corrosion on trillions of dollars of infrastructure worldwide.
+            - complementary [ref=e350]:
+                - generic [ref=e352]:
+                    - generic [ref=e353]:
+                        - generic [ref=e354]: (
+                        - generic [ref=e355]: Industry Recognition and Awards
+                        - generic [ref=e356]: )
+                    - generic [ref=e357]:
+                        - heading "200 Years of Proven Technology" [level=2] [ref=e358]
+                        - paragraph [ref=e359]: CoilShield isn't a new invention—it's a new application of technology that has protected critical infrastructure for two centuries. The global cathodic protection market exceeds $5 billion annually, protecting trillions of dollars of infrastructure worldwide. Every new ship, every major pipeline, every underground tank, every water heater uses the same electrochemical principles CoilShield uses. This is proven engineering, not experimental technology.
+            - region "Featured products" [ref=e365]:
+                - generic [ref=e368]:
+                    - heading "Featured products" [level=2] [ref=e369]
+                    - generic [ref=e370]:
+                        - link "CoilShield™ ICCP Device CoilShield™ ICCP Device $500.00" [ref=e371]:
+                            - /url: https://shop.coil-shield.com/products/coilshield™-iccp-device
+                            - img "CoilShield™ ICCP Device" [ref=e373]
+                            - generic [ref=e374]:
+                                - heading "CoilShield™ ICCP Device" [level=3] [ref=e375]
+                                - paragraph [ref=e376]: $500.00
+                        - link "CoilShield™ Commercial Anode 1 1/8\" CoilShield™ Commercial Anode 1 1/8\" $50.00" [ref=e377]:
+                            - /url: https://shop.coil-shield.com/products/coilshield™-commercial-anode-1-1-8
+                            - img "CoilShield™ Commercial Anode 1 1/8\"" [ref=e379]
+                            - generic [ref=e380]:
+                                - heading "CoilShield™ Commercial Anode 1 1/8\"" [level=3] [ref=e381]
+                                - paragraph [ref=e382]: $50.00
+                        - link "CoilShield™ Commercial Anode 1\" CoilShield™ Commercial Anode 1\" $50.00" [ref=e383]:
+                            - /url: https://shop.coil-shield.com/products/coilshield™-commercial-anode-1
+                            - img "CoilShield™ Commercial Anode 1\"" [ref=e385]
+                            - generic [ref=e386]:
+                                - heading "CoilShield™ Commercial Anode 1\"" [level=3] [ref=e387]
+                                - paragraph [ref=e388]: $50.00
+                        - link "CoilShield™ Commercial Anode 3/4\" CoilShield™ Commercial Anode 3/4\" $50.00" [ref=e389]:
+                            - /url: https://shop.coil-shield.com/products/coilshield™-commercial-anode-3-4
+                            - img "CoilShield™ Commercial Anode 3/4\"" [ref=e391]
+                            - generic [ref=e392]:
+                                - heading "CoilShield™ Commercial Anode 3/4\"" [level=3] [ref=e393]
+                                - paragraph [ref=e394]: $50.00
+                    - paragraph [ref=e395]:
+                        - link "View all products →" [ref=e396]:
+                            - /url: https://shop.coil-shield.com/collections/all
+            - generic:
+                - generic:
+                    - complementary:
+                        - generic [ref=e397]:
+                            - generic [ref=e398]:
+                                - heading "Prevention Beats Replacement. Every Single Time." [level=2] [ref=e400]
+                                - paragraph [ref=e401]:
+                                    - text: Your air conditioning system is essential infrastructure. Not optional. Not a luxury. Essential. When your coil fails—and eventually, without protection, it will—you face significant out-of-pocket costs ($850-$2,400 even with warranty), days or weeks without cooling, and disruption to your work and family's comfort. Or you can prevent all of that.
+                                    - strong [ref=e402]: "CoilShield: Because your comfort shouldn't depend on luck."
+                            - link "Shop Systems" [ref=e403]:
+                                - /url: /services
+                                - img [ref=e405]
+                                - generic [ref=e408]: Shop Systems
+                                - img [ref=e410]
+            - contentinfo [ref=e412]:
+                - generic [ref=e413]:
+                    - generic [ref=e417]:
+                        - generic:
+                            - heading [level=2]
+                    - generic [ref=e419]:
+                        - generic [ref=e420]:
+                            - generic [ref=e421]: How It Works
+                            - generic [ref=e422]:
+                                - link "Overview" [ref=e424]:
+                                    - /url: /products/ems
+                                - link "Coil Failure Modes" [ref=e426]:
+                                    - /url: /products/ems/customer-management
+                                - link "Protection Principles" [ref=e428]:
+                                    - /url: /products/ems/product-resource-management
+                                - link "Installation Guide" [ref=e430]:
+                                    - /url: /products/ems/real-time-service-management-control
+                                - link "Technical Specs" [ref=e432]:
+                                    - /url: /products/ems/third-party-integration
+                                - link "Maintenance & Care" [ref=e434]:
+                                    - /url: /products/ems/maintenance
+                        - generic [ref=e435]:
+                            - generic [ref=e436]: Products
+                            - generic [ref=e437]:
+                                - link "Sacrificial Anode" [ref=e439]:
+                                    - /url: /solutions/sacrificial-anode
+                                - link "ICCP Device" [ref=e441]:
+                                    - /url: /solutions/iccp-device
+                                - link "Shop" [ref=e443]:
+                                    - /url: https://shop.coil-shield.com/collections/all
+                        - generic [ref=e444]:
+                            - generic [ref=e445]: Resources
+                            - generic [ref=e446]:
+                                - link "Blog" [ref=e448]:
+                                    - /url: /categories/blog
+                                - link "Reviews" [ref=e450]:
+                                    - /url: /case-studies
+                                - link "FAQ" [ref=e452]:
+                                    - /url: /faq
+                                - link "Newsletter" [ref=e454]:
+                                    - /url: https://shop.coil-shield.com/contact
+                        - generic [ref=e455]:
+                            - generic [ref=e456]: Company
+                            - generic [ref=e457]:
+                                - link "About" [ref=e459]:
+                                    - /url: /about
+                                - link "Contact" [ref=e461]:
+                                    - /url: /contact
+                        - generic [ref=e462]:
+                            - generic [ref=e463]: Legal
+                            - generic [ref=e464]:
+                                - link "Cookie policy" [ref=e466]:
+                                    - /url: /legal/cookie-policy
+                                - link "Privacy policy" [ref=e468]:
+                                    - /url: /legal/privacy-policy
+                                - link "Terms of use" [ref=e470]:
+                                    - /url: /legal/terms-of-use
+                                - link "Sitemap" [ref=e472]:
+                                    - /url: /sitemap
+                    - complementary [ref=e474]:
+                        - generic [ref=e475]:
+                            - generic [ref=e476]:
+                                - heading "Protect Your HVAC Investment." [level=2] [ref=e479]
+                                - generic [ref=e482]:
+                                    - link "CoilShield on X" [ref=e483]:
+                                        - /url: https://x.com/CoilShield
+                                        - img [ref=e485]
+                                    - link "CoilShield on LinkedIn" [ref=e487]:
+                                        - /url: https://www.linkedin.com/company/coilshield/posts/?feedView=all
+                                        - img [ref=e489]
+                                    - link "CoilShield on Facebook" [ref=e493]:
+                                        - /url: https://www.facebook.com/CoilShield
+                                        - img [ref=e495]
+                            - generic [ref=e499]:
+                                - link "CoilShield home" [ref=e500]:
+                                    - /url: /
+                                - link "Design & Dev by Onion" [ref=e501]:
+                                    - /url: https://www.onioncreative.studio/
+    - text: "* *"
+    - generic [ref=e505]:
+        - button "Menu" [ref=e506]:
+            - img [ref=e508]
+            - generic: Menu
+        - button "Inspect" [ref=e512]:
+            - img [ref=e514]
+            - generic: Inspect
+        - button "Audit" [ref=e516]:
+            - generic [ref=e517]:
+                - img [ref=e518]
+                - img [ref=e521]
+            - generic: Audit
+        - button "Settings" [ref=e524]:
+            - img [ref=e526]
+            - generic: Settings
+```

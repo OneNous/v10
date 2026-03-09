@@ -1,0 +1,84 @@
+---
+import { benefits } from "@data/benefits";
+import SectionHeader from "@components/shared/SectionHeader.astro";
+import SmartImage from "@components/shared/SmartImage.astro";
+---
+
+<section class="section">
+  <div color-mode="grey" class="padding-section">
+    <div class="h-h-spacer-4"></div>
+    <aside class="container-small">
+      <SectionHeader
+        subtitle="The Problem"
+        heading='Why Your Coil Is <span class="text-brand-accent">Under Constant Attack</span>'
+        description="Your evaporator coil faces multiple corrosion threats simultaneously. Most failures result from a combination of these factors:"
+        maxWidth="70ch"
+        headingClass="text-center"
+        descriptionClass="text-center"
+      />
+      <div class="h-h-spacer-3"></div>
+      <div class="h-h-spacer-2 hide-on-tablet"></div>
+      <div data-animate="fade-in-small" class="pretty__slider perspective-top">
+        <div class="pretty__content__bg"></div>
+        <div class="pretty__buttons-wrap">
+          {
+            benefits.map((cap, index) => (
+              <button
+                class={`pretty__button-outter${index === 0 ? " active" : ""}`}
+              >
+                <div class="pretty__button">
+                  <div class="pretty__button-inner">
+                    <div class="pretty__bg-wrap">
+                      <div class="pretty__bg opacity-40" />
+                      <div class="pretty__time-line" />
+                    </div>
+                    <div class={`pretty__icon-wrap ${cap.iconWrap}`}>
+                      <img
+                        src={cap.icon}
+                        loading="lazy"
+                        alt={cap.title}
+                        class="pretty__icon"
+                      />
+                    </div>
+                    <div class="button__text is-pretty-slider">{cap.title}</div>
+                  </div>
+                </div>
+                <div class="pretty__content-wrap">
+                  <div class="pretty__content-inner">
+                    <div class="pretty__content">
+                      <div class="pretty__content-item">
+                        <h3 class="heading-style-h4-5">{cap.heading}</h3>
+                        <p class="p-body">{cap.description}</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="pretty__visual-wrap">
+                    <div class="pretty__visual-inner">
+                      {/* Image only: Rive assets for benefits are reference (Effortel) content; use static images to avoid wrong UI (billing, plans, etc.) */}
+                      {cap.imageUrl && (
+                        <div
+                          data-view=""
+                          class={`pretty__visual${cap.visualClass ? ` ${cap.visualClass}` : ""}`}
+                        >
+                          <SmartImage
+                            src={cap.imageUrl}
+                            alt=""
+                            class="pretty__visual"
+                            loading="lazy"
+                            aria-hidden="true"
+                            sizes="(max-width: 1617px) 100vw, 1617px"
+                          />
+                        </div>
+                      )}
+                    </div>
+                  </div>
+                </div>
+              </button>
+            ))
+          }
+        </div>
+      </div>
+    </aside>
+    <div class="h-h-spacer-4"></div>
+  </div>
+</section>

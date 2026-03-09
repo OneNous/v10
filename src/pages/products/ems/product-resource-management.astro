@@ -1,0 +1,115 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import ProductDetailHero from "@components/hero/ProductDetailHero.astro";
+const desktopImg = "/assets/images/graphics/67adac93860dcc5870ef9f4c_Billing.avif";
+const mobileImg = "/assets/images/graphics/67adad7febe02fb5869da2fe_BillingMob.avif";
+import IconCardsSection from "@components/sections/IconCardsSection.astro";
+import BlogContentSection from "../../../components/blog/BlogContentSection.astro";
+import CTASection from "@components/sections/CTASection.astro";
+
+const iconCardItems = [
+  {
+    iconSrc: "/assets/images/icons/67a50671376907334fa4f70e_Database.svg",
+    heading: "<strong>Cathodic Protection</strong>",
+    description:
+      "CoilShield reverses the electrochemical process, making the coil cathodic (protected) and the anode anodic (sacrificial). Corrosion attacks the replaceable anode instead of your irreplaceable coil.",
+  },
+  {
+    iconSrc: "/assets/images/icons/67a506201ff74726671bd47b_Facility.svg",
+    heading: "<strong>Self-Regulating</strong>",
+    description:
+      "Protection activates automatically when the coil is wet—which is exactly when corrosion occurs. Dry coil = no protection needed. Wet coil = protection active.",
+  },
+  {
+    iconSrc: "/assets/images/icons/67923077051a92ade116d406_Operations.svg",
+    heading: "<strong>Proven Technology</strong>",
+    description:
+      "The same cathodic protection technology that's protected ships, pipelines, and critical infrastructure for 200 years. From Sir Humphry Davy's 1824 solution to today's $5 billion global market.",
+  },
+  {
+    iconSrc: "/assets/images/icons/67923077775c5a58c79464d8_Stack.svg",
+    heading: "<strong>Universal Compatibility</strong>",
+    description:
+      "Works with all coil types and HVAC systems—aluminum, copper, and mixed-metal coils. No system modifications required. Straightforward installation for any qualified HVAC technician.",
+  },
+];
+
+const content = `
+<h2>How Cathodic Protection Works</h2>
+
+<p>CoilShield uses cathodic protection—a proven technology that has protected critical infrastructure for two centuries. Here's how it works:</p>
+
+<h3>The Electrochemical Principle</h3>
+
+<p>When dissimilar metals are in contact with an electrolyte (like condensate water on your coil), they form a galvanic cell. In an unprotected coil, aluminum corrodes to protect copper. CoilShield reverses this process by introducing a more active metal (magnesium in sacrificial systems) that becomes the anode, forcing the coil to become cathodic—and protected.</p>
+
+<h3>Sacrificial Anode Systems</h3>
+
+<p>Our economical passive protection system works automatically with no power required:</p>
+
+<ol role="list">
+<li><strong>Magnesium anode clamps directly to the suction line</strong></li>
+<li>When the system operates, condensation forms on both the anode and the coil</li>
+<li>The condensate acts as an electrolyte, completing the galvanic circuit</li>
+<li>Magnesium's high driving voltage (-1.6V) forces protective current through the system</li>
+<li>The coil becomes cathodic (protected); the anode becomes anodic (sacrificial)</li>
+<li>Corrosion attacks the replaceable anode instead of your irreplaceable coil</li>
+</ol>
+
+<h3>ICCP Systems for Critical Applications</h3>
+
+<p>For larger systems or more aggressive environments, our Impressed Current Cathodic Protection (ICCP) system provides precise, adjustable protection:</p>
+
+<ul role="list">
+<li>Inert titanium anode connects to the refrigerant system</li>
+<li>Controller monitors protection levels via reference electrode</li>
+<li>Precisely regulated DC current maintains optimal protection</li>
+<li>Adjustable for varying conditions and larger systems</li>
+<li>Real-time monitoring for critical facilities</li>
+</ul>
+
+<h3>Self-Regulating Protection</h3>
+
+<p>Here's the elegant part: CoilShield's protection activates automatically when the coil is wet—which is exactly when corrosion occurs.</p>
+
+<ul role="list">
+<li><strong>Dry coil</strong> = no electrolyte = no corrosion = protection not needed</li>
+<li><strong>Wet coil</strong> = electrolyte present = corrosion possible = protection active</li>
+</ul>
+
+<p>The system is inherently self-regulating. Protection scales with need.</p>
+
+<h3>200 Years of Proven Performance</h3>
+
+<p>This isn't experimental technology. Cathodic protection has protected trillions of dollars of infrastructure worldwide. Every new ship uses it. Every major pipeline uses it. Every underground fuel storage tank uses it. Now it protects your HVAC coils.</p>
+`;
+---
+
+<BaseLayout
+  title="Protection Principles | How CoilShield Works"
+  description="Learn how CoilShield's cathodic protection technology works to prevent coil corrosion using proven electrochemical principles that have protected infrastructure for 200 years."
+>
+  <ProductDetailHero
+    backLink="/products/ems"
+    backLinkText="return to overview"
+    title="Protection Principles"
+    description="Understanding how cathodic protection prevents coil corrosion using proven electrochemical technology"
+    desktopImage={desktopImg}
+    mobileImage={mobileImg}
+    imageAlt="Cathodic Protection Principles"
+  />
+
+  <IconCardsSection
+    heading="How Protection Works"
+    iconCardItems={iconCardItems}
+  />
+
+  <BlogContentSection content={content} />
+
+  <CTASection
+    heading="Ready to protect your HVAC system?"
+    description="Contact us today to learn more about CoilShield protection systems and how cathodic protection prevents coil corrosion."
+    buttonText="Contact Us"
+    buttonLink="/contact"
+  />
+</BaseLayout>

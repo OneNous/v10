@@ -1,0 +1,262 @@
+/**
+ * CoilShield CSS animations for Taste theme
+ * 1. Nav link underline – removed (no progress/underline on nav links)
+ * 2. CTA buttons: color/background only (no slide/scale) – matches main site (coilshield-main.css)
+ * 3. Product grid hover (lift + shadow)
+ * 4. Tertiary underline, badge, inputs, collection cards (footer links: no underline/bar)
+ * Durations ≤300ms; all motion disabled in prefers-reduced-motion.
+ */
+
+/* ========== 1. Nav menu items – no underline animation ========== */
+/* (Animated underline removed so nav links have no progress/underline.) */
+
+/* ========== 2. CTA buttons (primary) ========== */
+/* Primary hover/focus: color/background only (coilshield-main.css). No slide-over, no scale – matches main site. */
+
+/* ========== 3. Product grid hover (GroPulse: lift + shadow) ========== */
+.product-card-wrapper {
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.product-card-wrapper:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
+}
+
+/* ========== 4. Add-to-cart (no scale – matches main site) ========== */
+/* Hover/transition handled in coilshield-main.css. */
+
+/* ========== 5. Footer links – no underline/progress bar ========== */
+/* (Removed so footer copyright row and block links have no bar underneath.) */
+
+/* ========== 6. Secondary button ========== */
+/* Color/border transition only (coilshield-main.css). No scale – matches main site. */
+
+/* ========== 7. Tertiary button / text link underline ========== */
+.button--tertiary {
+  position: relative;
+  transition: color 0.25s ease;
+}
+
+.button--tertiary::after {
+  content: "";
+  position: absolute;
+  bottom: 0.15em;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background-color: currentColor;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.25s ease;
+}
+
+.button--tertiary:hover::after,
+.button--tertiary:focus-visible::after {
+  transform: scaleX(0.9);
+}
+
+/* ========== 8. Product card badge + media polish on hover ========== */
+.product-card-wrapper .card__badge {
+  transition:
+    transform 0.2s ease,
+    opacity 0.2s ease;
+}
+
+.product-card-wrapper:hover .card__badge {
+  transform: scale(1.05);
+}
+
+/* Card media: subtle zoom on hover (mobile/small screens only; desktop uses Taste’s img scale) */
+@media screen and (max-width: 989px) {
+  .product-card-wrapper .card__media {
+    transition: transform 0.28s ease;
+  }
+
+  .product-card-wrapper:hover .card__media {
+    transform: scale(1.02);
+  }
+}
+
+/* ========== 9. Section header title link underline ========== */
+.section-header .title.link,
+.section-header .title .link {
+  position: relative;
+}
+
+.section-header .title.link::after,
+.section-header .title .link::after {
+  content: "";
+  position: absolute;
+  bottom: 0.15em;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background-color: var(--color--accent, currentColor);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.25s ease;
+}
+
+.section-header .title.link:hover::after,
+.section-header .title.link:focus-visible::after,
+.section-header .title .link:hover::after,
+.section-header .title .link:focus-visible::after {
+  transform: scaleX(0.85);
+}
+
+/* ========== 10. Form field focus transition ========== */
+.field__input {
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    outline-color 0.2s ease;
+}
+
+/* ========== 10b. Button active (subtle scale) ========== */
+.button--primary:active,
+.button--secondary:active,
+.product-form__submit:active {
+  transform: scale(0.98);
+}
+
+.button--primary,
+.button--secondary,
+.product-form__submit {
+  transition:
+    transform 0.15s ease,
+    background-color 0.25s ease,
+    border-color 0.25s ease,
+    color 0.25s ease;
+}
+
+/* ========== 10c. Drawer / modal open (slide + fade) ========== */
+.quick-add-modal__content {
+  opacity: 0;
+  transform: translateY(10px);
+  transition:
+    opacity 0.25s ease,
+    transform 0.25s ease;
+}
+
+quick-add-modal[open] .quick-add-modal__content {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ========== 11. Collection card hover (same lift as product cards) ========== */
+.collection-card-wrapper {
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.collection-card-wrapper:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
+}
+
+/* ========== 12. Quantity / pagination button feedback ========== */
+.quantity__button,
+.pagination__item {
+  transition:
+    transform 0.15s ease,
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.quantity__button:hover,
+.quantity__button:focus-visible,
+.pagination__item:hover,
+.pagination__item:focus-visible {
+  transform: scale(1.05);
+}
+
+/* Respect reduced motion (GroPulse: disable motion for accessibility) */
+@media (prefers-reduced-motion: reduce) {
+  /* 1. Nav underline – removed (no nav underline animation) */
+  /* 2. CTA primary – no slide/scale (handled in main) */
+  /* 3–4. Product card */
+  .product-card-wrapper {
+    transition: none;
+  }
+  .product-card-wrapper:hover {
+    transform: none;
+    box-shadow: none;
+  }
+  /* 5. Footer links – no underline (removed) */
+  /* 6. Secondary – no extra animation */
+  /* 7. Tertiary button underline */
+  .button--tertiary::after {
+    transition: none;
+  }
+  .button--tertiary:hover::after,
+  .button--tertiary:focus-visible::after {
+    transform: none;
+  }
+  /* 8. Card badge + media */
+  .product-card-wrapper .card__badge,
+  .product-card-wrapper .card__media {
+    transition: none;
+  }
+  .product-card-wrapper:hover .card__badge,
+  .product-card-wrapper:hover .card__media {
+    transform: none;
+  }
+  /* 9. Section header title */
+  .section-header .title.link::after,
+  .section-header .title .link::after {
+    transition: none;
+  }
+  .section-header .title.link:hover::after,
+  .section-header .title .link:hover::after {
+    transform: none;
+  }
+  /* 10. Field input */
+  .field__input {
+    transition: none;
+  }
+  /* 10b. Button active */
+  .button--primary:active,
+  .button--secondary:active,
+  .product-form__submit:active {
+    transform: none;
+  }
+  .button--primary,
+  .button--secondary,
+  .product-form__submit {
+    transition:
+      background-color 0.25s ease,
+      border-color 0.25s ease,
+      color 0.25s ease;
+  }
+  /* 10c. Quick-add modal */
+  .quick-add-modal__content {
+    transition: none;
+  }
+  quick-add-modal[open] .quick-add-modal__content {
+    opacity: 1;
+    transform: none;
+  }
+  /* 11. Collection card */
+  .collection-card-wrapper {
+    transition: none;
+  }
+  .collection-card-wrapper:hover {
+    transform: none;
+    box-shadow: none;
+  }
+  /* 12. Quantity / pagination */
+  .quantity__button,
+  .pagination__item {
+    transition: none;
+  }
+  .quantity__button:hover,
+  .quantity__button:focus-visible,
+  .pagination__item:hover,
+  .pagination__item:focus-visible {
+    transform: none;
+  }
+}

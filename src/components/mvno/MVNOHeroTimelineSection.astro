@@ -1,0 +1,96 @@
+---
+/**
+ * Hero Timeline Section (reference pattern only)
+ * Structure/behavior copied from reference HTML; content is always CoilShield (props).
+ * Used when we need the sticky horizontal-scroll hero + timeline bar pattern.
+ */
+interface Props {
+  subtitle: string;
+  heading: string;
+  body: string;
+  timelineStartLabel: string;
+  timelineEndLabel: string;
+  cards: Array<{
+    icon: string;
+    iconClass: string;
+    title: string;
+    description: string;
+  }>;
+}
+
+const { subtitle, heading, body, timelineStartLabel, timelineEndLabel, cards } =
+  Astro.props;
+---
+
+<section data-section="" id="" style="" class="section mvno_hero">
+  <div color-mode="dark" class="padding-section">
+    <aside class="container-small">
+      <div class="sticky__wrap">
+        <div class="sticky__trigger">
+          <div class="sticky__track">
+            <div class="cards__sticky-wapper">
+              <div class="sticky__holder">
+                <div data-hero="" class="cards__wrapper is--sticky-track">
+                  <div class="h-h-spacer-8 hide-on-desktop"></div>
+                  <div class="flex-vertical mvno__hero">
+                    <div class="flex-gap-0-25">
+                      <div class="subtitle opacity-30">(</div>
+                      <div class="subtitle">{subtitle}</div>
+                      <div class="subtitle opacity-30">)</div>
+                    </div>
+                    <div class="flex-vertical flex-gap-1-5">
+                      <h2 class="section__heading text-balance">{heading}</h2>
+                      <p class="p-large text-balance">{body}</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="cards__wrapper is-items-holder">
+                  {
+                    cards.map((card: (typeof cards)[number]) => (
+                      <div
+                        id=""
+                        color-mode=""
+                        data-animate=""
+                        class="et__card is_sticky-card"
+                      >
+                        <div class={`pretty__icon-wrap ${card.iconClass}`}>
+                          <img
+                            src={card.icon}
+                            loading="lazy"
+                            alt=""
+                            class="pretty__icon"
+                          />
+                        </div>
+                        <div class="flex-vertical flex-gap-0-5">
+                          <h3 class="heading-style-h5" style="">
+                            <div set:html={card.title} />
+                          </h3>
+                          <p
+                            class="max-w-60ch p-small"
+                            set:html={card.description}
+                          />
+                        </div>
+                      </div>
+                    ))
+                  }
+                </div>
+                <div class="h-h-spacer-2 hide-on-desktop"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="mvno__timeline">
+        <div class="timeline__progress">
+          <div class="swiper-pagination">
+            <div class="timeline__progess-indiator"></div>
+          </div>
+          <div class="flex-between">
+            <div class="subtitle">{timelineStartLabel}</div>
+            <div class="subtitle">{timelineEndLabel}</div>
+          </div>
+        </div>
+      </div>
+    </aside>
+  </div>
+</section>

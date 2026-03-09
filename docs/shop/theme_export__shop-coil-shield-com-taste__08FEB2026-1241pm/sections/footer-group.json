@@ -1,0 +1,39 @@
+{
+  "name": "t:sections.footer.name",
+  "type": "footer",
+  "sections": {
+    "footer": {
+      "type": "footer",
+      "blocks": {
+        "brand": {
+          "type": "brand_information",
+          "settings": { "show_social": true }
+        },
+        "shop_links": {
+          "type": "link_list",
+          "settings": { "heading": "Shop", "menu": "main-menu" }
+        },
+        "footer_links": {
+          "type": "link_list",
+          "settings": { "heading": "Quick links", "menu": "footer" }
+        }
+      },
+      "block_order": ["brand", "shop_links", "footer_links"],
+      "settings": {
+        "color_scheme": "scheme-4",
+        "newsletter_enable": true,
+        "newsletter_heading": "Subscribe to our emails",
+        "enable_follow_on_shop": true,
+        "show_social": true,
+        "enable_country_selector": true,
+        "enable_language_selector": true,
+        "payment_enable": false,
+        "show_policy": true,
+        "margin_top": 0,
+        "padding_top": 32,
+        "padding_bottom": 32
+      }
+    }
+  },
+  "order": ["footer"]
+}

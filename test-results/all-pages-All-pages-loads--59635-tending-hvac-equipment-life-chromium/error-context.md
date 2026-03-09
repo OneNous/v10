@@ -1,0 +1,268 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+    - generic [ref=e2]:
+        - banner:
+            - navigation "Main navigation":
+                - generic [ref=e4]:
+                    - link "CoilShield logo CoilShield" [ref=e5]:
+                        - /url: /
+                        - generic [ref=e6]:
+                            - img "CoilShield logo" [ref=e7]
+                            - generic [ref=e11]: CoilShield
+                    - generic [ref=e12]:
+                        - button "How It Works" [ref=e13]:
+                            - generic [ref=e14]: How It Works
+                            - img [ref=e16]
+                        - button "Products" [ref=e18]:
+                            - generic [ref=e19]: Products
+                            - img [ref=e21]
+                        - button "resources" [ref=e23]:
+                            - generic [ref=e24]: resources
+                            - img [ref=e26]
+                        - link "Shop" [ref=e28]:
+                            - /url: https://shop.coil-shield.com/collections/all
+                            - generic [ref=e29]: Shop
+                    - generic [ref=e30]:
+                        - link "Shopping cart" [ref=e31]:
+                            - /url: https://shop.coil-shield.com/cart
+                            - img [ref=e32]
+                        - link "Account" [ref=e34]:
+                            - /url: https://shop.coil-shield.com/account
+                            - img [ref=e35]
+                - generic [ref=e39]:
+                    - link "Return to top" [ref=e40]:
+                        - /url: "#"
+                        - img [ref=e42]
+                    - button "How It Works" [ref=e44]:
+                        - generic [ref=e45]: How It Works
+                        - img [ref=e47]
+                    - button "Products" [ref=e49]:
+                        - generic [ref=e50]: Products
+                        - img [ref=e52]
+                    - button "resources" [ref=e54]:
+                        - generic [ref=e55]: resources
+                        - img [ref=e57]
+                    - link "Shop" [ref=e59]:
+                        - /url: https://shop.coil-shield.com/collections/all
+                        - generic [ref=e60]: Shop
+        - main [ref=e62]:
+            - complementary [ref=e67]:
+                - generic [ref=e68]:
+                    - generic [ref=e69]:
+                        - link "blog" [ref=e72]:
+                            - /url: /categories/blog
+                            - generic [ref=e73]: blog
+                            - img [ref=e75]:
+                                - img [ref=e76]
+                            - img [ref=e79]:
+                                - img [ref=e80]
+                        - generic [ref=e82]:
+                            - button "Share icons" [ref=e83]:
+                                - generic "Share in X" [ref=e84]:
+                                    - img [ref=e86]
+                                - generic "Share in Likedin" [ref=e88]:
+                                    - img [ref=e90]
+                                - generic "Share in Facebook" [ref=e93]:
+                                    - img [ref=e95]
+                                - generic [ref=e100]:
+                                    - img [ref=e102]
+                                    - img [ref=e109]
+                            - button "Copy URL" [ref=e112]:
+                                - generic [ref=e115]:
+                                    - img [ref=e117]
+                                    - img [ref=e122]
+                    - 'heading "Extending HVAC Equipment Life: How CoilShield Adds 10+ Years of Protection" [level=1] [ref=e127]'
+                    - generic [ref=e129]:
+                        - generic [ref=e130]:
+                            - generic [ref=e131]: "8"
+                            - generic [ref=e132]: min read
+                        - generic [ref=e133]: /
+                        - generic [ref=e134]: March 29, 2025
+            - complementary [ref=e145]:
+                - generic [ref=e147]:
+                    - generic [ref=e149]:
+                        - heading "10+ Years of Continuous Protection" [level=2] [ref=e150]
+                        - paragraph [ref=e151]: CoilShield's cathodic protection systems provide long-lasting protection that extends coil life well beyond typical replacement cycles. The same technology protecting trillions of dollars of infrastructure worldwide.
+                        - heading "How CoilShield Extends Equipment Life" [level=2] [ref=e152]
+                        - paragraph [ref=e153]: By preventing all forms of corrosion—galvanic, formicary, acidic attack, and environmental stress—CoilShield ensures your evaporator coil maintains its structural integrity for years longer than unprotected systems.
+                        - heading "Prevents Galvanic Corrosion" [level=3] [ref=e154]
+                        - paragraph [ref=e155]: When copper and aluminum meet in the presence of moisture, an electrochemical reaction rapidly destroys the aluminum. CoilShield's cathodic protection reverses this process, making your coil the protected cathode instead of the sacrificial anode.
+                        - heading "Prevents Formicary Corrosion" [level=3] [ref=e156]
+                        - paragraph [ref=e157]: Organic acids from VOCs create branching tunnels inside copper tubes. CoilShield's continuous protection stops it from starting by maintaining the coil at a protected potential.
+                        - heading "Prevents Acidic Attack" [level=3] [ref=e158]
+                        - paragraph [ref=e159]: VOCs from cleaning products and building materials form acids that eat through metal surfaces. CoilShield neutralizes the corrosion potential before damage occurs.
+                        - heading "Prevents Environmental Stress" [level=3] [ref=e160]
+                        - paragraph [ref=e161]: Humidity, temperature cycles, and intermittent wet/dry conditions accelerate all corrosion processes. CoilShield provides constant protection regardless of operating conditions.
+                        - heading "The Financial Benefits" [level=2] [ref=e162]
+                        - paragraph [ref=e163]: "Extending your coil's life by 10+ years means:"
+                        - list [ref=e164]:
+                            - listitem [ref=e165]:
+                                - strong [ref=e166]: Avoiding $850-$2,400
+                                - text: in out-of-pocket costs even with warranty coverage
+                            - listitem [ref=e167]:
+                                - strong [ref=e168]: Avoiding 1-3 weeks
+                                - text: without AC during the hottest part of the year
+                            - listitem [ref=e169]:
+                                - strong [ref=e170]: Avoiding multiple replacements
+                                - text: over your system's lifetime
+                            - listitem [ref=e171]:
+                                - strong [ref=e172]: Maintaining comfort
+                                - text: and productivity year after year
+                        - heading "Proven Technology" [level=2] [ref=e173]
+                        - paragraph [ref=e174]: CoilShield isn't a new invention. It's a new application of technology that has protected critical infrastructure for two centuries.
+                        - paragraph [ref=e175]: The global cathodic protection market exceeds $5 billion annually. Every new ship, every major pipeline, every underground tank uses the same electrochemical principles CoilShield uses.
+                        - heading "Self-Regulating Protection" [level=2] [ref=e176]
+                        - paragraph [ref=e177]: "CoilShield's protection activates automatically when the coil is wet—which is exactly when corrosion occurs. The system is inherently self-regulating:"
+                        - list [ref=e178]:
+                            - listitem [ref=e179]: Dry coil = no electrolyte = no corrosion = protection not needed
+                            - listitem [ref=e180]: Wet coil = electrolyte present = corrosion possible = protection active
+                        - paragraph [ref=e181]: Protection scales with need.
+                        - heading "Universal Compatibility" [level=2] [ref=e182]
+                        - paragraph [ref=e183]: Works with all coil types and HVAC systems from residential to commercial applications. Compatible with aluminum, copper, and mixed-metal coils. No system modifications required.
+                        - heading "Prevention Beats Replacement" [level=2] [ref=e184]
+                        - paragraph [ref=e185]: Don't wait for your coil to fail. Extend its life by 10+ years with CoilShield's proven cathodic protection technology.
+                        - paragraph [ref=e186]:
+                            - strong [ref=e187]: Learn more about how CoilShield extends HVAC equipment life today.
+                        - generic [ref=e188]:
+                            - paragraph [ref=e189]: Was this helpful?
+                            - generic [ref=e190]:
+                                - button "Yes" [ref=e191]
+                                - button "No" [ref=e192]
+                    - generic [ref=e194]:
+                        - generic [ref=e195]:
+                            - generic [ref=e196]: in this article
+                            - generic [ref=e197]:
+                                - generic [ref=e198]: "00"
+                                - generic [ref=e199]: "%"
+                        - generic [ref=e202]:
+                            - link "10+ Years of Continuous Protection" [ref=e204]:
+                                - /url: "#10+-years-of-continuous-protection"
+                            - link "How CoilShield Extends Equipment Life" [ref=e206]:
+                                - /url: "#how-coilshield-extends-equipment-life"
+                            - link "The Financial Benefits" [ref=e208]:
+                                - /url: "#the-financial-benefits"
+                            - link "Proven Technology" [ref=e210]:
+                                - /url: "#proven-technology"
+                            - link "Self-Regulating Protection" [ref=e212]:
+                                - /url: "#self-regulating-protection"
+                            - link "Universal Compatibility" [ref=e214]:
+                                - /url: "#universal-compatibility"
+                            - link "Prevention Beats Replacement" [ref=e216]:
+                                - /url: "#prevention-beats-replacement"
+                        - generic [ref=e219]:
+                            - generic [ref=e220]: share
+                            - generic [ref=e221]:
+                                - generic [ref=e222]:
+                                    - generic "Share in X" [ref=e223]:
+                                        - img [ref=e225]
+                                    - generic "Share in Linkedin" [ref=e227]:
+                                        - img [ref=e229]
+                                    - generic "Share in Facebook" [ref=e232]:
+                                        - img [ref=e234]
+                                    - button "Share buttons" [ref=e237]:
+                                        - generic [ref=e239]:
+                                            - img [ref=e241]
+                                            - img [ref=e248]
+                                - button "Copy URL" [ref=e251]:
+                                    - generic [ref=e254]:
+                                        - img [ref=e256]
+                                        - img [ref=e261]
+            - contentinfo [ref=e265]:
+                - generic [ref=e266]:
+                    - generic [ref=e270]:
+                        - generic:
+                            - heading [level=2]
+                    - generic [ref=e272]:
+                        - generic [ref=e273]:
+                            - generic [ref=e274]: How It Works
+                            - generic [ref=e275]:
+                                - link "Overview" [ref=e277]:
+                                    - /url: /products/ems
+                                - link "Coil Failure Modes" [ref=e279]:
+                                    - /url: /products/ems/customer-management
+                                - link "Protection Principles" [ref=e281]:
+                                    - /url: /products/ems/product-resource-management
+                                - link "Installation Guide" [ref=e283]:
+                                    - /url: /products/ems/real-time-service-management-control
+                                - link "Technical Specs" [ref=e285]:
+                                    - /url: /products/ems/third-party-integration
+                                - link "Maintenance & Care" [ref=e287]:
+                                    - /url: /products/ems/maintenance
+                        - generic [ref=e288]:
+                            - generic [ref=e289]: Products
+                            - generic [ref=e290]:
+                                - link "Sacrificial Anode" [ref=e292]:
+                                    - /url: /solutions/sacrificial-anode
+                                - link "ICCP Device" [ref=e294]:
+                                    - /url: /solutions/iccp-device
+                                - link "Shop" [ref=e296]:
+                                    - /url: https://shop.coil-shield.com/collections/all
+                        - generic [ref=e297]:
+                            - generic [ref=e298]: Resources
+                            - generic [ref=e299]:
+                                - link "Blog" [ref=e301]:
+                                    - /url: /categories/blog
+                                - link "Reviews" [ref=e303]:
+                                    - /url: /case-studies
+                                - link "FAQ" [ref=e305]:
+                                    - /url: /faq
+                                - link "Newsletter" [ref=e307]:
+                                    - /url: https://shop.coil-shield.com/contact
+                        - generic [ref=e308]:
+                            - generic [ref=e309]: Company
+                            - generic [ref=e310]:
+                                - link "About" [ref=e312]:
+                                    - /url: /about
+                                - link "Contact" [ref=e314]:
+                                    - /url: /contact
+                        - generic [ref=e315]:
+                            - generic [ref=e316]: Legal
+                            - generic [ref=e317]:
+                                - link "Cookie policy" [ref=e319]:
+                                    - /url: /legal/cookie-policy
+                                - link "Privacy policy" [ref=e321]:
+                                    - /url: /legal/privacy-policy
+                                - link "Terms of use" [ref=e323]:
+                                    - /url: /legal/terms-of-use
+                                - link "Sitemap" [ref=e325]:
+                                    - /url: /sitemap
+                    - complementary [ref=e327]:
+                        - generic [ref=e328]:
+                            - generic [ref=e329]:
+                                - heading "Protect Your HVAC Investment." [level=2] [ref=e332]
+                                - generic [ref=e336]:
+                                    - link "CoilShield on X" [ref=e337]:
+                                        - /url: https://x.com/CoilShield
+                                        - img [ref=e339]
+                                    - link "CoilShield on LinkedIn" [ref=e341]:
+                                        - /url: https://www.linkedin.com/company/coilshield/posts/?feedView=all
+                                        - img [ref=e343]
+                                    - link "CoilShield on Facebook" [ref=e346]:
+                                        - /url: https://www.facebook.com/CoilShield
+                                        - img [ref=e348]
+                            - generic [ref=e352]:
+                                - link "CoilShield home" [ref=e353]:
+                                    - /url: /
+                                - link "Design & Dev by Onion" [ref=e354]:
+                                    - /url: https://www.onioncreative.studio/
+    - generic:
+        - paragraph: This is text
+    - text: "* *"
+    - generic [ref=e358]:
+        - button "Menu" [ref=e359]:
+            - img [ref=e361]
+            - generic: Menu
+        - button "Inspect" [ref=e365]:
+            - img [ref=e367]
+            - generic: Inspect
+        - button "Audit" [ref=e369]:
+            - generic [ref=e370]:
+                - img [ref=e371]
+                - img [ref=e374]
+            - generic: Audit
+        - button "Settings" [ref=e377]:
+            - img [ref=e379]
+            - generic: Settings
+```

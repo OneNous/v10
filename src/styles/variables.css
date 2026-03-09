@@ -1,0 +1,309 @@
+/* ============================================
+   CSS Variables - Color System & Design Tokens
+   Extracted from reference HTML
+   ============================================ */
+
+/* ========== Font Face Declarations ========== */
+@font-face {
+  font-family: "Satoshi Variable";
+  src: url(/assets/fonts/Satoshi-Variable.woff2) format("woff2");
+  font-weight: 300 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Et Mono";
+  src: url(/assets/fonts/et_mono.woff2) format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Eeeeeet";
+  src: url(/assets/fonts/EEEEEET.woff2) format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* ========== Color Swatches ========== */
+  /* Neutral colors */
+  --swatch--n-100: #f5fcff;
+  --swatch--n-200: #e4edf1;
+  --swatch--n-300: #d5e1e7;
+  --swatch--n-400: #b1c5ce;
+  --swatch--n-500: #92a6b0;
+  --swatch--n-600: #5f6f77;
+  --swatch--n-700: #394247;
+  --swatch--n-800: #22282a;
+  --swatch--n-900: #171818;
+
+  /* Accent colors */
+  --swatch--a-100: #dcf7fd;
+  --swatch--a-200: #9cf0fc;
+  --swatch--a-400: #66e8fa;
+  --swatch--a-500: #68d4e3;
+  --swatch--a-700: #54a1ab;
+
+  /* Other color swatches */
+  --swatch--yellow-100: #fee09f;
+  --swatch--yellow-400: #f7b430;
+  --swatch--blue-100: #9bf7ff;
+  --swatch--blue-400: #6dadd6;
+  --swatch--green-100: #e3ffd1;
+  --swatch--green-400: #b8fd83;
+  --swatch--red-100: #fbcdcd;
+  --swatch--red-400: #fc9c9c;
+  --swatch--purple-100: #e2c9fb;
+  --swatch--purple-400: #c38bfb;
+  --swatch--p-200: #e2f1de;
+  --swatch--p-400: #a3d190;
+  --swatch--p-800: #46554b;
+  --swatch--neg-200: #efcdd6;
+  --swatch--neg-400: #d23356;
+  --swatch--neg-800: #7e1137;
+  --swatch--i-200: #d4ecf8;
+  --swatch--i-400: #97d1ef;
+  --swatch--i-800: #1f6086;
+
+  /* ========== Default Color Mode (Light) ========== */
+  --color--background: var(--swatch--n-200);
+  --color--background-secondary: var(--swatch--n-100);
+  --color--background-faded: #e4edf1;
+  --color--text: var(--swatch--n-800);
+  --color--text-body: var(--swatch--n-600);
+  --color--index: var(--swatch--n-500);
+  --color--accent: var(--swatch--a-400);
+  --color--text-accent: var(--swatch--a-400);
+  --color--faded-color: var(--swatch--n-200);
+  --color--button-bg: var(--swatch--n-700);
+  --color--button-bg-hover: var(--swatch--n-900);
+  --color--button-text: var(--swatch--n-200);
+  --color--button-border: var(--swatch--n-300);
+
+  /* ========== Dark Mode Colors ========== */
+  --dark--background: var(--swatch--n-800);
+  --dark--background-secondary: var(--swatch--n-700);
+  --dark--background-faded: #3b4144;
+  --dark--text: var(--swatch--n-300);
+  --dark--text-body: var(--swatch--n-400);
+  --dark--index: var(--swatch--n-600);
+  --dark--accent: var(--swatch--a-400);
+  --dark--text-accent: var(--swatch--a-400);
+  --dark--faded-color: #5f6f77b3;
+  --dark--button-bg: var(--swatch--a-400);
+  --dark--button-bg-hover: var(--swatch--a-200);
+  --dark--button-text: var(--swatch--n-800);
+  --dark--button-border: var(--swatch--n-700);
+
+  /* ========== Grey Mode Colors ========== */
+  --grey--background: var(--swatch--n-500);
+  --grey--background-secondary: var(--swatch--n-400);
+  --grey--background-faded: #b1c5ce80;
+  --grey--text: var(--swatch--n-800);
+  --grey--text-body: var(--swatch--n-700);
+  --grey--index: var(--swatch--n-600);
+  --grey--accent: var(--swatch--a-400);
+  --grey--text-accent: var(--swatch--n-100);
+  --grey--faded-color: var(--swatch--n-600);
+  --grey--button-bg: var(--swatch--n-800);
+  --grey--button-bg-hover: var(--swatch--n-900);
+  --grey--button-text: var(--swatch--n-100);
+  --grey--button-border: var(--swatch--n-600);
+
+  /* ========== Blue Mode Colors ========== */
+  --blue--background: var(--swatch--a-400);
+  --blue--background-secondary: #fff6;
+  --blue--background-faded: #ffffff40;
+  --blue--text: var(--swatch--n-800);
+  --blue--text-body: var(--swatch--n-700);
+  --blue--index: var(--swatch--a-700);
+  --blue--accent: var(--swatch--n-100);
+  --blue--text-accent: var(--swatch--n-100);
+  --blue--faded-color: #6ee0f0;
+  --blue--button-bg: var(--swatch--n-800);
+  --blue--button-bg-hover: var(--swatch--n-900);
+  --blue--button-text: var(--swatch--n-300);
+  --blue--button-border: #3b41444d;
+
+  /* ========== Typography ========== */
+  --font-family--display: "Satoshi Variable", sans-serif;
+  --font-family--body: "Satoshi Variable", sans-serif;
+  --font-family--monospaced: "Et Mono", Impact, sans-serif;
+
+  /* Font weights */
+  --font-weight--100: 100;
+  --font-weight--200: 200;
+  --font-weight--300: 300;
+  --font-weight--400: 400;
+  --font-weight--500: 500;
+  --font-weight--600: 600;
+  --font-weight--700: 700;
+  --font-weight--750: 750;
+  --font-weight--800: 800;
+  --font-weight--900: 900;
+
+  /* Line heights */
+  --line-height--0-9: 0.9em;
+  --line-height--1: 1em;
+  --line-height--1-1: 1.1em;
+  --line-height--1-2: 1.2em;
+  --line-height--1-3: 1.3em;
+  --line-height--1-4: 1.4em;
+  --line-height--1-5: 1.5em;
+  --line-height--1-6: 1.6em;
+  --line-height--1-7: 1.7em;
+
+  /* Letter spacing */
+  --letter-spacing--0: 0px;
+  --letter-spacing--2: -0.02em;
+  --letter-spacing--3: -0.03em;
+  --letter-spacing--3-5: -0.04em;
+  --letter-spacing--4: 0.04em;
+
+  /* ========== Spacing ========== */
+  --common-used--size-0-125: 0.125em;
+  --common-used--size-0-25: 0.25em;
+  --common-used--size-0-5: 0.5em;
+  --common-used--size-0-75: 0.75em;
+  --common-used--size-1: 1em;
+  --common-used--size-1-13: 1.13em;
+  --common-used--size-1-25: 1.25em;
+  --common-used--size-1-5: 1.5em;
+  --common-used--size-2: 2em;
+  --common-used--size-3: 3em;
+  --common-used--size-4: 4em;
+  --common-used--size-6: 6em;
+  --common-used--size-8: 8em;
+  --common-used--size-10: 10em;
+  --common-used--size-11: 11em;
+  --common-used--size-14: 14em;
+
+  /* Container sizes */
+  --container--small: var(--common-used--size-14);
+  --container--small-tablet: var(--common-used--size-6);
+  --container--small-mobile: 16px;
+  --container--full: 100%;
+  --container--full-tablet: 100%;
+  --container--full-mobile: 100%;
+
+  /* Spacers */
+  --spacing-container--spacer-025: var(--common-used--size-0-25);
+  --spacing-container--spacer-05: var(--common-used--size-0-5);
+  --spacing-container--spacer-1: var(--common-used--size-1);
+  --spacing-container--spacer-2: var(--common-used--size-2);
+  --spacing-container--spacer-3: var(--common-used--size-3);
+  --spacing-container--spacer-4: var(--common-used--size-4);
+  --spacing-container--spacer-8: var(--common-used--size-8);
+  --spacing-container--spacer-10: var(--common-used--size-10);
+
+  /* ========== Border Radius ========== */
+  --border-radius--0-25: var(--common-used--size-0-25);
+  --border-radius--0-5: var(--common-used--size-0-5);
+  --border-radius--0-75: var(--common-used--size-0-75);
+  --border-radius--1: 1em;
+  --border-radius--1-5: var(--common-used--size-1-5);
+  --border-radius--2: var(--common-used--size-2);
+  --border-radius--size: 1000px;
+
+  /* ========== Border Sizes ========== */
+  --border-size--normal: 1px;
+  --border-size--bigger: 2px;
+  --border-size--smallest: 0.5px;
+
+  /* ========== Breakpoints (single source of truth) ========== */
+  /* Mobile: max 767px | Tablet: 768–1023px | Desktop: 1024px+ */
+  --bp-mobile: 767px;
+  --bp-tablet-min: 768px;
+  --bp-tablet-max: 1023px;
+  --bp-desktop: 1024px;
+
+  /* ========== Base font size (body / typography layer) ========== */
+  --font-size--body: 1.14vw;
+  --font-size--body-desktop-cap: 0.75vw;
+  --font-size--body-mobile: 16px;
+
+  /* ========== Shadows ========== */
+  --shadow--sm: 0 1px 2px rgb(0 0 0 / 0.06);
+  --shadow--md: 0 4px 6px -1px rgb(0 0 0 / 0.08), 0 2px 4px -2px rgb(0 0 0 / 0.06);
+  --shadow--lg: 0 10px 15px -3px rgb(0 0 0 / 0.08), 0 4px 6px -4px rgb(0 0 0 / 0.06);
+
+  /* ========== Transitions ========== */
+  --transition-duration--fast: 0.15s;
+  --transition-duration--normal: 0.2s;
+  --transition-duration--slow: 0.3s;
+  --transition-easing--default: ease;
+  --transition-easing--out: cubic-bezier(0.33, 1, 0.68, 1);
+  /* Shared easing curves (used in pages.css, buttons, CTA, nav) */
+  --ease--button: cubic-bezier(0.579, 0.001, 0, 1.007);
+  --ease--smooth: cubic-bezier(0.368, 0.001, 0, 1.001);
+  --ease--cta: cubic-bezier(0.602, -0.005, 0, 0.995);
+  --ease--nav: cubic-bezier(0.433, 0.001, 0.14, 1.007);
+}
+
+/* ========== Color Mode Overrides ========== */
+[color-mode="dark"] {
+  --color--background: var(--dark--background);
+  --color--background-secondary: var(--dark--background-secondary);
+  --color--background-faded: var(--dark--background-faded);
+  --color--text: var(--dark--text);
+  --color--text-body: var(--dark--text-body);
+  --color--index: var(--dark--index);
+  --color--accent: var(--dark--accent);
+  --color--text-accent: var(--dark--text-accent);
+  --color--faded-color: var(--dark--faded-color);
+  --color--button-bg: var(--dark--button-bg);
+  --color--button-bg-hover: var(--dark--button-bg-hover);
+  --color--button-text: var(--dark--button-text);
+  --color--button-border: var(--dark--button-border);
+}
+
+[color-mode="grey"] {
+  --color--background: var(--grey--background);
+  --color--background-secondary: var(--grey--background-secondary);
+  --color--background-faded: var(--grey--background-faded);
+  --color--text: var(--grey--text);
+  --color--text-body: var(--grey--text-body);
+  --color--index: var(--grey--index);
+  --color--accent: var(--grey--accent);
+  --color--text-accent: var(--grey--text-accent);
+  --color--faded-color: var(--grey--faded-color);
+  --color--button-bg: var(--grey--button-bg);
+  --color--button-bg-hover: var(--grey--button-bg-hover);
+  --color--button-text: var(--grey--button-text);
+  --color--button-border: var(--grey--button-border);
+}
+
+[color-mode="blue"] {
+  --color--background: var(--blue--background);
+  --color--background-secondary: var(--blue--background-secondary);
+  --color--background-faded: var(--blue--background-faded);
+  --color--text: var(--blue--text);
+  --color--text-body: var(--blue--text-body);
+  --color--index: var(--blue--index);
+  --color--accent: var(--blue--accent);
+  --color--text-accent: var(--blue--text-accent);
+  --color--faded-color: var(--blue--faded-color);
+  --color--button-bg: var(--blue--button-bg);
+  --color--button-bg-hover: var(--blue--button-bg-hover);
+  --color--button-text: var(--blue--button-text);
+  --color--button-border: var(--blue--button-border);
+}
+
+/* Responsive container overrides */
+@media screen and (max-width: var(--bp-tablet-max)) {
+  :root {
+    --container--small: var(--container--small-tablet);
+    --container--full: var(--container--full-tablet);
+  }
+}
+
+@media screen and (max-width: var(--bp-mobile)) {
+  :root {
+    --container--small: var(--container--small-mobile);
+    --container--full: var(--container--full-mobile);
+  }
+}

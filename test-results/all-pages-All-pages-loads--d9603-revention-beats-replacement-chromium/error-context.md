@@ -1,0 +1,290 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+    - generic [ref=e2]:
+        - banner:
+            - navigation "Main navigation":
+                - generic [ref=e4]:
+                    - link "CoilShield logo CoilShield" [ref=e5]:
+                        - /url: /
+                        - generic [ref=e6]:
+                            - img "CoilShield logo" [ref=e7]
+                            - generic [ref=e11]: CoilShield
+                    - generic [ref=e12]:
+                        - button "How It Works" [ref=e13]:
+                            - generic [ref=e14]: How It Works
+                            - img [ref=e16]
+                        - button "Products" [ref=e18]:
+                            - generic [ref=e19]: Products
+                            - img [ref=e21]
+                        - button "resources" [ref=e23]:
+                            - generic [ref=e24]: resources
+                            - img [ref=e26]
+                        - link "Shop" [ref=e28]:
+                            - /url: https://shop.coil-shield.com/collections/all
+                            - generic [ref=e29]: Shop
+                    - generic [ref=e30]:
+                        - link "Shopping cart" [ref=e31]:
+                            - /url: https://shop.coil-shield.com/cart
+                            - img [ref=e32]
+                        - link "Account" [ref=e34]:
+                            - /url: https://shop.coil-shield.com/account
+                            - img [ref=e35]
+                - generic [ref=e39]:
+                    - link "Return to top" [ref=e40]:
+                        - /url: "#"
+                        - img [ref=e42]
+                    - button "How It Works" [ref=e44]:
+                        - generic [ref=e45]: How It Works
+                        - img [ref=e47]
+                    - button "Products" [ref=e49]:
+                        - generic [ref=e50]: Products
+                        - img [ref=e52]
+                    - button "resources" [ref=e54]:
+                        - generic [ref=e55]: resources
+                        - img [ref=e57]
+                    - link "Shop" [ref=e59]:
+                        - /url: https://shop.coil-shield.com/collections/all
+                        - generic [ref=e60]: Shop
+        - main [ref=e62]:
+            - complementary [ref=e67]:
+                - generic [ref=e68]:
+                    - generic [ref=e69]:
+                        - link "blog" [ref=e72]:
+                            - /url: /categories/blog
+                            - generic [ref=e73]: blog
+                            - img [ref=e75]:
+                                - img [ref=e76]
+                            - img [ref=e79]:
+                                - img [ref=e80]
+                        - generic [ref=e82]:
+                            - button "Share icons" [ref=e83]:
+                                - generic "Share in X" [ref=e84]:
+                                    - img [ref=e86]
+                                - generic "Share in Likedin" [ref=e88]:
+                                    - img [ref=e90]
+                                - generic "Share in Facebook" [ref=e93]:
+                                    - img [ref=e95]
+                                - generic [ref=e100]:
+                                    - img [ref=e102]
+                                    - img [ref=e109]
+                            - button "Copy URL" [ref=e112]:
+                                - generic [ref=e115]:
+                                    - img [ref=e117]
+                                    - img [ref=e122]
+                    - 'heading "Prevention Beats Replacement: The CoilShield Value Proposition" [level=1] [ref=e127]'
+                    - generic [ref=e129]:
+                        - generic [ref=e130]:
+                            - generic [ref=e131]: "8"
+                            - generic [ref=e132]: min read
+                        - generic [ref=e133]: /
+                        - generic [ref=e134]: February 19, 2025
+            - complementary [ref=e145]:
+                - generic [ref=e147]:
+                    - generic [ref=e149]:
+                        - heading "It's Not About Avoiding Warranty Claims" [level=2] [ref=e150]
+                        - paragraph [ref=e151]: "Let's be clear: CoilShield isn't primarily about warranty coverage. Most residential coil failures ARE covered under warranty."
+                        - paragraph [ref=e152]:
+                            - strong [ref=e153]: CoilShield is about never needing that warranty claim in the first place.
+                        - paragraph [ref=e154]: "It's about:"
+                        - list [ref=e155]:
+                            - listitem [ref=e156]:
+                                - strong [ref=e157]: Never spending two weeks without AC
+                                - text: waiting for parts and scheduling
+                            - listitem [ref=e158]:
+                                - strong [ref=e159]: Never writing a check for $1,000+ in labor and refrigerant
+                                - text: for a "covered" claim
+                            - listitem [ref=e160]:
+                                - strong [ref=e161]: Never lying awake at 3 AM
+                                - text: in a pool of sweat, wondering when the technician can fit you in
+                            - listitem [ref=e162]:
+                                - strong [ref=e163]: Never worrying about your elderly parent
+                                - text: during a heat wave
+                            - listitem [ref=e164]:
+                                - strong [ref=e165]: Never explaining to your boss
+                                - text: why you can't focus because your home office is 88°F
+                        - paragraph [ref=e166]: Prevention is always better than replacement—even when someone else pays for the part.
+                        - heading "The Math Is Simple" [level=2] [ref=e167]
+                        - table [ref=e168]:
+                            - rowgroup [ref=e169]:
+                                - row "Scenario Cost" [ref=e170]:
+                                    - columnheader "Scenario" [ref=e171]
+                                    - columnheader "Cost" [ref=e172]
+                            - rowgroup [ref=e173]:
+                                - row "CoilShield installation One-time investment" [ref=e174]:
+                                    - cell "CoilShield installation" [ref=e175]
+                                    - cell "One-time investment" [ref=e176]
+                                - row "Coil replacement (warranty covers part) $850 - $2,400 out of pocket + 1-3 weeks without AC" [ref=e177]:
+                                    - cell "Coil replacement (warranty covers part)" [ref=e178]
+                                    - cell "$850 - $2,400 out of pocket + 1-3 weeks without AC" [ref=e179]
+                                - row "Coil replacement (no warranty - post-expiration or excluded environment) $1,500 - $3,500+ out of pocket + 1-3 weeks without AC" [ref=e180]:
+                                    - cell "Coil replacement (no warranty - post-expiration or excluded environment)" [ref=e181]
+                                    - cell "$1,500 - $3,500+ out of pocket + 1-3 weeks without AC" [ref=e182]
+                                - row "Multiple coil replacements over system lifetime Multiply the above" [ref=e183]:
+                                    - cell "Multiple coil replacements over system lifetime" [ref=e184]
+                                    - cell "Multiply the above" [ref=e185]
+                        - paragraph [ref=e186]: And that's just the financial math. It doesn't account for the misery, the disruption, the risk to vulnerable family members, or the cascading effects on work and life.
+                        - heading "For Challenging Environments" [level=2] [ref=e187]
+                        - paragraph [ref=e188]: In coastal areas, pool facilities, agricultural operations, or industrial settings, corrosion is accelerated. CoilShield uses proven cathodic protection to help prevent coil failure—so you can avoid the cost and disruption of premature replacement. We don't replace or extend manufacturer warranty; we focus on prevention.
+                        - 'heading "For Contractors: Stop the Callback Cycle" [level=2] [ref=e189]'
+                        - paragraph [ref=e190]: "Every coil failure is a callback. Even when warranty covers the part, the contractor faces:"
+                        - list [ref=e191]:
+                            - listitem [ref=e192]: Minimal labor reimbursement (if any) from manufacturer warranty
+                            - listitem [ref=e193]: Unhappy customer who blames the installer, not the manufacturer
+                            - listitem [ref=e194]: Reputation damage from "their system" failing
+                            - listitem [ref=e195]: Schedule disruption for emergency service
+                            - listitem [ref=e196]: Margin erosion on warranty work
+                        - paragraph [ref=e197]: Proactive CoilShield installation eliminates these callbacks before they happen. It's a premium service that differentiates quality contractors and builds long-term customer relationships.
+                        - heading "The Bottom Line" [level=2] [ref=e198]
+                        - paragraph [ref=e199]: Your air conditioning system is essential infrastructure. Not optional. Not a luxury. Essential.
+                        - paragraph [ref=e200]: At the heart of that system is an evaporator coil that's under constant electrochemical attack. The manufacturers know it—that's why their installation manuals include warnings about galvanic corrosion, chemical sensitivity, and cleaning requirements.
+                        - paragraph [ref=e201]: "When that coil fails—and eventually, without protection, it will—you face:"
+                        - list [ref=e202]:
+                            - listitem [ref=e203]: Significant out-of-pocket costs even with warranty coverage
+                            - listitem [ref=e204]: Days or weeks without cooling during the hottest part of the year
+                            - listitem [ref=e205]: Disruption to your work, your sleep, your family's comfort
+                            - listitem [ref=e206]: Risk to vulnerable household members
+                        - paragraph [ref=e207]: Or you can prevent all of that.
+                        - paragraph [ref=e208]: CoilShield applies the same proven technology that protects ships, pipelines, bridges, and water heaters—200 years of engineering validation—to the evaporator coil that keeps your family comfortable.
+                        - paragraph [ref=e209]:
+                            - strong [ref=e210]: Prevention beats replacement. Every single time.
+                        - paragraph [ref=e211]:
+                            - strong [ref=e212]: "CoilShield: Because your comfort shouldn't depend on luck."
+                        - generic [ref=e213]:
+                            - paragraph [ref=e214]: Was this helpful?
+                            - generic [ref=e215]:
+                                - button "Yes" [ref=e216]
+                                - button "No" [ref=e217]
+                    - generic [ref=e219]:
+                        - generic [ref=e220]:
+                            - generic [ref=e221]: in this article
+                            - generic [ref=e222]:
+                                - generic [ref=e223]: "00"
+                                - generic [ref=e224]: "%"
+                        - generic [ref=e227]:
+                            - link "It's Not About Avoiding Warranty Claims" [ref=e229]:
+                                - /url: "#it's-not-about-avoiding-warranty-claims"
+                            - link "The Math Is Simple" [ref=e231]:
+                                - /url: "#the-math-is-simple"
+                            - link "For Challenging Environments" [ref=e233]:
+                                - /url: "#for-challenging-environments"
+                            - 'link "For Contractors: Stop the Callback Cycle" [ref=e235]':
+                                - /url: "#for-contractors:-stop-the-callback-cycle"
+                            - link "The Bottom Line" [ref=e237]:
+                                - /url: "#the-bottom-line"
+                        - generic [ref=e240]:
+                            - generic [ref=e241]: share
+                            - generic [ref=e242]:
+                                - generic [ref=e243]:
+                                    - generic "Share in X" [ref=e244]:
+                                        - img [ref=e246]
+                                    - generic "Share in Linkedin" [ref=e248]:
+                                        - img [ref=e250]
+                                    - generic "Share in Facebook" [ref=e253]:
+                                        - img [ref=e255]
+                                    - button "Share buttons" [ref=e258]:
+                                        - generic [ref=e260]:
+                                            - img [ref=e262]
+                                            - img [ref=e269]
+                                - button "Copy URL" [ref=e272]:
+                                    - generic [ref=e275]:
+                                        - img [ref=e277]
+                                        - img [ref=e282]
+            - contentinfo [ref=e286]:
+                - generic [ref=e287]:
+                    - generic [ref=e291]:
+                        - generic:
+                            - heading [level=2]
+                    - generic [ref=e293]:
+                        - generic [ref=e294]:
+                            - generic [ref=e295]: How It Works
+                            - generic [ref=e296]:
+                                - link "Overview" [ref=e298]:
+                                    - /url: /products/ems
+                                - link "Coil Failure Modes" [ref=e300]:
+                                    - /url: /products/ems/customer-management
+                                - link "Protection Principles" [ref=e302]:
+                                    - /url: /products/ems/product-resource-management
+                                - link "Installation Guide" [ref=e304]:
+                                    - /url: /products/ems/real-time-service-management-control
+                                - link "Technical Specs" [ref=e306]:
+                                    - /url: /products/ems/third-party-integration
+                                - link "Maintenance & Care" [ref=e308]:
+                                    - /url: /products/ems/maintenance
+                        - generic [ref=e309]:
+                            - generic [ref=e310]: Products
+                            - generic [ref=e311]:
+                                - link "Sacrificial Anode" [ref=e313]:
+                                    - /url: /solutions/sacrificial-anode
+                                - link "ICCP Device" [ref=e315]:
+                                    - /url: /solutions/iccp-device
+                                - link "Shop" [ref=e317]:
+                                    - /url: https://shop.coil-shield.com/collections/all
+                        - generic [ref=e318]:
+                            - generic [ref=e319]: Resources
+                            - generic [ref=e320]:
+                                - link "Blog" [ref=e322]:
+                                    - /url: /categories/blog
+                                - link "Reviews" [ref=e324]:
+                                    - /url: /case-studies
+                                - link "FAQ" [ref=e326]:
+                                    - /url: /faq
+                                - link "Newsletter" [ref=e328]:
+                                    - /url: https://shop.coil-shield.com/contact
+                        - generic [ref=e329]:
+                            - generic [ref=e330]: Company
+                            - generic [ref=e331]:
+                                - link "About" [ref=e333]:
+                                    - /url: /about
+                                - link "Contact" [ref=e335]:
+                                    - /url: /contact
+                        - generic [ref=e336]:
+                            - generic [ref=e337]: Legal
+                            - generic [ref=e338]:
+                                - link "Cookie policy" [ref=e340]:
+                                    - /url: /legal/cookie-policy
+                                - link "Privacy policy" [ref=e342]:
+                                    - /url: /legal/privacy-policy
+                                - link "Terms of use" [ref=e344]:
+                                    - /url: /legal/terms-of-use
+                                - link "Sitemap" [ref=e346]:
+                                    - /url: /sitemap
+                    - complementary [ref=e348]:
+                        - generic [ref=e349]:
+                            - generic [ref=e350]:
+                                - heading "Protect Your HVAC Investment." [level=2] [ref=e353]
+                                - generic [ref=e357]:
+                                    - link "CoilShield on X" [ref=e358]:
+                                        - /url: https://x.com/CoilShield
+                                        - img [ref=e360]
+                                    - link "CoilShield on LinkedIn" [ref=e362]:
+                                        - /url: https://www.linkedin.com/company/coilshield/posts/?feedView=all
+                                        - img [ref=e364]
+                                    - link "CoilShield on Facebook" [ref=e367]:
+                                        - /url: https://www.facebook.com/CoilShield
+                                        - img [ref=e369]
+                            - generic [ref=e373]:
+                                - link "CoilShield home" [ref=e374]:
+                                    - /url: /
+                                - link "Design & Dev by Onion" [ref=e375]:
+                                    - /url: https://www.onioncreative.studio/
+    - generic:
+        - paragraph: This is text
+    - text: "* *"
+    - generic [ref=e379]:
+        - button "Menu" [ref=e380]:
+            - img [ref=e382]
+            - generic: Menu
+        - button "Inspect" [ref=e386]:
+            - img [ref=e388]
+            - generic: Inspect
+        - button "Audit" [ref=e390]:
+            - generic [ref=e391]:
+                - img [ref=e392]
+                - img [ref=e395]
+            - generic: Audit
+        - button "Settings" [ref=e398]:
+            - img [ref=e400]
+            - generic: Settings
+```

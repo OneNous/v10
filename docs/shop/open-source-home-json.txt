@@ -1,0 +1,762 @@
+{
+  "seo": {
+    "title": {
+      "value": "Shop All Holstee Products",
+      "length": 25,
+      "status": "warning",
+      "message": "Title may be too short (25 chars) - consider adding more detail"
+    },
+    "description": {
+      "value": "A collection of every Holstee product.",
+      "length": 38,
+      "status": "warning",
+      "message": "Description may be too short (38 chars)"
+    },
+    "robots": {
+      "raw": null,
+      "directives": {
+        "index": true,
+        "follow": true,
+        "noarchive": false,
+        "nosnippet": false,
+        "noimageindex": false,
+        "notranslate": false
+      }
+    },
+    "canonical": {
+      "value": "https://www.holstee.com/collections/all",
+      "status": "good"
+    },
+    "viewport": {
+      "value": "width=device-width,initial-scale=1",
+      "isMobileOptimized": true
+    },
+    "charset": {
+      "value": "utf-8",
+      "isUTF8": true
+    },
+    "keywords": null,
+    "author": null,
+    "publisher": null
+  },
+  "social": {
+    "openGraph": {
+      "title": {
+        "value": "Shop All Holstee Products",
+        "length": 25
+      },
+      "description": {
+        "value": "A collection of every Holstee product.",
+        "length": 38
+      },
+      "image": {
+        "url": "http://www.holstee.com/cdn/shop/files/Holstee_ImageUpdate3_6b5107c9-6867-4501-bdb4-a0ef677b37bf.png?v=1716933237",
+        "width": "1200",
+        "height": "630",
+        "alt": null
+      },
+      "url": "https://www.holstee.com/collections/all",
+      "type": "website",
+      "siteName": "Holstee",
+      "locale": null
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": {
+        "value": "Shop All Holstee Products",
+        "differentFromOG": false
+      },
+      "description": {
+        "value": "A collection of every Holstee product.",
+        "differentFromOG": false
+      },
+      "image": {
+        "url": null,
+        "differentFromOG": true
+      },
+      "site": null,
+      "creator": null
+    },
+    "hasSocialTags": true,
+    "completeness": 100
+  },
+  "structuredData": {
+    "jsonLd": {
+      "found": true,
+      "count": 3,
+      "blocks": [
+        {
+          "raw": "{\n    &#34;@context&#34;: &#34;http://schema.org&#34;,\n    &#34;@type&#34;: &#34;Organization&#34;,\n    &#34;name&#34;: &#34;Holstee&#34;,\n    \n      &#34;logo&#34;: &#34;https:\\/\\/www.holstee.com\\/cdn\\/shop\\/files\\/Holstee_Logo_da612d38-149e-4040-8eb1-8885dbab87f9.png?v=1733331581\\u0026width=500&#34;,\n    \n    &#34;sameAs&#34;: [\n      &#34;&#34;,\n      &#34;https:\\/\\/www.facebook.com\\/holstee&#34;,\n      &#34;https:\\/\\/www.pinterest.com\\/holstee\\/&#34;,\n      &#34;https:\\/\\/www.instagram.com\\/holstee&#34;,\n      &#34;https:\\/\\/www.tiktok.com\\/@holstee1&#34;,\n      &#34;&#34;,\n      &#34;&#34;,\n      &#34;https:\\/\\/www.youtube.com\\/user\\/holsteeTV&#34;,\n      &#34;&#34;\n    ],\n    &#34;url&#34;: &#34;https:\\/\\/www.holstee.com&#34;\n  }",
+          "parsed": null,
+          "types": [],
+          "parseError": "Expected property name or '}' in JSON at position 6 (line 2 column 5)"
+        },
+        {
+          "raw": "{\n    &#34;@context&#34;: &#34;https://schema.org&#34;,\n    &#34;@type&#34;: &#34;Organization&#34;,&#34;@id&#34;: &#34;https:\\/\\/www.holstee.com\\/#org&#34;,\n    &#34;name&#34;: &#34;Holstee&#34;,\n    &#34;url&#34;: &#34;https:\\/\\/www.holstee.com&#34;,\n    &#34;description&#34;: &#34;Join our community of lifelong learners committed to mindful growth&#34;,\n    &#34;telephone&#34;: &#34;9173360603&#34;,\n    &#34;logo&#34;: &#34;https:\\/\\/cdn.shopify.com\\/s\\/files\\/1\\/0031\\/5352\\/files\\/holstee_logo_2.png?4803&#34;,\n    &#34;image&#34;: &#34;https:\\/\\/cdn.shopify.com\\/s\\/files\\/1\\/0031\\/5352\\/files\\/holstee_logo_2.png?4803&#34;,\n    &#34;sameAs&#34;: [&#34;https:\\/\\/www.facebook.com\\/holstee&#34;,&#34;https:\\/\\/twitter.com\\/holstee&#34;,&#34;https:\\/\\/www.instagram.com\\/holstee\\/&#34;,&#34;https:\\/\\/www.pinterest.com\\/holstee\\/&#34;,&#34;https:\\/\\/www.youtube.com\\/user\\/holsteeTV&#34;,&#34;https:\\/\\/www.tiktok.com\\/@holstee1&#34;,&#34;https:\\/\\/www.facebook.com\\/holstee&#34;,&#34;https:\\/\\/www.instagram.com\\/holstee\\/&#34;,&#34;https:\\/\\/www.pinterest.com\\/holstee&#34;,&#34;https:\\/\\/www.tiktok.com\\/@holstee1&#34;,&#34;https:\\/\\/www.youtube.com\\/user\\/holsteeTV&#34;],\n    &#34;address&#34;: {\n        &#34;@type&#34;: &#34;PostalAddress&#34;,\n        &#34;streetAddress&#34;: &#34;4023 Kennett Pike #58196&#34;,\n        &#34;addressLocality&#34;: &#34;Wilmington&#34;,\n        &#34;addressRegion&#34;: &#34;Delaware&#34;,\n        &#34;postalCode&#34;: &#34;19807&#34;,\n        &#34;addressCountry&#34;: &#34;US&#34;\n    },\n   &#34;contactPoint&#34;: [\n     {\n       &#34;@type&#34;: &#34;ContactPoint&#34;,\n       &#34;telephone&#34;: &#34;9173360603&#34;,\n       &#34;email&#34;: &#34;&#34;\n     }\n    ]}",
+          "parsed": null,
+          "types": [],
+          "parseError": "Expected property name or '}' in JSON at position 6 (line 2 column 5)"
+        },
+        {
+          "raw": "{\n   &#34;@context&#34;: &#34;https://schema.org&#34;,\n   &#34;@type&#34;: &#34;BreadcrumbList&#34;,\n   &#34;itemListElement&#34;: [{\n     &#34;@type&#34;: &#34;ListItem&#34;,\n     &#34;position&#34;: 1,\n     &#34;name&#34;: &#34;Holstee&#34;,\n     &#34;item&#34;: &#34;https:\\/\\/www.holstee.com\\/&#34;\n   },{\n     &#34;@type&#34;: &#34;ListItem&#34;,\n     &#34;position&#34;:2,\n     &#34;name&#34;: &#34;Shop All Holstee Products&#34;\n   }]\n }",
+          "parsed": null,
+          "types": [],
+          "parseError": "Expected property name or '}' in JSON at position 5 (line 2 column 4)"
+        }
+      ]
+    },
+    "microdata": {
+      "found": false,
+      "count": 0
+    },
+    "detectedTypes": [],
+    "richResultEligibility": []
+  },
+  "localization": {
+    "htmlLang": {
+      "value": "en",
+      "languageName": "English"
+    },
+    "direction": "ltr",
+    "hreflang": {
+      "found": false,
+      "tags": [],
+      "hasXDefault": false,
+      "hasSelfReference": false,
+      "issues": []
+    }
+  },
+  "links": {
+    "total": 326,
+    "internal": {
+      "count": 74,
+      "links": [
+        {
+          "href": "#MainContent",
+          "text": "Skip to content"
+        },
+        {
+          "href": "https://www.holstee.com/collections/simplify-sale",
+          "text": "The Simplify Sale: 25-60% off select favorites →"
+        },
+        {
+          "href": "/",
+          "text": ""
+        },
+        {
+          "href": "/collections/all-product-types",
+          "text": "Shop"
+        },
+        {
+          "href": "https://www.holstee.com/pages/membership",
+          "text": "The Flourishing Life Course"
+        },
+        {
+          "href": "/search",
+          "text": ""
+        },
+        {
+          "href": "https://www.holstee.com/customer_authentication/redirect?locale=en&region_country=FR",
+          "text": "Log in"
+        },
+        {
+          "href": "/cart",
+          "text": "Cart\n\n              \n                0"
+        },
+        {
+          "href": "/",
+          "text": ""
+        },
+        {
+          "href": "/collections/all-product-types",
+          "text": "Shop"
+        },
+        {
+          "href": "https://www.holstee.com/pages/membership",
+          "text": "The Flourishing Life Course"
+        },
+        {
+          "href": "https://www.holstee.com/customer_authentication/redirect?locale=en&region_country=FR",
+          "text": "Log in"
+        },
+        {
+          "href": "/",
+          "text": "Home"
+        },
+        {
+          "href": "/products/holstee-manifesto-poster",
+          "text": ""
+        },
+        {
+          "href": "/products/holstee-manifesto-poster",
+          "text": "Holstee Manifesto Poster (18x24)"
+        },
+        {
+          "href": "/products/holstee-greeting-card",
+          "text": ""
+        },
+        {
+          "href": "/products/holstee-greeting-card",
+          "text": "Holstee Manifesto Greeting Cards"
+        },
+        {
+          "href": "/products/greater-good-toolkit",
+          "text": ""
+        },
+        {
+          "href": "/products/greater-good-toolkit",
+          "text": "Greater Good Toolkit"
+        },
+        {
+          "href": "/products/reflection-cards-conversation-questions",
+          "text": ""
+        },
+        {
+          "href": "/products/reflection-cards-conversation-questions",
+          "text": "Reflection Cards"
+        },
+        {
+          "href": "/products/the-daily-flourish",
+          "text": ""
+        },
+        {
+          "href": "/products/the-daily-flourish",
+          "text": "Choose options"
+        },
+        {
+          "href": "/products/the-daily-flourish",
+          "text": "The Daily Flourish Journal"
+        },
+        {
+          "href": "/products/calm-cards",
+          "text": ""
+        },
+        {
+          "href": "/products/calm-cards",
+          "text": "Calm Cards"
+        },
+        {
+          "href": "/products/2026-wall-calendar",
+          "text": ""
+        },
+        {
+          "href": "/products/2026-wall-calendar",
+          "text": "Choose options"
+        },
+        {
+          "href": "/products/2026-wall-calendar",
+          "text": "2026 Wall Calendar"
+        },
+        {
+          "href": "/products/2026-wall-calendar?variant=51132186722596",
+          "text": "Green"
+        },
+        {
+          "href": "/products/2026-wall-calendar?variant=51158097592612",
+          "text": "Orange"
+        },
+        {
+          "href": "/products/2026-wall-calendar?variant=51158097625380",
+          "text": "Navy"
+        },
+        {
+          "href": "/products/2026-wall-calendar?variant=51166045700388",
+          "text": "All Colors"
+        },
+        {
+          "href": "/products/brain-pickings-poster",
+          "text": ""
+        },
+        {
+          "href": "/products/brain-pickings-poster",
+          "text": "Brain Pickings Poster (18x24)"
+        },
+        {
+          "href": "/products/gratitude-cards",
+          "text": ""
+        },
+        {
+          "href": "/products/gratitude-cards",
+          "text": "Gratitude Cards"
+        },
+        {
+          "href": "/products/annual-reflection-journal",
+          "text": ""
+        },
+        {
+          "href": "/products/annual-reflection-journal",
+          "text": "Choose options"
+        },
+        {
+          "href": "/products/annual-reflection-journal",
+          "text": "Annual Reflection Journal"
+        },
+        {
+          "href": "/products/metallic-holstee-manifesto-prints",
+          "text": ""
+        },
+        {
+          "href": "/products/metallic-holstee-manifesto-prints",
+          "text": "Holstee Manifesto Gold Metallic Print (5x7)"
+        },
+        {
+          "href": "/products/holstee-manifesto-poster-12x16",
+          "text": ""
+        },
+        {
+          "href": "/products/holstee-manifesto-poster-12x16",
+          "text": "Holstee Manifesto Poster (12x16)"
+        },
+        {
+          "href": "/products/reflection-cards-for-kids",
+          "text": ""
+        },
+        {
+          "href": "/products/reflection-cards-for-kids",
+          "text": "Reflection Cards for Kids"
+        },
+        {
+          "href": "/products/reflect-reset-journal",
+          "text": ""
+        },
+        {
+          "href": "/products/reflect-reset-journal",
+          "text": "Choose options"
+        },
+        {
+          "href": "/products/reflect-reset-journal",
+          "text": "Reflect & Reset Journal"
+        },
+        {
+          "href": "/products/greater-good-toolkit-for-kids",
+          "text": ""
+        }
+      ]
+    },
+    "external": {
+      "count": 15,
+      "links": [
+        {
+          "href": "https://reflection.app.link/e/home/h2/holstee-inc",
+          "text": "Our Journaling App",
+          "domain": "reflection.app.link"
+        },
+        {
+          "href": "https://reflection.app.link/e/home/h2/holstee-inc",
+          "text": "Our Journaling App",
+          "domain": "reflection.app.link"
+        },
+        {
+          "href": "https://www.facebook.com/holstee",
+          "text": "Facebook",
+          "domain": "www.facebook.com"
+        },
+        {
+          "href": "https://www.instagram.com/holstee",
+          "text": "Instagram",
+          "domain": "www.instagram.com"
+        },
+        {
+          "href": "https://www.tiktok.com/@holstee1",
+          "text": "TikTok",
+          "domain": "www.tiktok.com"
+        },
+        {
+          "href": "https://www.pinterest.com/holstee/",
+          "text": "Pinterest",
+          "domain": "www.pinterest.com"
+        },
+        {
+          "href": "https://www.youtube.com/user/holsteeTV",
+          "text": "YouTube",
+          "domain": "www.youtube.com"
+        },
+        {
+          "href": "https://reflection.app.link/e/home/h2/holstee-inc",
+          "text": "Reflection.app",
+          "domain": "reflection.app.link"
+        },
+        {
+          "href": "https://reflection.app.link/e/home/h2/holstee-inc",
+          "text": "Our Journaling App",
+          "domain": "reflection.app.link"
+        },
+        {
+          "href": "https://www.facebook.com/holstee",
+          "text": "Facebook",
+          "domain": "www.facebook.com"
+        },
+        {
+          "href": "https://www.instagram.com/holstee",
+          "text": "Instagram",
+          "domain": "www.instagram.com"
+        },
+        {
+          "href": "https://www.tiktok.com/@holstee1",
+          "text": "TikTok",
+          "domain": "www.tiktok.com"
+        },
+        {
+          "href": "https://www.pinterest.com/holstee/",
+          "text": "Pinterest",
+          "domain": "www.pinterest.com"
+        },
+        {
+          "href": "https://www.youtube.com/user/holsteeTV",
+          "text": "YouTube",
+          "domain": "www.youtube.com"
+        },
+        {
+          "href": "https://www.shopify.com?utm_campaign=poweredby&utm_medium=shopify&utm_source=onlinestore",
+          "text": "Ecommerce Software by Shopify",
+          "domain": "www.shopify.com"
+        }
+      ],
+      "uniqueDomains": [
+        {
+          "domain": "reflection.app.link",
+          "count": 4
+        },
+        {
+          "domain": "www.facebook.com",
+          "count": 2
+        },
+        {
+          "domain": "www.instagram.com",
+          "count": 2
+        },
+        {
+          "domain": "www.tiktok.com",
+          "count": 2
+        },
+        {
+          "domain": "www.pinterest.com",
+          "count": 2
+        },
+        {
+          "domain": "www.youtube.com",
+          "count": 2
+        },
+        {
+          "domain": "www.shopify.com",
+          "count": 1
+        }
+      ]
+    },
+    "attributes": {
+      "nofollow": 1,
+      "sponsored": 0,
+      "ugc": 0,
+      "noreferrer": 0,
+      "noopener": 0,
+      "targetBlank": 2
+    },
+    "issues": {
+      "emptyHref": 0,
+      "javascriptVoid": 0,
+      "hashOnly": 237
+    },
+    "imageLinks": 23
+  },
+  "resources": {
+    "images": {
+      "total": 39,
+      "missingAlt": 3,
+      "lazyLoaded": 35,
+      "external": 0
+    },
+    "stylesheets": {
+      "external": 8,
+      "inline": 10,
+      "inlineSize": 57466
+    },
+    "scripts": {
+      "external": 22,
+      "inline": 36,
+      "async": 10,
+      "defer": 15,
+      "inlineSize": 114779
+    },
+    "resourceHints": {
+      "preload": 2,
+      "prefetch": 0,
+      "preconnect": 3,
+      "dnsPrefetch": 5
+    }
+  },
+  "structure": {
+    "headings": {
+      "list": [
+        {
+          "level": 2,
+          "text": "Country/region",
+          "tag": "h2"
+        },
+        {
+          "level": 1,
+          "text": "Collection:\n\n                      \n                        Shop All Holstee Products",
+          "tag": "h1"
+        },
+        {
+          "level": 3,
+          "text": "Holstee Manifesto Poster (18x24)",
+          "tag": "h3"
+        },
+        {
+          "level": 3,
+          "text": "Holstee Manifesto Greeting Cards",
+          "tag": "h3"
+        },
+        {
+          "level": 3,
+          "text": "Greater Good Toolkit",
+          "tag": "h3"
+        },
+        {
+          "level": 3,
+          "text": "Reflection Cards",
+          "tag": "h3"
+        },
+        {
+          "level": 3,
+          "text": "The Daily Flourish Journal",
+          "tag": "h3"
+        },
+        {
+          "level": 3,
+          "text": "Calm Cards",
+          "tag": "h3"
+        },
+        {
+          "level": 3,
+          "text": "2026 Wall Calendar",
+          "tag": "h3"
+        },
+        {
+          "level": 3,
+          "text": "Brain Pickings Poster (18x24)",
+          "tag": "h3"
+        },
+        {
+          "level": 3,
+          "text": "Gratitude Cards",
+          "tag": "h3"
+        },
+        {
+          "level": 3,
+          "text": "Annual Reflection Journal",
+          "tag": "h3"
+        },
+        {
+          "level": 3,
+          "text": "Holstee Manifesto Gold Metallic Print (5x7)",
+          "tag": "h3"
+        },
+        {
+          "level": 3,
+          "text": "Holstee Manifesto Poster (12x16)",
+          "tag": "h3"
+        },
+        {
+          "level": 3,
+          "text": "Reflection Cards for Kids",
+          "tag": "h3"
+        },
+        {
+          "level": 3,
+          "text": "Reflect & Reset Journal",
+          "tag": "h3"
+        },
+        {
+          "level": 3,
+          "text": "Greater Good Toolkit for Kids",
+          "tag": "h3"
+        },
+        {
+          "level": 3,
+          "text": "Welcome to Holstee",
+          "tag": "h3"
+        },
+        {
+          "level": 3,
+          "text": "Information",
+          "tag": "h3"
+        },
+        {
+          "level": 3,
+          "text": "Get in Touch",
+          "tag": "h3"
+        },
+        {
+          "level": 3,
+          "text": "Stay Connected",
+          "tag": "h3"
+        },
+        {
+          "level": 2,
+          "text": "Search",
+          "tag": "h2"
+        },
+        {
+          "level": 4,
+          "text": "Most searched products",
+          "tag": "h4"
+        },
+        {
+          "level": 4,
+          "text": "Most Searched Categories",
+          "tag": "h4"
+        },
+        {
+          "level": 3,
+          "text": "Manifesto Inspired",
+          "tag": "h3"
+        },
+        {
+          "level": 3,
+          "text": "Conversation Cards",
+          "tag": "h3"
+        },
+        {
+          "level": 3,
+          "text": "Deep Dive Practice Kits",
+          "tag": "h3"
+        }
+      ],
+      "counts": {
+        "h1": 1,
+        "h2": 2,
+        "h3": 22,
+        "h4": 2,
+        "h5": 0,
+        "h6": 0
+      },
+      "issues": [
+        {
+          "type": "skipped_level",
+          "message": "Skipped heading level: H1 to H3"
+        },
+        {
+          "type": "skipped_level",
+          "message": "Skipped heading level: H2 to H4"
+        }
+      ]
+    },
+    "semanticElements": {
+      "header": 1,
+      "nav": 4,
+      "main": 1,
+      "article": 0,
+      "section": 0,
+      "aside": 0,
+      "footer": 1
+    },
+    "forms": [
+      {
+        "action": "/localization",
+        "method": "POST",
+        "inputCount": 5,
+        "hasPassword": false
+      },
+      {
+        "action": "/cart/add",
+        "method": "POST",
+        "inputCount": 5,
+        "hasPassword": false
+      },
+      {
+        "action": "/cart/add",
+        "method": "POST",
+        "inputCount": 5,
+        "hasPassword": false
+      },
+      {
+        "action": "/cart/add",
+        "method": "POST",
+        "inputCount": 5,
+        "hasPassword": false
+      },
+      {
+        "action": "/cart/add",
+        "method": "POST",
+        "inputCount": 5,
+        "hasPassword": false
+      },
+      {
+        "action": "/cart/add",
+        "method": "POST",
+        "inputCount": 5,
+        "hasPassword": false
+      },
+      {
+        "action": "/cart/add",
+        "method": "POST",
+        "inputCount": 5,
+        "hasPassword": false
+      },
+      {
+        "action": "/cart/add",
+        "method": "POST",
+        "inputCount": 5,
+        "hasPassword": false
+      },
+      {
+        "action": "/cart/add",
+        "method": "POST",
+        "inputCount": 5,
+        "hasPassword": false
+      },
+      {
+        "action": "/cart/add",
+        "method": "POST",
+        "inputCount": 5,
+        "hasPassword": false
+      },
+      {
+        "action": "/cart/add",
+        "method": "POST",
+        "inputCount": 5,
+        "hasPassword": false
+      },
+      {
+        "action": "/cart/add",
+        "method": "POST",
+        "inputCount": 5,
+        "hasPassword": false
+      },
+      {
+        "action": "/contact#ContactSubscribe-newsletter_3qCrWc",
+        "method": "POST",
+        "inputCount": 4,
+        "hasPassword": false
+      },
+      {
+        "action": "/search",
+        "method": "GET",
+        "inputCount": 2,
+        "hasPassword": false
+      }
+    ],
+    "tables": 0,
+    "iframes": []
+  },
+  "security": {
+    "https": true,
+    "mixedContent": {
+      "found": false,
+      "count": 0,
+      "resources": []
+    },
+    "csp": {
+      "found": false,
+      "value": null
+    },
+    "referrerPolicy": {
+      "found": false,
+      "value": null
+    },
+    "sensitiveFormWarnings": []
+  },
+  "analyzedAt": "2026-02-08T16:27:18.396Z",
+  "sourceUrl": "https://www.holstee.com/collections/all"
+}

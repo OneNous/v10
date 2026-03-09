@@ -1,0 +1,32 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import SacrificialAnodeHeroTimelineSection from "@components/sacrificial-anode/SacrificialAnodeHeroTimelineSection.astro";
+import BentoSection from "@components/sections/BentoSection.astro";
+import SacrificialAnodeSolutionsSection from "@components/sacrificial-anode/SacrificialAnodeSolutionsSection.astro";
+import SacrificialAnodeRevolutionGraphSection from "@components/sacrificial-anode/SacrificialAnodeRevolutionGraphSection.astro";
+import SacrificialAnodeKeyInsightsSection from "@components/sacrificial-anode/SacrificialAnodeKeyInsightsSection.astro";
+import SacrificialAnodePrettyImageSection from "@components/sacrificial-anode/SacrificialAnodePrettyImageSection.astro";
+import AwardsSection from "@components/sections/AwardsSection.astro";
+import CTASection from "@components/sections/CTASection.astro";
+import { sacrificialAnodeBentoCards } from "@data/sacrificialAnodeBento";
+---
+
+<BaseLayout
+  title="Sacrificial Anode System | CoilShield - Economical HVAC Coil Protection"
+  description="The most economical way to protect HVAC coils from corrosion. Our passive cathodic protection system uses a sacrificial anode to prevent galvanic and electrochemical corrosion. Easy installation, 10+ year lifespan."
+>
+  <SacrificialAnodeHeroTimelineSection />
+  <BentoSection
+    subtitle="Product Benefits & Features"
+    heading='Why Choose <span class="text-brand-accent">Sacrificial Anode Protection</span>'
+    description="The most economical and effective way to protect your HVAC coils from corrosion. Our passive cathodic protection system prevents costly coil replacements with minimal maintenance."
+    cards={sacrificialAnodeBentoCards}
+    maxWidth="60ch"
+  />
+  <SacrificialAnodeSolutionsSection />
+  <SacrificialAnodeRevolutionGraphSection />
+  <SacrificialAnodeKeyInsightsSection />
+  <SacrificialAnodePrettyImageSection />
+  <AwardsSection />
+  <CTASection />
+</BaseLayout>

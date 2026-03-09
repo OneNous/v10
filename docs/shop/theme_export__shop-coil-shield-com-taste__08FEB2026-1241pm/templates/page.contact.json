@@ -1,0 +1,16 @@
+{
+  "sections": {
+    "coilshield-contact": {
+      "type": "coilshield-contact",
+      "settings": {
+        "heading": "Protect Your HVAC Investment with CoilShield",
+        "lead": "Ready to extend your HVAC equipment life and reduce maintenance costs? Whether you're managing a commercial facility, industrial plant, or residential property, CoilShield is your trusted partner for proven cathodic protection solutions.",
+        "color_scheme": "scheme-1",
+        "padding_top": 36,
+        "padding_bottom": 36,
+        "main_site_url": "https://coil-shield.com"
+      }
+    }
+  },
+  "order": ["coilshield-contact"]
+}

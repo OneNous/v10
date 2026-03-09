@@ -1,0 +1,7 @@
+# Docs with code blocks that confuse Prettier's parser
+docs/reviews/LAYOUT_COMPARISON.md
+docs/summaries/SCRIPT_MIGRATION_COMPLETE.md
+docs/WEBFLOW_DEEP_DIVE.md
+
+# Generated reports (formatting can be inconsistent)
+docs/reports/css-extraction-reports/style-attributes-report.md

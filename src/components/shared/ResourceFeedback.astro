@@ -1,0 +1,110 @@
+---
+interface Props {
+  resourceSlug: string;
+}
+
+const { resourceSlug } = Astro.props;
+---
+
+<div class="resource-feedback" data-resource-slug={resourceSlug}>
+  <p class="resource-feedback__prompt">Was this helpful?</p>
+  <div class="resource-feedback__buttons">
+    <button type="button" data-feedback="yes" class="resource-feedback__btn"
+      >Yes</button
+    >
+    <button type="button" data-feedback="no" class="resource-feedback__btn"
+      >No</button
+    >
+  </div>
+  <p
+    class="resource-feedback__thanks"
+    data-feedback-thanks
+    style="display: none;"
+  >
+    Thanks for your feedback!
+  </p>
+</div>
+
+<script>
+  const wrap = document.querySelector(".resource-feedback");
+  if (wrap) {
+    const slug = wrap.getAttribute("data-resource-slug");
+    const thanks = wrap.querySelector("[data-feedback-thanks]");
+    const buttons = wrap.querySelectorAll("[data-feedback]");
+
+    const send = async (helpful: boolean) => {
+      let token: string | null = null;
+      try {
+        const { createSupabaseClient, isSupabaseConfigured } =
+          await import("@utils/supabase");
+        if (isSupabaseConfigured()) {
+          const supabase = createSupabaseClient();
+          const {
+            data: { session },
+          } = await supabase.auth.getSession();
+          token = session?.access_token ?? null;
+        }
+      } catch {}
+
+      const headers: Record<string, string> = {
+        "Content-Type": "application/json",
+      };
+      if (token) headers["Authorization"] = `Bearer ${token}`;
+
+      await fetch("/api/feedback/resource", {
+        method: "POST",
+        headers,
+        body: JSON.stringify({ resource_slug: slug, helpful }),
+      });
+    };
+
+    buttons.forEach((btn) => {
+      btn.addEventListener("click", async () => {
+        if (wrap.hasAttribute("data-submitted")) return;
+        const helpful = btn.getAttribute("data-feedback") === "yes";
+        wrap.setAttribute("data-submitted", "true");
+        (buttons as NodeListOf<HTMLButtonElement>).forEach(
+          (b) => (b.style.display = "none"),
+        );
+        wrap.querySelector(".resource-feedback__prompt")?.remove();
+        if (thanks) (thanks as HTMLElement).style.display = "block";
+        await send(helpful);
+      });
+    });
+  }
+</script>
+
+<style>
+  .resource-feedback {
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+  }
+  .resource-feedback__prompt {
+    margin: 0 0 0.75rem 0;
+    font-size: 0.95rem;
+    color: rgba(255, 255, 255, 0.8);
+  }
+  .resource-feedback__buttons {
+    display: flex;
+    gap: 0.5rem;
+  }
+  .resource-feedback__btn {
+    padding: 0.5rem 1rem;
+    font-size: 0.9rem;
+    background: rgba(255, 255, 255, 0.1);
+    color: #fff;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.2s;
+  }
+  .resource-feedback__btn:hover {
+    background: rgba(255, 255, 255, 0.15);
+  }
+  .resource-feedback__thanks {
+    margin: 0;
+    font-size: 0.9rem;
+    color: var(--swatch--a-500, #68d4e3);
+  }
+</style>

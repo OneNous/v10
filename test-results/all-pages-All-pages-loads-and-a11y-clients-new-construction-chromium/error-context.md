@@ -1,0 +1,231 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+    - generic [ref=e2]:
+        - banner:
+            - navigation "Main navigation":
+                - generic [ref=e4]:
+                    - link "CoilShield logo CoilShield" [ref=e5]:
+                        - /url: /
+                        - generic [ref=e6]:
+                            - img "CoilShield logo" [ref=e7]
+                            - generic [ref=e11]: CoilShield
+                    - generic [ref=e12]:
+                        - button "How It Works" [ref=e13]:
+                            - generic [ref=e14]: How It Works
+                            - img [ref=e16]
+                        - button "Products" [ref=e18]:
+                            - generic [ref=e19]: Products
+                            - img [ref=e21]
+                        - button "resources" [ref=e23]:
+                            - generic [ref=e24]: resources
+                            - img [ref=e26]
+                        - link "Shop" [ref=e28]:
+                            - /url: https://shop.coil-shield.com/collections/all
+                            - generic [ref=e29]: Shop
+                    - generic [ref=e30]:
+                        - link "Shopping cart" [ref=e31]:
+                            - /url: https://shop.coil-shield.com/cart
+                            - img [ref=e32]
+                        - link "Account" [ref=e34]:
+                            - /url: https://shop.coil-shield.com/account
+                            - img [ref=e35]
+                - generic [ref=e39]:
+                    - link "Return to top" [ref=e40]:
+                        - /url: "#"
+                        - img [ref=e42]
+                    - button "How It Works" [ref=e44]:
+                        - generic [ref=e45]: How It Works
+                        - img [ref=e47]
+                    - button "Products" [ref=e49]:
+                        - generic [ref=e50]: Products
+                        - img [ref=e52]
+                    - button "resources" [ref=e54]:
+                        - generic [ref=e55]: resources
+                        - img [ref=e57]
+                    - link "Shop" [ref=e59]:
+                        - /url: https://shop.coil-shield.com/collections/all
+                        - generic [ref=e60]: Shop
+        - main [ref=e62]:
+            - complementary [ref=e67]:
+                - generic [ref=e68]:
+                    - generic [ref=e69]:
+                        - link "case studies" [ref=e72]:
+                            - /url: /case-studies
+                            - generic [ref=e73]: case studies
+                            - img [ref=e75]:
+                                - img [ref=e76]
+                            - img [ref=e79]:
+                                - img [ref=e80]
+                        - generic [ref=e82]:
+                            - button "Share icons" [ref=e83]:
+                                - generic "Share in X" [ref=e84]:
+                                    - img [ref=e86]
+                                - generic "Share in Likedin" [ref=e88]:
+                                    - img [ref=e90]
+                                - generic "Share in Facebook" [ref=e93]:
+                                    - img [ref=e95]
+                                - generic [ref=e100]:
+                                    - img [ref=e102]
+                                    - img [ref=e109]
+                            - button "Copy URL" [ref=e112]:
+                                - generic [ref=e115]:
+                                    - img [ref=e117]
+                                    - img [ref=e122]
+                    - heading "New Construction – Five Years Zero Failures from Day One" [level=1] [ref=e127]
+            - complementary [ref=e138]:
+                - generic [ref=e140]:
+                    - generic [ref=e142]:
+                        - heading "Context and Challenge" [level=2] [ref=e143]
+                        - paragraph [ref=e144]: A new construction development experienced premature coil failures due to formicary corrosion from VOC off-gassing. The volatile organic compounds from paint, adhesives, carpets, and building materials created microscopic corrosion tunnels through copper tubing, causing failures within the first few years before traditional warranty periods expired.
+                        - heading "Solution" [level=2] [ref=e145]
+                        - paragraph [ref=e146]: CoilShield's sacrificial anode systems were installed on all new HVAC units during construction completion. The protection system prevented formicary corrosion during the critical first years when VOC off-gassing is highest, ensuring long-term reliability from day one.
+                        - paragraph [ref=e147]: ‍
+                        - paragraph [ref=e148]: "The implementation featured:"
+                        - list [ref=e149]:
+                            - listitem [ref=e150]: Sacrificial anode systems installed on all new construction units
+                            - listitem [ref=e151]: Protection from day one to prevent formicary corrosion
+                            - listitem [ref=e152]: Easy installation during construction phase
+                            - listitem [ref=e153]: No system modifications required
+                            - listitem [ref=e154]: Long-term protection through warranty period and beyond
+                        - heading "Results and Impact" [level=2] [ref=e155]
+                        - paragraph [ref=e156]: "Five years of new construction protection results:"
+                        - list [ref=e157]:
+                            - listitem [ref=e158]: "Zero failures: Five years without a single coil replacement"
+                            - listitem [ref=e159]: "Warranty protection: Prevention during critical VOC off-gassing period"
+                            - listitem [ref=e160]: "Homeowner satisfaction: No service calls or disruptions"
+                            - listitem [ref=e161]: "Builder reputation: Enhanced reliability and customer satisfaction"
+                            - listitem [ref=e162]: "Value preservation: Extended equipment life from installation"
+                        - heading "Customer Testimonial" [level=2] [ref=e163]
+                        - paragraph [ref=e164]: '"New construction means VOC off-gassing that destroys coils through formicary corrosion. We installed CoilShield on all units during construction completion. Five years later, zero failures across the entire development. Homeowners are happy, and our reputation for quality builds has only improved."'
+                    - generic [ref=e166]:
+                        - generic [ref=e167]:
+                            - generic [ref=e168]: in this article
+                            - generic [ref=e169]:
+                                - generic [ref=e170]: "00"
+                                - generic [ref=e171]: "%"
+                        - generic [ref=e174]:
+                            - link "Context and Challenge" [ref=e176]:
+                                - /url: "#context-and-challenge"
+                            - link "Solution" [ref=e178]:
+                                - /url: "#solution"
+                            - link "Results and Impact" [ref=e180]:
+                                - /url: "#results-and-impact"
+                            - link "Customer Testimonial" [ref=e182]:
+                                - /url: "#customer-testimonial"
+                        - generic [ref=e185]:
+                            - generic [ref=e186]: share
+                            - generic [ref=e187]:
+                                - generic [ref=e188]:
+                                    - generic "Share in X" [ref=e189]:
+                                        - img [ref=e191]
+                                    - generic "Share in Linkedin" [ref=e193]:
+                                        - img [ref=e195]
+                                    - generic "Share in Facebook" [ref=e198]:
+                                        - img [ref=e200]
+                                    - button "Share buttons" [ref=e203]:
+                                        - generic [ref=e205]:
+                                            - img [ref=e207]
+                                            - img [ref=e214]
+                                - button "Copy URL" [ref=e217]:
+                                    - generic [ref=e220]:
+                                        - img [ref=e222]
+                                        - img [ref=e227]
+            - contentinfo [ref=e231]:
+                - generic [ref=e232]:
+                    - generic [ref=e236]:
+                        - generic:
+                            - heading [level=2]
+                    - generic [ref=e238]:
+                        - generic [ref=e239]:
+                            - generic [ref=e240]: How It Works
+                            - generic [ref=e241]:
+                                - link "Overview" [ref=e243]:
+                                    - /url: /products/ems
+                                - link "Coil Failure Modes" [ref=e245]:
+                                    - /url: /products/ems/customer-management
+                                - link "Protection Principles" [ref=e247]:
+                                    - /url: /products/ems/product-resource-management
+                                - link "Installation Guide" [ref=e249]:
+                                    - /url: /products/ems/real-time-service-management-control
+                                - link "Technical Specs" [ref=e251]:
+                                    - /url: /products/ems/third-party-integration
+                                - link "Maintenance & Care" [ref=e253]:
+                                    - /url: /products/ems/maintenance
+                        - generic [ref=e254]:
+                            - generic [ref=e255]: Products
+                            - generic [ref=e256]:
+                                - link "Sacrificial Anode" [ref=e258]:
+                                    - /url: /solutions/sacrificial-anode
+                                - link "ICCP Device" [ref=e260]:
+                                    - /url: /solutions/iccp-device
+                                - link "Shop" [ref=e262]:
+                                    - /url: https://shop.coil-shield.com/collections/all
+                        - generic [ref=e263]:
+                            - generic [ref=e264]: Resources
+                            - generic [ref=e265]:
+                                - link "Blog" [ref=e267]:
+                                    - /url: /categories/blog
+                                - link "Reviews" [ref=e269]:
+                                    - /url: /case-studies
+                                - link "FAQ" [ref=e271]:
+                                    - /url: /faq
+                                - link "Newsletter" [ref=e273]:
+                                    - /url: https://shop.coil-shield.com/contact
+                        - generic [ref=e274]:
+                            - generic [ref=e275]: Company
+                            - generic [ref=e276]:
+                                - link "About" [ref=e278]:
+                                    - /url: /about
+                                - link "Contact" [ref=e280]:
+                                    - /url: /contact
+                        - generic [ref=e281]:
+                            - generic [ref=e282]: Legal
+                            - generic [ref=e283]:
+                                - link "Cookie policy" [ref=e285]:
+                                    - /url: /legal/cookie-policy
+                                - link "Privacy policy" [ref=e287]:
+                                    - /url: /legal/privacy-policy
+                                - link "Terms of use" [ref=e289]:
+                                    - /url: /legal/terms-of-use
+                                - link "Sitemap" [ref=e291]:
+                                    - /url: /sitemap
+                    - complementary [ref=e293]:
+                        - generic [ref=e294]:
+                            - generic [ref=e295]:
+                                - heading "Protect Your HVAC Investment." [level=2] [ref=e298]
+                                - generic [ref=e302]:
+                                    - link "CoilShield on X" [ref=e303]:
+                                        - /url: https://x.com/CoilShield
+                                        - img [ref=e305]
+                                    - link "CoilShield on LinkedIn" [ref=e307]:
+                                        - /url: https://www.linkedin.com/company/coilshield/posts/?feedView=all
+                                        - img [ref=e309]
+                                    - link "CoilShield on Facebook" [ref=e312]:
+                                        - /url: https://www.facebook.com/CoilShield
+                                        - img [ref=e314]
+                            - generic [ref=e318]:
+                                - link "CoilShield home" [ref=e319]:
+                                    - /url: /
+                                - link "Design & Dev by Onion" [ref=e320]:
+                                    - /url: https://www.onioncreative.studio/
+    - generic:
+        - paragraph: This is text
+    - text: "* *"
+    - generic [ref=e324]:
+        - button "Menu" [ref=e325]:
+            - img [ref=e327]
+            - generic: Menu
+        - button "Inspect" [ref=e331]:
+            - img [ref=e333]
+            - generic: Inspect
+        - button "Audit" [ref=e335]:
+            - generic [ref=e336]:
+                - img [ref=e337]
+                - img [ref=e340]
+            - generic: Audit
+        - button "Settings" [ref=e343]:
+            - img [ref=e345]
+            - generic: Settings
+```

@@ -1,0 +1,111 @@
+---
+interface Props {
+  size?: number;
+  className?: string;
+  variant?: "light" | "dark";
+  linkTo?: string;
+  autoPlay?: boolean;
+}
+
+const { size = 64, className = "", linkTo, autoPlay = true } = Astro.props;
+
+const logoId = `logo-${Math.random().toString(36).substring(2, 9)}`;
+---
+
+<div
+  class={`logo-container ${className}`}
+  data-logo-id={logoId}
+  data-auto-play={autoPlay}
+  data-link-to={linkTo || ""}
+  style={`display: flex; align-items: center; gap: 0.5em;`}
+>
+  <svg
+    viewBox="0 0 256 256"
+    width={size}
+    height={size}
+    class="coilshield-logo"
+    role="img"
+    aria-label="CoilShield logo"
+    xmlns="http://www.w3.org/2000/svg"
+    style="will-change: transform; flex-shrink: 0;"
+  >
+    <!-- Ring 1: Horizontal -->
+    <ellipse
+      id={`${logoId}-ring-0`}
+      cx="128"
+      cy="128"
+      rx="90"
+      ry="42"
+      stroke="#66e8fa"
+      stroke-width="6"
+      fill="none"
+      transform="rotate(0 128 128)"></ellipse>
+
+    <!-- Ring 2: Rotated 30deg -->
+    <ellipse
+      id={`${logoId}-ring-1`}
+      cx="128"
+      cy="128"
+      rx="42"
+      ry="90"
+      stroke="#66e8fa"
+      stroke-width="6"
+      fill="none"
+      transform="rotate(30 128 128)"></ellipse>
+
+    <!-- Ring 3: Rotated -30deg -->
+    <ellipse
+      id={`${logoId}-ring-2`}
+      cx="128"
+      cy="128"
+      rx="42"
+      ry="90"
+      stroke="#66e8fa"
+      stroke-width="6"
+      fill="none"
+      transform="rotate(-30 128 128)"></ellipse>
+  </svg>
+  <span
+    class="logo-text"
+    style={`font-size: ${size * 0.4}px; font-weight: 600; color: currentColor; white-space: nowrap;`}
+  >
+    CoilShield
+  </span>
+</div>
+
+<style>
+  .logo-container {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5em;
+    line-height: 1;
+  }
+
+  .coilshield-logo {
+    display: block;
+    flex-shrink: 0;
+  }
+
+  .logo-text {
+    font-weight: 600;
+    color: currentColor;
+    white-space: nowrap;
+  }
+
+  /* Ensure logo is visible by default even if JS doesn't run */
+  .coilshield-logo ellipse {
+    opacity: 1;
+  }
+
+  /* Show logo immediately - JS animation will override if available */
+  .logo-container:not([data-animated]) .coilshield-logo ellipse {
+    stroke-dashoffset: 0 !important;
+  }
+
+  /* Hide text on very small screens if needed (optional) */
+  @media (max-width: 480px) {
+    .logo-container.nav-logo .logo-text {
+      display: none;
+    }
+  }
+</style>

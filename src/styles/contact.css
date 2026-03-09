@@ -1,0 +1,281 @@
+/* Contact Page Specific Styles */
+
+/* Contact Scroller */
+.contact__scroller ::-webkit-scrollbar {
+  width: 0.4em !important;
+}
+
+.contact__scroller ::-webkit-scrollbar-thumb {
+  background-color: var(--swatch--n-600);
+  border-radius: 50px;
+}
+
+.contact__scroller ::-webkit-scrollbar-track {
+  background-color: var(--swatch--n-500);
+  border-radius: 0.4em;
+}
+
+.contact__scroller ::-webkit-scrollbar:horizontal {
+  height: 0px !important;
+  display: none;
+}
+
+/* Contact Tabs */
+.tabs-wrap.is-contact .w--current .button__text {
+  color: var(--swatch--n-800);
+}
+
+/* Contact Form Checkboxes */
+.contact__wrap input[type="checkbox"] {
+  width: 0.84em;
+  height: 0.84em;
+  background-color: transparent;
+  border-radius: 0.13em;
+  appearance: none;
+  -webkit-appearance: none;
+  cursor: pointer;
+}
+
+.contact__wrap input[type="checkbox"]:checked {
+  background-color: var(--swatch--n-200);
+}
+
+.contact__wrap input[type="checkbox"]:checked::after {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 100%;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2'%3E%3Cpath d='M20 6L9 17l-5-5'/%3E%3C/svg%3E");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+/* Contact Hero Cards */
+.contact__unlock .cs__card {
+  padding-left: 0px;
+  min-height: auto;
+}
+
+/* Globe Styles */
+.globe {
+  --h: 90em;
+  --r: clamp(1em, calc(1em + ((1vw - 0.01em) * 47.9167)), var(--h));
+
+  font-size: 62.5%;
+  position: absolute;
+  height: var(--h);
+  width: 100vw;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -25%);
+}
+
+.globe[data-shape="circle"] {
+  clip-path: circle(calc(var(--r) / 1.6));
+}
+
+.globe__container {
+  --x: 4em;
+  --y: -1em;
+
+  position: relative;
+  height: calc(143em / 1.6);
+  width: calc(295.6em / 1.6);
+  aspect-ratio: 2956/1430;
+  transition: transform 1.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.globe[data-enter="false"] .globe__container {
+  transform: translate(var(--x), var(--y));
+}
+
+.globe[data-enter="true"] .globe__container {
+  transform: translate(var(--move-x), var(--move-y));
+}
+
+/* Map */
+.globe__map {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.globe__map img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* Tooltips */
+.globe__tooltips {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.globe__tooltips svg {
+  width: 100%;
+  height: 100%;
+}
+
+.globe__tooltips rect#frame {
+  fill: transparent;
+}
+
+.globe__tooltips rect:not(rect#frame) {
+  fill: transparent;
+  cursor: pointer;
+}
+
+/* Countries */
+.globe__countries .country {
+  --dur: 0.3s;
+  --ease: ease-in-out;
+
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  visibility: hidden;
+  cursor: none;
+  transition:
+    opacity var(--dur) var(--ease),
+    visibility var(--dur) var(--ease);
+}
+
+.globe__countries .country[data-show="true"] {
+  opacity: 1;
+  visibility: visible;
+}
+
+.globe__countries .country img {
+  width: 100%;
+  height: auto;
+}
+
+.globe__countries:hover .country {
+  opacity: 0.4;
+}
+
+.globe__countries .country:hover {
+  opacity: 1;
+}
+
+/* Map Info */
+.map__overlay {
+  opacity: 0;
+  visibility: hidden;
+}
+
+[data-location] {
+  transform: translateX(101%);
+}
+
+.close__bg {
+  transition:
+    background 0.3s ease,
+    transform 0.3s ease;
+}
+
+.close__map:hover .close__bg {
+  background-color: rgba(177, 197, 206, 0.7);
+  transform: scale(1.1);
+}
+
+/* Progress Bar */
+.progress-thumb {
+  transition: opacity 0.3s ease;
+  cursor: none !important;
+}
+
+.progress-wrap:hover .progress-thumb {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.progress-thumb:hover {
+  opacity: 1;
+}
+
+.progress__bg {
+  transition: transform 0.3s ease;
+}
+
+.progress-thumb:hover .progress__bg {
+  transform: scale(1.1);
+}
+
+/* Responsive Globe */
+@media only screen and (min-width: 1920px) {
+  .globe[data-shape="circle"] {
+    clip-path: circle(calc(var(--r) / 1.95));
+  }
+
+  .globe {
+    transform: translate(-50%, -28%);
+  }
+
+  .globe__container {
+    --x: 9em;
+    --y: 1em;
+    max-width: 165em;
+  }
+
+  .country img {
+    transform: scale(0.7);
+  }
+}
+
+@media only screen and (max-width: 991px) {
+  .globe {
+    --h: 115em;
+  }
+
+  .globe[data-shape="circle"] {
+    clip-path: circle(calc(var(--r) / 1.25)) !important;
+  }
+}
+
+@media only screen and (max-width: 960px) {
+  .globe {
+    transform: translate(-50%, -33%);
+  }
+
+  .globe__container {
+    --x: -21em;
+    --y: 21em;
+  }
+}
+
+@media only screen and (max-width: 767px) {
+  .globe {
+    --h: 700px;
+  }
+
+  .globe[data-shape="circle"] {
+    clip-path: circle(calc(var(--r))) !important;
+  }
+
+  .globe__container {
+    --x: -34em;
+    --y: 0em;
+  }
+}
+
+/* Footer Text Color Fix - Ensure proper colors in dark mode */
+.section.footer [color-mode="dark"] .heading-style-h6 {
+  color: var(--color--text) !important;
+}
+
+.section.footer [color-mode="dark"] .button_dropdown.is-footer {
+  color: var(--color--index) !important;
+}
+
+.section.footer [color-mode="dark"] .button_dropdown.is-footer:hover {
+  color: var(--color--text-body) !important;
+}

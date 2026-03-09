@@ -1,0 +1,244 @@
+---
+import { siteConfig } from "@config/site";
+import IconCard from "@components/shared/IconCard.astro";
+import { contactHeroBenefits } from "@data/contactHeroBenefits";
+
+const shopContactUrl = siteConfig.shopBaseUrl
+  ? `${siteConfig.shopBaseUrl}/contact`
+  : "";
+---
+
+<section data-section="" id="" class="section no-pad-top">
+  <div color-mode="dark" class="padding-section">
+    <aside class="container-small">
+      <div data-hero="" class="grid-1-1 is-contact">
+        <div class="col-50 contact__unlock">
+          <div class="flex-section contact-desktop">
+            <div class="flex-gap-0-25">
+              <div class="subtitle opacity-30">(</div>
+              <div class="subtitle">contact us</div>
+              <div class="subtitle opacity-30">)</div>
+            </div>
+            <div class="flex-vertical flex-gap-1-5">
+              <h1 class="heading-style-h1 text-balance">
+                Protect Your HVAC Investment with CoilShield
+              </h1>
+              <p class="text-balance">
+                Ready to extend your HVAC equipment life and reduce maintenance
+                costs? Whether you're managing a commercial facility, industrial
+                plant, or residential property, CoilShield is your trusted
+                partner for proven cathodic protection solutions.
+              </p>
+            </div>
+          </div>
+          <div class="flex-vertical flex-gap-4">
+            <div class="spacer-025"></div>
+            {
+              contactHeroBenefits.map((benefit) => (
+                <IconCard
+                  iconSrc={benefit.iconSrc}
+                  heading={benefit.heading}
+                  description={benefit.description}
+                  animate="fade-in-small"
+                  iconBgClass="bg-brand-bg2"
+                />
+              ))
+            }
+            <div class="hide-on-tablet"></div>
+            <div class="hide-on-tablet spacer-025"></div>
+          </div>
+        </div>
+
+        <div class="col-50 is-sticky is-contact">
+          <div color-mode="grey" class="talent__outter">
+            <div class="contact__form-wrapper contact__scroller">
+              <div color-mode="dark" class="tabs-wrap is-contact">
+                <div class="tab__single">
+                  <a
+                    data-tab-link="contact"
+                    href="/contact"
+                    aria-current="page"
+                    class="tab__link-single w-inline-block w--current"
+                  >
+                    <div class="button__text is-borderless">Contact us</div>
+                    <div class="tab__active-bg-wrap">
+                      <div class="tab__active-bg is-contact"></div>
+                    </div>
+                  </a>
+                </div>
+              </div>
+              <div data-swap="contact">
+                <div data-lenis-prevent="" class="contact__wrap w-form">
+                  <form
+                    id="wf-form-Contact-Form"
+                    name="wf-form-Contact-Form"
+                    data-name="Contact Form"
+                    class="contact__form"
+                    method="post"
+                    action={shopContactUrl}
+                    accept-charset="UTF-8"
+                  >
+                    <input type="hidden" name="form_type" value="contact" />
+                    <input type="hidden" name="utf8" value="✓" />
+                    <div class="form_50-wrap">
+                      <label for="Name-contact" class="sr-only"
+                        >First Name</label
+                      >
+                      <input
+                        class="form__input w-input"
+                        maxlength="256"
+                        name="contact[first_name]"
+                        placeholder="firstname*"
+                        type="text"
+                        id="Name-contact"
+                        required
+                        aria-label="First name (required)"
+                      />
+                      <label for="last-name-contact" class="sr-only"
+                        >Last Name</label
+                      >
+                      <input
+                        class="form__input w-input"
+                        maxlength="256"
+                        name="contact[last_name]"
+                        placeholder="lastname*"
+                        type="text"
+                        id="last-name-contact"
+                        required
+                        aria-label="Last name (required)"
+                      />
+                    </div>
+                    <label for="Email-contact" class="sr-only"
+                      >Email Address</label
+                    >
+                    <input
+                      class="form__input w-input"
+                      maxlength="256"
+                      name="contact[email]"
+                      placeholder="Email*"
+                      type="email"
+                      id="Email-contact"
+                      required
+                      aria-label="Email address (required)"
+                      autocomplete="email"
+                    />
+                    <label for="Phone-contact" class="sr-only"
+                      >Phone Number</label
+                    >
+                    <input
+                      class="form__input w-input"
+                      maxlength="256"
+                      name="contact[phone]"
+                      placeholder="Phone Number*"
+                      type="tel"
+                      id="Phone-contact"
+                      required
+                      aria-label="Phone number (required)"
+                      autocomplete="tel"
+                    />
+                    <label for="Message-contact" class="sr-only"
+                      >Your Message</label
+                    >
+                    <textarea
+                      class="form__input is-text-area w-input"
+                      maxlength="5000"
+                      name="contact[body]"
+                      placeholder="Your Message*"
+                      id="Message-contact"
+                      required
+                      aria-label="Your message (required)"
+                      rows="6"></textarea>
+                    <div class="spacer-05"></div>
+                    <label class="w-checkbox form__checkboxes hs">
+                      <input
+                        type="checkbox"
+                        name="privacy-policy-contact"
+                        id="privacy-policy-contact"
+                        required
+                        class="w-checkbox-input hs__checkbox-outter is-contact-new"
+                        aria-describedby="privacy-policy-desc-contact"
+                      />
+                      <span
+                        class="w-form-label"
+                        data-for="privacy-policy-contact"></span>
+                      <div class="checkbox__bg"></div>
+                      <div
+                        id="privacy-policy-desc-contact"
+                        class="p-small is-form-checkbox"
+                      >
+                        I agree with the <a
+                          href="/legal/privacy-policy"
+                          class="is__link-underline is-cookie">Privacy Policy</a
+                        >.<br />
+                      </div>
+                    </label>
+                    <label class="w-checkbox form__checkboxes hs">
+                      <input
+                        type="checkbox"
+                        name="cookie-policy-contact"
+                        id="cookie-policy-contact"
+                        required
+                        class="w-checkbox-input hs__checkbox-outter is-contact-new"
+                        aria-describedby="cookie-policy-desc-contact"
+                      />
+                      <span
+                        class="w-form-label"
+                        data-for="cookie-policy-contact"></span>
+                      <div class="checkbox__bg"></div>
+                      <div
+                        id="cookie-policy-desc-contact"
+                        class="p-small is-form-checkbox"
+                      >
+                        I agree with <a
+                          href="/legal/cookie-policy"
+                          class="is__link-underline is-cookie">Cookie Policy.</a
+                        ><br />
+                      </div>
+                    </label>
+                    <div class="spacer-05"></div>
+                    <div data-scramble="true" class="button__form">
+                      <input
+                        type="submit"
+                        data-wait="Please wait..."
+                        class="form__button is-normal w-button"
+                        value="Submit"
+                      />
+                      <div class="button__text is-test">sumbmit</div>
+                    </div>
+                  </form>
+                  <div class="w-form-done">
+                    <div>Thank you! Your submission has been received!</div>
+                  </div>
+                  <div class="w-form-fail">
+                    <div>
+                      Oops! Something went wrong while submitting the form.
+                    </div>
+                  </div>
+                </div>
+                {
+                  shopContactUrl && (
+                    <p class="p-small opacity-70" style="margin-top: 1rem;">
+                      Prefer chat?{" "}
+                      <a
+                        href={shopContactUrl}
+                        class="is__link-underline"
+                        target="_blank"
+                        rel="noopener"
+                      >
+                        Contact us on the store
+                      </a>{" "}
+                      (live chat when available).
+                    </p>
+                  )
+                }
+                <!-- Calendly widget will be inserted here by initCalendly script -->
+                <div data-form="calendly" class="hidden"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="h-h-spacer-4"></div>
+    </aside>
+  </div>
+</section>

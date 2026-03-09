@@ -1,0 +1,623 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+    - generic [ref=e2]:
+        - banner:
+            - navigation "Main navigation":
+                - generic [ref=e4]:
+                    - link "CoilShield logo" [ref=e5]:
+                        - /url: /
+                        - img "CoilShield logo" [ref=e7]
+                    - generic [ref=e11]:
+                        - link "Shopping cart" [ref=e12]:
+                            - /url: https://shop.coil-shield.com/cart
+                            - img [ref=e13]
+                        - link "Account" [ref=e15]:
+                            - /url: https://shop.coil-shield.com/account
+                            - img [ref=e16]
+                        - button "Open menu" [ref=e18]
+        - main [ref=e22]:
+            - complementary [ref=e27]:
+                - generic [ref=e30]:
+                    - link "Blog" [ref=e32]:
+                        - /url: /categories/blog
+                        - generic [ref=e33]: Blog
+                    - link "Reviews" [ref=e37]:
+                        - /url: /case-studies
+                        - generic [ref=e38]: Reviews
+                    - link "FAQ" [ref=e42]:
+                        - /url: /faq
+                        - generic [ref=e43]: FAQ
+            - complementary [ref=e49]:
+                - generic [ref=e51]:
+                    - 'heading "CoilShield Blog: Expert Insights on HVAC Protection" [level=1] [ref=e52]'
+                    - generic [ref=e54]:
+                        - list [ref=e56]:
+                            - listitem [ref=e57]:
+                                - generic [ref=e58]:
+                                    - link [ref=e59]:
+                                        - /url: /resources/industrial-hvac-protection
+                                    - 'img "Industrial HVAC Protection: When Chemical Exposure Destroys Your System" [ref=e61]'
+                                    - generic [ref=e63]:
+                                        - generic [ref=e64]:
+                                            - generic [ref=e66]: Industrial
+                                            - generic [ref=e67]:
+                                                - generic [ref=e68]: +
+                                                - generic [ref=e69]: "2"
+                                        - 'heading "Industrial HVAC Protection: When Chemical Exposure Destroys Your System" [level=2] [ref=e70]'
+                                        - generic [ref=e71]:
+                                            - generic [ref=e72]:
+                                                - paragraph [ref=e73]: "7"
+                                                - paragraph [ref=e74]: min
+                                            - paragraph [ref=e75]: April 4, 2025
+                            - listitem [ref=e76]:
+                                - generic [ref=e77]:
+                                    - link [ref=e78]:
+                                        - /url: /resources/the-real-cost-of-coil-failure
+                                    - 'img "The Real Cost of Coil Failure: Dollars, Days, and Disruption" [ref=e80]'
+                                    - generic [ref=e82]:
+                                        - generic [ref=e83]:
+                                            - generic [ref=e85]: Cost
+                                            - generic [ref=e86]:
+                                                - generic [ref=e87]: +
+                                                - generic [ref=e88]: "2"
+                                        - 'heading "The Real Cost of Coil Failure: Dollars, Days, and Disruption" [level=2] [ref=e89]'
+                                        - generic [ref=e90]:
+                                            - generic [ref=e91]:
+                                                - paragraph [ref=e92]: "9"
+                                                - paragraph [ref=e93]: min
+                                            - paragraph [ref=e94]: March 31, 2025
+                            - listitem [ref=e95]:
+                                - generic [ref=e96]:
+                                    - link [ref=e97]:
+                                        - /url: /resources/extending-hvac-equipment-life
+                                    - 'img "Extending HVAC Equipment Life: How CoilShield Adds 10+ Years of Protection" [ref=e99]'
+                                    - generic [ref=e101]:
+                                        - generic [ref=e102]:
+                                            - generic [ref=e104]: Equipment Life
+                                            - generic [ref=e105]:
+                                                - generic [ref=e106]: +
+                                                - generic [ref=e107]: "2"
+                                        - 'heading "Extending HVAC Equipment Life: How CoilShield Adds 10+ Years of Protection" [level=2] [ref=e108]'
+                                        - generic [ref=e109]:
+                                            - generic [ref=e110]:
+                                                - paragraph [ref=e111]: "8"
+                                                - paragraph [ref=e112]: min
+                                            - paragraph [ref=e113]: March 29, 2025
+                            - listitem [ref=e114]:
+                                - generic [ref=e115]:
+                                    - link [ref=e116]:
+                                        - /url: /resources/hvac-corrosion-in-humid-climates
+                                    - 'img "HVAC Corrosion in Humid Climates: Why More Condensation Means Faster Failure" [ref=e118]'
+                                    - generic [ref=e120]:
+                                        - generic [ref=e121]:
+                                            - generic [ref=e123]: Humid Climates
+                                            - generic [ref=e124]:
+                                                - generic [ref=e125]: +
+                                                - generic [ref=e126]: "2"
+                                        - 'heading "HVAC Corrosion in Humid Climates: Why More Condensation Means Faster Failure" [level=2] [ref=e127]'
+                                        - generic [ref=e128]:
+                                            - generic [ref=e129]:
+                                                - paragraph [ref=e130]: "7"
+                                                - paragraph [ref=e131]: min
+                                            - paragraph [ref=e132]: March 24, 2025
+                            - listitem [ref=e133]:
+                                - generic [ref=e134]:
+                                    - link [ref=e135]:
+                                        - /url: /resources/new-construction-and-vocs
+                                    - 'img "New Construction and VOCs: How Formicary Corrosion Destroys HVAC Coils" [ref=e137]'
+                                    - generic [ref=e139]:
+                                        - generic [ref=e140]:
+                                            - generic [ref=e142]: New Construction
+                                            - generic [ref=e143]:
+                                                - generic [ref=e144]: +
+                                                - generic [ref=e145]: "2"
+                                        - 'heading "New Construction and VOCs: How Formicary Corrosion Destroys HVAC Coils" [level=2] [ref=e146]'
+                                        - generic [ref=e147]:
+                                            - generic [ref=e148]:
+                                                - paragraph [ref=e149]: "8"
+                                                - paragraph [ref=e150]: min
+                                            - paragraph [ref=e151]: March 19, 2025
+                        - generic [ref=e154] [cursor=pointer]:
+                            - button "Previous slide" [ref=e155]:
+                                - img
+                            - button "Next slide" [ref=e156]:
+                                - img
+            - complementary [ref=e161]:
+                - generic [ref=e162]:
+                    - heading "All Articles" [level=2] [ref=e163]
+                    - generic [ref=e164]:
+                        - form "Email Form" [ref=e165]:
+                            - generic [ref=e167]:
+                                - generic [ref=e168]:
+                                    - generic [ref=e170]:
+                                        - img [ref=e171]
+                                        - generic [ref=e181]: Filter
+                                    - generic:
+                                        - generic: (clear)
+                                        - list [ref=e184]:
+                                            - listitem [ref=e185]:
+                                                - generic [ref=e186]:
+                                                    - checkbox "5G" [ref=e189]
+                                                    - generic [ref=e190]: 5G
+                                            - listitem [ref=e191]:
+                                                - generic [ref=e192]:
+                                                    - checkbox "Industrial" [ref=e195]
+                                                    - generic [ref=e196]: Industrial
+                                            - listitem [ref=e197]:
+                                                - generic [ref=e198]:
+                                                    - checkbox "Business" [ref=e201]
+                                                    - generic [ref=e202]: Business
+                                            - listitem [ref=e203]:
+                                                - generic [ref=e204]:
+                                                    - checkbox "Connectivity" [ref=e207]
+                                                    - generic [ref=e208]: Connectivity
+                                            - listitem [ref=e209]:
+                                                - generic [ref=e210]:
+                                                    - checkbox "Cybersecurity" [ref=e213]
+                                                    - generic [ref=e214]: Cybersecurity
+                                            - listitem [ref=e215]:
+                                                - generic [ref=e216]:
+                                                    - checkbox "Digital Transformation" [ref=e219]
+                                                    - generic [ref=e220]: Digital Transformation
+                                            - listitem [ref=e221]:
+                                                - generic [ref=e222]:
+                                                    - checkbox "IoT" [ref=e225]
+                                                    - generic [ref=e226]: IoT
+                                            - listitem [ref=e227]:
+                                                - generic [ref=e228]:
+                                                    - checkbox "Sacrificial Anode" [ref=e231]
+                                                    - generic [ref=e232]: Sacrificial Anode
+                                            - listitem [ref=e233]:
+                                                - generic [ref=e234]:
+                                                    - checkbox "MVNE" [ref=e237]
+                                                    - generic [ref=e238]: MVNE
+                                            - listitem [ref=e239]:
+                                                - generic [ref=e240]:
+                                                    - checkbox "Residential" [ref=e243]
+                                                    - generic [ref=e244]: Residential
+                                            - listitem [ref=e245]:
+                                                - generic [ref=e246]:
+                                                    - checkbox "Market trends" [ref=e249]
+                                                    - generic [ref=e250]: Market trends
+                                            - listitem [ref=e251]:
+                                                - generic [ref=e252]:
+                                                    - checkbox "ICCP" [ref=e255]
+                                                    - generic [ref=e256]: ICCP
+                                            - listitem [ref=e257]:
+                                                - generic [ref=e258]:
+                                                    - checkbox "Coastal" [ref=e261]
+                                                    - generic [ref=e262]: Coastal
+                                            - listitem [ref=e263]:
+                                                - generic [ref=e264]:
+                                                    - checkbox "Commercial" [ref=e267]
+                                                    - generic [ref=e268]: Commercial
+                                            - listitem [ref=e269]:
+                                                - generic [ref=e270]:
+                                                    - checkbox "eSim" [ref=e273]
+                                                    - generic [ref=e274]: eSim
+                                - button "Search blog posts" [ref=e277]:
+                                    - img [ref=e278]
+                        - generic [ref=e281]:
+                            - list [ref=e282]:
+                                - listitem [ref=e283]:
+                                    - generic [ref=e284]:
+                                        - link [ref=e285]:
+                                            - /url: /resources/industrial-hvac-protection
+                                        - 'img "Industrial HVAC Protection: When Chemical Exposure Destroys Your System" [ref=e288]'
+                                        - generic [ref=e289]:
+                                            - generic [ref=e290]:
+                                                - generic [ref=e292]: Industrial
+                                                - generic [ref=e293]:
+                                                    - generic [ref=e294]: +
+                                                    - generic [ref=e295]: "2"
+                                            - 'heading "Industrial HVAC Protection: When Chemical Exposure Destroys Your System" [level=2] [ref=e296]'
+                                            - generic [ref=e297]:
+                                                - generic [ref=e298]:
+                                                    - paragraph [ref=e299]: "7"
+                                                    - paragraph [ref=e300]: min
+                                                - paragraph [ref=e301]: April 4, 2025
+                                - listitem [ref=e302]:
+                                    - generic [ref=e303]:
+                                        - link [ref=e304]:
+                                            - /url: /resources/the-real-cost-of-coil-failure
+                                        - 'img "The Real Cost of Coil Failure: Dollars, Days, and Disruption" [ref=e307]'
+                                        - generic [ref=e308]:
+                                            - generic [ref=e309]:
+                                                - generic [ref=e311]: Cost
+                                                - generic [ref=e312]:
+                                                    - generic [ref=e313]: +
+                                                    - generic [ref=e314]: "2"
+                                            - 'heading "The Real Cost of Coil Failure: Dollars, Days, and Disruption" [level=2] [ref=e315]'
+                                            - generic [ref=e316]:
+                                                - generic [ref=e317]:
+                                                    - paragraph [ref=e318]: "9"
+                                                    - paragraph [ref=e319]: min
+                                                - paragraph [ref=e320]: March 31, 2025
+                                - listitem [ref=e321]:
+                                    - generic [ref=e322]:
+                                        - link [ref=e323]:
+                                            - /url: /resources/extending-hvac-equipment-life
+                                        - 'img "Extending HVAC Equipment Life: How CoilShield Adds 10+ Years of Protection" [ref=e326]'
+                                        - generic [ref=e327]:
+                                            - generic [ref=e328]:
+                                                - generic [ref=e330]: Equipment Life
+                                                - generic [ref=e331]:
+                                                    - generic [ref=e332]: +
+                                                    - generic [ref=e333]: "2"
+                                            - 'heading "Extending HVAC Equipment Life: How CoilShield Adds 10+ Years of Protection" [level=2] [ref=e334]'
+                                            - generic [ref=e335]:
+                                                - generic [ref=e336]:
+                                                    - paragraph [ref=e337]: "8"
+                                                    - paragraph [ref=e338]: min
+                                                - paragraph [ref=e339]: March 29, 2025
+                                - listitem [ref=e340]:
+                                    - generic [ref=e341]:
+                                        - link [ref=e342]:
+                                            - /url: /resources/hvac-corrosion-in-humid-climates
+                                        - 'img "HVAC Corrosion in Humid Climates: Why More Condensation Means Faster Failure" [ref=e345]'
+                                        - generic [ref=e346]:
+                                            - generic [ref=e347]:
+                                                - generic [ref=e349]: Humid Climates
+                                                - generic [ref=e350]:
+                                                    - generic [ref=e351]: +
+                                                    - generic [ref=e352]: "2"
+                                            - 'heading "HVAC Corrosion in Humid Climates: Why More Condensation Means Faster Failure" [level=2] [ref=e353]'
+                                            - generic [ref=e354]:
+                                                - generic [ref=e355]:
+                                                    - paragraph [ref=e356]: "7"
+                                                    - paragraph [ref=e357]: min
+                                                - paragraph [ref=e358]: March 24, 2025
+                                - listitem [ref=e359]:
+                                    - generic [ref=e360]:
+                                        - link [ref=e361]:
+                                            - /url: /resources/new-construction-and-vocs
+                                        - 'img "New Construction and VOCs: How Formicary Corrosion Destroys HVAC Coils" [ref=e364]'
+                                        - generic [ref=e365]:
+                                            - generic [ref=e366]:
+                                                - generic [ref=e368]: New Construction
+                                                - generic [ref=e369]:
+                                                    - generic [ref=e370]: +
+                                                    - generic [ref=e371]: "2"
+                                            - 'heading "New Construction and VOCs: How Formicary Corrosion Destroys HVAC Coils" [level=2] [ref=e372]'
+                                            - generic [ref=e373]:
+                                                - generic [ref=e374]:
+                                                    - paragraph [ref=e375]: "8"
+                                                    - paragraph [ref=e376]: min
+                                                - paragraph [ref=e377]: March 19, 2025
+                                - listitem [ref=e378]:
+                                    - generic [ref=e379]:
+                                        - link [ref=e380]:
+                                            - /url: /resources/agricultural-hvac-protection
+                                        - 'img "Agricultural HVAC Protection: When Ammonia and Fertilizers Destroy Your System" [ref=e383]'
+                                        - generic [ref=e384]:
+                                            - generic [ref=e385]:
+                                                - generic [ref=e387]: Agricultural
+                                                - generic [ref=e388]:
+                                                    - generic [ref=e389]: +
+                                                    - generic [ref=e390]: "2"
+                                            - 'heading "Agricultural HVAC Protection: When Ammonia and Fertilizers Destroy Your System" [level=2] [ref=e391]'
+                                            - generic [ref=e392]:
+                                                - generic [ref=e393]:
+                                                    - paragraph [ref=e394]: "7"
+                                                    - paragraph [ref=e395]: min
+                                                - paragraph [ref=e396]: March 14, 2025
+                                - listitem [ref=e397]:
+                                    - generic [ref=e398]:
+                                        - link [ref=e399]:
+                                            - /url: /resources/pool-and-spa-facility-protection
+                                        - 'img "Pool and Spa Facility Protection: When Chlorine Destroys Your HVAC System" [ref=e402]'
+                                        - generic [ref=e403]:
+                                            - generic [ref=e404]:
+                                                - generic [ref=e406]: Pools
+                                                - generic [ref=e407]:
+                                                    - generic [ref=e408]: +
+                                                    - generic [ref=e409]: "2"
+                                            - 'heading "Pool and Spa Facility Protection: When Chlorine Destroys Your HVAC System" [level=2] [ref=e410]'
+                                            - generic [ref=e411]:
+                                                - generic [ref=e412]:
+                                                    - paragraph [ref=e413]: "7"
+                                                    - paragraph [ref=e414]: min
+                                                - paragraph [ref=e415]: March 9, 2025
+                                - listitem [ref=e416]:
+                                    - generic [ref=e417]:
+                                        - link [ref=e418]:
+                                            - /url: /resources/coastal-hvac-protection
+                                        - 'img "Coastal HVAC Protection: Salt Air and Corrosion" [ref=e421]'
+                                        - generic [ref=e422]:
+                                            - generic [ref=e423]:
+                                                - generic [ref=e425]: Coastal
+                                                - generic [ref=e426]:
+                                                    - generic [ref=e427]: +
+                                                    - generic [ref=e428]: "2"
+                                            - 'heading "Coastal HVAC Protection: Salt Air and Corrosion" [level=2] [ref=e429]'
+                                            - generic [ref=e430]:
+                                                - generic [ref=e431]:
+                                                    - paragraph [ref=e432]: "8"
+                                                    - paragraph [ref=e433]: min
+                                                - paragraph [ref=e434]: March 4, 2025
+                                - listitem [ref=e435]:
+                                    - generic [ref=e436]:
+                                        - link [ref=e437]:
+                                            - /url: /resources/iccp-vs-sacrificial-anode
+                                        - 'img "ICCP vs Sacrificial Anode: Choosing the Right CoilShield Protection System" [ref=e440]'
+                                        - generic [ref=e441]:
+                                            - generic [ref=e442]:
+                                                - generic [ref=e444]: ICCP
+                                                - generic [ref=e445]:
+                                                    - generic [ref=e446]: +
+                                                    - generic [ref=e447]: "2"
+                                            - 'heading "ICCP vs Sacrificial Anode: Choosing the Right CoilShield Protection System" [level=2] [ref=e448]'
+                                            - generic [ref=e449]:
+                                                - generic [ref=e450]:
+                                                    - paragraph [ref=e451]: "10"
+                                                    - paragraph [ref=e452]: min
+                                                - paragraph [ref=e453]: February 28, 2025
+                                - listitem [ref=e454]:
+                                    - generic [ref=e455]:
+                                        - link [ref=e456]:
+                                            - /url: /resources/understanding-galvanic-corrosion
+                                        - 'img "Understanding Galvanic Corrosion: The Hidden Threat to Your HVAC Coils" [ref=e459]'
+                                        - generic [ref=e460]:
+                                            - generic [ref=e461]:
+                                                - generic [ref=e463]: Galvanic Corrosion
+                                                - generic [ref=e464]:
+                                                    - generic [ref=e465]: +
+                                                    - generic [ref=e466]: "2"
+                                            - 'heading "Understanding Galvanic Corrosion: The Hidden Threat to Your HVAC Coils" [level=2] [ref=e467]'
+                                            - generic [ref=e468]:
+                                                - generic [ref=e469]:
+                                                    - paragraph [ref=e470]: "9"
+                                                    - paragraph [ref=e471]: min
+                                                - paragraph [ref=e472]: February 24, 2025
+                                - listitem [ref=e473]:
+                                    - generic [ref=e474]:
+                                        - link [ref=e475]:
+                                            - /url: /resources/manufacturer-corrosion-warnings
+                                        - 'img "Manufacturer Corrosion Warnings: What HVAC OEMs Say About Coil Failure" [ref=e478]'
+                                        - generic [ref=e479]:
+                                            - generic [ref=e480]:
+                                                - generic [ref=e482]: Warranty
+                                                - generic [ref=e483]:
+                                                    - generic [ref=e484]: +
+                                                    - generic [ref=e485]: "3"
+                                            - 'heading "Manufacturer Corrosion Warnings: What HVAC OEMs Say About Coil Failure" [level=2] [ref=e486]'
+                                            - generic [ref=e487]:
+                                                - generic [ref=e488]:
+                                                    - paragraph [ref=e489]: "12"
+                                                    - paragraph [ref=e490]: min
+                                                - paragraph [ref=e491]: February 19, 2025
+                                - listitem [ref=e492]:
+                                    - generic [ref=e493]:
+                                        - link [ref=e494]:
+                                            - /url: /resources/prevention-beats-replacement
+                                        - 'img "Prevention Beats Replacement: The CoilShield Value Proposition" [ref=e497]'
+                                        - generic [ref=e498]:
+                                            - generic [ref=e499]:
+                                                - generic [ref=e501]: Value Proposition
+                                                - generic [ref=e502]:
+                                                    - generic [ref=e503]: +
+                                                    - generic [ref=e504]: "2"
+                                            - 'heading "Prevention Beats Replacement: The CoilShield Value Proposition" [level=2] [ref=e505]'
+                                            - generic [ref=e506]:
+                                                - generic [ref=e507]:
+                                                    - paragraph [ref=e508]: "8"
+                                                    - paragraph [ref=e509]: min
+                                                - paragraph [ref=e510]: February 19, 2025
+                                - listitem [ref=e511]:
+                                    - generic [ref=e512]:
+                                        - link [ref=e513]:
+                                            - /url: /resources/who-needs-coilshield-most
+                                        - img "Who Needs CoilShield Most? Environment-Specific Protection Guide" [ref=e516]
+                                        - generic [ref=e517]:
+                                            - generic [ref=e518]:
+                                                - generic [ref=e520]: Environments
+                                                - generic [ref=e521]:
+                                                    - generic [ref=e522]: +
+                                                    - generic [ref=e523]: "2"
+                                            - heading "Who Needs CoilShield Most? Environment-Specific Protection Guide" [level=2] [ref=e524]
+                                            - generic [ref=e525]:
+                                                - generic [ref=e526]:
+                                                    - paragraph [ref=e527]: "11"
+                                                    - paragraph [ref=e528]: min
+                                                - paragraph [ref=e529]: February 14, 2025
+                                - listitem [ref=e530]:
+                                    - generic [ref=e531]:
+                                        - link [ref=e532]:
+                                            - /url: /resources/how-coilshield-works
+                                        - 'img "How CoilShield Works: Installation and Protection Mechanism Explained" [ref=e535]'
+                                        - generic [ref=e536]:
+                                            - generic [ref=e537]:
+                                                - generic [ref=e539]: Installation
+                                                - generic [ref=e540]:
+                                                    - generic [ref=e541]: +
+                                                    - generic [ref=e542]: "2"
+                                            - 'heading "How CoilShield Works: Installation and Protection Mechanism Explained" [level=2] [ref=e543]'
+                                            - generic [ref=e544]:
+                                                - generic [ref=e545]:
+                                                    - paragraph [ref=e546]: "9"
+                                                    - paragraph [ref=e547]: min
+                                                - paragraph [ref=e548]: February 9, 2025
+                                - listitem [ref=e549]:
+                                    - generic [ref=e550]:
+                                        - link [ref=e551]:
+                                            - /url: /resources/the-science-that-stops-corrosion-cold
+                                        - 'img "The Science That Stops Corrosion Cold: 200 Years of Proven Technology" [ref=e554]'
+                                        - generic [ref=e555]:
+                                            - generic [ref=e556]:
+                                                - generic [ref=e558]: Cathodic Protection
+                                                - generic [ref=e559]:
+                                                    - generic [ref=e560]: +
+                                                    - generic [ref=e561]: "2"
+                                            - 'heading "The Science That Stops Corrosion Cold: 200 Years of Proven Technology" [level=2] [ref=e562]'
+                                            - generic [ref=e563]:
+                                                - generic [ref=e564]:
+                                                    - paragraph [ref=e565]: "10"
+                                                    - paragraph [ref=e566]: min
+                                                - paragraph [ref=e567]: February 4, 2025
+                                - listitem [ref=e568]:
+                                    - generic [ref=e569]:
+                                        - link [ref=e570]:
+                                            - /url: /resources/why-your-coil-is-under-constant-attack
+                                        - 'img "Why Your Coil Is Under Constant Attack: Understanding HVAC Corrosion" [ref=e573]'
+                                        - generic [ref=e574]:
+                                            - generic [ref=e575]:
+                                                - generic [ref=e577]: Corrosion
+                                                - generic [ref=e578]:
+                                                    - generic [ref=e579]: +
+                                                    - generic [ref=e580]: "2"
+                                            - 'heading "Why Your Coil Is Under Constant Attack: Understanding HVAC Corrosion" [level=2] [ref=e581]'
+                                            - generic [ref=e582]:
+                                                - generic [ref=e583]:
+                                                    - paragraph [ref=e584]: "12"
+                                                    - paragraph [ref=e585]: min
+                                                - paragraph [ref=e586]: January 31, 2025
+                                - listitem [ref=e587]:
+                                    - generic [ref=e588]:
+                                        - link [ref=e589]:
+                                            - /url: /resources/warranty-reality-what-coverage-actually-means
+                                        - img "But My Warranty Covers That... Right? The Reality of HVAC Warranty Coverage" [ref=e592]
+                                        - generic [ref=e593]:
+                                            - generic [ref=e594]:
+                                                - generic [ref=e596]: Warranty
+                                                - generic [ref=e597]:
+                                                    - generic [ref=e598]: +
+                                                    - generic [ref=e599]: "2"
+                                            - heading "But My Warranty Covers That... Right? The Reality of HVAC Warranty Coverage" [level=2] [ref=e600]
+                                            - generic [ref=e601]:
+                                                - generic [ref=e602]:
+                                                    - paragraph [ref=e603]: "10"
+                                                    - paragraph [ref=e604]: min
+                                                - paragraph [ref=e605]: January 24, 2025
+                                - listitem [ref=e606]:
+                                    - generic [ref=e607]:
+                                        - link [ref=e608]:
+                                            - /url: /resources/the-coil-failure-epidemic
+                                        - 'img "The Coil Failure Epidemic: Why Thousands of HVAC Coils Fail Daily" [ref=e611]'
+                                        - generic [ref=e612]:
+                                            - generic [ref=e613]:
+                                                - generic [ref=e615]: Coil Failure
+                                                - generic [ref=e616]:
+                                                    - generic [ref=e617]: +
+                                                    - generic [ref=e618]: "2"
+                                            - 'heading "The Coil Failure Epidemic: Why Thousands of HVAC Coils Fail Daily" [level=2] [ref=e619]'
+                                            - generic [ref=e620]:
+                                                - generic [ref=e621]:
+                                                    - paragraph [ref=e622]: "7"
+                                                    - paragraph [ref=e623]: min
+                                                - paragraph [ref=e624]: January 19, 2025
+                                - listitem [ref=e625]:
+                                    - generic [ref=e626]:
+                                        - link [ref=e627]:
+                                            - /url: /resources/when-comfort-becomes-survival
+                                        - 'img "When Comfort Becomes Survival: The Real Cost of HVAC Failure" [ref=e630]'
+                                        - generic [ref=e631]:
+                                            - generic [ref=e632]:
+                                                - generic [ref=e634]: HVAC Protection
+                                                - generic [ref=e635]:
+                                                    - generic [ref=e636]: +
+                                                    - generic [ref=e637]: "2"
+                                            - 'heading "When Comfort Becomes Survival: The Real Cost of HVAC Failure" [level=2] [ref=e638]'
+                                            - generic [ref=e639]:
+                                                - generic [ref=e640]:
+                                                    - paragraph [ref=e641]: "8"
+                                                    - paragraph [ref=e642]: min
+                                                - paragraph [ref=e643]: January 14, 2025
+                            - generic [ref=e644]:
+                                - heading "No results found" [level=3] [ref=e646]
+                                - link "Clear all filters" [ref=e648]:
+                                    - /url: "#"
+            - contentinfo [ref=e650]:
+                - generic [ref=e651]:
+                    - generic [ref=e655]:
+                        - generic:
+                            - heading [level=2]
+                    - generic [ref=e657]:
+                        - generic [ref=e658]:
+                            - generic [ref=e659]: How It Works
+                            - generic [ref=e660]:
+                                - link "Overview" [ref=e662]:
+                                    - /url: /products/ems
+                                - link "Coil Failure Modes" [ref=e664]:
+                                    - /url: /products/ems/customer-management
+                                - link "Protection Principles" [ref=e666]:
+                                    - /url: /products/ems/product-resource-management
+                                - link "Installation Guide" [ref=e668]:
+                                    - /url: /products/ems/real-time-service-management-control
+                                - link "Technical Specs" [ref=e670]:
+                                    - /url: /products/ems/third-party-integration
+                                - link "Maintenance & Care" [ref=e672]:
+                                    - /url: /products/ems/maintenance
+                        - generic [ref=e673]:
+                            - generic [ref=e674]: Products
+                            - generic [ref=e675]:
+                                - link "Sacrificial Anode" [ref=e677]:
+                                    - /url: /solutions/sacrificial-anode
+                                - link "ICCP Device" [ref=e679]:
+                                    - /url: /solutions/iccp-device
+                                - link "Shop" [ref=e681]:
+                                    - /url: https://shop.coil-shield.com/collections/all
+                        - generic [ref=e682]:
+                            - generic [ref=e683]: Resources
+                            - generic [ref=e684]:
+                                - link "Blog" [ref=e686]:
+                                    - /url: /categories/blog
+                                - link "Reviews" [ref=e688]:
+                                    - /url: /case-studies
+                                - link "FAQ" [ref=e690]:
+                                    - /url: /faq
+                                - link "Newsletter" [ref=e692]:
+                                    - /url: https://shop.coil-shield.com/contact
+                        - generic [ref=e693]:
+                            - generic [ref=e694]: Company
+                            - generic [ref=e695]:
+                                - link "About" [ref=e697]:
+                                    - /url: /about
+                                - link "Contact" [ref=e699]:
+                                    - /url: /contact
+                        - generic [ref=e700]:
+                            - generic [ref=e701]: Legal
+                            - generic [ref=e702]:
+                                - link "Cookie policy" [ref=e704]:
+                                    - /url: /legal/cookie-policy
+                                - link "Privacy policy" [ref=e706]:
+                                    - /url: /legal/privacy-policy
+                                - link "Terms of use" [ref=e708]:
+                                    - /url: /legal/terms-of-use
+                                - link "Sitemap" [ref=e710]:
+                                    - /url: /sitemap
+                    - complementary [ref=e712]:
+                        - generic [ref=e713]:
+                            - generic [ref=e714]:
+                                - heading "Protect Your HVAC Investment." [level=2] [ref=e717]
+                                - generic [ref=e721]:
+                                    - link "CoilShield on X" [ref=e722]:
+                                        - /url: https://x.com/CoilShield
+                                        - img [ref=e724]
+                                    - link "CoilShield on LinkedIn" [ref=e726]:
+                                        - /url: https://www.linkedin.com/company/coilshield/posts/?feedView=all
+                                        - img [ref=e728]
+                                    - link "CoilShield on Facebook" [ref=e731]:
+                                        - /url: https://www.facebook.com/CoilShield
+                                        - img [ref=e733]
+                            - generic [ref=e737]:
+                                - link "CoilShield home" [ref=e738]:
+                                    - /url: /
+                                - link "Design & Dev by Onion" [ref=e739]:
+                                    - /url: https://www.onioncreative.studio/
+    - text: "* *"
+    - generic [ref=e743]:
+        - button "Menu" [ref=e744]:
+            - img [ref=e746]
+            - generic: Menu
+        - button "Inspect" [ref=e750]:
+            - img [ref=e752]
+            - generic: Inspect
+        - button "Audit" [ref=e754]:
+            - img [ref=e756]
+            - generic: Audit
+        - button "Settings" [ref=e759]:
+            - img [ref=e761]
+            - generic: Settings
+```

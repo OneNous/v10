@@ -1,0 +1,322 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+    - generic [ref=e2]:
+        - banner:
+            - navigation "Main navigation":
+                - generic [ref=e4]:
+                    - link "CoilShield logo CoilShield" [ref=e5]:
+                        - /url: /
+                        - generic [ref=e6]:
+                            - img "CoilShield logo" [ref=e7]
+                            - generic [ref=e11]: CoilShield
+                    - generic [ref=e12]:
+                        - button "How It Works" [ref=e13]:
+                            - generic [ref=e14]: How It Works
+                            - img [ref=e16]
+                        - button "Products" [ref=e18]:
+                            - generic [ref=e19]: Products
+                            - img [ref=e21]
+                        - button "resources" [ref=e23]:
+                            - generic [ref=e24]: resources
+                            - img [ref=e26]
+                        - link "Shop" [ref=e28]:
+                            - /url: https://shop.coil-shield.com/collections/all
+                            - generic [ref=e29]: Shop
+                    - generic [ref=e30]:
+                        - link "Shopping cart" [ref=e31]:
+                            - /url: https://shop.coil-shield.com/cart
+                            - img [ref=e32]
+                        - link "Account" [ref=e34]:
+                            - /url: https://shop.coil-shield.com/account
+                            - img [ref=e35]
+                - generic [ref=e39]:
+                    - link "Return to top" [ref=e40]:
+                        - /url: "#"
+                        - img [ref=e42]
+                    - button "How It Works" [ref=e44]:
+                        - generic [ref=e45]: How It Works
+                        - img [ref=e47]
+                    - button "Products" [ref=e49]:
+                        - generic [ref=e50]: Products
+                        - img [ref=e52]
+                    - button "resources" [ref=e54]:
+                        - generic [ref=e55]: resources
+                        - img [ref=e57]
+                    - link "Shop" [ref=e59]:
+                        - /url: https://shop.coil-shield.com/collections/all
+                        - generic [ref=e60]: Shop
+        - main [ref=e62]:
+            - complementary [ref=e67]:
+                - generic [ref=e68]:
+                    - generic [ref=e69]:
+                        - link "blog" [ref=e72]:
+                            - /url: /categories/blog
+                            - generic [ref=e73]: blog
+                            - img [ref=e75]:
+                                - img [ref=e76]
+                            - img [ref=e79]:
+                                - img [ref=e80]
+                        - generic [ref=e82]:
+                            - button "Share icons" [ref=e83]:
+                                - generic "Share in X" [ref=e84]:
+                                    - img [ref=e86]
+                                - generic "Share in Likedin" [ref=e88]:
+                                    - img [ref=e90]
+                                - generic "Share in Facebook" [ref=e93]:
+                                    - img [ref=e95]
+                                - generic [ref=e100]:
+                                    - img [ref=e102]
+                                    - img [ref=e109]
+                            - button "Copy URL" [ref=e112]:
+                                - generic [ref=e115]:
+                                    - img [ref=e117]
+                                    - img [ref=e122]
+                    - 'heading "Manufacturer Corrosion Warnings: What HVAC OEMs Say About Coil Failure" [level=1] [ref=e127]'
+                    - generic [ref=e129]:
+                        - generic [ref=e130]:
+                            - generic [ref=e131]: "12"
+                            - generic [ref=e132]: min read
+                        - generic [ref=e133]: /
+                        - generic [ref=e134]: February 19, 2025
+            - complementary [ref=e145]:
+                - generic [ref=e147]:
+                    - generic [ref=e149]:
+                        - heading "Manufacturers Know Corrosion Is a Problem" [level=2] [ref=e150]
+                        - paragraph [ref=e151]: "This isn't CoilShield's claim—it's direct from manufacturer documentation. Every major HVAC manufacturer either explicitly warns about corrosion risks in their installation manuals or excludes corrosive environments from warranty coverage. The evidence is clear: manufacturers acknowledge that corrosion is a real threat to coil longevity."
+                        - heading "Installation Manual Warnings" [level=2] [ref=e152]
+                        - paragraph [ref=e153]: "Manufacturers include specific warnings about corrosion in their installation manuals, acknowledging the risks that can lead to premature coil failure:"
+                        - 'heading "Carrier/Bryant: Galvanic Corrosion Warning" [level=3] [ref=e154]'
+                        - blockquote [ref=e155]: '"Take precautions to ensure Aluminum tubes do not come in direct contact or allow for condensate run off with a dissimilar metal. Dissimilar metals can cause galvanic corrosion and possible premature failure."'
+                        - paragraph [ref=e156]: Carrier and Bryant explicitly warn installers about the galvanic corrosion risk when copper and aluminum come into contact. This is a direct acknowledgment that the electrochemical reaction between dissimilar metals can destroy coils.
+                        - 'heading "Lennox: pH Sensitivity and Coastal Cleaning Requirements" [level=3] [ref=e157]'
+                        - blockquote [ref=e158]: '"When cleaning coil, keep pH of cleaning solution between 5 and 9... Corrosive buildup (such as salt) should be cleaned as required but no less than several times per year in coastal environments."'
+                        - paragraph [ref=e159]: Lennox acknowledges that aluminum coils are vulnerable to pH extremes and requires frequent cleaning in coastal areas. This warning recognizes that salt buildup accelerates corrosion and that aluminum's narrow safe pH window (5-9) makes it vulnerable to common cleaning products.
+                        - 'heading "Daikin/Goodman/Amana: Chemical Cleaner Warning" [level=3] [ref=e160]'
+                        - blockquote [ref=e161]: '"Even a one-time application of these corrosive chemicals can cause premature aluminum evaporator coil failure. Any cleaners that contain corrosive chemicals including, but not limited to, chlorine and hydroxides, should not be used."'
+                        - paragraph [ref=e162]: Daikin, Goodman, and Amana explicitly state that a single application of the wrong cleaning product can destroy an aluminum coil. This warning acknowledges that aluminum is amphoteric—attacked by both acids and bases—and that the safe pH window is narrow.
+                        - 'heading "Warranty Exclusions: The Universal Gap" [level=2] [ref=e163]'
+                        - paragraph [ref=e164]: "While manufacturers warn about corrosion risks, they simultaneously exclude corrosive environments from warranty coverage. This creates a gap: manufacturers acknowledge the problem but won't cover failures caused by it."
+                        - table [ref=e165]:
+                            - rowgroup [ref=e166]:
+                                - row "Manufacturer Corrosion Excluded? Salt/Coastal Mentioned? Key Exclusion Quote" [ref=e167]:
+                                    - columnheader "Manufacturer" [ref=e168]
+                                    - columnheader "Corrosion Excluded?" [ref=e169]
+                                    - columnheader "Salt/Coastal Mentioned?" [ref=e170]
+                                    - columnheader "Key Exclusion Quote" [ref=e171]
+                            - rowgroup [ref=e172]:
+                                - row "Carrier/Bryant ✅ YES No \"corrosive environments (rust, etc)\"" [ref=e173]:
+                                    - cell "Carrier/Bryant" [ref=e174]
+                                    - cell "✅ YES" [ref=e175]
+                                    - cell "No" [ref=e176]
+                                    - cell "\"corrosive environments (rust, etc)\"" [ref=e177]
+                                - row "Lennox ✅ YES ✅ YES \"chlorine, fluorine, salt, urine, fertilizers\"" [ref=e178]:
+                                    - cell "Lennox" [ref=e179]
+                                    - cell "✅ YES" [ref=e180]
+                                    - cell "✅ YES" [ref=e181]
+                                    - cell "\"chlorine, fluorine, salt, urine, fertilizers\"" [ref=e182]
+                                - row "Trane/American Standard ✅ YES ✅ YES Requires \"Sea Coast Kit\"" [ref=e183]:
+                                    - cell "Trane/American Standard" [ref=e184]
+                                    - cell "✅ YES" [ref=e185]
+                                    - cell "✅ YES" [ref=e186]
+                                    - cell "Requires \"Sea Coast Kit\"" [ref=e187]
+                                - row "Rheem/Ruud ✅ YES No \"contaminated or corrosive atmosphere\"" [ref=e188]:
+                                    - cell "Rheem/Ruud" [ref=e189]
+                                    - cell "✅ YES" [ref=e190]
+                                    - cell "No" [ref=e191]
+                                    - cell "\"contaminated or corrosive atmosphere\"" [ref=e192]
+                                - row "York/Johnson Controls ✅ YES ✅ YES Requires epoxy-coated coils" [ref=e193]:
+                                    - cell "York/Johnson Controls" [ref=e194]
+                                    - cell "✅ YES" [ref=e195]
+                                    - cell "✅ YES" [ref=e196]
+                                    - cell "Requires epoxy-coated coils" [ref=e197]
+                                - row "Mitsubishi Electric ✅ YES ✅ YES \"sea- or salt-water\"" [ref=e198]:
+                                    - cell "Mitsubishi Electric" [ref=e199]
+                                    - cell "✅ YES" [ref=e200]
+                                    - cell "✅ YES" [ref=e201]
+                                    - cell "\"sea- or salt-water\"" [ref=e202]
+                                - row "Fujitsu General ✅ YES ✅ YES \"salt air or spray, chlorine, fluorine, formicary\"" [ref=e203]:
+                                    - cell "Fujitsu General" [ref=e204]
+                                    - cell "✅ YES" [ref=e205]
+                                    - cell "✅ YES" [ref=e206]
+                                    - cell "\"salt air or spray, chlorine, fluorine, formicary\"" [ref=e207]
+                                - row "Daikin/Goodman/Amana ✅ YES See warnings Standard exclusions + chemical warnings" [ref=e208]:
+                                    - cell "Daikin/Goodman/Amana" [ref=e209]
+                                    - cell "✅ YES" [ref=e210]
+                                    - cell "See warnings" [ref=e211]
+                                    - cell "Standard exclusions + chemical warnings" [ref=e212]
+                        - heading "What This Means for Homeowners" [level=3] [ref=e213]
+                        - paragraph [ref=e214]: "If you live in any of these environments, your warranty may provide zero protection for coil failures:"
+                        - list [ref=e215]:
+                            - listitem [ref=e216]:
+                                - strong [ref=e217]: Coastal areas
+                                - text: (within 15 miles of salt water)
+                            - listitem [ref=e218]:
+                                - strong [ref=e219]: Pool and spa facilities
+                                - text: (chlorine explicitly excluded)
+                            - listitem [ref=e220]:
+                                - strong [ref=e221]: Agricultural operations
+                                - text: (ammonia, fertilizers excluded)
+                            - listitem [ref=e222]:
+                                - strong [ref=e223]: New construction
+                                - text: (VOC off-gassing creates formicary corrosion)
+                            - listitem [ref=e224]:
+                                - strong [ref=e225]: Spray foam insulated homes
+                                - text: (trapped VOCs accelerate corrosion)
+                            - listitem [ref=e226]:
+                                - strong [ref=e227]: Industrial/chemical environments
+                                - text: (any corrosive atmosphere excluded)
+                        - paragraph [ref=e228]: Even if your environment isn't explicitly excluded, manufacturers can deny warranty claims by attributing failures to "environmental factors" or "corrosive conditions."
+                        - heading "The Contradiction" [level=2] [ref=e229]
+                        - paragraph [ref=e230]: "There's a clear contradiction in manufacturer documentation:"
+                        - list [ref=e231]:
+                            - listitem [ref=e232]:
+                                - strong [ref=e233]: Installation manuals warn about corrosion risks
+                                - text: —acknowledging that galvanic corrosion, pH sensitivity, and chemical exposure can destroy coils
+                            - listitem [ref=e234]:
+                                - strong [ref=e235]: Warranty documents exclude corrosive environments
+                                - text: —refusing to cover failures in the very conditions they warn about
+                        - paragraph [ref=e236]: 'Manufacturers are saying: "We know corrosion is a problem, and we''re warning you about it, but if it happens, we won''t cover it."'
+                        - heading "CoilShield's Solution" [level=2] [ref=e237]
+                        - paragraph [ref=e238]: CoilShield provides protection where manufacturers say 'not covered.' Our cathodic protection systems prevent corrosion regardless of environment—coastal, pool, agricultural, new construction, or spray foam homes.
+                        - paragraph [ref=e239]: When warranty exclusions leave you vulnerable, CoilShield ensures your coil is protected. We use the same proven technology that's protected trillions of dollars of infrastructure worldwide for 200 years.
+                        - paragraph [ref=e240]:
+                            - strong [ref=e241]: Don't rely on warranty coverage that may not apply. Protect your coil with CoilShield's proven cathodic protection technology.
+                        - generic [ref=e242]:
+                            - paragraph [ref=e243]: Was this helpful?
+                            - generic [ref=e244]:
+                                - button "Yes" [ref=e245]
+                                - button "No" [ref=e246]
+                    - generic [ref=e248]:
+                        - generic [ref=e249]:
+                            - generic [ref=e250]: in this article
+                            - generic [ref=e251]:
+                                - generic [ref=e252]: "00"
+                                - generic [ref=e253]: "%"
+                        - generic [ref=e256]:
+                            - link "Manufacturers Know Corrosion Is a Problem" [ref=e258]:
+                                - /url: "#manufacturers-know-corrosion-is-a-problem"
+                            - link "Installation Manual Warnings" [ref=e260]:
+                                - /url: "#installation-manual-warnings"
+                            - 'link "Warranty Exclusions: The Universal Gap" [ref=e262]':
+                                - /url: "#warranty-exclusions:-the-universal-gap"
+                            - link "The Contradiction" [ref=e264]:
+                                - /url: "#the-contradiction"
+                            - link "CoilShield's Solution" [ref=e266]:
+                                - /url: "#coilshield's-solution"
+                        - generic [ref=e269]:
+                            - generic [ref=e270]: share
+                            - generic [ref=e271]:
+                                - generic [ref=e272]:
+                                    - generic "Share in X" [ref=e273]:
+                                        - img [ref=e275]
+                                    - generic "Share in Linkedin" [ref=e277]:
+                                        - img [ref=e279]
+                                    - generic "Share in Facebook" [ref=e282]:
+                                        - img [ref=e284]
+                                    - button "Share buttons" [ref=e287]:
+                                        - generic [ref=e289]:
+                                            - img [ref=e291]
+                                            - img [ref=e298]
+                                - button "Copy URL" [ref=e301]:
+                                    - generic [ref=e304]:
+                                        - img [ref=e306]
+                                        - img [ref=e311]
+            - contentinfo [ref=e315]:
+                - generic [ref=e316]:
+                    - generic [ref=e320]:
+                        - generic:
+                            - heading [level=2]
+                    - generic [ref=e322]:
+                        - generic [ref=e323]:
+                            - generic [ref=e324]: How It Works
+                            - generic [ref=e325]:
+                                - link "Overview" [ref=e327]:
+                                    - /url: /products/ems
+                                - link "Coil Failure Modes" [ref=e329]:
+                                    - /url: /products/ems/customer-management
+                                - link "Protection Principles" [ref=e331]:
+                                    - /url: /products/ems/product-resource-management
+                                - link "Installation Guide" [ref=e333]:
+                                    - /url: /products/ems/real-time-service-management-control
+                                - link "Technical Specs" [ref=e335]:
+                                    - /url: /products/ems/third-party-integration
+                                - link "Maintenance & Care" [ref=e337]:
+                                    - /url: /products/ems/maintenance
+                        - generic [ref=e338]:
+                            - generic [ref=e339]: Products
+                            - generic [ref=e340]:
+                                - link "Sacrificial Anode" [ref=e342]:
+                                    - /url: /solutions/sacrificial-anode
+                                - link "ICCP Device" [ref=e344]:
+                                    - /url: /solutions/iccp-device
+                                - link "Shop" [ref=e346]:
+                                    - /url: https://shop.coil-shield.com/collections/all
+                        - generic [ref=e347]:
+                            - generic [ref=e348]: Resources
+                            - generic [ref=e349]:
+                                - link "Blog" [ref=e351]:
+                                    - /url: /categories/blog
+                                - link "Reviews" [ref=e353]:
+                                    - /url: /case-studies
+                                - link "FAQ" [ref=e355]:
+                                    - /url: /faq
+                                - link "Newsletter" [ref=e357]:
+                                    - /url: https://shop.coil-shield.com/contact
+                        - generic [ref=e358]:
+                            - generic [ref=e359]: Company
+                            - generic [ref=e360]:
+                                - link "About" [ref=e362]:
+                                    - /url: /about
+                                - link "Contact" [ref=e364]:
+                                    - /url: /contact
+                        - generic [ref=e365]:
+                            - generic [ref=e366]: Legal
+                            - generic [ref=e367]:
+                                - link "Cookie policy" [ref=e369]:
+                                    - /url: /legal/cookie-policy
+                                - link "Privacy policy" [ref=e371]:
+                                    - /url: /legal/privacy-policy
+                                - link "Terms of use" [ref=e373]:
+                                    - /url: /legal/terms-of-use
+                                - link "Sitemap" [ref=e375]:
+                                    - /url: /sitemap
+                    - complementary [ref=e377]:
+                        - generic [ref=e378]:
+                            - generic [ref=e379]:
+                                - heading "Protect Your HVAC Investment." [level=2] [ref=e382]
+                                - generic [ref=e386]:
+                                    - link "CoilShield on X" [ref=e387]:
+                                        - /url: https://x.com/CoilShield
+                                        - img [ref=e389]
+                                    - link "CoilShield on LinkedIn" [ref=e391]:
+                                        - /url: https://www.linkedin.com/company/coilshield/posts/?feedView=all
+                                        - img [ref=e393]
+                                    - link "CoilShield on Facebook" [ref=e396]:
+                                        - /url: https://www.facebook.com/CoilShield
+                                        - img [ref=e398]
+                            - generic [ref=e402]:
+                                - link "CoilShield home" [ref=e403]:
+                                    - /url: /
+                                - link "Design & Dev by Onion" [ref=e404]:
+                                    - /url: https://www.onioncreative.studio/
+    - generic:
+        - paragraph: This is text
+    - text: "* *"
+    - generic [ref=e408]:
+        - button "Menu" [ref=e409]:
+            - img [ref=e411]
+            - generic: Menu
+        - button "Inspect" [ref=e415]:
+            - img [ref=e417]
+            - generic: Inspect
+        - button "Audit" [ref=e419]:
+            - generic [ref=e420]:
+                - img [ref=e421]
+                - img [ref=e424]
+            - generic: Audit
+        - button "Settings" [ref=e427]:
+            - img [ref=e429]
+            - generic: Settings
+```

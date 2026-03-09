@@ -1,0 +1,46 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import ResourceTabs from "../../components/blog/ResourceTabs.astro";
+import BlogHeroSlider from "../../components/blog/BlogHeroSlider.astro";
+import BlogListingSection from "../../components/blog/BlogListingSection.astro";
+
+// Featured posts for hero slider (News)
+const featuredPosts: any[] = [];
+
+// All news posts (to be populated with CoilShield news articles)
+const allPosts: any[] = [];
+---
+
+<BaseLayout
+  title="News | CoilShield"
+  description="Latest news and updates about CoilShield's HVAC protection solutions, industry developments, and cathodic protection technology."
+>
+  <ResourceTabs currentTab="news" />
+  {
+    featuredPosts.length > 0 && (
+      <BlogHeroSlider
+        featuredPosts={featuredPosts}
+        heading="CoilShield News & Updates"
+      />
+    )
+  }
+  {
+    featuredPosts.length === 0 && (
+      <section class="section">
+        <div color-mode="dark" class="padding-section">
+          <div class="h-h-spacer-4" />
+          <div class="container-small">
+            <h1 class="heading-style-h1">CoilShield News & Updates</h1>
+            <div class="h-h-spacer-2" />
+            <p class="p-body opacity-70">
+              Stay updated with the latest news and announcements from
+              CoilShield.
+            </p>
+            <div class="h-h-spacer-4" />
+          </div>
+        </div>
+      </section>
+    )
+  }
+  <BlogListingSection posts={allPosts} />
+</BaseLayout>

@@ -1,0 +1,283 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+    - generic [ref=e2]:
+        - banner:
+            - navigation "Main navigation":
+                - generic [ref=e4]:
+                    - link "CoilShield logo CoilShield" [ref=e5]:
+                        - /url: /
+                        - generic [ref=e6]:
+                            - img "CoilShield logo" [ref=e7]
+                            - generic [ref=e11]: CoilShield
+                    - generic [ref=e12]:
+                        - button "How It Works" [ref=e13]:
+                            - generic [ref=e14]: How It Works
+                            - img [ref=e16]
+                        - button "Products" [ref=e18]:
+                            - generic [ref=e19]: Products
+                            - img [ref=e21]
+                        - button "resources" [ref=e23]:
+                            - generic [ref=e24]: resources
+                            - img [ref=e26]
+                        - link "Shop" [ref=e28]:
+                            - /url: https://shop.coil-shield.com/collections/all
+                            - generic [ref=e29]: Shop
+                    - generic [ref=e30]:
+                        - link "Shopping cart" [ref=e31]:
+                            - /url: https://shop.coil-shield.com/cart
+                            - img [ref=e32]
+                        - link "Account" [ref=e34]:
+                            - /url: https://shop.coil-shield.com/account
+                            - img [ref=e35]
+                - generic [ref=e39]:
+                    - link "Return to top" [ref=e40]:
+                        - /url: "#"
+                        - img [ref=e42]
+                    - button "How It Works" [ref=e44]:
+                        - generic [ref=e45]: How It Works
+                        - img [ref=e47]
+                    - button "Products" [ref=e49]:
+                        - generic [ref=e50]: Products
+                        - img [ref=e52]
+                    - button "resources" [ref=e54]:
+                        - generic [ref=e55]: resources
+                        - img [ref=e57]
+                    - link "Shop" [ref=e59]:
+                        - /url: https://shop.coil-shield.com/collections/all
+                        - generic [ref=e60]: Shop
+        - main [ref=e62]:
+            - complementary [ref=e67]:
+                - generic [ref=e68]:
+                    - generic [ref=e71]:
+                        - link "return to overview" [ref=e72]:
+                            - /url: /products/ems
+                            - generic [ref=e73]: return to overview
+                            - img [ref=e75]:
+                                - img [ref=e76]
+                            - img [ref=e79]:
+                                - img [ref=e80]
+                        - generic [ref=e82]:
+                            - heading "Maintenance & Care" [level=1] [ref=e83]
+                            - paragraph [ref=e84]: Minimal maintenance requirements for long-term CoilShield protection system operation
+                    - img "CoilShield Maintenance and Care" [ref=e87]
+            - complementary [ref=e94]:
+                - heading "Maintenance Requirements" [level=2] [ref=e97]
+            - complementary [ref=e109]:
+                - generic [ref=e111]:
+                    - generic [ref=e113]:
+                        - heading "Maintenance & Care" [level=2] [ref=e114]
+                        - paragraph [ref=e115]: One of the key advantages of CoilShield protection systems is their minimal maintenance requirements. Unlike many HVAC components that require regular service, CoilShield systems are designed for long-term, trouble-free operation.
+                        - heading "Sacrificial Anode System Maintenance" [level=3] [ref=e116]
+                        - paragraph [ref=e117]:
+                            - strong [ref=e118]: "Maintenance Required: Minimal to None"
+                        - paragraph [ref=e119]: "Sacrificial anode systems operate passively and require virtually no maintenance:"
+                        - list [ref=e120]:
+                            - listitem [ref=e121]:
+                                - strong [ref=e122]: "Visual inspection:"
+                                - text: During routine annual HVAC service, your technician can check that the anode clamp is secure and the anode is still in place
+                            - listitem [ref=e123]:
+                                - strong [ref=e124]: "Anode replacement:"
+                                - text: Typically needed after 10+ years of service, depending on operating conditions
+                            - listitem [ref=e125]:
+                                - strong [ref=e126]: "No adjustments:"
+                                - text: No settings to check, no levels to monitor
+                            - listitem [ref=e127]:
+                                - strong [ref=e128]: "No cleaning:"
+                                - text: The anode doesn't require cleaning or special care
+                        - heading "When to Replace the Anode" [level=3] [ref=e129]
+                        - paragraph [ref=e130]: "Anode replacement is needed when:"
+                        - list [ref=e131]:
+                            - listitem [ref=e132]: Visual inspection shows significant material loss (typically after 10+ years)
+                            - listitem [ref=e133]: The anode has corroded substantially but not completely
+                            - listitem [ref=e134]: You're experiencing system issues (rare—anodes typically fail safe)
+                        - paragraph [ref=e135]:
+                            - strong [ref=e136]: "Replacement is straightforward:"
+                            - text: Simply unclamp the old anode and clamp the new one in place. No system modifications required. Installation takes 10-15 minutes.
+                        - heading "ICCP System Maintenance" [level=3] [ref=e137]
+                        - paragraph [ref=e138]:
+                            - strong [ref=e139]: "Maintenance Required: Periodic Monitoring"
+                        - paragraph [ref=e140]: "ICCP systems include monitoring capabilities:"
+                        - list [ref=e141]:
+                            - listitem [ref=e142]:
+                                - strong [ref=e143]: "Controller display:"
+                                - text: Check protection levels via the controller's display panel
+                            - listitem [ref=e144]:
+                                - strong [ref=e145]: "Remote monitoring:"
+                                - text: Many systems include remote monitoring capabilities for critical facilities
+                            - listitem [ref=e146]:
+                                - strong [ref=e147]: "Annual inspection:"
+                                - text: Professional inspection recommended annually to verify optimal operation
+                            - listitem [ref=e148]:
+                                - strong [ref=e149]: "Rare adjustments:"
+                                - text: Most systems maintain optimal protection automatically
+                        - heading "What Doesn't Need Maintenance" [level=3] [ref=e150]
+                        - paragraph [ref=e151]: "CoilShield systems do NOT require:"
+                        - list [ref=e152]:
+                            - listitem [ref=e153]: Regular cleaning
+                            - listitem [ref=e154]: Lubrication
+                            - listitem [ref=e155]: Refrigerant system access
+                            - listitem [ref=e156]: Electrical adjustments (except ICCP initial setup)
+                            - listitem [ref=e157]: Seasonal adjustments
+                            - listitem [ref=e158]: Chemical treatments
+                        - heading "Troubleshooting" [level=3] [ref=e159]
+                        - paragraph [ref=e160]:
+                            - strong [ref=e161]: "If protection seems ineffective:"
+                        - list [ref=e162]:
+                            - listitem [ref=e163]: Verify anode is securely clamped to suction line
+                            - listitem [ref=e164]: Check for good electrical contact between anode and line
+                            - listitem [ref=e165]: Ensure anode is positioned to be covered by condensate during operation
+                            - listitem [ref=e166]: For ICCP systems, verify power supply is operating and current output is in normal range
+                        - paragraph [ref=e167]:
+                            - strong [ref=e168]: "If you have concerns:"
+                            - text: Contact CoilShield support or your installing contractor. Most issues are resolved through simple visual inspection and verification of installation.
+                        - heading "Long-Term Care" [level=3] [ref=e169]
+                        - paragraph [ref=e170]: "CoilShield systems are designed for long-term operation. With proper installation and minimal maintenance, you can expect:"
+                        - list [ref=e171]:
+                            - listitem [ref=e172]:
+                                - strong [ref=e173]: 10+ years
+                                - text: of protection from sacrificial anode systems
+                            - listitem [ref=e174]:
+                                - strong [ref=e175]: 20+ years
+                                - text: of protection from ICCP systems
+                            - listitem [ref=e176]:
+                                - strong [ref=e177]: Continuous protection
+                                - text: throughout the system lifespan
+                            - listitem [ref=e178]:
+                                - strong [ref=e179]: Peace of mind
+                                - text: knowing your coils are protected
+                        - paragraph [ref=e180]: The same technology that's protected infrastructure for 200 years is now protecting your HVAC system—with the same reliability and minimal maintenance.
+                    - generic [ref=e182]:
+                        - generic [ref=e183]:
+                            - generic [ref=e184]: in this article
+                            - generic [ref=e185]:
+                                - generic [ref=e186]: "00"
+                                - generic [ref=e187]: "%"
+                        - generic [ref=e192]:
+                            - generic [ref=e193]: share
+                            - generic [ref=e194]:
+                                - generic [ref=e195]:
+                                    - generic "Share in X" [ref=e196]:
+                                        - img [ref=e198]
+                                    - generic "Share in Linkedin" [ref=e200]:
+                                        - img [ref=e202]
+                                    - generic "Share in Facebook" [ref=e205]:
+                                        - img [ref=e207]
+                                    - button "Share buttons" [ref=e210]:
+                                        - generic [ref=e212]:
+                                            - img [ref=e214]
+                                            - img [ref=e221]
+                                - button "Copy URL" [ref=e224]:
+                                    - generic [ref=e227]:
+                                        - img [ref=e229]
+                                        - img [ref=e234]
+            - generic:
+                - generic:
+                    - complementary:
+                        - generic [ref=e238]:
+                            - generic [ref=e239]:
+                                - heading "Prevention Beats Replacement. Every Single Time." [level=2] [ref=e241]
+                                - paragraph [ref=e242]:
+                                    - text: Your air conditioning system is essential infrastructure. Not optional. Not a luxury. Essential. When your coil fails—and eventually, without protection, it will—you face significant out-of-pocket costs ($850-$2,400 even with warranty), days or weeks without cooling, and disruption to your work and family's comfort. Or you can prevent all of that.
+                                    - strong [ref=e243]: "CoilShield: Because your comfort shouldn't depend on luck."
+                            - link "Shop Systems" [ref=e244]:
+                                - /url: /services
+                                - img [ref=e246]
+                                - generic [ref=e249]: Shop Systems
+                                - img [ref=e251]
+            - contentinfo [ref=e253]:
+                - generic [ref=e254]:
+                    - generic [ref=e258]:
+                        - generic:
+                            - heading [level=2]
+                    - generic [ref=e260]:
+                        - generic [ref=e261]:
+                            - generic [ref=e262]: How It Works
+                            - generic [ref=e263]:
+                                - link "Overview" [ref=e265]:
+                                    - /url: /products/ems
+                                - link "Coil Failure Modes" [ref=e267]:
+                                    - /url: /products/ems/customer-management
+                                - link "Protection Principles" [ref=e269]:
+                                    - /url: /products/ems/product-resource-management
+                                - link "Installation Guide" [ref=e271]:
+                                    - /url: /products/ems/real-time-service-management-control
+                                - link "Technical Specs" [ref=e273]:
+                                    - /url: /products/ems/third-party-integration
+                                - link "Maintenance & Care" [ref=e275]:
+                                    - /url: /products/ems/maintenance
+                        - generic [ref=e276]:
+                            - generic [ref=e277]: Products
+                            - generic [ref=e278]:
+                                - link "Sacrificial Anode" [ref=e280]:
+                                    - /url: /solutions/sacrificial-anode
+                                - link "ICCP Device" [ref=e282]:
+                                    - /url: /solutions/iccp-device
+                                - link "Shop" [ref=e284]:
+                                    - /url: https://shop.coil-shield.com/collections/all
+                        - generic [ref=e285]:
+                            - generic [ref=e286]: Resources
+                            - generic [ref=e287]:
+                                - link "Blog" [ref=e289]:
+                                    - /url: /categories/blog
+                                - link "Reviews" [ref=e291]:
+                                    - /url: /case-studies
+                                - link "FAQ" [ref=e293]:
+                                    - /url: /faq
+                                - link "Newsletter" [ref=e295]:
+                                    - /url: https://shop.coil-shield.com/contact
+                        - generic [ref=e296]:
+                            - generic [ref=e297]: Company
+                            - generic [ref=e298]:
+                                - link "About" [ref=e300]:
+                                    - /url: /about
+                                - link "Contact" [ref=e302]:
+                                    - /url: /contact
+                        - generic [ref=e303]:
+                            - generic [ref=e304]: Legal
+                            - generic [ref=e305]:
+                                - link "Cookie policy" [ref=e307]:
+                                    - /url: /legal/cookie-policy
+                                - link "Privacy policy" [ref=e309]:
+                                    - /url: /legal/privacy-policy
+                                - link "Terms of use" [ref=e311]:
+                                    - /url: /legal/terms-of-use
+                                - link "Sitemap" [ref=e313]:
+                                    - /url: /sitemap
+                    - complementary [ref=e315]:
+                        - generic [ref=e316]:
+                            - generic [ref=e317]:
+                                - heading "Protect Your HVAC Investment." [level=2] [ref=e320]
+                                - generic [ref=e324]:
+                                    - link "CoilShield on X" [ref=e325]:
+                                        - /url: https://x.com/CoilShield
+                                        - img [ref=e327]
+                                    - link "CoilShield on LinkedIn" [ref=e329]:
+                                        - /url: https://www.linkedin.com/company/coilshield/posts/?feedView=all
+                                        - img [ref=e331]
+                                    - link "CoilShield on Facebook" [ref=e334]:
+                                        - /url: https://www.facebook.com/CoilShield
+                                        - img [ref=e336]
+                            - generic [ref=e340]:
+                                - link "CoilShield home" [ref=e341]:
+                                    - /url: /
+                                - link "Design & Dev by Onion" [ref=e342]:
+                                    - /url: https://www.onioncreative.studio/
+    - generic:
+        - paragraph: This is text
+    - text: "* *"
+    - generic [ref=e346]:
+        - button "Menu" [ref=e347]:
+            - img [ref=e349]
+            - generic: Menu
+        - button "Inspect" [ref=e353]:
+            - img [ref=e355]
+            - generic: Inspect
+        - button "Audit" [ref=e357]:
+            - img [ref=e359]
+            - generic: Audit
+        - button "Settings" [ref=e362]:
+            - img [ref=e364]
+            - generic: Settings
+```

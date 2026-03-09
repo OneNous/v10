@@ -1,0 +1,170 @@
+---
+interface TeamMember {
+  name: string;
+  role: string;
+  bio: string;
+  imageUrl: string;
+}
+
+interface Props {
+  subtitle: string;
+  title: string;
+  titleHtml?: string;
+  description: string;
+  members: TeamMember[];
+}
+
+const { subtitle, title, titleHtml, description, members } = Astro.props;
+---
+
+<section color-mode="" class="section">
+  <div color-mode="grey" class="padding-section is-slider">
+    <div class="h-h-spacer-4"></div>
+    <aside class="container-small flex-vertical flex-gap-2">
+      <div class="container-inner">
+        <div class="flex-section max-w-70ch">
+          <div data-animate="stagger-subtitle" class="flex-gap-0-25">
+            <div class="subtitle opacity-30">(</div>
+            <div class="subtitle">{subtitle}</div>
+            <div class="subtitle opacity-30">)</div>
+          </div>
+          <div class="flex-vertical flex-gap-1-5 max-w-90ch">
+            {
+              titleHtml ? (
+                <h2
+                  data-letters-slide-up=""
+                  data-split-words=""
+                  class="section__heading"
+                  set:html={titleHtml}
+                />
+              ) : (
+                <h2
+                  data-letters-slide-up=""
+                  data-split-words=""
+                  class="section__heading"
+                >
+                  {title}
+                </h2>
+              )
+            }
+            <p line-slide-up="" data-split-words="" class="p-body text-balance">
+              {description}
+            </p>
+          </div>
+        </div>
+        <div class="h-h-spacer-2 hide-on-tablet"></div>
+        <div class="h-h-spacer-3"></div>
+        <div
+          data-animate="fade-in-small"
+          class="slider-main_component perspective-top"
+        >
+          <div data-cursor="Click / Drag" class="swiper is-team w-dyn-list">
+            <div
+              role="list"
+              class="swiper-wrapper slider-new is-team w-dyn-items"
+            >
+              {
+                members.map((member: TeamMember) => (
+                  <div
+                    role="listitem"
+                    class="swiper-slide slider-new w-dyn-item"
+                  >
+                    <div color-mode="dark" class="slide-scale">
+                      <div class="team_slider-inner">
+                        <div class="scaler__outter">
+                          <div
+                            data-swiper-parallax-x="7%"
+                            class="blog__image-scaler is-slider-lectors"
+                          >
+                            <img
+                              src={member.imageUrl}
+                              loading="lazy"
+                              alt={member.name}
+                              class="image"
+                            />
+                          </div>
+                        </div>
+                      </div>
+                      <div class="slider__overlay-outter">
+                        <div class="slider__overlay" />
+                      </div>
+                      <div class="team__icon-holder">
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="100%"
+                          viewBox="0 0 21 21"
+                          fill="none"
+                          class="team__question-icon"
+                        >
+                          <path
+                            d="M10.3867 20.3953V0.455261"
+                            stroke="currentColor"
+                            stroke-width="2"
+                          />
+                          <path
+                            d="M0.415435 10.425L20.3555 10.425"
+                            stroke="currentColor"
+                            stroke-width="2"
+                          />
+                        </svg>
+                      </div>
+                      <div class="flex__team-slide">
+                        <h3 class="heading-style-h5">{member.name}</h3>
+                        <div class="subtitle is__team">{member.role}</div>
+                        <div class="bio__hider">
+                          <p class="p-tiny is--team-slider">{member.bio}</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                ))
+              }
+            </div>
+          </div>
+          <div class="h-h-spacer-2"></div>
+          <div class="slider-related__button">
+            <div class="slider__buttons-wrap">
+              <button
+                aria-label="Previous slide"
+                class="slider-main__button-rel swiper-prev is-related"
+              >
+                <div class="arrow__bg"></div>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="100%"
+                  viewBox="0 0 26 30"
+                  fill="none"
+                  class="product__slider-arrow reversed"
+                >
+                  <path
+                    fill-rule="evenodd"
+                    clip-rule="evenodd"
+                    d="M16.3506 17.7723L0.833984 17.7723L0.833984 12.1842L16.3506 12.1842L8.69285 4.52644L12.6443 0.575031L23.8864 11.8172C25.6322 13.563 25.6323 16.3936 23.8865 18.1394L12.5437 29.4824L8.59231 25.531L16.3506 17.7723Z"
+                    fill="currentColor"></path>
+                </svg>
+              </button>
+              <button class="slider-main__button-rel swiper-next is-related">
+                <div class="arrow__bg"></div>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="100%"
+                  viewBox="0 0 26 30"
+                  fill="none"
+                  class="product__slider-arrow"
+                >
+                  <path
+                    fill-rule="evenodd"
+                    clip-rule="evenodd"
+                    d="M16.3506 17.7723L0.833984 17.7723L0.833984 12.1842L16.3506 12.1842L8.69285 4.52644L12.6443 0.575031L23.8864 11.8172C25.6322 13.563 25.6323 16.3936 23.8865 18.1394L12.5437 29.4824L8.59231 25.531L16.3506 17.7723Z"
+                    fill="currentColor"></path>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </aside>
+    <div class="h-h-spacer-4"></div>
+  </div>
+  <div class="separator-top opacity-02"></div>
+</section>

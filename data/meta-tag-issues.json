@@ -1,0 +1,50 @@
+[
+  {
+    "page": "about.html",
+    "issue": "Title mismatch",
+    "reference": "About Effortel: Your Trusted Partner for Telecom Growth",
+    "astro": "+15 years of empowering CSPs"
+  },
+  {
+    "page": "services.html",
+    "issue": "Title mismatch",
+    "reference": "Telecom Services for Revenue Growth | MVNE & MNO Solutions",
+    "astro": "Designing and Planning"
+  },
+  {
+    "page": "career.html",
+    "issue": "Title mismatch",
+    "reference": "Careers at Effortel: Shape the Future of Telecom Growth",
+    "astro": "Engagement & Commitment"
+  },
+  {
+    "page": "case-studies.html",
+    "issue": "Title mismatch",
+    "reference": "Effortel Case Studies | Innovative Telecom Solutions & Success Stories",
+    "astro": "Tele2"
+  },
+  {
+    "page": "events.html",
+    "issue": "Title mismatch",
+    "reference": "Effortel Events: Telecom Industry Conferences & Webinars",
+    "astro": "MWC Barcelona 2025"
+  },
+  {
+    "page": "categories-blog.html",
+    "issue": "Title mismatch",
+    "reference": "Effortel Telecom Blog: Insights & News on Telecom Growth",
+    "astro": "MVNO (Mobile Virtual Network Operator): The Ultimate Guide for Businesses"
+  },
+  {
+    "page": "categories-news.html",
+    "issue": "Title mismatch",
+    "reference": "News | Effortel",
+    "astro": "MVNO (Mobile Virtual Network Operator): The Ultimate Guide for Businesses"
+  },
+  {
+    "page": "solutions-mvno-launchpad.html",
+    "issue": "Title mismatch",
+    "reference": "MVNO Launchpad: Fast & Profitable MVNO Launch | Effortel",
+    "astro": "Vision Alignment"
+  }
+]

@@ -1,0 +1,17 @@
+---
+/**
+ * Sacrificial Anode hero timeline – uses shared hero-timeline pattern with CoilShield content.
+ * Reference HTML is structure/behavior only; we never copy Effortel/MVNO content.
+ */
+import HeroTimelineSection from "@components/mvno/MVNOHeroTimelineSection.astro";
+import { sacrificialAnodeFeatures } from "@data/sacrificialAnodeFeatures";
+---
+
+<HeroTimelineSection
+  subtitle="Economical Corrosion Protection"
+  heading="Sacrificial Anode Protection System"
+  body="CoilShield installs on the suction line—the large copper pipe that carries cold refrigerant vapor from your evaporator coil back to the outdoor unit. This line is accessible without disassembling the air handler, in direct metallic contact with the coil, and cold and wet during operation (covered in condensation). Installation is straightforward for any qualified HVAC technician—no system modifications, no refrigerant handling, no electrical work. The most economical way to protect HVAC coils from corrosion."
+  timelineStartLabel="features"
+  timelineEndLabel="protection"
+  cards={sacrificialAnodeFeatures}
+/>

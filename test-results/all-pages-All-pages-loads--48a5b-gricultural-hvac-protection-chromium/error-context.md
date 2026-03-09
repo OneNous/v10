@@ -1,0 +1,252 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+    - generic [ref=e2]:
+        - banner:
+            - navigation "Main navigation":
+                - generic [ref=e4]:
+                    - link "CoilShield logo CoilShield" [ref=e5]:
+                        - /url: /
+                        - generic [ref=e6]:
+                            - img "CoilShield logo" [ref=e7]
+                            - generic [ref=e11]: CoilShield
+                    - generic [ref=e12]:
+                        - button "How It Works" [ref=e13]:
+                            - generic [ref=e14]: How It Works
+                            - img [ref=e16]
+                        - button "Products" [ref=e18]:
+                            - generic [ref=e19]: Products
+                            - img [ref=e21]
+                        - button "resources" [ref=e23]:
+                            - generic [ref=e24]: resources
+                            - img [ref=e26]
+                        - link "Shop" [ref=e28]:
+                            - /url: https://shop.coil-shield.com/collections/all
+                            - generic [ref=e29]: Shop
+                    - generic [ref=e30]:
+                        - link "Shopping cart" [ref=e31]:
+                            - /url: https://shop.coil-shield.com/cart
+                            - img [ref=e32]
+                        - link "Account" [ref=e34]:
+                            - /url: https://shop.coil-shield.com/account
+                            - img [ref=e35]
+                - generic [ref=e39]:
+                    - link "Return to top" [ref=e40]:
+                        - /url: "#"
+                        - img [ref=e42]
+                    - button "How It Works" [ref=e44]:
+                        - generic [ref=e45]: How It Works
+                        - img [ref=e47]
+                    - button "Products" [ref=e49]:
+                        - generic [ref=e50]: Products
+                        - img [ref=e52]
+                    - button "resources" [ref=e54]:
+                        - generic [ref=e55]: resources
+                        - img [ref=e57]
+                    - link "Shop" [ref=e59]:
+                        - /url: https://shop.coil-shield.com/collections/all
+                        - generic [ref=e60]: Shop
+        - main [ref=e62]:
+            - complementary [ref=e67]:
+                - generic [ref=e68]:
+                    - generic [ref=e69]:
+                        - link "blog" [ref=e72]:
+                            - /url: /categories/blog
+                            - generic [ref=e73]: blog
+                            - img [ref=e75]:
+                                - img [ref=e76]
+                            - img [ref=e79]:
+                                - img [ref=e80]
+                        - generic [ref=e82]:
+                            - button "Share icons" [ref=e83]:
+                                - generic "Share in X" [ref=e84]:
+                                    - img [ref=e86]
+                                - generic "Share in Likedin" [ref=e88]:
+                                    - img [ref=e90]
+                                - generic "Share in Facebook" [ref=e93]:
+                                    - img [ref=e95]
+                                - generic [ref=e100]:
+                                    - img [ref=e102]
+                                    - img [ref=e109]
+                            - button "Copy URL" [ref=e112]:
+                                - generic [ref=e115]:
+                                    - img [ref=e117]
+                                    - img [ref=e122]
+                    - 'heading "Agricultural HVAC Protection: When Ammonia and Fertilizers Destroy Your System" [level=1] [ref=e127]'
+                    - generic [ref=e129]:
+                        - generic [ref=e130]:
+                            - generic [ref=e131]: "7"
+                            - generic [ref=e132]: min read
+                        - generic [ref=e133]: /
+                        - generic [ref=e134]: March 14, 2025
+            - complementary [ref=e145]:
+                - generic [ref=e147]:
+                    - generic [ref=e149]:
+                        - heading "Agricultural Operations Face Unique Challenges" [level=2] [ref=e150]
+                        - paragraph [ref=e151]: Livestock facilities generate ammonia. Fertilizer storage releases corrosive vapors. These environments are explicitly excluded from warranty coverage, and equipment failure is expected rather than surprising.
+                        - heading "Manufacturer Warranty Exclusions" [level=2] [ref=e152]
+                        - paragraph [ref=e153]:
+                            - strong [ref=e154]: "Lennox excludes:"
+                        - blockquote [ref=e155]: '"...recycled waste water, urine, fertilizers, or other damaging substances or chemicals"'
+                        - paragraph [ref=e156]: If you operate agricultural equipment in these environments, your HVAC coil failures may not be covered at all.
+                        - heading "Why Agricultural Environments Are So Aggressive" [level=2] [ref=e157]
+                        - paragraph [ref=e158]: "Agricultural operations create multiple corrosion threats:"
+                        - list [ref=e159]:
+                            - listitem [ref=e160]:
+                                - strong [ref=e161]: Ammonia from livestock
+                                - text: creates highly alkaline conditions that attack aluminum
+                            - listitem [ref=e162]:
+                                - strong [ref=e163]: Fertilizer vapors
+                                - text: contain nitrogen compounds that accelerate corrosion
+                            - listitem [ref=e164]:
+                                - strong [ref=e165]: High humidity
+                                - text: from animal respiration and water systems means constant condensation
+                            - listitem [ref=e166]:
+                                - strong [ref=e167]: Dust and particulates
+                                - text: from feed and bedding create additional electrolyte sources
+                        - paragraph [ref=e168]: These factors combine to create extraordinarily aggressive conditions that can destroy HVAC coils in just a few years.
+                        - heading "The CoilShield Solution" [level=2] [ref=e169]
+                        - paragraph [ref=e170]: For agricultural operations, CoilShield uses proven cathodic protection to help prevent coil failure. We don't replace or extend manufacturer warranty—we focus on prevention so you can avoid the cost and disruption of premature replacement.
+                        - paragraph [ref=e171]: Our professional ICCP (Impressed Current Cathodic Protection) system is ideal for these aggressive environments. With real-time monitoring and adjustable current control, ICCP provides precise corrosion prevention even in the most challenging conditions.
+                        - heading "Prevention Beats Replacement" [level=2] [ref=e172]
+                        - paragraph [ref=e173]: Don't wait for your HVAC system to fail in an agricultural environment. Protect it now with CoilShield's proven cathodic protection technology.
+                        - paragraph [ref=e174]:
+                            - strong [ref=e175]: Learn more about CoilShield protection for agricultural operations today.
+                        - generic [ref=e176]:
+                            - paragraph [ref=e177]: Was this helpful?
+                            - generic [ref=e178]:
+                                - button "Yes" [ref=e179]
+                                - button "No" [ref=e180]
+                    - generic [ref=e182]:
+                        - generic [ref=e183]:
+                            - generic [ref=e184]: in this article
+                            - generic [ref=e185]:
+                                - generic [ref=e186]: "00"
+                                - generic [ref=e187]: "%"
+                        - generic [ref=e190]:
+                            - link "Agricultural Operations Face Unique Challenges" [ref=e192]:
+                                - /url: "#agricultural-operations-face-unique-challenges"
+                            - link "Manufacturer Warranty Exclusions" [ref=e194]:
+                                - /url: "#manufacturer-warranty-exclusions"
+                            - link "Why Agricultural Environments Are So Aggressive" [ref=e196]:
+                                - /url: "#why-agricultural-environments-are-so-aggressive"
+                            - link "The CoilShield Solution" [ref=e198]:
+                                - /url: "#the-coilshield-solution"
+                            - link "Prevention Beats Replacement" [ref=e200]:
+                                - /url: "#prevention-beats-replacement"
+                        - generic [ref=e203]:
+                            - generic [ref=e204]: share
+                            - generic [ref=e205]:
+                                - generic [ref=e206]:
+                                    - generic "Share in X" [ref=e207]:
+                                        - img [ref=e209]
+                                    - generic "Share in Linkedin" [ref=e211]:
+                                        - img [ref=e213]
+                                    - generic "Share in Facebook" [ref=e216]:
+                                        - img [ref=e218]
+                                    - button "Share buttons" [ref=e221]:
+                                        - generic [ref=e223]:
+                                            - img [ref=e225]
+                                            - img [ref=e232]
+                                - button "Copy URL" [ref=e235]:
+                                    - generic [ref=e238]:
+                                        - img [ref=e240]
+                                        - img [ref=e245]
+            - contentinfo [ref=e249]:
+                - generic [ref=e250]:
+                    - generic [ref=e254]:
+                        - generic:
+                            - heading [level=2]
+                    - generic [ref=e256]:
+                        - generic [ref=e257]:
+                            - generic [ref=e258]: How It Works
+                            - generic [ref=e259]:
+                                - link "Overview" [ref=e261]:
+                                    - /url: /products/ems
+                                - link "Coil Failure Modes" [ref=e263]:
+                                    - /url: /products/ems/customer-management
+                                - link "Protection Principles" [ref=e265]:
+                                    - /url: /products/ems/product-resource-management
+                                - link "Installation Guide" [ref=e267]:
+                                    - /url: /products/ems/real-time-service-management-control
+                                - link "Technical Specs" [ref=e269]:
+                                    - /url: /products/ems/third-party-integration
+                                - link "Maintenance & Care" [ref=e271]:
+                                    - /url: /products/ems/maintenance
+                        - generic [ref=e272]:
+                            - generic [ref=e273]: Products
+                            - generic [ref=e274]:
+                                - link "Sacrificial Anode" [ref=e276]:
+                                    - /url: /solutions/sacrificial-anode
+                                - link "ICCP Device" [ref=e278]:
+                                    - /url: /solutions/iccp-device
+                                - link "Shop" [ref=e280]:
+                                    - /url: https://shop.coil-shield.com/collections/all
+                        - generic [ref=e281]:
+                            - generic [ref=e282]: Resources
+                            - generic [ref=e283]:
+                                - link "Blog" [ref=e285]:
+                                    - /url: /categories/blog
+                                - link "Reviews" [ref=e287]:
+                                    - /url: /case-studies
+                                - link "FAQ" [ref=e289]:
+                                    - /url: /faq
+                                - link "Newsletter" [ref=e291]:
+                                    - /url: https://shop.coil-shield.com/contact
+                        - generic [ref=e292]:
+                            - generic [ref=e293]: Company
+                            - generic [ref=e294]:
+                                - link "About" [ref=e296]:
+                                    - /url: /about
+                                - link "Contact" [ref=e298]:
+                                    - /url: /contact
+                        - generic [ref=e299]:
+                            - generic [ref=e300]: Legal
+                            - generic [ref=e301]:
+                                - link "Cookie policy" [ref=e303]:
+                                    - /url: /legal/cookie-policy
+                                - link "Privacy policy" [ref=e305]:
+                                    - /url: /legal/privacy-policy
+                                - link "Terms of use" [ref=e307]:
+                                    - /url: /legal/terms-of-use
+                                - link "Sitemap" [ref=e309]:
+                                    - /url: /sitemap
+                    - complementary [ref=e311]:
+                        - generic [ref=e312]:
+                            - generic [ref=e313]:
+                                - heading "Protect Your HVAC Investment." [level=2] [ref=e316]
+                                - generic [ref=e320]:
+                                    - link "CoilShield on X" [ref=e321]:
+                                        - /url: https://x.com/CoilShield
+                                        - img [ref=e323]
+                                    - link "CoilShield on LinkedIn" [ref=e325]:
+                                        - /url: https://www.linkedin.com/company/coilshield/posts/?feedView=all
+                                        - img [ref=e327]
+                                    - link "CoilShield on Facebook" [ref=e330]:
+                                        - /url: https://www.facebook.com/CoilShield
+                                        - img [ref=e332]
+                            - generic [ref=e336]:
+                                - link "CoilShield home" [ref=e337]:
+                                    - /url: /
+                                - link "Design & Dev by Onion" [ref=e338]:
+                                    - /url: https://www.onioncreative.studio/
+    - generic:
+        - paragraph: This is text
+    - text: "* *"
+    - generic [ref=e342]:
+        - button "Menu" [ref=e343]:
+            - img [ref=e345]
+            - generic: Menu
+        - button "Inspect" [ref=e349]:
+            - img [ref=e351]
+            - generic: Inspect
+        - button "Audit" [ref=e353]:
+            - generic [ref=e354]:
+                - img [ref=e355]
+                - img [ref=e358]
+            - generic: Audit
+        - button "Settings" [ref=e361]:
+            - img [ref=e363]
+            - generic: Settings
+```

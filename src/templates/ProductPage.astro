@@ -1,0 +1,50 @@
+---
+import type { BaseLayoutProps } from "@/types/components";
+import type { ImageMetadata } from "astro";
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import SimpleHero from "@components/hero/SimpleHero.astro";
+import CTASection from "@components/sections/CTASection.astro";
+
+interface Props extends BaseLayoutProps {
+  hero: {
+    title: string;
+    subtitle: string;
+    description: string;
+    image?: ImageMetadata;
+    imageAlt?: string;
+    graphicImage?: ImageMetadata;
+  };
+  cta?: {
+    heading?: string;
+    description?: string;
+    buttonText?: string;
+    buttonLink?: string;
+  };
+}
+
+const { hero, cta, title, description, ...layoutProps } = Astro.props;
+---
+
+<BaseLayout title={title} description={description} {...layoutProps}>
+  <SimpleHero
+    title={hero.title}
+    subtitle={hero.subtitle}
+    description={hero.description}
+    image={hero.image}
+    imageAlt={hero.imageAlt}
+    graphicImage={hero.graphicImage}
+  />
+
+  <slot />
+
+  {
+    cta && (
+      <CTASection
+        heading={cta.heading}
+        description={cta.description}
+        buttonText={cta.buttonText}
+        buttonLink={cta.buttonLink}
+      />
+    )
+  }
+</BaseLayout>

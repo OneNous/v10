@@ -1,0 +1,222 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+    - generic [ref=e2]:
+        - banner:
+            - navigation "Main navigation":
+                - generic [ref=e4]:
+                    - link "CoilShield logo CoilShield" [ref=e5]:
+                        - /url: /
+                        - generic [ref=e6]:
+                            - img "CoilShield logo" [ref=e7]
+                            - generic [ref=e11]: CoilShield
+                    - generic [ref=e12]:
+                        - button "How It Works" [ref=e13]:
+                            - generic [ref=e14]: How It Works
+                            - img [ref=e16]
+                        - button "Products" [ref=e18]:
+                            - generic [ref=e19]: Products
+                            - img [ref=e21]
+                        - button "resources" [ref=e23]:
+                            - generic [ref=e24]: resources
+                            - img [ref=e26]
+                        - link "Shop" [ref=e28]:
+                            - /url: https://shop.coil-shield.com/collections/all
+                            - generic [ref=e29]: Shop
+                    - generic [ref=e30]:
+                        - link "Shopping cart" [ref=e31]:
+                            - /url: https://shop.coil-shield.com/cart
+                            - img [ref=e32]
+                        - link "Account" [ref=e34]:
+                            - /url: https://shop.coil-shield.com/account
+                            - img [ref=e35]
+                - generic [ref=e39]:
+                    - link "Return to top" [ref=e40]:
+                        - /url: "#"
+                        - img [ref=e42]
+                    - button "How It Works" [ref=e44]:
+                        - generic [ref=e45]: How It Works
+                        - img [ref=e47]
+                    - button "Products" [ref=e49]:
+                        - generic [ref=e50]: Products
+                        - img [ref=e52]
+                    - button "resources" [ref=e54]:
+                        - generic [ref=e55]: resources
+                        - img [ref=e57]
+                    - link "Shop" [ref=e59]:
+                        - /url: https://shop.coil-shield.com/collections/all
+                        - generic [ref=e60]: Shop
+        - main [ref=e62]:
+            - complementary [ref=e67]:
+                - generic [ref=e68]:
+                    - generic [ref=e69]:
+                        - link "case studies" [ref=e72]:
+                            - /url: /case-studies
+                            - generic [ref=e73]: case studies
+                            - img [ref=e75]:
+                                - img [ref=e76]
+                            - img [ref=e79]:
+                                - img [ref=e80]
+                        - generic [ref=e82]:
+                            - button "Share icons" [ref=e83]:
+                                - generic "Share in X" [ref=e84]:
+                                    - img [ref=e86]
+                                - generic "Share in Likedin" [ref=e88]:
+                                    - img [ref=e90]
+                                - generic "Share in Facebook" [ref=e93]:
+                                    - img [ref=e95]
+                                - generic [ref=e100]:
+                                    - img [ref=e102]
+                                    - img [ref=e109]
+                            - button "Copy URL" [ref=e112]:
+                                - generic [ref=e115]:
+                                    - img [ref=e117]
+                                    - img [ref=e122]
+                    - heading "Data Center – Four Years Zero Downtime in Humid Environment" [level=1] [ref=e127]
+            - complementary [ref=e138]:
+                - generic [ref=e140]:
+                    - generic [ref=e142]:
+                        - heading "Context and Challenge" [level=2] [ref=e143]
+                        - paragraph [ref=e144]: A data center in Florida required 24/7 cooling reliability to protect critical IT infrastructure. Premature coil failures every 3-4 years due to the humid, corrosive environment were creating unacceptable downtime risks. Even brief cooling interruptions could result in equipment damage and service outages affecting thousands of customers.
+                        - heading "Solution" [level=2] [ref=e145]
+                        - paragraph [ref=e146]: CoilShield's ICCP system with remote monitoring was installed across all critical cooling units. The professional-grade system provides real-time protection monitoring, allowing facility managers to verify protection levels and ensure uninterrupted operation of critical infrastructure.
+                        - paragraph [ref=e147]: ‍
+                        - paragraph [ref=e148]: "The implementation featured:"
+                        - list [ref=e149]:
+                            - listitem [ref=e150]: ICCP systems with remote monitoring capabilities
+                            - listitem [ref=e151]: Real-time protection level verification
+                            - listitem [ref=e152]: Professional installation on critical infrastructure
+                            - listitem [ref=e153]: 24/7 monitoring and alert capabilities
+                            - listitem [ref=e154]: Comprehensive commercial warranty
+                        - heading "Results and Impact" [level=2] [ref=e155]
+                        - paragraph [ref=e156]: "Four years of continuous operation without a single coil failure:"
+                        - list [ref=e157]:
+                            - listitem [ref=e158]: "Zero failures: Four years protecting critical cooling infrastructure"
+                            - listitem [ref=e159]: "Zero downtime: Uninterrupted operation preventing service outages"
+                            - listitem [ref=e160]: "Cost avoidance: Saved $12,000+ in avoided replacements and potential downtime"
+                            - listitem [ref=e161]: "Reliability: Peace of mind for critical infrastructure protection"
+                            - listitem [ref=e162]: "ROI: System paid for itself multiple times over"
+                        - heading "Customer Testimonial" [level=2] [ref=e163]
+                        - paragraph [ref=e164]: '"Our data center in Florida was experiencing premature coil failures every 3-4 years due to the humid, corrosive environment. CoilShield''s ICCP system with remote monitoring has been protecting our critical cooling infrastructure for over four years now. No failures, no downtime. The peace of mind alone is worth the investment, but the cost savings make it a no-brainer."'
+                    - generic [ref=e166]:
+                        - generic [ref=e167]:
+                            - generic [ref=e168]: in this article
+                            - generic [ref=e169]:
+                                - generic [ref=e170]: "00"
+                                - generic [ref=e171]: "%"
+                        - generic [ref=e176]:
+                            - generic [ref=e177]: share
+                            - generic [ref=e178]:
+                                - generic [ref=e179]:
+                                    - generic "Share in X" [ref=e180]:
+                                        - img [ref=e182]
+                                    - generic "Share in Linkedin" [ref=e184]:
+                                        - img [ref=e186]
+                                    - generic "Share in Facebook" [ref=e189]:
+                                        - img [ref=e191]
+                                    - button "Share buttons" [ref=e194]:
+                                        - generic [ref=e196]:
+                                            - img [ref=e198]
+                                            - img [ref=e205]
+                                - button "Copy URL" [ref=e208]:
+                                    - generic [ref=e211]:
+                                        - img [ref=e213]
+                                        - img [ref=e218]
+            - contentinfo [ref=e222]:
+                - generic [ref=e223]:
+                    - generic [ref=e227]:
+                        - generic:
+                            - heading [level=2]
+                    - generic [ref=e229]:
+                        - generic [ref=e230]:
+                            - generic [ref=e231]: How It Works
+                            - generic [ref=e232]:
+                                - link "Overview" [ref=e234]:
+                                    - /url: /products/ems
+                                - link "Coil Failure Modes" [ref=e236]:
+                                    - /url: /products/ems/customer-management
+                                - link "Protection Principles" [ref=e238]:
+                                    - /url: /products/ems/product-resource-management
+                                - link "Installation Guide" [ref=e240]:
+                                    - /url: /products/ems/real-time-service-management-control
+                                - link "Technical Specs" [ref=e242]:
+                                    - /url: /products/ems/third-party-integration
+                                - link "Maintenance & Care" [ref=e244]:
+                                    - /url: /products/ems/maintenance
+                        - generic [ref=e245]:
+                            - generic [ref=e246]: Products
+                            - generic [ref=e247]:
+                                - link "Sacrificial Anode" [ref=e249]:
+                                    - /url: /solutions/sacrificial-anode
+                                - link "ICCP Device" [ref=e251]:
+                                    - /url: /solutions/iccp-device
+                                - link "Shop" [ref=e253]:
+                                    - /url: https://shop.coil-shield.com/collections/all
+                        - generic [ref=e254]:
+                            - generic [ref=e255]: Resources
+                            - generic [ref=e256]:
+                                - link "Blog" [ref=e258]:
+                                    - /url: /categories/blog
+                                - link "Reviews" [ref=e260]:
+                                    - /url: /case-studies
+                                - link "FAQ" [ref=e262]:
+                                    - /url: /faq
+                                - link "Newsletter" [ref=e264]:
+                                    - /url: https://shop.coil-shield.com/contact
+                        - generic [ref=e265]:
+                            - generic [ref=e266]: Company
+                            - generic [ref=e267]:
+                                - link "About" [ref=e269]:
+                                    - /url: /about
+                                - link "Contact" [ref=e271]:
+                                    - /url: /contact
+                        - generic [ref=e272]:
+                            - generic [ref=e273]: Legal
+                            - generic [ref=e274]:
+                                - link "Cookie policy" [ref=e276]:
+                                    - /url: /legal/cookie-policy
+                                - link "Privacy policy" [ref=e278]:
+                                    - /url: /legal/privacy-policy
+                                - link "Terms of use" [ref=e280]:
+                                    - /url: /legal/terms-of-use
+                                - link "Sitemap" [ref=e282]:
+                                    - /url: /sitemap
+                    - complementary [ref=e284]:
+                        - generic [ref=e285]:
+                            - generic [ref=e286]:
+                                - heading "Protect Your HVAC Investment." [level=2] [ref=e289]
+                                - generic [ref=e293]:
+                                    - link "CoilShield on X" [ref=e294]:
+                                        - /url: https://x.com/CoilShield
+                                        - img [ref=e296]
+                                    - link "CoilShield on LinkedIn" [ref=e298]:
+                                        - /url: https://www.linkedin.com/company/coilshield/posts/?feedView=all
+                                        - img [ref=e300]
+                                    - link "CoilShield on Facebook" [ref=e303]:
+                                        - /url: https://www.facebook.com/CoilShield
+                                        - img [ref=e305]
+                            - generic [ref=e309]:
+                                - link "CoilShield home" [ref=e310]:
+                                    - /url: /
+                                - link "Design & Dev by Onion" [ref=e311]:
+                                    - /url: https://www.onioncreative.studio/
+    - generic:
+        - paragraph: This is text
+    - text: "* *"
+    - generic [ref=e315]:
+        - button "Menu" [ref=e316]:
+            - img [ref=e318]
+            - generic: Menu
+        - button "Inspect" [ref=e322]:
+            - img [ref=e324]
+            - generic: Inspect
+        - button "Audit" [ref=e326]:
+            - generic [ref=e327]:
+                - img [ref=e328]
+                - img [ref=e331]
+            - generic: Audit
+        - button "Settings" [ref=e334]:
+            - img [ref=e336]
+            - generic: Settings
+```

@@ -1,0 +1,20 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_4682_7380)">
+<rect width="1200" height="800" fill="#BD8EF8"/>
+<g opacity="0.5">
+<circle opacity="0.8" cx="746.396" cy="367.396" r="209.896" stroke="white" stroke-width="3"/>
+</g>
+<circle opacity="0.4" cx="688.195" cy="426.795" r="310.496" stroke="white" stroke-width="2.2"/>
+<circle opacity="0.3" cx="620.996" cy="491.597" r="421.246" stroke="white" stroke-width="1.5"/>
+<circle opacity="0.2" cx="512.995" cy="600.797" r="590.446" stroke="white" stroke-width="1.5"/>
+<circle opacity="0.1" cx="367.196" cy="756.196" r="821.596" stroke="white" stroke-width="1.2"/>
+<rect x="793.307" y="138.391" width="258.312" height="1231.95" rx="129.156" transform="rotate(45 793.307 138.391)" fill="#252829"/>
+<circle cx="794.795" cy="319.799" r="116.596" fill="white"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M811.681 316.042L777.631 350.092L765.368 337.829L799.419 303.779L765.81 303.779L765.81 286.437L815.15 286.437C822.812 286.437 829.024 292.648 829.024 300.31L829.024 350.093L811.682 350.093L811.681 316.042Z" fill="#252829"/>
+</g>
+<defs>
+<clipPath id="clip0_4682_7380">
+<rect width="1200" height="800" fill="white"/>
+</clipPath>
+</defs>
+</svg>

@@ -1,0 +1,51 @@
+---
+interface Props {
+  wrapperClass?: string;
+}
+
+const { wrapperClass = "" } = Astro.props;
+---
+
+<div
+  color-mode="grey"
+  data-cursor="Don't be shy"
+  class:list={["cta__inner-wrap responsive-cta", wrapperClass]}
+>
+  <div class="cta__text-wrap responsive-cta__text">
+    <slot name="content" />
+  </div>
+  <div class="responsive-cta__action">
+    <slot name="action" />
+  </div>
+</div>
+
+<style>
+  .responsive-cta {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+    align-items: center;
+    min-width: 0;
+  }
+
+  .responsive-cta__text {
+    min-width: 0;
+    overflow-wrap: break-word;
+    word-break: break-word;
+  }
+
+  .responsive-cta__text .line,
+  .responsive-cta__text :global([data-split-words] .line),
+  .responsive-cta__text :global([data-letters-slide-up] .line) {
+    max-width: 100%;
+    overflow-wrap: break-word;
+    word-break: break-word;
+  }
+
+  @media screen and (min-width: 64rem) {
+    .responsive-cta {
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 1.5rem;
+    }
+  }
+</style>

@@ -1,0 +1,334 @@
+{
+  "summary": {
+    "cssFiles": 17,
+    "uniqueSelectors": 366,
+    "overlappingSelectors": 51
+  },
+  "overlaps": [
+    {
+      "selector": "textarea",
+      "files": [
+        "src\\styles\\forms.css",
+        "src\\styles\\global.css",
+        "src\\styles\\webflow-framework.css",
+        "src\\styles\\webflow-pages.css"
+      ],
+      "count": 4
+    },
+    {
+      "selector": ".container-full",
+      "files": [
+        "src\\styles\\global.css",
+        "src\\styles\\webflow-custom.css",
+        "src\\styles\\webflow-framework.css"
+      ],
+      "count": 3
+    },
+    {
+      "selector": ".flex-section.centered",
+      "files": [
+        "src\\styles\\custom.css",
+        "src\\styles\\global.css",
+        "src\\styles\\webflow-custom.css"
+      ],
+      "count": 3
+    },
+    {
+      "selector": ".flex-section.centered .flex-vertical",
+      "files": [
+        "src\\styles\\custom.css",
+        "src\\styles\\global.css",
+        "src\\styles\\webflow-animations.css"
+      ],
+      "count": 3
+    },
+    {
+      "selector": "body",
+      "files": [
+        "src\\styles\\global.css",
+        "src\\styles\\webflow-custom.css",
+        "src\\styles\\webflow-pages.css"
+      ],
+      "count": 3
+    },
+    {
+      "selector": "select",
+      "files": [
+        "src\\styles\\forms.css",
+        "src\\styles\\global.css",
+        "src\\styles\\webflow-framework.css"
+      ],
+      "count": 3
+    },
+    {
+      "selector": ".arrow-parent svg",
+      "files": [
+        "src\\styles\\custom.css",
+        "src\\styles\\webflow-framework.css"
+      ],
+      "count": 2
+    },
+    {
+      "selector": ".button_main:hover .button__text",
+      "files": ["src\\styles\\custom.css", "src\\styles\\webflow-pages.css"],
+      "count": 2
+    },
+    {
+      "selector": ".cards__wrapper.is-items-holder",
+      "files": [
+        "src\\styles\\custom.css",
+        "src\\styles\\webflow-framework.css"
+      ],
+      "count": 2
+    },
+    {
+      "selector": ".case-studies-wrap .cs__card:hover .cs__wrap",
+      "files": ["src\\styles\\custom.css", "src\\styles\\webflow-pages.css"],
+      "count": 2
+    },
+    {
+      "selector": ".container-inner",
+      "files": [
+        "src\\styles\\webflow-custom.css",
+        "src\\styles\\webflow-framework.css"
+      ],
+      "count": 2
+    },
+    {
+      "selector": ".container-small",
+      "files": [
+        "src\\styles\\webflow-custom.css",
+        "src\\styles\\webflow-framework.css"
+      ],
+      "count": 2
+    },
+    {
+      "selector": ".globe",
+      "files": ["src\\styles\\contact.css", "src\\styles\\webflow-pages.css"],
+      "count": 2
+    },
+    {
+      "selector": ".globe[data-shape=\"circle\"]",
+      "files": ["src\\styles\\contact.css", "src\\styles\\webflow-pages.css"],
+      "count": 2
+    },
+    {
+      "selector": ".h-arrow-parent svg",
+      "files": [
+        "src\\styles\\custom.css",
+        "src\\styles\\webflow-framework.css"
+      ],
+      "count": 2
+    },
+    {
+      "selector": ".hide",
+      "files": ["src\\styles\\global.css", "src\\styles\\webflow-custom.css"],
+      "count": 2
+    },
+    {
+      "selector": ".hide-mobile",
+      "files": ["src\\styles\\global.css", "src\\styles\\webflow-custom.css"],
+      "count": 2
+    },
+    {
+      "selector": ".hide-mobile-landscape",
+      "files": ["src\\styles\\global.css", "src\\styles\\webflow-custom.css"],
+      "count": 2
+    },
+    {
+      "selector": ".hide-on-mobile",
+      "files": [
+        "src\\styles\\global.css",
+        "src\\styles\\webflow-framework.css"
+      ],
+      "count": 2
+    },
+    {
+      "selector": ".hide-tablet",
+      "files": ["src\\styles\\global.css", "src\\styles\\webflow-custom.css"],
+      "count": 2
+    },
+    {
+      "selector": ".nav__module-inner:hover",
+      "files": ["src\\styles\\global.css", "src\\styles\\webflow-pages.css"],
+      "count": 2
+    },
+    {
+      "selector": ".padding-section",
+      "files": [
+        "src\\styles\\webflow-custom.css",
+        "src\\styles\\webflow-framework.css"
+      ],
+      "count": 2
+    },
+    {
+      "selector": ".pretty__button:hover .pretty__bg",
+      "files": ["src\\styles\\custom.css", "src\\styles\\webflow-pages.css"],
+      "count": 2
+    },
+    {
+      "selector": ".rive_wrapper canvas",
+      "files": [
+        "src\\styles\\custom.css",
+        "src\\styles\\webflow-framework.css"
+      ],
+      "count": 2
+    },
+    {
+      "selector": ".search__item:hover .serach__thumb",
+      "files": ["src\\styles\\custom.css", "src\\styles\\webflow-pages.css"],
+      "count": 2
+    },
+    {
+      "selector": ".section.no-pad-top",
+      "files": [
+        "src\\styles\\custom.css",
+        "src\\styles\\webflow-framework.css"
+      ],
+      "count": 2
+    },
+    {
+      "selector": ".sticky-card",
+      "files": ["src\\styles\\custom.css", "src\\styles\\global.css"],
+      "count": 2
+    },
+    {
+      "selector": ".w-button",
+      "files": ["src\\styles\\print.css", "src\\styles\\webflow-pages.css"],
+      "count": 2
+    },
+    {
+      "selector": ".w-richtext > div:first-child > :first-child",
+      "files": ["src\\styles\\global.css", "src\\styles\\webflow-custom.css"],
+      "count": 2
+    },
+    {
+      "selector": ".w-richtext ol li:last-child",
+      "files": ["src\\styles\\global.css", "src\\styles\\webflow-custom.css"],
+      "count": 2
+    },
+    {
+      "selector": ".w-richtext ul li:last-child",
+      "files": ["src\\styles\\global.css", "src\\styles\\webflow-custom.css"],
+      "count": 2
+    },
+    {
+      "selector": "border-radius 0.6s cubic-bezier(0.368",
+      "files": ["src\\styles\\custom.css", "src\\styles\\webflow-pages.css"],
+      "count": 2
+    },
+    {
+      "selector": "button",
+      "files": ["src\\styles\\print.css", "src\\styles\\webflow-pages.css"],
+      "count": 2
+    },
+    {
+      "selector": "calc(1em + ((1vw - 0.01em) * 47.9167))",
+      "files": ["src\\styles\\contact.css", "src\\styles\\webflow-pages.css"],
+      "count": 2
+    },
+    {
+      "selector": "footer",
+      "files": ["src\\styles\\print.css", "src\\styles\\webflow-framework.css"],
+      "count": 2
+    },
+    {
+      "selector": "h2",
+      "files": ["src\\styles\\print.css", "src\\styles\\webflow-framework.css"],
+      "count": 2
+    },
+    {
+      "selector": "h3",
+      "files": ["src\\styles\\print.css", "src\\styles\\webflow-framework.css"],
+      "count": 2
+    },
+    {
+      "selector": "h4",
+      "files": ["src\\styles\\print.css", "src\\styles\\webflow-framework.css"],
+      "count": 2
+    },
+    {
+      "selector": "h5",
+      "files": ["src\\styles\\print.css", "src\\styles\\webflow-framework.css"],
+      "count": 2
+    },
+    {
+      "selector": "h6",
+      "files": ["src\\styles\\print.css", "src\\styles\\webflow-framework.css"],
+      "count": 2
+    },
+    {
+      "selector": "html:not(.w-editor) [split-chars]",
+      "files": [
+        "src\\styles\\custom.css",
+        "src\\styles\\webflow-animations.css"
+      ],
+      "count": 2
+    },
+    {
+      "selector": "html:not(.w-editor) [split-lines]",
+      "files": [
+        "src\\styles\\custom.css",
+        "src\\styles\\webflow-animations.css"
+      ],
+      "count": 2
+    },
+    {
+      "selector": "html.lenis body",
+      "files": [
+        "src\\styles\\custom.css",
+        "src\\styles\\webflow-animations.css"
+      ],
+      "count": 2
+    },
+    {
+      "selector": "Impact",
+      "files": [
+        "src\\styles\\variables.css",
+        "src\\styles\\webflow-framework.css"
+      ],
+      "count": 2
+    },
+    {
+      "selector": "input",
+      "files": [
+        "src\\styles\\webflow-framework.css",
+        "src\\styles\\webflow-pages.css"
+      ],
+      "count": 2
+    },
+    {
+      "selector": "input[type=\"file\"]:focus-visible",
+      "files": ["src\\styles\\global.css", "src\\styles\\webflow-custom.css"],
+      "count": 2
+    },
+    {
+      "selector": "input[type=\"radio\"]",
+      "files": ["src\\styles\\forms.css", "src\\styles\\webflow-framework.css"],
+      "count": 2
+    },
+    {
+      "selector": "nav",
+      "files": ["src\\styles\\print.css", "src\\styles\\webflow-framework.css"],
+      "count": 2
+    },
+    {
+      "selector": "transform 0.6s cubic-bezier(0.368",
+      "files": ["src\\styles\\custom.css", "src\\styles\\webflow-pages.css"],
+      "count": 2
+    },
+    {
+      "selector": "transform 0.7s cubic-bezier(0",
+      "files": ["src\\styles\\custom.css", "src\\styles\\webflow-pages.css"],
+      "count": 2
+    },
+    {
+      "selector": "var(--color--accent)",
+      "files": [
+        "src\\styles\\custom.css",
+        "src\\styles\\webflow-framework.css"
+      ],
+      "count": 2
+    }
+  ]
+}

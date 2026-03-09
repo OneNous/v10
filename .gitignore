@@ -1,0 +1,59 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build outputs
+dist/
+.astro/
+.vercel/
+
+# Environment variables
+.env
+.env.local
+.env.production.local
+.env.development.local
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# UCP MCP server (clone via docs/UCP_MCP_SETUP.md)
+tools/ucp-mcp/
+
+# IDE
+.cursor/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Local E2E test output pastes (debug artifacts with paths/violations)
+*-test.txt
+
+# Temporary files and directories
+# temp/ - uncommented to include reference HTML files
+# extracted-content/ - uncommented to include extracted content
+# reference-html/ - uncommented to include reference HTML
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Data files (optional - uncomment if you want to ignore generated data)
+# data/*.json
+# !data/asset-mapping.json
+
+# Documentation reports (optional - uncomment if you want to ignore generated reports)
+# docs/reports/
+

@@ -1,0 +1,19 @@
+{
+  "coilshield_badge": {
+    "heading": {
+      "label": "Heading"
+    },
+    "tagline": {
+      "label": "Tagline"
+    },
+    "show_tagline": {
+      "label": "Show tagline"
+    },
+    "background_color": {
+      "label": "Background"
+    },
+    "text_color": {
+      "label": "Text color"
+    }
+  }
+}

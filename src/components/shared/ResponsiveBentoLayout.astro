@@ -1,0 +1,56 @@
+---
+interface Props {
+  trigger?: string;
+  wrapperClass?: string;
+  rowMinHeightMobile?: string;
+  rowMinHeightDesktop?: string;
+}
+
+const {
+  trigger = "",
+  wrapperClass = "",
+  rowMinHeightMobile = "320px",
+  rowMinHeightDesktop = "360px",
+} = Astro.props;
+
+const layoutStyle = [
+  `--bento-row-min-height-mobile:${rowMinHeightMobile}`,
+  `--bento-row-min-height-desktop:${rowMinHeightDesktop}`,
+].join(";");
+---
+
+<div
+  data-animate={trigger}
+  class:list={["cards__wrapper is-bento responsive-bento", wrapperClass]}
+  style={layoutStyle}
+>
+  <slot />
+</div>
+
+<style>
+  .responsive-bento {
+    min-width: 0;
+    overflow: hidden;
+  }
+
+  .responsive-bento :global(.cards__holder.is-bento) {
+    min-height: var(--bento-row-min-height-mobile);
+  }
+
+  .responsive-bento :global(.cards__inner) {
+    min-height: 0;
+  }
+
+  .responsive-bento :global(.col-33.is-bento),
+  .responsive-bento :global(.col-66.is-bento),
+  .responsive-bento :global(.col-100.is-bento) {
+    min-height: 0;
+    min-width: 0;
+  }
+
+  @media screen and (min-width: 64rem) {
+    .responsive-bento :global(.cards__holder.is-bento) {
+      min-height: var(--bento-row-min-height-desktop);
+    }
+  }
+</style>

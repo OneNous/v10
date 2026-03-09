@@ -1,0 +1,95 @@
+---
+interface TimelineCard {
+  icon: string;
+  iconBg: string;
+  title: string;
+  description: string;
+}
+
+interface Props {
+  cards: TimelineCard[];
+}
+
+const { cards } = Astro.props;
+---
+
+<section data-section="" id="" style="" class="section">
+  <div color-mode="dark" class="padding-section">
+    <div class="h-h-spacer-4 hide-on-tablet"></div>
+    <div class="h-h-spacer-4 hide-on-tablet"></div>
+    <div class="sticky__wrap">
+      <div class="sticky__trigger">
+        <div class="sticky__track">
+          <div class="cards__sticky-wapper">
+            <div class="sticky__holder">
+              <aside class="container-small flex-vertical flex-gap-2">
+                <div class="cards__wrapper is--sticky-track">
+                  <div class="h-h-spacer-8 hide-on-desktop"></div>
+                  <div class="mvno__timeline hide-on-desktop">
+                    <div class="flex-section" style="align-items: flex-start;">
+                      <div class="col-50">
+                        <div class="flex-vertical flex-gap-1-5">
+                          <div class="flex-gap-0-25">
+                            <div class="subtitle opacity-30">[</div>
+                            <div class="subtitle">
+                              SIMPLE, SEAMLESS, SUCCESSFUL
+                            </div>
+                            <div class="subtitle opacity-30">]</div>
+                          </div>
+                          <h2
+                            data-letters-slide-up=""
+                            data-split-words=""
+                            class="section__heading text-balance"
+                          >
+                            Your MVNO Journey: Simple, Seamless, Successful
+                          </h2>
+                          <p
+                            line-slide-up=""
+                            data-split-words=""
+                            class="p-body text-balance"
+                          >
+                            CoilShield engineers HVAC protection success for
+                            facility managers with its proven protection
+                            systems, providing the expertise, technology, and
+                            support.
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="cards__wrapper is-items-holder">
+                  {
+                    cards.map((card: TimelineCard) => (
+                      <div
+                        id=""
+                        color-mode=""
+                        data-animate=""
+                        class="cs__card is_sticky-card sticky-card"
+                      >
+                        <div
+                          class="pretty__icon-wrap"
+                          style={`background-color: ${card.iconBg};`}
+                        >
+                          <div set:html={card.icon} />
+                        </div>
+                        <div class="flex-vertical flex-gap-0-5">
+                          <h3 class="heading-style-h5">
+                            <div set:html={card.title} />
+                          </h3>
+                          <p class="max-w-60ch p-small">{card.description}</p>
+                        </div>
+                      </div>
+                    ))
+                  }
+                  <div class="h-h-spacer-2 hide-on-desktop"></div>
+                </div>
+              </aside>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="h-h-spacer-4"></div>
+  </div>
+</section>

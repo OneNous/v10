@@ -1,0 +1,388 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+    - generic [ref=e2]:
+        - banner:
+            - navigation "Main navigation":
+                - generic [ref=e4]:
+                    - link "CoilShield logo CoilShield" [ref=e5]:
+                        - /url: /
+                        - generic [ref=e6]:
+                            - img "CoilShield logo" [ref=e7]
+                            - generic [ref=e11]: CoilShield
+                    - generic [ref=e12]:
+                        - button "How It Works" [ref=e13]:
+                            - generic [ref=e14]: How It Works
+                            - img [ref=e16]
+                        - button "Products" [ref=e18]:
+                            - generic [ref=e19]: Products
+                            - img [ref=e21]
+                        - button "resources" [ref=e23]:
+                            - generic [ref=e24]: resources
+                            - img [ref=e26]
+                        - link "Shop" [ref=e28]:
+                            - /url: https://shop.coil-shield.com/collections/all
+                            - generic [ref=e29]: Shop
+                    - generic [ref=e30]:
+                        - link "Shopping cart" [ref=e31]:
+                            - /url: https://shop.coil-shield.com/cart
+                            - img [ref=e32]
+                        - link "Account" [ref=e34]:
+                            - /url: https://shop.coil-shield.com/account
+                            - img [ref=e35]
+                - generic [ref=e39]:
+                    - link "Return to top" [ref=e40]:
+                        - /url: "#"
+                        - img [ref=e42]
+                    - button "How It Works" [ref=e44]:
+                        - generic [ref=e45]: How It Works
+                        - img [ref=e47]
+                    - button "Products" [ref=e49]:
+                        - generic [ref=e50]: Products
+                        - img [ref=e52]
+                    - button "resources" [ref=e54]:
+                        - generic [ref=e55]: resources
+                        - img [ref=e57]
+                    - link "Shop" [ref=e59]:
+                        - /url: https://shop.coil-shield.com/collections/all
+                        - generic [ref=e60]: Shop
+        - main [ref=e62]:
+            - complementary [ref=e67]:
+                - generic [ref=e68]:
+                    - generic [ref=e69]:
+                        - link "blog" [ref=e72]:
+                            - /url: /categories/blog
+                            - generic [ref=e73]: blog
+                            - img [ref=e75]:
+                                - img [ref=e76]
+                            - img [ref=e79]:
+                                - img [ref=e80]
+                        - generic [ref=e82]:
+                            - button "Share icons" [ref=e83]:
+                                - generic "Share in X" [ref=e84]:
+                                    - img [ref=e86]
+                                - generic "Share in Likedin" [ref=e88]:
+                                    - img [ref=e90]
+                                - generic "Share in Facebook" [ref=e93]:
+                                    - img [ref=e95]
+                                - generic [ref=e100]:
+                                    - img [ref=e102]
+                                    - img [ref=e109]
+                            - button "Copy URL" [ref=e112]:
+                                - generic [ref=e115]:
+                                    - img [ref=e117]
+                                    - img [ref=e122]
+                    - heading "But My Warranty Covers That... Right? The Reality of HVAC Warranty Coverage" [level=1] [ref=e127]
+                    - generic [ref=e129]:
+                        - generic [ref=e130]:
+                            - generic [ref=e131]: "10"
+                            - generic [ref=e132]: min read
+                        - generic [ref=e133]: /
+                        - generic [ref=e134]: January 24, 2025
+            - complementary [ref=e145]:
+                - generic [ref=e147]:
+                    - generic [ref=e149]:
+                        - heading "The Warranty Promise vs. Reality" [level=2] [ref=e150]
+                        - paragraph [ref=e151]:
+                            - text: "Here's the truth:"
+                            - strong [ref=e152]: for most normal residential installations, manufacturers DO honor warranty claims for coil failures.
+                            - text: If your coil develops a leak within the warranty period (typically 5-10 years depending on registration), the manufacturer will provide a replacement coil.
+                        - paragraph [ref=e153]: "But here's what warranty coverage actually means in practice:"
+                        - heading "What Warranty Typically Covers" [level=2] [ref=e154]
+                        - list [ref=e155]:
+                            - listitem [ref=e156]: ✅ The replacement coil (part only)
+                        - heading "What Warranty Typically Does NOT Cover" [level=2] [ref=e157]
+                        - list [ref=e158]:
+                            - listitem [ref=e159]: ❌ Labor to diagnose the problem ($150-300)
+                            - listitem [ref=e160]: ❌ Labor to remove failed coil and install new one ($400-1,200)
+                            - listitem [ref=e161]: ❌ Refrigerant recovery and recharge ($200-600)
+                            - listitem [ref=e162]: ❌ Any modifications needed to fit replacement coil
+                            - listitem [ref=e163]: ❌ Emergency/after-hours service premiums ($100-300)
+                            - listitem [ref=e164]: ❌ Your time off work waiting for the technician
+                            - listitem [ref=e165]: ❌ Hotel rooms if your house is uninhabitable
+                            - listitem [ref=e166]: ❌ The sheer misery of living without AC in August
+                        - paragraph [ref=e167]:
+                            - strong [ref=e168]: "Total out-of-pocket even WITH warranty coverage: $850 - $2,400"
+                        - paragraph [ref=e169]: And that's if everything goes smoothly.
+                        - heading "The 16-Day Timeline" [level=2] [ref=e170]
+                        - paragraph [ref=e171]: 'Here''s what a "covered" warranty claim actually looks like in July:'
+                        - list [ref=e172]:
+                            - listitem [ref=e173]:
+                                - strong [ref=e174]: "Day 1 (Saturday):"
+                                - text: AC stops cooling. You notice the house is 80°F and climbing.
+                            - listitem [ref=e175]:
+                                - strong [ref=e176]: "Day 2 (Sunday):"
+                                - text: You suffer through a miserable night. Emergency service would be $300+ just for the diagnostic.
+                            - listitem [ref=e177]:
+                                - strong [ref=e178]: "Day 3 (Monday):"
+                                - text: "You call your HVAC company. Earliest available appointment: Thursday."
+                            - listitem [ref=e179]:
+                                - strong [ref=e180]: "Days 3-5:"
+                                - text: You live in your house at 85°F and 70% humidity. You can't sleep. You can't think.
+                            - listitem [ref=e181]:
+                                - strong [ref=e182]: "Day 5 (Thursday):"
+                                - text: "Technician diagnoses a coil leak. Needs to order the part. Lead time: 3-7 business days."
+                            - listitem [ref=e183]:
+                                - strong [ref=e184]: "Days 6-12:"
+                                - text: You wait. Still no AC. Maybe you bought a portable unit for $400 that sort of helps one room.
+                            - listitem [ref=e185]:
+                                - strong [ref=e186]: "Day 13:"
+                                - text: Part arrives. Technician scheduled for... next Tuesday.
+                            - listitem [ref=e187]:
+                                - strong [ref=e188]: "Day 16 (Tuesday):"
+                                - text: Coil replaced. System recharged. You write a check for $1,100 covering labor and refrigerant.
+                        - paragraph [ref=e189]:
+                            - strong [ref=e190]: "Total elapsed time without AC: 16 days"
+                            - strong [ref=e191]: 'Total cost despite "warranty coverage": $1,100+'
+                        - heading "The Universal Warranty Gap" [level=2] [ref=e192]
+                        - paragraph [ref=e193]: "Every major HVAC manufacturer explicitly excludes corrosive environments from warranty coverage:"
+                        - table [ref=e194]:
+                            - rowgroup [ref=e195]:
+                                - row "Manufacturer Corrosion Excluded? Salt/Coastal Mentioned? Key Exclusion Quote" [ref=e196]:
+                                    - columnheader "Manufacturer" [ref=e197]
+                                    - columnheader "Corrosion Excluded?" [ref=e198]
+                                    - columnheader "Salt/Coastal Mentioned?" [ref=e199]
+                                    - columnheader "Key Exclusion Quote" [ref=e200]
+                            - rowgroup [ref=e201]:
+                                - row "Carrier/Bryant ✅ YES No \"corrosive environments (rust, etc)\"" [ref=e202]:
+                                    - cell "Carrier/Bryant" [ref=e203]
+                                    - cell "✅ YES" [ref=e204]
+                                    - cell "No" [ref=e205]
+                                    - cell "\"corrosive environments (rust, etc)\"" [ref=e206]
+                                - row "Lennox ✅ YES ✅ YES \"chlorine, fluorine, salt, urine, fertilizers\"" [ref=e207]:
+                                    - cell "Lennox" [ref=e208]
+                                    - cell "✅ YES" [ref=e209]
+                                    - cell "✅ YES" [ref=e210]
+                                    - cell "\"chlorine, fluorine, salt, urine, fertilizers\"" [ref=e211]
+                                - row "Trane/American Standard ✅ YES ✅ YES Requires \"Sea Coast Kit\"" [ref=e212]:
+                                    - cell "Trane/American Standard" [ref=e213]
+                                    - cell "✅ YES" [ref=e214]
+                                    - cell "✅ YES" [ref=e215]
+                                    - cell "Requires \"Sea Coast Kit\"" [ref=e216]
+                                - row "Rheem/Ruud ✅ YES No \"contaminated or corrosive atmosphere\"" [ref=e217]:
+                                    - cell "Rheem/Ruud" [ref=e218]
+                                    - cell "✅ YES" [ref=e219]
+                                    - cell "No" [ref=e220]
+                                    - cell "\"contaminated or corrosive atmosphere\"" [ref=e221]
+                                - row "York/Johnson Controls ✅ YES ✅ YES Requires epoxy-coated coils" [ref=e222]:
+                                    - cell "York/Johnson Controls" [ref=e223]
+                                    - cell "✅ YES" [ref=e224]
+                                    - cell "✅ YES" [ref=e225]
+                                    - cell "Requires epoxy-coated coils" [ref=e226]
+                                - row "Mitsubishi Electric ✅ YES ✅ YES \"sea- or salt-water\"" [ref=e227]:
+                                    - cell "Mitsubishi Electric" [ref=e228]
+                                    - cell "✅ YES" [ref=e229]
+                                    - cell "✅ YES" [ref=e230]
+                                    - cell "\"sea- or salt-water\"" [ref=e231]
+                                - row "Fujitsu General ✅ YES ✅ YES \"salt air or spray, chlorine, fluorine\"" [ref=e232]:
+                                    - cell "Fujitsu General" [ref=e233]
+                                    - cell "✅ YES" [ref=e234]
+                                    - cell "✅ YES" [ref=e235]
+                                    - cell "\"salt air or spray, chlorine, fluorine\"" [ref=e236]
+                                - row "Daikin/Goodman/Amana ✅ YES See warnings Standard exclusions + chemical warnings" [ref=e237]:
+                                    - cell "Daikin/Goodman/Amana" [ref=e238]
+                                    - cell "✅ YES" [ref=e239]
+                                    - cell "See warnings" [ref=e240]
+                                    - cell "Standard exclusions + chemical warnings" [ref=e241]
+                        - paragraph [ref=e242]:
+                            - strong [ref=e243]: "The Bottom Line:"
+                            - text: If you live in a coastal area, near a pool, in an agricultural setting, or any corrosive environment, your warranty may provide zero protection for coil failures.
+                        - heading "When Warranty Doesn't Cover You At All" [level=2] [ref=e244]
+                        - paragraph [ref=e245]:
+                            - text: While most residential failures ARE covered, manufacturers have carved out specific exclusions for extreme environments where they know corrosion will be accelerated. If your system operates in one of these conditions, you may have
+                            - strong [ref=e246]: NO warranty protection
+                            - text: "for coil failures:"
+                        - heading "Coastal/Marine Environments" [level=3] [ref=e247]
+                        - paragraph [ref=e248]:
+                            - strong [ref=e249]: "Mitsubishi Electric warranty states:"
+                        - blockquote [ref=e250]: '"THIS LIMITED WARRANTY DOES NOT COVER: operating the System in a corrosive or wet environment... including sea- or salt-water"'
+                        - paragraph [ref=e251]:
+                            - strong [ref=e252]: "Trane/American Standard requires:"
+                        - blockquote [ref=e253]: '"Indoor and outdoor coils will only be covered if a Sea Coast Kit is installed"'
+                        - paragraph [ref=e254]: If you live within a few miles of the ocean and didn't pay extra for special coastal protection at time of purchase, your coil failure may not be covered at all.
+                        - heading "Pool and Spa Facilities" [level=3] [ref=e255]
+                        - paragraph [ref=e256]:
+                            - strong [ref=e257]: "Lennox explicitly excludes:"
+                        - blockquote [ref=e258]: '"Installation or operation in a corrosive atmosphere, or otherwise in contact with corrosive materials (e.g., chlorine, fluorine...)"'
+                        - paragraph [ref=e259]: Indoor pool buildings are notorious for destroying HVAC equipment. The combination of high humidity, elevated temperatures, and chlorine vapor is extraordinarily aggressive—and explicitly excluded from warranty coverage.
+                        - heading "Agricultural Operations" [level=3] [ref=e260]
+                        - paragraph [ref=e261]:
+                            - strong [ref=e262]: "Lennox excludes:"
+                        - blockquote [ref=e263]: '"...recycled waste water, urine, fertilizers, or other damaging substances or chemicals"'
+                        - paragraph [ref=e264]: Livestock facilities generate ammonia. Fertilizer storage releases corrosive vapors. Farmers operating equipment in these environments have no warranty protection for the accelerated corrosion they'll inevitably experience.
+                        - heading "Industrial/Chemical Environments" [level=3] [ref=e265]
+                        - paragraph [ref=e266]:
+                            - strong [ref=e267]: "Carrier/Bryant excludes:"
+                        - blockquote [ref=e268]: '"Failure or damage due to... corrosive environments"'
+                        - paragraph [ref=e269]: Any commercial or industrial setting with chemical exposure—manufacturing facilities, water treatment plants, laboratories—falls outside warranty protection.
+                        - heading "The Bottom Line" [level=2] [ref=e270]
+                        - paragraph [ref=e271]:
+                            - text: For
+                            - strong [ref=e272]: normal residential installations
+                            - text: ", warranty will likely cover the part."
+                        - paragraph [ref=e273]:
+                            - text: For
+                            - strong [ref=e274]: challenging environments
+                            - text: (coastal, pools, agricultural, industrial), you may have
+                            - strong [ref=e275]: zero manufacturer protection
+                            - text: .
+                        - paragraph [ref=e276]:
+                            - text: But for everyone—covered or not—
+                            - strong [ref=e277]: you still face the labor costs, the refrigerant costs, the downtime, and the misery.
+                        - heading "Prevention Beats Replacement" [level=2] [ref=e278]
+                        - paragraph [ref=e279]: CoilShield isn't primarily about warranty coverage. Most residential coil failures ARE covered under warranty.
+                        - paragraph [ref=e280]:
+                            - strong [ref=e281]: CoilShield is about never needing that warranty claim in the first place.
+                        - paragraph [ref=e282]: "It's about:"
+                        - list [ref=e283]:
+                            - listitem [ref=e284]: Never spending two weeks without AC waiting for parts and scheduling
+                            - listitem [ref=e285]: Never writing a check for $1,000+ in labor and refrigerant for a "covered" claim
+                            - listitem [ref=e286]: Never lying awake at 3 AM in a pool of sweat, wondering when the technician can fit you in
+                            - listitem [ref=e287]: Never worrying about your elderly parent during a heat wave
+                        - paragraph [ref=e288]: Prevention is always better than replacement—even when someone else pays for the part.
+                        - paragraph [ref=e289]:
+                            - strong [ref=e290]: "CoilShield: Because your comfort shouldn't depend on luck."
+                        - generic [ref=e291]:
+                            - paragraph [ref=e292]: Was this helpful?
+                            - generic [ref=e293]:
+                                - button "Yes" [ref=e294]
+                                - button "No" [ref=e295]
+                    - generic [ref=e297]:
+                        - generic [ref=e298]:
+                            - generic [ref=e299]: in this article
+                            - generic [ref=e300]:
+                                - generic [ref=e301]: "00"
+                                - generic [ref=e302]: "%"
+                        - generic [ref=e305]:
+                            - link "The Warranty Promise vs. Reality" [ref=e307]:
+                                - /url: "#the-warranty-promise-vs.-reality"
+                            - link "What Warranty Typically Covers" [ref=e309]:
+                                - /url: "#what-warranty-typically-covers"
+                            - link "What Warranty Typically Does NOT Cover" [ref=e311]:
+                                - /url: "#what-warranty-typically-does-not-cover"
+                            - link "The 16-Day Timeline" [ref=e313]:
+                                - /url: "#the-16-day-timeline"
+                            - link "The Universal Warranty Gap" [ref=e315]:
+                                - /url: "#the-universal-warranty-gap"
+                            - link "When Warranty Doesn't Cover You At All" [ref=e317]:
+                                - /url: "#when-warranty-doesn't-cover-you-at-all"
+                            - link "The Bottom Line" [ref=e319]:
+                                - /url: "#the-bottom-line"
+                            - link "Prevention Beats Replacement" [ref=e321]:
+                                - /url: "#prevention-beats-replacement"
+                        - generic [ref=e324]:
+                            - generic [ref=e325]: share
+                            - generic [ref=e326]:
+                                - generic [ref=e327]:
+                                    - generic "Share in X" [ref=e328]:
+                                        - img [ref=e330]
+                                    - generic "Share in Linkedin" [ref=e332]:
+                                        - img [ref=e334]
+                                    - generic "Share in Facebook" [ref=e337]:
+                                        - img [ref=e339]
+                                    - button "Share buttons" [ref=e342]:
+                                        - generic [ref=e344]:
+                                            - img [ref=e346]
+                                            - img [ref=e353]
+                                - button "Copy URL" [ref=e356]:
+                                    - generic [ref=e359]:
+                                        - img [ref=e361]
+                                        - img [ref=e366]
+            - contentinfo [ref=e370]:
+                - generic [ref=e371]:
+                    - generic [ref=e375]:
+                        - generic:
+                            - heading [level=2]
+                    - generic [ref=e377]:
+                        - generic [ref=e378]:
+                            - generic [ref=e379]: How It Works
+                            - generic [ref=e380]:
+                                - link "Overview" [ref=e382]:
+                                    - /url: /products/ems
+                                - link "Coil Failure Modes" [ref=e384]:
+                                    - /url: /products/ems/customer-management
+                                - link "Protection Principles" [ref=e386]:
+                                    - /url: /products/ems/product-resource-management
+                                - link "Installation Guide" [ref=e388]:
+                                    - /url: /products/ems/real-time-service-management-control
+                                - link "Technical Specs" [ref=e390]:
+                                    - /url: /products/ems/third-party-integration
+                                - link "Maintenance & Care" [ref=e392]:
+                                    - /url: /products/ems/maintenance
+                        - generic [ref=e393]:
+                            - generic [ref=e394]: Products
+                            - generic [ref=e395]:
+                                - link "Sacrificial Anode" [ref=e397]:
+                                    - /url: /solutions/sacrificial-anode
+                                - link "ICCP Device" [ref=e399]:
+                                    - /url: /solutions/iccp-device
+                                - link "Shop" [ref=e401]:
+                                    - /url: https://shop.coil-shield.com/collections/all
+                        - generic [ref=e402]:
+                            - generic [ref=e403]: Resources
+                            - generic [ref=e404]:
+                                - link "Blog" [ref=e406]:
+                                    - /url: /categories/blog
+                                - link "Reviews" [ref=e408]:
+                                    - /url: /case-studies
+                                - link "FAQ" [ref=e410]:
+                                    - /url: /faq
+                                - link "Newsletter" [ref=e412]:
+                                    - /url: https://shop.coil-shield.com/contact
+                        - generic [ref=e413]:
+                            - generic [ref=e414]: Company
+                            - generic [ref=e415]:
+                                - link "About" [ref=e417]:
+                                    - /url: /about
+                                - link "Contact" [ref=e419]:
+                                    - /url: /contact
+                        - generic [ref=e420]:
+                            - generic [ref=e421]: Legal
+                            - generic [ref=e422]:
+                                - link "Cookie policy" [ref=e424]:
+                                    - /url: /legal/cookie-policy
+                                - link "Privacy policy" [ref=e426]:
+                                    - /url: /legal/privacy-policy
+                                - link "Terms of use" [ref=e428]:
+                                    - /url: /legal/terms-of-use
+                                - link "Sitemap" [ref=e430]:
+                                    - /url: /sitemap
+                    - complementary [ref=e432]:
+                        - generic [ref=e433]:
+                            - generic [ref=e434]:
+                                - heading "Protect Your HVAC Investment." [level=2] [ref=e437]
+                                - generic [ref=e441]:
+                                    - link "CoilShield on X" [ref=e442]:
+                                        - /url: https://x.com/CoilShield
+                                        - img [ref=e444]
+                                    - link "CoilShield on LinkedIn" [ref=e446]:
+                                        - /url: https://www.linkedin.com/company/coilshield/posts/?feedView=all
+                                        - img [ref=e448]
+                                    - link "CoilShield on Facebook" [ref=e451]:
+                                        - /url: https://www.facebook.com/CoilShield
+                                        - img [ref=e453]
+                            - generic [ref=e457]:
+                                - link "CoilShield home" [ref=e458]:
+                                    - /url: /
+                                - link "Design & Dev by Onion" [ref=e459]:
+                                    - /url: https://www.onioncreative.studio/
+    - generic:
+        - paragraph: This is text
+    - text: "* *"
+    - generic [ref=e463]:
+        - button "Menu" [ref=e464]:
+            - img [ref=e466]
+            - generic: Menu
+        - button "Inspect" [ref=e470]:
+            - img [ref=e472]
+            - generic: Inspect
+        - button "Audit" [ref=e474]:
+            - generic [ref=e475]:
+                - img [ref=e476]
+                - img [ref=e479]
+            - generic: Audit
+        - button "Settings" [ref=e482]:
+            - img [ref=e484]
+            - generic: Settings
+```

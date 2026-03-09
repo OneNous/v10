@@ -1,0 +1,1330 @@
+/**
+ * CoilShield main-site look for Taste theme
+ * Loaded LAST so overrides win. Targets Liquid/Taste class names and overrides Taste's
+ * CSS variables so the store matches coil-shield.com. See docs/shop/THEME_CSS_MAPPING.md.
+ *
+ * Schema (collection_page_section_schema.md, product_page_section_schema.md):
+ *   Collection/product canvas: #22282b; card: white, rounded, shadow; badge: #E8B04A;
+ *   link/accent: #2F5D50; text: #2B2B2B; card inner/placeholder: #F1ECE2.
+ *
+ * Structure (logical split for maintainability; single file):
+ *   1. Taste variable overrides (:root, .color-1–5) + schema palette
+ *   2. Global (html, body, #MainContent, links, headings)
+ *   3. Buttons (primary, secondary, tertiary, checkout)
+ *   4. Cards, badges, price
+ *   5. Product page (info, form, fields, quantity)
+ *   6. Forms (label, error, select, checkbox, radio)
+ *   7. Header, footer
+ *   8. Sections (generic, collection, image-with-text, slideshow, video)
+ *   9. Breadcrumb, announcement, quick-add, cart, collapsible, pagination, predictive-search
+ *  10. Contrast (WCAG AA) – overrides for low-opacity text
+ */
+
+/* ========== Schema palette (collection/product pages) ========== */
+:root {
+  --coilshield-cream: #22282b;
+  --coilshield-cream-inner: #f1ece2;
+  --coilshield-text: #2b2b2b;
+  --coilshield-link: #5c5c5c;
+  --coilshield-badge: #e8b04a;
+}
+
+/* ========== Taste variable overrides (Taste uses rgba(var(--color-foreground), x) and rgb(var(--color-background))) ========== */
+/* CoilShield palette as RGB triplets; dark canvas #22282b (34, 40, 43) */
+:root {
+  --color-foreground: 34, 40, 42;
+  --color-background: 228, 237, 241;
+  --color-shadow: 34, 40, 42;
+  --color-button: 57, 66, 71;
+  --color-button-text: 228, 237, 241;
+  --color-secondary-button: 228, 237, 241;
+  --color-secondary-button-text: 34, 40, 42;
+  --color-link: 34, 40, 42;
+  --color-badge-foreground: 34, 40, 42;
+  --color-badge-background: 102, 232, 250;
+  --color-badge-border: 34, 40, 42;
+  --gradient-background: #e4edf1;
+
+  /*
+   * Layout / spacing / typography: handled by theme settings (config/settings_data.json).
+   * Taste outputs: page_width, spacing_sections, buttons_radius, inputs_radius,
+   * media_radius, variant_pills_radius, card_* (corner, border, shadow), body_scale, heading_scale.
+   */
+  /* Override: Taste page_width min 100rem; we need 90rem for main-site alignment */
+  --page-width: 90rem;
+
+  /* Section panels: pill-shaped corners, no straight grey bars (CoilShield-specific) */
+  --coilshield-section-radius: 2.5rem;
+  --coilshield-section-margin: 1rem;
+}
+
+/* Light sections – schema cream canvas for collection/product (Holstee-style) */
+.color-1,
+.color-2,
+.color-3,
+[class*="color-1"],
+[class*="color-2"],
+[class*="color-3"] {
+  --color-foreground: 43, 43, 43;
+  --color-background: 247, 243, 234;
+  --color-shadow: 34, 40, 42;
+  --color-button: 57, 66, 71;
+  --color-button-text: 228, 237, 241;
+  --color-secondary-button: 228, 237, 241;
+  --color-secondary-button-text: 34, 40, 42;
+  --color-link: 92, 92, 92;
+  --gradient-background: var(--coilshield-cream);
+}
+
+/* Dark sections (footer, header) – use dark scheme vars where Taste applies .color-4 */
+.color-4,
+.color-5,
+[class*="color-4"],
+[class*="color-5"] {
+  --color-foreground: 228, 237, 241;
+  --color-background: 34, 40, 42;
+  --color-button: 92, 92, 92;
+  --color-button-text: 255, 255, 255;
+  --color-link: 180, 180, 180;
+  --gradient-background: #22282a;
+}
+
+/* Drawer: branded medium grey link */
+.menu-drawer {
+  --color-link: 92, 92, 92;
+}
+
+/* Prevent drawer from causing horizontal scroll (right border + drop-shadow extend past viewport) */
+@media screen and (max-width: 989px) {
+  html,
+  body {
+    overflow-x: hidden !important;
+  }
+
+  .menu-drawer,
+  .menu-drawer.menu-drawer--actions-bottom,
+  .menu-drawer.menu-drawer--actions-top {
+    border: none !important;
+    border-right: none !important;
+    box-sizing: border-box !important;
+  }
+}
+
+/* ========== Global – dark canvas outside rounded section panels ========== */
+/* All areas that aren’t part of the rounded panels use this dark background. */
+:root {
+  --coilshield-canvas: #22282b;
+}
+
+html,
+body,
+body.gradient {
+  background-color: var(
+    --coilshield-canvas,
+    var(--coilshield-cream)
+  ) !important;
+  background-image: none !important;
+}
+
+body,
+body.gradient {
+  color: var(--coilshield-text, var(--color--text)) !important;
+  font-family: var(--font-family--body) !important;
+  letter-spacing: 0.02em !important;
+  line-height: 1.5 !important;
+  /* font-size: let Taste handle (1.5rem / 1.6rem at 750px+) for fluid responsive scaling */
+}
+
+#MainContent,
+main#MainContent {
+  background-color: var(
+    --coilshield-canvas,
+    var(--coilshield-cream)
+  ) !important;
+  color: var(--coilshield-text, var(--color--text)) !important;
+}
+
+/* ========== Responsive: mobile / tablet / desktop ========== */
+/* Align with Taste reference theme: no overflow-x hidden, no fixed font-size on html.
+   Taste uses html { font-size: calc(var(--font-body-scale) * 62.5%); } and lets body scale fluidly. */
+html {
+  -webkit-text-size-adjust: 100% !important;
+}
+
+body,
+#MainContent,
+main#MainContent,
+.shopify-section,
+.section-group,
+.page-width,
+[class*="page-width"] {
+  max-width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+/* Body font: Taste uses 1.5rem (1.6rem at 750px+). We keep color/family overrides; font-size comes from Taste. */
+
+/* Fluid media: images and video scale with viewport and don't overflow */
+img,
+picture,
+video,
+iframe {
+  max-width: 100% !important;
+  height: auto !important;
+  vertical-align: middle !important;
+}
+
+/* Sections and divs: contain overflow so content doesn't spill on small screens */
+.shopify-section > *,
+.section-group > *,
+main#MainContent .page-width,
+[class*="section"] > div {
+  min-width: 0 !important;
+}
+
+/* Ensure no body-level constraint: full viewport width for header and content */
+body {
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  max-width: none !important;
+}
+
+/* Section panels: rounded corners, inset margin; wrappers transparent so dark canvas shows in gutters and between panels */
+main#MainContent > * {
+  background-color: transparent !important;
+  background-image: none !important;
+  margin-left: var(--coilshield-section-margin, 1rem) !important;
+  margin-right: var(--coilshield-section-margin, 1rem) !important;
+  margin-bottom: var(--coilshield-section-margin, 1rem) !important;
+}
+
+/* Gap below nav: first section has top margin so dark canvas shows */
+main#MainContent > *:first-child {
+  margin-top: var(--coilshield-section-margin, 1rem) !important;
+}
+
+/* Taste reference: no overflow:hidden on section wrappers – lets dropdowns, tooltips, and layouts reflow naturally */
+
+/* All sections: rounded corners on all four sides */
+main#MainContent > *:first-child > *,
+main#MainContent > *:not(:first-child) > * {
+  border-radius: var(--coilshield-section-radius, 2.5rem) !important;
+}
+
+main#MainContent > *:first-child > * {
+  padding-top: 0 !important;
+}
+
+@media screen and (max-width: 749px) {
+  .shopify-section-group-header-group {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    margin-top: 0 !important;
+    margin-bottom: 0.75rem !important;
+  }
+
+  main#MainContent > * {
+    margin-left: 0.75rem !important;
+    margin-right: 0.75rem !important;
+    margin-bottom: 0.75rem !important;
+  }
+}
+
+@media screen and (min-width: 750px) and (max-width: 989px) {
+  main#MainContent > * {
+    margin-left: 1rem !important;
+    margin-right: 1rem !important;
+    margin-bottom: 1rem !important;
+  }
+}
+
+@media screen and (min-width: 990px) {
+  main#MainContent > * {
+    margin-left: var(--coilshield-section-margin, 1rem) !important;
+    margin-right: var(--coilshield-section-margin, 1rem) !important;
+    margin-bottom: var(--coilshield-section-margin, 1rem) !important;
+  }
+}
+
+.content-for-layout {
+  background-color: var(
+    --coilshield-canvas,
+    var(--coilshield-cream)
+  ) !important;
+}
+
+/* ========== Links ========== */
+a,
+a.link--text,
+.link {
+  color: var(--color--text) !important;
+}
+
+a:hover,
+a.link--text:hover,
+.link:hover {
+  color: var(--color--accent) !important;
+}
+
+/* ========== Headings ========== */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.card__heading,
+.card__heading a,
+.card__heading .full-unstyled-link,
+.product__title,
+.section-header .title,
+.title,
+.header__heading .h2,
+.h2 {
+  font-family: var(--font-family--display) !important;
+  font-weight: var(--font-weight--700) !important;
+  color: var(--color--text) !important;
+  letter-spacing: var(--letter-spacing--3) !important;
+  line-height: var(--line-height--1-1) !important;
+}
+
+.card__heading a:hover,
+.card__heading .full-unstyled-link:hover {
+  color: var(--color--accent) !important;
+}
+
+/* ========== Buttons (standardized: same CSS and behavior as main site) ========== */
+/* Main site: .button_main[data-wf--button--variant="basic"] (primary), "basic_secondary" (secondary). */
+/* Theme: one base + variants; Et Mono, CoilShield tokens, simple hover (no slide/scale). */
+
+/* Base: match main site .button_main (Et Mono, 0.63em radius, uppercase, transition) */
+.button,
+.button--primary,
+.button--secondary,
+.button--tertiary,
+.product-form__submit,
+.product-form .button--primary,
+.coilshield-contact__submit .button,
+.shopify-challenge__button,
+.customer button,
+button.shopify-payment-button__button--unbranded {
+  font-family: var(
+    --font-family--monospaced,
+    "Et Mono",
+    Impact,
+    monospace
+  ) !important;
+  border-radius: 0.63em !important;
+  font-size: 1.4rem !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.04em !important;
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease !important;
+}
+
+/* Neutralize Taste's :after (fake border layer). Keep pointer-events: none so it doesn't block clicks. */
+.button::after,
+.button--primary::after,
+.button--secondary::after,
+.product-form__submit::after,
+.product-form .button--primary::after {
+  box-shadow: none !important;
+  border: none !important;
+  pointer-events: none !important;
+}
+
+/* Single focus ring for all buttons (match main site accessibility) */
+.button:focus-visible,
+.button--primary:focus-visible,
+.button--secondary:focus-visible,
+.button--tertiary:focus-visible,
+.product-form__submit:focus-visible,
+.shopify-payment-button__button--unbranded:focus-visible {
+  outline: 0 !important;
+  box-shadow:
+    0 0 0 0.2rem var(--color--background),
+    0 0 0 0.35rem var(--color--accent) !important;
+}
+
+/* Primary: dark CoilShield (main site "basic") */
+.button--primary,
+.product-form .button--primary,
+.product-form__submit,
+.coilshield-contact__submit .button {
+  background-color: var(--color--button-bg) !important;
+  color: var(--color--button-text) !important;
+  border: 1px solid var(--color--button-border) !important;
+}
+
+.button--primary:hover,
+.product-form .button--primary:hover,
+.product-form__submit:hover,
+.coilshield-contact__submit .button:hover {
+  background-color: var(--color--button-bg-hover) !important;
+  color: var(--color--button-text) !important;
+  border-color: var(--color--button-bg-hover) !important;
+}
+
+/* Buy it now: same as primary */
+.product-form__buttons .shopify-payment-button__button,
+.product-form__buttons .shopify-payment-button__button--unbranded {
+  background-color: var(--color--button-bg) !important;
+  color: var(--color--button-text) !important;
+  border: 1px solid var(--color--button-border) !important;
+}
+
+.product-form__buttons .shopify-payment-button__button:hover,
+.product-form__buttons .shopify-payment-button__button--unbranded:hover {
+  background-color: var(--color--button-bg-hover) !important;
+  border-color: var(--color--button-bg-hover) !important;
+}
+
+/* Secondary: outline only (main site "basic_secondary") */
+.button--secondary {
+  background-color: transparent !important;
+  color: var(--color--text) !important;
+  border-width: 1px !important;
+  border-style: solid !important;
+  border-color: var(--color--button-border) !important;
+  box-sizing: border-box !important;
+}
+
+.button--secondary:hover {
+  background-color: var(--color--faded-color) !important;
+  border-color: var(--color--button-bg) !important;
+}
+
+/* Tertiary: text style */
+.button--tertiary {
+  color: var(--color--text-body) !important;
+}
+
+.button--tertiary:hover {
+  color: var(--color--text) !important;
+}
+
+/* Quick-add submit when primary */
+.quick-add__submit.button--primary {
+  background-color: var(--color--button-bg) !important;
+  color: var(--color--button-text) !important;
+  border: 1px solid var(--color--button-border) !important;
+}
+
+.quick-add__submit.button--primary:hover {
+  background-color: var(--color--button-bg-hover) !important;
+  border-color: var(--color--button-bg-hover) !important;
+}
+
+/* Disabled primary: CoilShield accent (sold out / unavailable) */
+.product-form__submit[disabled],
+.product-form__submit[aria-disabled="true"],
+.button--primary[disabled],
+.button--primary[aria-disabled="true"] {
+  background-color: var(--color--accent) !important;
+  color: var(--color--text) !important;
+  border-color: var(--color--accent) !important;
+  opacity: 1 !important;
+  cursor: not-allowed !important;
+}
+
+/* ========== Cards (schema: white card, rounded-md, shadow-sm, inner #F1ECE2) ========== */
+.card-wrapper,
+.product-card-wrapper {
+  color: var(--coilshield-text, var(--color--text)) !important;
+}
+
+.card__inner,
+.card--standard .card__inner,
+.card--card .card__inner {
+  background-color: #fff !important;
+  border: 1px solid rgba(34, 40, 42, 0.08) !important;
+  border-radius: var(--product-card-corner-radius, 0.5rem) !important;
+  box-shadow: 0 1px 3px rgba(34, 40, 42, 0.08) !important;
+  color: var(--coilshield-text, var(--color--text)) !important;
+}
+
+.card__inner.gradient {
+  background: #fff !important;
+  background-image: none !important;
+}
+
+/* Card media/placeholder area – schema #F1ECE2 */
+.card__media,
+.card--card .card__media,
+.card--standard .card__media {
+  background-color: var(--coilshield-cream-inner) !important;
+  border-radius: var(--product-card-corner-radius, 0.5rem) !important;
+}
+
+/* Product card badge – schema #E8B04A (top-left style) */
+.card__badge .badge,
+.badge.badge--bottom-left,
+.product-card-wrapper .badge {
+  background-color: var(--coilshield-badge) !important;
+  color: #fff !important;
+  font-size: 0.75rem !important;
+  padding: 0.25rem 0.5rem !important;
+  border-radius: 9999px !important;
+  border: none !important;
+}
+
+.card__content,
+.card__information,
+.card-information {
+  color: var(--color--text) !important;
+}
+
+/* Captions/labels: darker gray for WCAG AA on light backgrounds */
+.card-information .caption-with-letter-spacing,
+.card-information .light,
+.caption.light {
+  color: var(--swatch--n-700, var(--color--text-body)) !important;
+}
+
+.card__media {
+  border-radius: var(--product-card-corner-radius, 0.5rem)
+    var(--product-card-corner-radius, 0.5rem) 0 0 !important;
+}
+
+/* ========== Badges ========== */
+.badge,
+.card__badge .badge {
+  font-family: var(--font-family--body) !important;
+  font-weight: var(--font-weight--600) !important;
+  border-radius: var(--border-radius--0-25) !important;
+  background-color: var(--color--accent) !important;
+  color: var(--color--text) !important;
+  border: none !important;
+}
+
+.badge--sale,
+.price__badge-sale {
+  background-color: var(--swatch--yellow-400) !important;
+  color: var(--color--text) !important;
+}
+
+/* ========== Price ========== */
+.price,
+.price .price-item,
+.price__regular .price-item,
+.price__sale .price-item,
+.price__container .price-item {
+  color: var(--color--text) !important;
+}
+
+/* ========== Product page (schema: two-column hero, gallery rounded white shadow, info #2B2B2B) ========== */
+.product__info-container,
+.product__info-wrapper,
+.product__text,
+.product__tax,
+.inline-richtext,
+.product__title {
+  color: var(--coilshield-text, var(--color--text)) !important;
+}
+
+.product__title h1,
+.product__title > h1 {
+  font-size: 60px;
+}
+
+/* Gallery: no white box – images sit on section background */
+.product__media-wrapper,
+.product__media-gallery,
+.product .media-gallery {
+  background-color: transparent !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+/* Product page: sticky media column so gallery stays in view while scrolling info */
+@media screen and (min-width: 750px) {
+  .product:not(.product--no-media) .product__media-wrapper {
+    position: sticky !important;
+    top: 2rem !important;
+    align-self: start !important;
+  }
+}
+
+.product .product__media .media,
+.product .product__media .global-media-settings,
+.product .product__media-item .media,
+.product .thumbnail.global-media-settings {
+  background-color: transparent !important;
+  border-radius: 0 !important;
+  border-color: transparent !important;
+  box-shadow: none !important;
+}
+
+.product .product__media .global-media-settings::after {
+  content: none !important;
+}
+
+.product .product__media img {
+  border-radius: 0 !important;
+}
+
+/* Product hero: schema max-w-6xl gap-12 */
+.product .product--small .grid,
+.product .product--medium .grid,
+.product .product--large .grid {
+  gap: 3rem !important;
+}
+
+.product__text.caption,
+.product__tax.caption {
+  color: var(--color--text-body) !important;
+}
+
+.field__input {
+  border-color: var(--swatch--n-300) !important;
+  color: var(--color--text) !important;
+  background-color: var(--color--background-secondary) !important;
+}
+
+/* No background on product-form__input wrapper – only inner controls get the pale box (quantity, select, pills) */
+.product-form__input {
+  background-color: transparent !important;
+}
+
+.product-form__input select {
+  border-color: var(--swatch--n-300) !important;
+  color: var(--color--text) !important;
+  background-color: var(--color--background-secondary) !important;
+}
+
+/* Variant picker: pills and dropdown match main site input look (border, radius, focus) */
+.product-form__input--pill input[type="radio"] + label,
+.product-form__input--swatch input[type="radio"] + label {
+  border-color: var(--swatch--n-300) !important;
+  background-color: var(--color--background-secondary) !important;
+  color: var(--color--text) !important;
+  border-radius: var(--variant-pills-radius, 0.25rem) !important;
+}
+
+.product-form__input--pill input[type="radio"]:checked + label,
+.product-form__input--pill input[type="radio"]:focus-visible + label,
+.product-form__input--swatch input[type="radio"]:checked + label,
+.product-form__input--swatch input[type="radio"]:focus-visible + label {
+  border-color: var(--color--accent) !important;
+  box-shadow: 0 0 0 1px var(--color--accent) !important;
+}
+
+.product-form__input--dropdown .select__select,
+.product-form__input--dropdown select {
+  border-color: var(--swatch--n-300) !important;
+  background-color: var(--color--background-secondary) !important;
+  color: var(--color--text) !important;
+  border-radius: var(--inputs-radius, 0.25rem) !important;
+}
+
+.product-form__input--dropdown .select__select:focus-visible,
+.product-form__input--dropdown select:focus-visible {
+  border-color: var(--color--accent) !important;
+  box-shadow: 0 0 0 1px var(--color--accent) !important;
+}
+
+/* Quantity selector: one cohesive control (border, background). Clip so Taste's ::before doesn't overflow. */
+.quantity {
+  border: 1px solid var(--swatch--n-300) !important;
+  border-radius: var(--inputs-radius, 0.25rem) !important;
+  background-color: var(--color--background-secondary) !important;
+  color: var(--color--text) !important;
+  overflow: hidden !important;
+}
+
+.quantity__input {
+  border: none !important;
+  border-left: 1px solid var(--swatch--n-300) !important;
+  border-right: 1px solid var(--swatch--n-300) !important;
+  background-color: transparent !important;
+  color: var(--color--text) !important;
+}
+
+.quantity__button {
+  background-color: transparent !important;
+  color: var(--color--text) !important;
+  border: none !important;
+}
+
+.quantity__button:hover {
+  background-color: rgba(34, 40, 42, 0.06) !important;
+}
+
+.quantity__button:focus-visible {
+  outline: 0 !important;
+  box-shadow:
+    0 0 0 0.2rem var(--color--background),
+    0 0 0 0.35rem var(--color--accent) !important;
+}
+
+.field__input:focus {
+  border-color: var(--color--accent) !important;
+  box-shadow: 0 0 0 1px var(--color--accent) !important;
+}
+
+/* Labels: slightly darker than body for WCAG AA on light backgrounds */
+.field__label {
+  color: var(--swatch--n-700, var(--color--text-body)) !important;
+  margin-bottom: 0.35rem;
+}
+
+/* Contact form: force visible labels above inputs (theme uses floating labels + hidden placeholders) */
+.coilshield-contact__form .field__label {
+  position: static !important;
+  left: auto !important;
+  top: auto !important;
+  color: #2b2b2b !important;
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+.coilshield-contact__form .field__input,
+.coilshield-contact__form .text-area {
+  color: #2b2b2b !important;
+  background-color: #fff !important;
+}
+.coilshield-contact__form .field__input::placeholder,
+.coilshield-contact__form .text-area::placeholder {
+  color: #5f6f77 !important;
+  opacity: 1 !important;
+}
+
+/* Contact section: sticky form wrap so form stays in view while scrolling left column */
+@media screen and (min-width: 750px) {
+  .coilshield-contact__form-wrap {
+    position: sticky !important;
+    top: 2rem !important;
+  }
+}
+
+/* Form error state (THEME_CSS_AUDIT: full form layout) */
+.form__message,
+.field__message {
+  color: var(--swatch--neg-400, #d23356) !important;
+  font-size: 0.9em;
+  margin-top: 0.25rem;
+}
+
+/* Select, checkbox, radio: CoilShield colors */
+.select__select,
+.customer select {
+  border-color: var(--swatch--n-300) !important;
+  color: var(--color--text) !important;
+  background-color: var(--color--background-secondary) !important;
+  border-radius: var(--inputs-radius, 0.25rem) !important;
+}
+
+.select__select:focus-visible,
+.customer select:focus-visible {
+  border-color: var(--color--accent) !important;
+  box-shadow: 0 0 0 1px var(--color--accent) !important;
+}
+
+input[type="checkbox"],
+input[type="radio"] {
+  accent-color: var(--color--accent);
+  cursor: pointer;
+}
+
+/* Customer account (legacy): main site link next to Log out */
+.customer__account-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 0.5rem;
+}
+.customer__main-site-link {
+  font-size: 1.4rem;
+  text-decoration: none;
+}
+.customer__main-site-link:hover {
+  text-decoration: underline;
+}
+
+/* ========== Footer ========== */
+.footer,
+.footer.gradient {
+  background-color: var(--swatch--n-800) !important;
+  background-image: none !important;
+  color: var(--swatch--n-200) !important;
+  border-top: none !important;
+  border-radius: var(--coilshield-section-radius, 2.5rem)
+    var(--coilshield-section-radius, 2.5rem) 0 0 !important;
+  box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.08) !important;
+}
+
+.footer a,
+.footer .link,
+.footer__heading,
+.footer-block__heading {
+  color: var(--swatch--n-200) !important;
+}
+
+.footer a:hover,
+.footer .link:hover {
+  color: var(--color--accent) !important;
+}
+
+.footer .link,
+.footer a.link,
+.footer .footer-block__details-content .list-menu__item--link,
+.footer .list-menu__item--active {
+  text-decoration: none !important;
+}
+
+.footer .link:hover,
+.footer a.link:hover,
+.footer .footer-block__details-content .list-menu__item--link:hover,
+.footer .list-menu__item--active:hover {
+  text-decoration: none !important;
+}
+
+.footer__content-bottom {
+  border-top-color: rgba(228, 237, 241, 0.12) !important;
+}
+
+/* Footer bottom bar: center-align copyright row and match main site typography */
+.footer__content-bottom-wrapper:has(.footer__copyright) {
+  justify-content: center !important;
+}
+
+.footer__copyright.caption {
+  text-align: center !important;
+  display: flex !important;
+  flex-wrap: wrap !important;
+  justify-content: center !important;
+  align-items: center !important;
+  column-gap: 0.5rem !important;
+  row-gap: 0.25rem !important;
+  margin-top: 1.5rem !important;
+  font-family: var(--font-body-family) !important;
+  font-size: 0.8125rem !important;
+  line-height: 1.4 !important;
+  color: var(--swatch--n-200) !important;
+}
+
+.footer__copyright .copyright__content,
+.footer__copyright .copyright__content a,
+.footer__copyright .policies a {
+  color: inherit !important;
+  font-size: inherit !important;
+}
+
+.footer__copyright .copyright__content a:hover,
+.footer__copyright .policies a:hover {
+  color: var(--color--accent) !important;
+}
+
+/* Separator between copyright items (bullet) */
+.footer__copyright > *:not(:last-child)::after {
+  content: "\00B7" !important;
+  margin-left: 0.5rem !important;
+  opacity: 0.8;
+}
+
+.footer__copyright .policies {
+  display: inline-flex !important;
+  flex-wrap: wrap !important;
+  justify-content: center !important;
+  align-items: center !important;
+  gap: 0 0.5rem !important;
+}
+
+.footer__copyright .policies li::before {
+  content: none !important;
+}
+
+/* ========== Sections ========== */
+.section,
+.section-header {
+  background-color: var(--color--background) !important;
+  color: var(--color--text) !important;
+}
+
+/* Header group: keep section wrappers transparent so dark canvas infill shows */
+.shopify-section-group-header-group .section-header,
+.shopify-section-group-header-group .shopify-section {
+  background-color: transparent !important;
+  background-image: none !important;
+}
+
+.section.gradient {
+  background: var(--color--background) !important;
+}
+
+.section-header .title {
+  color: var(--color--text) !important;
+}
+
+/* Combine collection top two sections (Products banner + HVAC intro) into one block */
+.template-collection
+  #MainContent
+  > .shopify-section:first-child
+  + .shopify-section {
+  margin-top: 0 !important;
+}
+.template-collection
+  #MainContent
+  > .shopify-section:first-child
+  .collection-hero,
+.template-collection
+  #MainContent
+  > .shopify-section:first-child
+  .collection-hero__inner {
+  padding-bottom: 0.75rem !important;
+}
+.template-collection
+  #MainContent
+  > .shopify-section:first-child
+  .collection-hero__title {
+  text-align: center;
+  margin-bottom: 0.75rem !important;
+}
+.template-collection
+  #MainContent
+  > .shopify-section:first-child
+  + .shopify-section
+  .rich-text,
+.template-collection
+  #MainContent
+  > .shopify-section:first-child
+  + .shopify-section
+  .content-container {
+  padding-top: 0.75rem !important;
+  padding-bottom: 1.25rem !important;
+  background-color: var(--color--background) !important;
+  border-radius: 0 !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+.template-collection
+  #MainContent
+  > .shopify-section:first-child
+  + .shopify-section
+  .rich-text__wrapper {
+  max-width: 52ch;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Collection list / featured collection */
+.collection-list,
+.featured-collection,
+.template-collection .main-collection-product-grid {
+  background-color: var(--color--background) !important;
+}
+
+/* Schema: collection grid – 2 / 3 / 5 cols, gap-6 */
+.main-collection-product-grid .product-grid,
+.featured-collection .product-grid {
+  gap: 1.5rem !important;
+}
+
+@media screen and (min-width: 750px) {
+  .main-collection-product-grid .product-grid.grid--2-col-tablet-down {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  }
+}
+
+@media screen and (min-width: 990px) {
+  .main-collection-product-grid .product-grid.grid--4-col-desktop {
+    grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
+  }
+}
+
+/* Schema: section header – flex justify-between, title text-xl font-semibold, link #2F5D50 */
+.section-header,
+.title-wrapper-with-link,
+.main-collection-product-grid
+  .facets-wrapper
+  + .product-grid-container
+  .title-wrapper {
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+  margin-bottom: 1.5rem !important;
+}
+
+.section-header .title,
+.section-header .title--primary,
+.title-wrapper .title {
+  font-size: 1.25rem !important;
+  font-weight: 600 !important;
+  color: var(--coilshield-text, var(--color--text)) !important;
+}
+
+.section-header a.link,
+.title-wrapper a.link,
+.section-header .link--text,
+.title-wrapper-with-link .link {
+  font-size: 0.875rem !important;
+  color: var(--coilshield-link) !important;
+}
+
+.section-header a.link:hover,
+.title-wrapper a.link:hover {
+  text-decoration: underline !important;
+}
+
+/* Hero / image-banner: image as full background behind text */
+.banner {
+  position: relative !important;
+  overflow: hidden !important;
+}
+
+.banner__media {
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  z-index: 0 !important;
+}
+
+/* Homepage hero: use main site background instead of peach/sandy image tint */
+.slideshow .banner__media::after {
+  content: "" !important;
+  position: absolute !important;
+  inset: 0 !important;
+  background-color: var(--swatch--n-200, #e4edf1) !important;
+  pointer-events: none !important;
+  z-index: 1 !important;
+}
+
+.banner__media .media,
+.banner__media.media {
+  width: 100% !important;
+  height: 100% !important;
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  bottom: 0 !important;
+}
+
+.banner__media img,
+.banner__media .media img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  object-position: center center !important;
+}
+
+.banner__content {
+  position: relative !important;
+  z-index: 1 !important;
+}
+
+/* Hero slideshow: ensure CTA button is clickable (above any overlay) */
+.slideshow__text .banner__buttons,
+.slideshow__text .banner__buttons a {
+  position: relative !important;
+  z-index: 2 !important;
+  pointer-events: auto !important;
+}
+
+/* Hero slideshow: larger CTA and tighter spacing so button isn’t lost in empty space */
+.slideshow__text.banner__box {
+  padding-top: 2.5rem !important;
+  padding-bottom: 2.5rem !important;
+}
+@media screen and (min-width: 750px) {
+  .slideshow__text.banner__box {
+    padding-top: 3rem !important;
+    padding-bottom: 3rem !important;
+    padding-left: 2.5rem !important;
+    padding-right: 2.5rem !important;
+  }
+}
+.slideshow__text .banner__box > * + .banner__text {
+  margin-top: 1rem !important;
+}
+.slideshow__text .banner__box > * + .banner__buttons {
+  margin-top: 1.5rem !important;
+}
+.slideshow__text .banner__buttons a,
+.slideshow__text .banner__buttons .button {
+  font-size: 1.6rem !important;
+  padding: 1rem 2rem !important;
+  min-height: 3.5rem !important;
+  min-width: 12rem !important;
+}
+@media screen and (min-width: 750px) {
+  .slideshow__text .banner__buttons a,
+  .slideshow__text .banner__buttons .button {
+    font-size: 1.75rem !important;
+    padding: 1.15rem 2.25rem !important;
+    min-height: 4rem !important;
+    min-width: 14rem !important;
+  }
+}
+
+/* Let clicks pass through banner overlay so desktop CTA works (mobile already worked) */
+.banner::after,
+.banner__media::after {
+  pointer-events: none !important;
+}
+
+/* Rich-text / content sections: subtle box */
+.rich-text,
+.rich-text.content-container,
+.rich-text .rich-text__wrapper,
+.rich-text .rich-text__blocks {
+  background-color: var(--color--background) !important;
+  color: var(--color--text) !important;
+}
+
+.rich-text__heading {
+  line-height: 1.2 !important;
+}
+
+/* Taste content-container: subtle border (not on banner media) */
+.content-container {
+  border-width: 1px !important;
+  border-color: rgba(34, 40, 42, 0.12) !important;
+  border-radius: var(--inputs-radius, 0.25rem) !important;
+  background-color: var(--color--background) !important;
+}
+
+.banner__box,
+.banner .content-container {
+  background-color: var(--color--background) !important;
+  border-color: rgba(34, 40, 42, 0.12) !important;
+  border-width: 1px !important;
+  border-radius: 1.5rem !important;
+  overflow: hidden;
+}
+
+/* Image with text, slideshow, video (THEME_CSS_AUDIT: section-by-section) */
+.image-with-text,
+.image-with-text .image-with-text__text-item,
+.image-with-text .image-with-text__heading,
+.image-with-text .image-with-text__text {
+  background-color: var(--color--background) !important;
+  color: var(--color--text) !important;
+}
+
+h2.image-with-text__heading {
+  font-size: 60px;
+}
+
+.slideshow,
+.slideshow .slideshow__text-wrapper,
+.slideshow .slideshow__heading,
+.slideshow .slideshow__subheading {
+  background-color: var(--color--background) !important;
+  color: var(--color--text) !important;
+}
+
+.video-section,
+.video-section__content,
+.video-section .title {
+  background-color: var(--color--background) !important;
+  color: var(--color--text) !important;
+}
+
+/* ========== Breadcrumb ========== */
+.breadcrumb,
+.breadcrumbs {
+  color: var(--color--text-body) !important;
+}
+
+.breadcrumb a,
+.breadcrumbs a {
+  color: var(--color--text) !important;
+}
+
+.breadcrumb a:hover,
+.breadcrumbs a:hover {
+  color: var(--color--accent) !important;
+}
+
+/* ========== Newsletter: canvas in corners outside rounded content ========== */
+/* Section wrapper (div.newsletter) uses dark canvas so light doesn’t show outside newsletter__wrapper’s rounded area */
+section:has(.newsletter__wrapper) > * {
+  background-color: var(
+    --coilshield-canvas,
+    var(--coilshield-cream)
+  ) !important;
+  background-image: none !important;
+}
+
+/* ========== Announcement bar: rounded panel, all sides ========== */
+.announcement-bar,
+.section-announcement-bar {
+  background-color: var(--swatch--n-800) !important;
+  color: var(--swatch--n-200) !important;
+  border-radius: var(--coilshield-section-radius, 2.5rem) !important;
+  overflow: hidden !important;
+}
+
+.announcement-bar a {
+  color: var(--color--accent) !important;
+}
+
+/* No motion above the nav: disable all animation in announcement area */
+.announcement-bar *,
+.announcement-bar *::before,
+.announcement-bar *::after,
+.section-announcement-bar *,
+.section-announcement-bar *::before,
+.section-announcement-bar *::after {
+  animation: none !important;
+}
+
+/* ========== Quick add modal ========== */
+.quick-add-modal,
+.quick-add-modal .card__heading,
+.quick-add-modal .price {
+  color: var(--color--text) !important;
+}
+
+.quick-add-modal .global-settings-popup {
+  background-color: var(--color--background-secondary) !important;
+  border: 1px solid var(--swatch--n-300) !important;
+  border-radius: var(--border-radius--0-5, 0.25rem) !important;
+  box-shadow: 0 4px 20px rgba(34, 40, 42, 0.12) !important;
+}
+
+.quick-add__submit.button--secondary {
+  border-color: var(--color--button-border) !important;
+  color: var(--color--text) !important;
+}
+
+/* ========== Cart drawer / notification ========== */
+.cart-drawer,
+.cart-notification {
+  background-color: var(--color--background-secondary) !important;
+  color: var(--color--text) !important;
+  border-color: var(--swatch--n-300) !important;
+}
+
+.cart-drawer .drawer__inner,
+.cart-notification .drawer__inner {
+  background-color: var(--color--background-secondary) !important;
+  border-left: 1px solid var(--swatch--n-300) !important;
+  border-radius: 0.25rem 0 0 0.25rem !important;
+  box-shadow: -4px 0 20px rgba(34, 40, 42, 0.1) !important;
+}
+
+/* ========== Collapsible / FAQ (schema: bg white for accordion, section #22282b) ========== */
+.collapsible-content {
+  background-color: var(--color--background) !important;
+  color: var(--coilshield-text, var(--color--text)) !important;
+}
+
+.collapsible-content .caption-with-letter-spacing {
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--swatch--n-700, var(--color--text-body)) !important;
+}
+
+.collapsible-content .collapsible__content {
+  color: var(--coilshield-text, var(--color--text)) !important;
+}
+
+/* Schema: FAQ accordion button – border rounded bg-white */
+.collapsible-content details,
+.collapsible-content .collapsible-row__header,
+.collapsible-content summary {
+  border-radius: 0.375rem !important;
+  background-color: #fff !important;
+  border: 1px solid rgba(34, 40, 42, 0.08) !important;
+}
+
+/* Related products: schema heading + product grid */
+.related-products .title,
+.related-products .section-header .title {
+  font-size: 1.5rem !important;
+  font-weight: 600 !important;
+  text-align: center !important;
+  margin-bottom: 2rem !important;
+}
+
+/* ========== Pagination ========== */
+.pagination a,
+.pagination .page-current {
+  color: var(--color--text) !important;
+}
+
+.pagination a:hover {
+  color: var(--color--accent) !important;
+}
+
+/* ========== Predictive search ========== */
+.predictive-search {
+  background-color: var(--color--background-secondary) !important;
+  border: 1px solid var(--swatch--n-300) !important;
+}
+
+.predictive-search__item-heading,
+.predictive-search a {
+  color: var(--color--text) !important;
+}
+
+.predictive-search a:hover {
+  color: var(--color--accent) !important;
+}
+
+/* ========== Contrast (WCAG AA): ensure text meets 4.5:1 on its background ========== */
+/* Override Taste’s low-opacity text so body, captions, and UI labels stay readable. */
+
+/* Price: compare-at and unit price – solid body color (Taste used 0.75 / 0.7 opacity) */
+.price--on-sale .price-item--regular,
+.unit-price {
+  color: var(--color--text-body) !important;
+}
+
+/* Slider: counter numbers and arrows – at least body color (was 0.5 / 0.75 / 0.3) */
+.slider-counter__link--numbers,
+.slider-button {
+  color: var(--color--text-body) !important;
+}
+
+.slider-counter__link--numbers:hover,
+.slider-counter__link--active.slider-counter__link--numbers,
+.slider-button:not([disabled]):hover {
+  color: var(--color--text) !important;
+}
+
+.slider-button[disabled] .icon {
+  color: var(--swatch--n-500) !important;
+}
+
+/* Quick-add modal toggle icon (was 0.55) */
+.quick-add-modal__toggle {
+  color: var(--color--text-body) !important;
+}
+
+.quick-add-modal__toggle:hover {
+  color: var(--color--text) !important;
+}
+
+/* Variant picker: disabled option label (was 0.6) – keep readable as disabled */
+.product-form__input--pill input[type="radio"]:disabled + label,
+.product-form__input--pill input[type="radio"].disabled + label {
+  color: var(--color--text-body) !important;
+}
+
+/* Predictive search / quick-add: secondary text (Taste uses 0.7 / 0.75) */
+.predictive-search__item--term .caption,
+.quick-add-modal .caption,
+.quick-add-modal .price .price-item {
+  color: var(--color--text-body) !important;
+}
+
+/* Volume pricing, pickup, blog: muted text – use body color */
+.component-volume-pricing .caption,
+.pickup-availability .caption,
+.article-card__info {
+  color: var(--color--text-body) !important;
+}
+
+/* Footer copyright row already uses --swatch--n-200 on --swatch--n-800 (dark); header same. No change. */

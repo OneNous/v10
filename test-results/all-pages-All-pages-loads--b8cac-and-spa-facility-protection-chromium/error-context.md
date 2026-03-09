@@ -1,0 +1,244 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+    - generic [ref=e2]:
+        - banner:
+            - navigation "Main navigation":
+                - generic [ref=e4]:
+                    - link "CoilShield logo CoilShield" [ref=e5]:
+                        - /url: /
+                        - generic [ref=e6]:
+                            - img "CoilShield logo" [ref=e7]
+                            - generic [ref=e11]: CoilShield
+                    - generic [ref=e12]:
+                        - button "How It Works" [ref=e13]:
+                            - generic [ref=e14]: How It Works
+                            - img [ref=e16]
+                        - button "Products" [ref=e18]:
+                            - generic [ref=e19]: Products
+                            - img [ref=e21]
+                        - button "resources" [ref=e23]:
+                            - generic [ref=e24]: resources
+                            - img [ref=e26]
+                        - link "Shop" [ref=e28]:
+                            - /url: https://shop.coil-shield.com/collections/all
+                            - generic [ref=e29]: Shop
+                    - generic [ref=e30]:
+                        - link "Shopping cart" [ref=e31]:
+                            - /url: https://shop.coil-shield.com/cart
+                            - img [ref=e32]
+                        - link "Account" [ref=e34]:
+                            - /url: https://shop.coil-shield.com/account
+                            - img [ref=e35]
+                - generic [ref=e39]:
+                    - link "Return to top" [ref=e40]:
+                        - /url: "#"
+                        - img [ref=e42]
+                    - button "How It Works" [ref=e44]:
+                        - generic [ref=e45]: How It Works
+                        - img [ref=e47]
+                    - button "Products" [ref=e49]:
+                        - generic [ref=e50]: Products
+                        - img [ref=e52]
+                    - button "resources" [ref=e54]:
+                        - generic [ref=e55]: resources
+                        - img [ref=e57]
+                    - link "Shop" [ref=e59]:
+                        - /url: https://shop.coil-shield.com/collections/all
+                        - generic [ref=e60]: Shop
+        - main [ref=e62]:
+            - complementary [ref=e67]:
+                - generic [ref=e68]:
+                    - generic [ref=e69]:
+                        - link "blog" [ref=e72]:
+                            - /url: /categories/blog
+                            - generic [ref=e73]: blog
+                            - img [ref=e75]:
+                                - img [ref=e76]
+                            - img [ref=e79]:
+                                - img [ref=e80]
+                        - generic [ref=e82]:
+                            - button "Share icons" [ref=e83]:
+                                - generic "Share in X" [ref=e84]:
+                                    - img [ref=e86]
+                                - generic "Share in Likedin" [ref=e88]:
+                                    - img [ref=e90]
+                                - generic "Share in Facebook" [ref=e93]:
+                                    - img [ref=e95]
+                                - generic [ref=e100]:
+                                    - img [ref=e102]
+                                    - img [ref=e109]
+                            - button "Copy URL" [ref=e112]:
+                                - generic [ref=e115]:
+                                    - img [ref=e117]
+                                    - img [ref=e122]
+                    - 'heading "Pool and Spa Facility Protection: When Chlorine Destroys Your HVAC System" [level=1] [ref=e127]'
+                    - generic [ref=e129]:
+                        - generic [ref=e130]:
+                            - generic [ref=e131]: "7"
+                            - generic [ref=e132]: min read
+                        - generic [ref=e133]: /
+                        - generic [ref=e134]: March 9, 2025
+            - complementary [ref=e145]:
+                - generic [ref=e147]:
+                    - generic [ref=e149]:
+                        - heading "Indoor Pools Are HVAC Graveyards" [level=2] [ref=e150]
+                        - paragraph [ref=e151]: Indoor pool buildings are notorious for destroying HVAC equipment. The combination of high humidity, elevated temperatures, and chlorine vapor is extraordinarily aggressive—and explicitly excluded from warranty coverage.
+                        - heading "Manufacturer Warranty Exclusions" [level=2] [ref=e152]
+                        - paragraph [ref=e153]:
+                            - strong [ref=e154]: "Lennox explicitly excludes:"
+                        - blockquote [ref=e155]: '"Installation or operation in a corrosive atmosphere, or otherwise in contact with corrosive materials (e.g., chlorine, fluorine...)"'
+                        - paragraph [ref=e156]:
+                            - strong [ref=e157]: "Fujitsu excludes:"
+                        - blockquote [ref=e158]: '"Chlorinated water or vapor (such as in an enclosed pool area)"'
+                        - paragraph [ref=e159]: If you operate an indoor pool or spa facility, your HVAC coil failures may not be covered at all.
+                        - heading "Why Pool Environments Are So Aggressive" [level=2] [ref=e160]
+                        - paragraph [ref=e161]: "Pool and spa facilities create the perfect storm for corrosion:"
+                        - list [ref=e162]:
+                            - listitem [ref=e163]:
+                                - strong [ref=e164]: High humidity
+                                - text: from pool evaporation means constant condensation on coils
+                            - listitem [ref=e165]:
+                                - strong [ref=e166]: Elevated temperatures
+                                - text: accelerate all corrosion processes
+                            - listitem [ref=e167]:
+                                - strong [ref=e168]: Chlorine vapor
+                                - text: creates highly aggressive acidic conditions
+                            - listitem [ref=e169]:
+                                - strong [ref=e170]: Continuous operation
+                                - text: means coils are wet and corroding 24/7
+                        - paragraph [ref=e171]: The combination of these factors can destroy HVAC coils in just a few years—far faster than normal residential installations.
+                        - heading "The CoilShield Solution" [level=2] [ref=e172]
+                        - paragraph [ref=e173]: For pool and spa facilities, CoilShield uses proven cathodic protection to help prevent coil failure in aggressive chlorine-rich environments. We don't replace or extend manufacturer warranty—we focus on prevention.
+                        - paragraph [ref=e174]: Our professional ICCP (Impressed Current Cathodic Protection) system is ideal for these environments. With real-time monitoring and adjustable current control, ICCP provides precise corrosion prevention even in the most challenging conditions.
+                        - heading "Prevention Beats Replacement" [level=2] [ref=e175]
+                        - paragraph [ref=e176]: Don't wait for your HVAC system to fail in a pool environment. Protect it now with CoilShield's proven cathodic protection technology.
+                        - paragraph [ref=e177]:
+                            - strong [ref=e178]: Learn more about CoilShield protection for pool and spa facilities today.
+                        - generic [ref=e179]:
+                            - paragraph [ref=e180]: Was this helpful?
+                            - generic [ref=e181]:
+                                - button "Yes" [ref=e182]
+                                - button "No" [ref=e183]
+                    - generic [ref=e185]:
+                        - generic [ref=e186]:
+                            - generic [ref=e187]: in this article
+                            - generic [ref=e188]:
+                                - generic [ref=e189]: "00"
+                                - generic [ref=e190]: "%"
+                        - generic [ref=e195]:
+                            - generic [ref=e196]: share
+                            - generic [ref=e197]:
+                                - generic [ref=e198]:
+                                    - generic "Share in X" [ref=e199]:
+                                        - img [ref=e201]
+                                    - generic "Share in Linkedin" [ref=e203]:
+                                        - img [ref=e205]
+                                    - generic "Share in Facebook" [ref=e208]:
+                                        - img [ref=e210]
+                                    - button "Share buttons" [ref=e213]:
+                                        - generic [ref=e215]:
+                                            - img [ref=e217]
+                                            - img [ref=e224]
+                                - button "Copy URL" [ref=e227]:
+                                    - generic [ref=e230]:
+                                        - img [ref=e232]
+                                        - img [ref=e237]
+            - contentinfo [ref=e241]:
+                - generic [ref=e242]:
+                    - generic [ref=e246]:
+                        - generic:
+                            - heading [level=2]
+                    - generic [ref=e248]:
+                        - generic [ref=e249]:
+                            - generic [ref=e250]: How It Works
+                            - generic [ref=e251]:
+                                - link "Overview" [ref=e253]:
+                                    - /url: /products/ems
+                                - link "Coil Failure Modes" [ref=e255]:
+                                    - /url: /products/ems/customer-management
+                                - link "Protection Principles" [ref=e257]:
+                                    - /url: /products/ems/product-resource-management
+                                - link "Installation Guide" [ref=e259]:
+                                    - /url: /products/ems/real-time-service-management-control
+                                - link "Technical Specs" [ref=e261]:
+                                    - /url: /products/ems/third-party-integration
+                                - link "Maintenance & Care" [ref=e263]:
+                                    - /url: /products/ems/maintenance
+                        - generic [ref=e264]:
+                            - generic [ref=e265]: Products
+                            - generic [ref=e266]:
+                                - link "Sacrificial Anode" [ref=e268]:
+                                    - /url: /solutions/sacrificial-anode
+                                - link "ICCP Device" [ref=e270]:
+                                    - /url: /solutions/iccp-device
+                                - link "Shop" [ref=e272]:
+                                    - /url: https://shop.coil-shield.com/collections/all
+                        - generic [ref=e273]:
+                            - generic [ref=e274]: Resources
+                            - generic [ref=e275]:
+                                - link "Blog" [ref=e277]:
+                                    - /url: /categories/blog
+                                - link "Reviews" [ref=e279]:
+                                    - /url: /case-studies
+                                - link "FAQ" [ref=e281]:
+                                    - /url: /faq
+                                - link "Newsletter" [ref=e283]:
+                                    - /url: https://shop.coil-shield.com/contact
+                        - generic [ref=e284]:
+                            - generic [ref=e285]: Company
+                            - generic [ref=e286]:
+                                - link "About" [ref=e288]:
+                                    - /url: /about
+                                - link "Contact" [ref=e290]:
+                                    - /url: /contact
+                        - generic [ref=e291]:
+                            - generic [ref=e292]: Legal
+                            - generic [ref=e293]:
+                                - link "Cookie policy" [ref=e295]:
+                                    - /url: /legal/cookie-policy
+                                - link "Privacy policy" [ref=e297]:
+                                    - /url: /legal/privacy-policy
+                                - link "Terms of use" [ref=e299]:
+                                    - /url: /legal/terms-of-use
+                                - link "Sitemap" [ref=e301]:
+                                    - /url: /sitemap
+                    - complementary [ref=e303]:
+                        - generic [ref=e304]:
+                            - generic [ref=e305]:
+                                - heading "Protect Your HVAC Investment." [level=2] [ref=e308]
+                                - generic [ref=e312]:
+                                    - link "CoilShield on X" [ref=e313]:
+                                        - /url: https://x.com/CoilShield
+                                        - img [ref=e315]
+                                    - link "CoilShield on LinkedIn" [ref=e317]:
+                                        - /url: https://www.linkedin.com/company/coilshield/posts/?feedView=all
+                                        - img [ref=e319]
+                                    - link "CoilShield on Facebook" [ref=e322]:
+                                        - /url: https://www.facebook.com/CoilShield
+                                        - img [ref=e324]
+                            - generic [ref=e328]:
+                                - link "CoilShield home" [ref=e329]:
+                                    - /url: /
+                                - link "Design & Dev by Onion" [ref=e330]:
+                                    - /url: https://www.onioncreative.studio/
+    - generic:
+        - paragraph: This is text
+    - text: "* *"
+    - generic [ref=e334]:
+        - button "Menu" [ref=e335]:
+            - img [ref=e337]
+            - generic: Menu
+        - button "Inspect" [ref=e341]:
+            - img [ref=e343]
+            - generic: Inspect
+        - button "Audit" [ref=e345]:
+            - generic [ref=e346]:
+                - img [ref=e347]
+                - img [ref=e350]
+            - generic: Audit
+        - button "Settings" [ref=e353]:
+            - img [ref=e355]
+            - generic: Settings
+```

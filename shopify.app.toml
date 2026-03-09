@@ -1,0 +1,24 @@
+# Learn more at https://shopify.dev/docs/apps/tools/cli/configuration
+# Linked to app "v10.2" (CoilShield org). App secret in .env as SHOPIFY_APP_API_SECRET_KEY.
+
+client_id = "5774afbb4c36435dc7c9ea8ef3ae7c23"
+name = "v10.2"
+# Loaded in Admin iframe; /app is the app dashboard
+application_url = "https://coilshield.com/app"
+embedded = true
+
+[build]
+automatically_update_urls_on_dev = true
+
+[webhooks]
+api_version = "2026-04"
+
+[access_scopes]
+# Admin API: sync (customers, orders) + Admin UI block on product details (read_products)
+scopes = "read_customers,write_customers,read_orders,read_products"
+
+[auth]
+redirect_urls = [
+  "https://coilshield.com/auth/callback",
+  "http://localhost:4321/auth/callback"
+]

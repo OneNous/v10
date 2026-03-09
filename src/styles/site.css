@@ -1,0 +1,664 @@
+/**
+ * Site CSS – @import must precede all other statements (CSS spec).
+ */
+@import "./custom.css";
+@import "./utilities/index.css";
+@import "./accessibility.css";
+@import "./forms.css";
+
+/* ============================================
+   Site overrides and layout
+   ============================================ */
+
+/* Ensure sticky cards work properly - override any conflicting styles */
+@media screen and (min-width: var(--bp-desktop)) {
+  .sticky-card {
+    position: sticky !important;
+    top: 6em !important;
+    transform-origin: 50% 0 !important;
+  }
+
+  .sticky__card-wrap {
+    display: flex !important;
+    flex-flow: column !important;
+    grid-column-gap: 12em;
+    grid-row-gap: 12em;
+  }
+
+  /* Ensure large__card inside sticky-card is positioned correctly */
+  .sticky-card .large__card {
+    position: relative;
+  }
+
+  /* Timeline progress bar: fixed in lower viewport during horizontal scroll (no JS positioning) */
+  .section.mvno_hero.is-timeline-pinned .mvno__timeline {
+    position: fixed !important;
+    top: 78vh !important;
+    bottom: auto !important;
+    left: 0 !important;
+    right: 0 !important;
+    width: 100% !important;
+    max-width: 100em;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: var(--container--small);
+    padding-right: var(--container--small);
+    box-sizing: border-box;
+    z-index: 10;
+  }
+}
+
+/* ============================================
+   Global Styles & Animations
+   ============================================ */
+
+/* NOTE: Animation CSS (data-hero, split-words, etc.) is defined in webflow-animations.css */
+
+/* Basic nav behaviour inspired by original Webflow export */
+.nav-component .nav__wrapper {
+  transition:
+    background-color 0.25s ease-in-out,
+    border-color 0.25s ease-in-out,
+    backdrop-filter 0.25s ease-in-out;
+}
+
+/* ========== Global Body Styles ========== */
+html {
+  background-color: #000;
+  min-height: 100%;
+}
+
+body {
+  font-size: 1.14vw;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  /* Match reference site - dark background */
+  background-color: var(--swatch--n-800, #22282a);
+  color: var(--color--text-body);
+  min-height: 100vh;
+  /* Ensure content is visible even if JS fails */
+  opacity: 1;
+  visibility: visible;
+}
+
+/* ========== Heading Alignment ========== */
+h1,
+h2,
+.section__heading {
+  text-align: center;
+}
+
+h1 + p,
+h2 + p,
+.section__heading + p,
+.section__heading + .p-large,
+.section__heading + .p-body {
+  text-align: center;
+}
+
+/* Page wrapper and main wrapper - use dark backgrounds like reference */
+.page-wrapper {
+  background-color: #000;
+  width: 100%;
+  min-height: 100vh;
+}
+
+.main-wrapper {
+  background-color: var(--swatch--n-800, #22282a);
+  width: 100%;
+  min-height: 100vh;
+  /* Ensure content is visible */
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+/* Shop & product pages: Holstee-style light canvas (overrides dark main) */
+.main-wrapper.shop-page-theme {
+  background-color: #22282b;
+}
+
+@media screen and (min-width: 1921px) {
+  body {
+    font-size: 0.75vw;
+  }
+}
+
+@media screen and (max-width: var(--bp-tablet-max)) {
+  body {
+    font-size: 16px;
+  }
+}
+
+/* ========== Forms Autofill ========== */
+input:-webkit-autofill {
+  -webkit-box-shadow: 0 0 0px 1000px var(--swatch--a-100) inset;
+  box-shadow: 0 0 0px 1000px var(--swatch--a-100) inset;
+}
+
+/* ========== Selection ========== */
+::selection {
+  background: var(--color--background-secondary);
+  color: var(--color--text);
+}
+
+* {
+  -webkit-tap-highlight-color: transparent !important;
+}
+
+/* ========== Links and Buttons ========== */
+a {
+  color: inherit;
+  text-decoration: none;
+  word-wrap: break-word;
+}
+
+button {
+  background-color: unset;
+  padding: unset;
+  text-align: inherit;
+}
+
+/* ========== Focus States ========== */
+*[tabindex]:focus-visible,
+input[type="file"]:focus-visible {
+  outline: 0.125rem solid rgba(255, 255, 255, 0);
+  outline-offset: 0.125rem;
+}
+
+/* ========== Rich Text ========== */
+.w-richtext > :not(div):first-child,
+.w-richtext > div:first-child > :first-child {
+  margin-top: 0 !important;
+}
+
+.w-richtext > :last-child,
+.w-richtext ol li:last-child,
+.w-richtext ul li:last-child {
+  margin-bottom: 0 !important;
+}
+
+/* ========== Div Square ========== */
+.div-square::after {
+  content: "";
+  display: block;
+  padding-bottom: 100%;
+}
+
+/* ========== Container Alignment ========== */
+.container-small,
+.container-full {
+  margin-right: auto !important;
+  margin-left: auto !important;
+}
+
+/* ========== Text Clamp Utilities ========== */
+.clamp-2lines {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+.clamp-3lines {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+}
+
+.clamp-4lines {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+}
+
+.clamp-5lines {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-line-clamp: 5;
+  -webkit-box-orient: vertical;
+}
+
+/* ========== Hide Utilities ========== */
+.hide-on-tablet {
+  display: block;
+}
+
+@media screen and (max-width: var(--bp-tablet-max)) {
+  .hide-on-tablet {
+    display: none !important;
+  }
+}
+
+.hide-on-desktop {
+  display: block;
+}
+
+@media screen and (min-width: var(--bp-desktop)) {
+  .hide-on-desktop {
+    display: none !important;
+  }
+}
+
+.hide-on-mobile {
+  display: block;
+}
+
+@media screen and (max-width: var(--bp-mobile)) {
+  .hide-on-mobile {
+    display: none !important;
+  }
+}
+
+/* ========== Section Attributes ========== */
+[section="hero"] {
+  height: 100dvh;
+}
+
+[padding="hero"] {
+  height: 100%;
+  flex-direction: column;
+  justify-content: center;
+  display: flex;
+}
+
+[padding-color="white"] {
+  background-color: var(--swatch--n-100);
+}
+
+/* ========== Border Radius Safari Fix ========== */
+[class*="br"] {
+  -webkit-transform: translateZ(0);
+}
+
+.border-radius {
+  -webkit-transform: translateZ(0);
+}
+
+.overflow-x-hidden {
+  overflow-x: hidden;
+}
+
+video {
+  object-fit: cover;
+}
+
+/* ========== Company Info ========== */
+.company_info {
+  position: absolute;
+  left: -9999px;
+  opacity: 0;
+  pointer-events: none;
+  visibility: hidden;
+}
+
+/* ========== Flex Section Centered ========== */
+.flex-section.centered {
+  text-align: center !important;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+@media screen and (max-width: var(--bp-mobile)) {
+  .flex-section.centered {
+    text-align: left !important;
+    justify-content: flex-start;
+    align-items: flex-start;
+  }
+  /* Headings stay centered even when section is left-aligned on mobile */
+  .flex-section.centered .section__heading,
+  .flex-section.centered h1.section__heading,
+  .flex-section.centered h2.section__heading {
+    text-align: center !important;
+  }
+}
+
+@media screen and (min-width: var(--bp-tablet-min)) {
+  .flex-section.centered .flex-vertical {
+    align-items: center;
+  }
+}
+
+/* ========== Spacing Utilities ========== */
+.margin-0 {
+  margin: 0rem !important;
+}
+
+.padding-0 {
+  padding: 0rem !important;
+}
+
+.spacing-clean {
+  padding: 0rem !important;
+  margin: 0rem !important;
+}
+
+.margin-top {
+  margin-right: 0rem !important;
+  margin-bottom: 0rem !important;
+  margin-left: 0rem !important;
+}
+
+.padding-top {
+  padding-right: 0rem !important;
+  padding-bottom: 0rem !important;
+  padding-left: 0rem !important;
+}
+
+.margin-right {
+  margin-top: 0rem !important;
+  margin-bottom: 0rem !important;
+  margin-left: 0rem !important;
+}
+
+.padding-right {
+  padding-top: 0rem !important;
+  padding-bottom: 0rem !important;
+  padding-left: 0rem !important;
+}
+
+.margin-bottom {
+  margin-top: 0rem !important;
+  margin-right: 0rem !important;
+  margin-left: 0rem !important;
+}
+
+.padding-bottom {
+  padding-top: 0rem !important;
+  padding-right: 0rem !important;
+  padding-left: 0rem !important;
+}
+
+.margin-left {
+  margin-top: 0rem !important;
+  margin-right: 0rem !important;
+  margin-bottom: 0rem !important;
+}
+
+.padding-left {
+  padding-top: 0rem !important;
+  padding-right: 0rem !important;
+  padding-bottom: 0rem !important;
+}
+
+.margin-horizontal {
+  margin-top: 0rem !important;
+  margin-bottom: 0rem !important;
+}
+
+.padding-horizontal {
+  padding-top: 0rem !important;
+  padding-bottom: 0rem !important;
+}
+
+.margin-vertical {
+  margin-right: 0rem !important;
+  margin-left: 0rem !important;
+}
+
+.padding-vertical {
+  padding-right: 0rem !important;
+  padding-left: 0rem !important;
+}
+
+/* ========== Scrollbar Styles ========== */
+::-webkit-scrollbar {
+  width: 0px !important;
+  background-color: transparent;
+}
+
+::-webkit-scrollbar:horizontal {
+  height: 0px !important;
+  display: none;
+}
+
+::-webkit-scrollbar-track {
+  background-color: var(--swatch--n-100);
+  border-radius: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: var(--swatch--a-100);
+  border-radius: 8px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: var(--swatch--a-400);
+}
+
+/* ========== Custom Scrollbar Styles ========== */
+.blog__content ::-webkit-scrollbar {
+  width: 0.4em !important;
+}
+
+.blog__content ::-webkit-scrollbar-thumb {
+  background-color: var(--swatch--n-400);
+  border-radius: 50px;
+}
+
+.blog__content ::-webkit-scrollbar-track {
+  background-color: var(--swatch--n-300);
+  border-radius: 0.4em;
+}
+
+.blog__content ::-webkit-scrollbar:horizontal {
+  height: 0px !important;
+  display: none;
+}
+
+.events__grid ::-webkit-scrollbar {
+  width: 0.4em !important;
+}
+
+.events__grid ::-webkit-scrollbar-thumb {
+  background-color: var(--swatch--n-600);
+  border-radius: 50px;
+}
+
+.events__grid ::-webkit-scrollbar-track {
+  background-color: var(--swatch--n-400);
+  border-radius: 0.4em;
+}
+
+.events__grid ::-webkit-scrollbar:horizontal {
+  height: 0px !important;
+  display: none;
+}
+
+/* NOTE: Animation trigger CSS ([data-animate], .line) is defined in webflow-animations.css */
+/* NOTE: Lenis CSS is defined in webflow-animations.css */
+/* NOTE: Navigation animation CSS (.nav__inner) is defined in webflow-animations.css */
+
+/* ========== Cursor ========== */
+.cursor {
+  opacity: 0;
+}
+
+.cursor[data-show="true"] {
+  opacity: 1 !important;
+}
+
+body:has([data-cursor]:hover) .cursor {
+  opacity: 1 !important;
+}
+
+.motion-cursor {
+  position: fixed !important;
+  top: 0;
+  left: 0;
+  width: 20px !important;
+  height: 20px !important;
+  min-width: 20px !important;
+  min-height: 20px !important;
+  max-width: 20px !important;
+  max-height: 20px !important;
+  border-radius: 10px;
+  background-color: #7e7e7e !important;
+  pointer-events: none !important;
+  z-index: 99999 !important;
+  mix-blend-mode: multiply;
+  transform: translate(-50%, -50%);
+  will-change: transform;
+  opacity: 1 !important;
+  visibility: visible !important;
+  display: block !important;
+  box-sizing: border-box;
+}
+
+@media screen and (min-width: var(--bp-desktop)) {
+  body.has-motion-cursor *,
+  body.has-reference-cursor * {
+    cursor: none !important;
+  }
+
+  body.has-motion-cursor input,
+  body.has-motion-cursor textarea,
+  body.has-motion-cursor select,
+  body.has-motion-cursor [contenteditable],
+  body.has-reference-cursor input,
+  body.has-reference-cursor textarea,
+  body.has-reference-cursor select,
+  body.has-reference-cursor [contenteditable] {
+    cursor: text !important;
+  }
+}
+
+.custom__cursor-img {
+  width: 1em !important;
+  height: 1em !important;
+  pointer-events: none;
+  background-color: white;
+  flex: none;
+  clip-path: polygon(
+    21% 8%,
+    0 0,
+    9% 25%,
+    15% 43%,
+    21% 60%,
+    28% 81%,
+    35% 100%,
+    54% 55%,
+    100% 34%,
+    77% 26%,
+    52% 18%,
+    36% 13%
+  );
+}
+
+/* ========== Helpers ========== */
+.p-none {
+  pointer-events: none;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Apply left alignment only to non-heading elements; section headings stay centered */
+.text-balance:not(.section__heading) {
+  text-align: left;
+}
+
+.hide {
+  display: none !important;
+}
+
+@media screen and (max-width: var(--bp-tablet-max)) {
+  .hide,
+  .hide-tablet {
+    display: none !important;
+  }
+}
+
+@media screen and (max-width: var(--bp-mobile)) {
+  .hide-mobile-landscape {
+    display: none !important;
+  }
+}
+
+@media screen and (max-width: var(--bp-mobile)) {
+  .hide-mobile {
+    display: none !important;
+  }
+}
+
+/* ========== Navigation Module Styles ========== */
+.nav__module {
+  visibility: hidden;
+}
+
+.floating__nav-wrapper {
+  clip-path: inset(50%);
+  overflow: hidden;
+}
+
+.floating__nav-wrapper > * {
+  transform: translateY(110%);
+  opacity: 0;
+  transition:
+    transform 0.5s,
+    opacity 0.5s;
+}
+
+.nav__module-inner {
+  transition: background 0.2s ease;
+}
+
+.nav__module-text {
+  transition: color 0.2s ease;
+}
+
+@media only screen and (min-width: var(--bp-desktop)) {
+  .nav__module-inner:hover {
+    background-color: #1b2123;
+  }
+
+  .nav__module-inner.is-small:hover .nav__module-text {
+    color: var(--swatch--n-300);
+  }
+
+  .nav__module-inner.is-small:hover .image {
+    transform: translateX(0.8em) rotate(16deg);
+  }
+}
+
+/* ========== Button Animations ========== */
+.button_main .arrow-wrap {
+  transition: width 0.65s cubic-bezier(0.579, 0.001, 0, 1.007);
+  will-change: width;
+  min-width: 2.7em;
+  width: 2.7em;
+}
+
+.button_main .arrow-parent {
+  transition:
+    transform 0.65s cubic-bezier(0.579, 0.001, 0, 1.007),
+    color 1s ease;
+}
+
+.button_main .h-arrow-wrap {
+  inset: 0.1em auto 0.1em -3em;
+  transition: inset 0.65s cubic-bezier(0.579, 0.001, 0, 1.007);
+}
+
+/* ========== Mobile Nav Styles ========== */
+.m-nav__links {
+  clip-path: inset(0 0 100% 0);
+  will-change: clip-path;
+  overflow: hidden;
+}
+
+.m-nav__links .m-nav__wrap {
+  transform: translateY(50px);
+  opacity: 0;
+}
+
+.mobile_nav .button_main {
+  height: 2.2em;
+  padding: 0 0.65em;
+  border-radius: 0.5em;
+}

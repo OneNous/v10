@@ -1,0 +1,75 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout
+  title="Page Not Found | CoilShield"
+  description="The page you're looking for doesn't exist or has been moved."
+>
+  <section class="section">
+    <div color-mode="dark" data-padding="" class="padding-section">
+      <div class="h-h-spacer-4"></div>
+      <div class="container-small">
+        <div class="error-page__content">
+          <div class="error-page__code">
+            <span class="heading-style-humongous text-color-accent">404</span>
+          </div>
+          <div class="h-h-spacer-2"></div>
+          <h1 class="heading-style-h2 text-balance">Page Not Found</h1>
+          <div class="h-h-spacer-1"></div>
+          <p class="p-body opacity-70 text-balance" style="max-width: 50ch;">
+            The page you're looking for doesn't exist or has been moved. Let's
+            get you back on track.
+          </p>
+          <div class="h-h-spacer-3"></div>
+          <div class="button-group">
+            <a href="/" class="button w-button">
+              <span class="button__text">Back to Home</span>
+            </a>
+            <a href="/contact" class="button is-secondary w-button">
+              <span class="button__text">Contact Us</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="h-h-spacer-4"></div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .error-page__content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    min-height: 50vh;
+    justify-content: center;
+  }
+
+  .error-page__code {
+    font-size: clamp(6rem, 20vw, 12rem);
+    line-height: 1;
+    font-weight: 900;
+    opacity: 0.9;
+  }
+
+  .button-group {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  @media (max-width: 768px) {
+    .button-group {
+      flex-direction: column;
+      width: 100%;
+    }
+
+    .button-group .button {
+      width: 100%;
+      text-align: center;
+    }
+  }
+</style>

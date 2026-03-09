@@ -1,0 +1,179 @@
+---
+/**
+ * HTML Sitemap Page
+ * Provides a human-readable listing of all pages on the site
+ */
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { siteConfig } from "@config/site";
+
+const shopUrl = siteConfig.shopBaseUrl
+  ? `${siteConfig.shopBaseUrl}/collections/all`
+  : "/shop";
+
+// Store section: when shop lives on themed store, list key store URLs for discovery/SEO.
+const storeSection = siteConfig.shopBaseUrl
+  ? {
+      Store: [
+        { title: "Shop", url: `${siteConfig.shopBaseUrl}/collections/all` },
+        { title: "Cart", url: `${siteConfig.shopBaseUrl}/cart` },
+        {
+          title: "Account",
+          url: siteConfig.shopAccountUrl || `${siteConfig.shopBaseUrl}/account`,
+        },
+      ],
+    }
+  : {};
+
+// Define all site pages organized by section
+const sitePages = {
+  "Main Pages": [
+    { title: "Home", url: "/" },
+    { title: "About", url: "/about" },
+    { title: "Contact", url: "/contact" },
+    { title: "FAQ", url: "/faq" },
+    { title: "Case Studies", url: "/case-studies" },
+    { title: "Book a Meeting", url: "/book-a-meeting" },
+    { title: "Shop", url: shopUrl },
+  ],
+  Solutions: [
+    { title: "Sacrificial Anode System", url: "/solutions/sacrificial-anode" },
+    { title: "ICCP Device", url: "/solutions/iccp-device" },
+  ],
+  Products: [
+    { title: "EMS Overview", url: "/products/ems" },
+    { title: "Customer Management", url: "/products/ems/customer-management" },
+    {
+      title: "Product Resource Management",
+      url: "/products/ems/product-resource-management",
+    },
+    {
+      title: "Real-time Service Management",
+      url: "/products/ems/real-time-service-management-control",
+    },
+    {
+      title: "Third-party Integration",
+      url: "/products/ems/third-party-integration",
+    },
+    { title: "Maintenance", url: "/products/ems/maintenance" },
+  ],
+  "Client Case Studies": [
+    { title: "Agricultural Operation", url: "/clients/agricultural-operation" },
+    { title: "Coastal Facility", url: "/clients/coastal-facility" },
+    { title: "Commercial Portfolio", url: "/clients/commercial-portfolio" },
+    { title: "Data Center", url: "/clients/data-center" },
+    { title: "Healthcare Facility", url: "/clients/healthcare-facility" },
+    { title: "Hotel Chain", url: "/clients/hotel-chain" },
+    { title: "Houston Residential", url: "/clients/houston-residential" },
+    { title: "HVAC Contractor", url: "/clients/hvac-contractor" },
+    { title: "Indoor Pool Facility", url: "/clients/indoor-pool-facility" },
+    { title: "Manufacturing Facility", url: "/clients/manufacturing-facility" },
+    { title: "Multi-Unit Complex", url: "/clients/multi-unit-complex" },
+    { title: "New Construction", url: "/clients/new-construction" },
+    { title: "Restaurant Chain", url: "/clients/restaurant-chain" },
+    { title: "School District", url: "/clients/school-district" },
+  ],
+  Resources: [
+    { title: "Blog", url: "/categories/blog" },
+    { title: "News", url: "/categories/news" },
+  ],
+  Legal: [
+    { title: "Privacy Policy", url: "/legal/privacy-policy" },
+    { title: "Terms of Use", url: "/legal/terms-of-use" },
+    { title: "Cookie Policy", url: "/legal/cookie-policy" },
+  ],
+  ...storeSection,
+};
+---
+
+<BaseLayout
+  title="Sitemap | CoilShield"
+  description="Complete sitemap listing all pages and resources on CoilShield website."
+>
+  <section class="section">
+    <div color-mode="dark" data-padding="" class="padding-section">
+      <div class="h-h-spacer-4"></div>
+      <div class="container-small">
+        <h1 class="heading-style-h1">Sitemap</h1>
+        <div class="h-h-spacer-2"></div>
+        <p class="p-body opacity-70">
+          Find all pages and resources on our website. Use this page to navigate
+          to any section of our site.
+        </p>
+        <div class="h-h-spacer-4"></div>
+
+        {
+          Object.entries(sitePages).map(([section, pages]) => (
+            <div class="sitemap-section">
+              <h2 class="heading-style-h3">{section}</h2>
+              <ul class="sitemap-list">
+                {(pages as { title: string; url: string }[]).map((page) => (
+                  <li>
+                    <a href={page.url} class="sitemap-link">
+                      {page.title}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+              <div class="h-h-spacer-3" />
+            </div>
+          ))
+        }
+
+        <div class="h-h-spacer-4"></div>
+        <div class="sitemap-footer">
+          <p class="p-small opacity-70">
+            Can't find what you're looking for? <a
+              href="/contact"
+              class="is__link-underline">Contact us</a
+            > for assistance.
+          </p>
+        </div>
+      </div>
+      <div class="h-h-spacer-4"></div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .sitemap-section {
+    margin-bottom: 2rem;
+  }
+
+  .sitemap-list {
+    list-style: none;
+    padding: 0;
+    margin: 1rem 0 0 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 0.75rem;
+  }
+
+  .sitemap-list li {
+    margin: 0;
+  }
+
+  .sitemap-link {
+    display: block;
+    padding: 0.5rem 0;
+    color: currentColor;
+    text-decoration: none;
+    transition: opacity 0.2s ease;
+  }
+
+  .sitemap-link:hover {
+    opacity: 0.7;
+    text-decoration: underline;
+  }
+
+  .sitemap-footer {
+    padding-top: 2rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    margin-top: 2rem;
+  }
+
+  @media (max-width: 768px) {
+    .sitemap-list {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

@@ -1,0 +1,107 @@
+[
+  {
+    "section": 0,
+    "type": "heading_mismatch",
+    "html": ["Effortel: Pioneering the Future of Telecom"],
+    "astro": [
+      "The Effortel Advantage: Tailored Solutions for Unparalleled Success"
+    ]
+  },
+  {
+    "section": 0,
+    "type": "image_count_mismatch",
+    "html_count": 1,
+    "astro_count": 2
+  },
+  {
+    "section": 1,
+    "type": "missing_in_astro",
+    "html_classes": ["section"],
+    "html_headings": [
+      "Founded in as an MVNO in joint venture with the Carrefour retailer.",
+      "Started private-cloud based MVNE services and on-boarded our first MVNOs.",
+      "Expanded private-cloud with multiple datacentres and geographical redundancy.",
+      "Initiated Telco grade OSS/BSS product line R&D.",
+      "Launched the first bank MVNO in Africa – Equitel.",
+      "Launched “Effortel elastic” consulting professional services line of business.",
+      "Launched AI based churn prediction platform.",
+      "Acquired global patents for its quantum Online Charging System.",
+      "Certified as zero net emission company.",
+      "Launched its own sustainability MVNO – Undo Mobile in Belgium."
+    ]
+  },
+  {
+    "section": 2,
+    "type": "missing_in_astro",
+    "html_classes": ["section"],
+    "html_headings": [
+      "A Team ofVisionaryLeadersDriving Innovation",
+      "Arkadi Panitch",
+      "Jo Claes",
+      "Martin Petkov",
+      "Laurent Bataille",
+      "Emanuil Donchev",
+      "Ofer Weingarten",
+      "Irena Tancheva",
+      "Stevan Banjac",
+      "Svetoslav Bogatinov",
+      "Daniel Jelev"
+    ]
+  },
+  {
+    "section": 3,
+    "type": "missing_in_astro",
+    "html_classes": ["section"],
+    "html_headings": [
+      "The Effortel Advantage: Tailored Solutions for Unparalleled Success"
+    ]
+  },
+  {
+    "section": 4,
+    "type": "missing_in_astro",
+    "html_classes": ["section"],
+    "html_headings": [
+      "Empowering Your Business with Unmatched Agility and Efficiency"
+    ]
+  },
+  {
+    "section": 5,
+    "type": "missing_in_astro",
+    "html_classes": ["section"],
+    "html_headings": [
+      "Voices of Success. What do our partners say?",
+      "Jack Ngare",
+      "Paulo Di Domenico",
+      "Darren Gatt",
+      "Erik Lamal"
+    ]
+  },
+  {
+    "section": 6,
+    "type": "missing_in_astro",
+    "html_classes": ["section", "overlapping"],
+    "html_headings": [
+      "Recognized for Excellence in BSS/OSS and MVNE Solutions",
+      "OSS/BSS Solution of the Year",
+      "Top Technology Solutions Provider for the Telecom Industry",
+      "BSS/OSS Platform Company of the Year",
+      "Best Private Telecommunications Services",
+      "Best MVNE 2019",
+      "Best MVNE 2018",
+      "Best practices award",
+      "Best MVNE"
+    ]
+  },
+  {
+    "section": 7,
+    "type": "missing_in_astro",
+    "html_classes": ["section", "is-cta"],
+    "html_headings": ["Ready to transform your telecomm business?"]
+  },
+  {
+    "section": 8,
+    "type": "missing_in_astro",
+    "html_classes": ["section", "footer"],
+    "html_headings": ["Take Your Brand Mobile."]
+  }
+]

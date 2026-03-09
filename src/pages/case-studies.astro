@@ -1,0 +1,266 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import ResourceTabs from "../components/blog/ResourceTabs.astro";
+import TestimonialsSection from "../components/sections/TestimonialsSection.astro";
+import CaseStudiesGrid from "../components/blog/CaseStudiesGrid.astro";
+import PartnerLogosSection from "../components/sections/PartnerLogosSection.astro";
+import CTASection from "../components/sections/CTASection.astro";
+
+const testimonials = [
+  {
+    text: "After losing two coils to formicary corrosion in five years, I was skeptical about anything that claimed to prevent it. Installed CoilShield's sacrificial anode system on my new unit three years ago—still running perfectly. The installation took me less than 20 minutes and has saved me thousands. Best investment I've made in my HVAC system.",
+    companyLogo: "",
+    profilePhoto: "/assets/images/graphics/67e11c2565403177c4a3e05e_Ngare.webp",
+    name: "James Martinez",
+    role: "Homeowner",
+    company: "Residential - Phoenix, AZ",
+    link: "",
+    linkText: "",
+  },
+  {
+    text: "We manage 47 commercial properties with over 200 HVAC units. Coil failures were costing us $150K+ annually. Since installing CoilShield ICCP systems on our coastal properties two years ago, we've seen an 87% reduction in coil replacements. The ROI paid for itself in the first year. Now rolling it out across our entire portfolio.",
+    companyLogo: "",
+    profilePhoto: "/assets/images/graphics/67e1163d3d19f7265d4fde24_Paulo.webp",
+    name: "Sarah Chen",
+    role: "Facilities Director",
+    company: "Commercial Property Management",
+    link: "",
+    linkText: "",
+  },
+  {
+    text: "As an HVAC contractor for 20+ years, I've seen every coil protection product on the market. CoilShield is the first one that actually works as advertised. The science behind cathodic protection is solid—it's the same technology that's protected ships and pipelines for decades. I now recommend it to every customer, and our callback rate for coil failures has dropped dramatically.",
+    companyLogo: "",
+    profilePhoto:
+      "/assets/images/graphics/67e1216d106d37d977561196_DarenGatt.webp",
+    name: "Mike Thompson",
+    role: "Owner",
+    company: "Thompson HVAC Services",
+    link: "",
+    linkText: "",
+  },
+  {
+    text: "Our data center in Florida was experiencing premature coil failures every 3-4 years due to the humid, corrosive environment. CoilShield's ICCP system with remote monitoring has been protecting our critical cooling infrastructure for over four years now. No failures, no downtime. The peace of mind alone is worth the investment, but the cost savings make it a no-brainer.",
+    companyLogo: "",
+    profilePhoto: "/assets/images/graphics/67e120c2e5ccffa5ad695c14_Eric.webp",
+    name: "David Park",
+    role: "VP of Operations",
+    company: "Southeast Data Centers",
+    link: "",
+    linkText: "",
+  },
+];
+
+const caseStudies = [
+  {
+    title: "Houston Residential",
+    metric: "3 years",
+    metricLabel: "zero failures",
+    logoSrc: "/assets/images/graphics/67e11b39b648a9728ded24e9_Tele.png",
+    logoAlt: "Houston Residential",
+    link: "/clients/houston-residential",
+  },
+  {
+    title: "Healthcare Facility",
+    metric: "4 years",
+    metricLabel: "protecting patient care",
+    logoSrc: "/assets/images/graphics/6752d814fa6a47810cc73593_Vodaphone.png",
+    logoAlt: "Healthcare Facility",
+    link: "/clients/healthcare-facility",
+  },
+  {
+    title: "Manufacturing Facility",
+    metric: "4 years",
+    metricLabel: "zero failures in industrial environment",
+    logoSrc: "/assets/images/graphics/6752d82a1ee6f65950137fe4_UnoMobile.png",
+    logoAlt: "Manufacturing Facility",
+    link: "/clients/manufacturing-facility",
+  },
+  {
+    title: "Restaurant Chain",
+    metric: "80%",
+    metricLabel: "reduction in failures",
+    logoSrc:
+      "/assets/images/graphics/6757fcf094067954377090eb_Orange-white.png",
+    logoAlt: "Restaurant Chain",
+    link: "/clients/restaurant-chain",
+  },
+  {
+    title: "School District",
+    metric: "73%",
+    metricLabel: "reduction across 12 campuses",
+    logoSrc: "/assets/images/graphics/6752d80e4783956b48bb3cc9_Neibo.png",
+    logoAlt: "School District",
+    link: "/clients/school-district",
+  },
+  {
+    title: "Data Center",
+    metric: "4 years",
+    metricLabel: "zero downtime",
+    logoSrc:
+      "/assets/images/graphics/6752d81b86a183f92de1918b_Daily Telecom.png",
+    logoAlt: "Data Center",
+    link: "/clients/data-center",
+  },
+  {
+    title: "Indoor Pool Facility",
+    metric: "3 years",
+    metricLabel: "protected in chlorine environment",
+    logoSrc: "/assets/images/graphics/6752d80720f8115ea3543b4d_Airtel.png",
+    logoAlt: "Indoor Pool Facility",
+    link: "/clients/indoor-pool-facility",
+  },
+  {
+    title: "Multi-Unit Complex",
+    metric: "75%",
+    metricLabel: "reduction across 200+ units",
+    logoSrc: "/assets/images/graphics/6752d7f971d47e77229e13e4_Telenet.png",
+    logoAlt: "Multi-Unit Complex",
+    link: "/clients/multi-unit-complex",
+  },
+  {
+    title: "Hotel Chain",
+    metric: "82%",
+    metricLabel: "reduction in coastal properties",
+    logoSrc: "/assets/images/graphics/6752dcc91b9e40ea2fe682a1_VooWhite.png",
+    logoAlt: "Hotel Chain",
+    link: "/clients/hotel-chain",
+  },
+  {
+    title: "New Construction",
+    metric: "5 years",
+    metricLabel: "zero failures from day one",
+    logoSrc: "/assets/images/graphics/6752d7ec4783956b48bb26c3_UNDO.png",
+    logoAlt: "New Construction",
+    link: "/clients/new-construction",
+  },
+  {
+    title: "Commercial Portfolio",
+    metric: "87%",
+    metricLabel: "reduction in replacements",
+    logoSrc: "/assets/images/graphics/6752d7e52ad7b45b19c8cb31_Carrefour.png",
+    logoAlt: "Commercial Portfolio",
+    link: "/clients/commercial-portfolio",
+  },
+  {
+    title: "Coastal Facility",
+    metric: "4 years",
+    metricLabel: "corrosion prevention in coastal environment",
+    logoSrc: "/assets/images/graphics/6752d7db38482a35156c0fd4_Equitel.png",
+    logoAlt: "Coastal Facility",
+    link: "/clients/coastal-facility",
+  },
+  {
+    title: "Agricultural Operation",
+    metric: "3 years",
+    metricLabel: "protected in excluded environment",
+    logoSrc: "/assets/images/graphics/67e11b39b648a9728ded24e9_Tele.png",
+    logoAlt: "Agricultural Operation",
+    link: "/clients/agricultural-operation",
+  },
+  {
+    title: "HVAC Contractor",
+    metric: "68%",
+    metricLabel: "reduction in callbacks",
+    logoSrc: "/assets/images/graphics/6752d8226eba80a169b7ce36_Optima.png",
+    logoAlt: "HVAC Contractor",
+    link: "/clients/hvac-contractor",
+  },
+];
+
+const partnerLogos = [
+  {
+    logoSrc:
+      "/assets/images/graphics/67e1212e53f25fb6fb7361e7_Melita Color.png",
+    logoAlt: "Melita",
+  },
+  {
+    logoSrc: "/assets/images/graphics/675c2b70bbb8ca6b2a7a9497_Equitel.png",
+    logoAlt: "Equitel",
+  },
+  {
+    logoSrc: "/assets/images/graphics/675c2b9dcf0f627a7b56f106_Carrefour.png",
+    logoAlt: "Carrefour mobile",
+  },
+  {
+    logoSrc: "/assets/images/graphics/675c2bb75deb846580760cf8_UNDO.png",
+    logoAlt: "UNDO",
+  },
+  {
+    logoSrc: "/assets/images/graphics/675c2bc016314ac6f7e0b88c_Voo.png",
+    logoAlt: "Voo",
+  },
+  {
+    logoSrc: "/assets/images/graphics/675c2bc74b20aeb5852724d3_Telenet.png",
+    logoAlt: "Telenet",
+  },
+  {
+    logoSrc: "/assets/images/graphics/675c2bd3528d55c71c9c6117_Airtel.png",
+    logoAlt: "Airtel",
+  },
+  {
+    logoSrc:
+      "/assets/images/graphics/675c2bdc3f1c5062fbc3c3e7_Daily Telecom.png",
+    logoAlt: "Daily Telecom",
+  },
+  {
+    logoSrc: "/assets/images/graphics/675c2be4a5be1141eed1e4e2_Neibo.png",
+    logoAlt: "Neibo",
+  },
+  {
+    logoSrc: "/assets/images/graphics/675c2bee8b0f9b617e818c4e_Orange.png",
+    logoAlt: "Orange",
+  },
+  {
+    logoSrc: "/assets/images/graphics/675c2bf9eb65046c35cd84fc_Optima.png",
+    logoAlt: "Optima",
+  },
+  {
+    logoSrc: "/assets/images/graphics/675c2c01f3248856276fb7bb_UnoMobile.png",
+    logoAlt: "UnoMobile",
+  },
+  {
+    logoSrc: "/assets/images/graphics/675c2c0df072a8fcf5b93c68_Vodaphone.png",
+    logoAlt: "Vodafone",
+  },
+  {
+    logoSrc: "/assets/images/graphics/67e11b39b648a9728ded24e9_Tele.png",
+    logoAlt: "Tele2",
+  },
+];
+---
+
+<BaseLayout
+  title="CoilShield Customer Reviews | Real HVAC Protection Results"
+  description="Read real customer reviews and success stories from HVAC professionals and homeowners who use CoilShield cathodic protection systems to extend coil life and prevent costly failures."
+>
+  <ResourceTabs currentTab="reviews" />
+
+  <section class="section">
+    <div color-mode="dark" class="padding-section">
+      <div class="h-h-spacer-4"></div>
+      <div class="container-small">
+        <h1 class="heading-style-h1">Customer Reviews & Success Stories</h1>
+        <div class="h-h-spacer-2"></div>
+      </div>
+    </div>
+  </section>
+
+  <TestimonialsSection
+    title="What Our Customers Say About CoilShield Protection"
+    testimonials={testimonials}
+  />
+
+  <CaseStudiesGrid
+    subtitle="Success Stories"
+    heading="You Are In Great Company"
+    caseStudies={caseStudies}
+  />
+
+  <PartnerLogosSection
+    heading="Trusted by Leading HVAC Professionals"
+    description="CoilShield is trusted by HVAC contractors, facility managers, and property owners across North America."
+    partnerLogos={partnerLogos}
+  />
+
+  <CTASection />
+</BaseLayout>

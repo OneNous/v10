@@ -1,0 +1,177 @@
+---
+import SmartImage from "@components/shared/SmartImage.astro";
+import { getImage } from "@utils/getImage";
+
+const capabilities = [
+  {
+    id: "orchestration",
+    title: "Orchestration",
+    icon: "/assets/images/icons/6752eb8fa121f6a1309c0af2_Atom.svg",
+    heading: "Real-Time Service Management & Control",
+    description:
+      "Manage and control your services in real-time, ensuring optimal performance and security.",
+    linkUrl: "/products/ems/real-time-service-management-control",
+    imageUrl: getImage("graphics/67ad13e44dc61c9155f8f5f7_Event.webp"),
+    iconWrap: "is-1",
+    visualClass: "is-1",
+  },
+  {
+    id: "connectivity",
+    title: "Connectivity",
+    icon: "/assets/images/icons/67a503a64fd7c18fae1d9ad7_Integration.svg",
+    heading: "Third-Party Integration",
+    description:
+      "Seamlessly integrate with external systems via CoilShield's proprietary integration components.",
+    linkUrl: "/products/ems/third-party-integration",
+    imageUrl: "/assets/images/icons/67ad16545ec4aa018b8d06ab_Integrations.svg",
+    iconWrap: "is-3",
+    visualClass: "is-1",
+  },
+  {
+    id: "engagement",
+    title: "Engagement",
+    icon: "/assets/images/icons/6788f6f886d29d2f69bfdbb7_CRM2.svg",
+    heading: "Customer Management",
+    description:
+      "Gain a 360-degree view of your customers and manage them efficiently.",
+    linkUrl: "/products/ems/customer-management",
+    imageUrl: getImage("graphics/67ad0a8ae60fef7782f58da8_CRM_visual.webp"),
+    iconWrap: "is-4",
+  },
+  {
+    id: "control",
+    title: "Control",
+    icon: "/assets/images/icons/67923077051a92ade116d406_Operations.svg",
+    heading: "Product & Resource Management",
+    description:
+      "Efficiently manage your product, service and resource offerings.",
+    linkUrl: "/products/ems/product-resource-management",
+    imageUrl: "/assets/images/icons/67ad171a1cafe2da63e5e986_Control.svg",
+    iconWrap: "is-5",
+    visualClass: "is-1",
+  },
+];
+---
+
+<section data-section="" id="" style="" class="section">
+  <div color-mode="grey" data-padding="" class="padding-section">
+    <div class="h-h-spacer-4"></div>
+    <aside class="container-small">
+      <div class="flex-section centered">
+        <div data-animate="stagger-subtitle" class="flex-gap-0-25">
+          <div class="subtitle opacity-30">(</div>
+          <div class="subtitle">Efficiency, Scalability, and Agility</div>
+          <div class="subtitle opacity-30">)</div>
+        </div>
+        <div class="flex-vertical flex-gap-1-5 max-w-70ch">
+          <h1
+            data-letters-slide-up=""
+            data-split-words=""
+            class="section__heading text-balance"
+          >
+            <span class="text-brand-accent">Comprehensive </span>Protection
+            Solutions
+          </h1>
+        </div>
+      </div>
+      <div class="h-h-spacer-3"></div>
+      <div class="h-h-spacer-2 hide-on-tablet"></div>
+      <div
+        data-animate="fade-in-small"
+        class="pretty__slider evenly perspective-top"
+      >
+        <div class="pretty__content__bg"></div>
+        <div class="pretty__buttons-wrap">
+          {
+            capabilities.map((cap, index) => (
+              <button
+                class={`pretty__button-outter${index === 0 ? " active" : ""}`}
+              >
+                <div class="pretty__button">
+                  <div class="pretty__button-inner">
+                    <div class="pretty__bg-wrap">
+                      <div class="pretty__bg opacity-40" />
+                      <div class="pretty__time-line" />
+                    </div>
+                    <div class={`pretty__icon-wrap ${cap.iconWrap}`}>
+                      <img
+                        src={cap.icon}
+                        loading="lazy"
+                        alt={cap.title}
+                        class="pretty__icon"
+                      />
+                    </div>
+                    <div class="button__text is-pretty-slider">{cap.title}</div>
+                  </div>
+                </div>
+                <div class="pretty__content-wrap">
+                  <div
+                    class={`pretty__content-inner${index === 0 ? " wider" : ""}`}
+                  >
+                    <div class="pretty__content">
+                      <div class="pretty__content-item">
+                        <h3 class="heading-style-h4-5">{cap.heading}</h3>
+                        <p class="p-body">
+                          {cap.description}
+                          <br />
+                        </p>
+                        <div class="margin__top-auto is-ems">
+                          <a
+                            aria-label="Read More"
+                            href={cap.linkUrl}
+                            class="button__borderless w-inline-block"
+                          >
+                            <div class="button__borderless-inner">
+                              <svg
+                                xmlns="http://www.w3.org/2000/svg"
+                                width="100%"
+                                viewBox="0 0 9 10"
+                                fill="none"
+                                class="arrow-parent"
+                                aria-hidden="true"
+                              >
+                                <path
+                                  fill-rule="evenodd"
+                                  clip-rule="evenodd"
+                                  d="M5.64487 5.99654L0.472656 5.99654L0.472656 4.13383L5.64487 4.13383L3.09228 1.58124L4.40942 0.264106L8.1568 4.01149C8.73874 4.59343 8.73875 5.53695 8.15681 6.1189L4.3759 9.8999L3.05876 8.58277L5.64487 5.99654Z"
+                                  fill="currentColor"
+                                  class="arrow leading"
+                                />
+                              </svg>
+                              <div class="button__text is-borderless">
+                                Learn more
+                              </div>
+                              <div class="borderles__underline" />
+                            </div>
+                          </a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="pretty__visual-wrap">
+                    <div class="pretty__visual-inner">
+                      {cap.imageUrl && (
+                        <div
+                          class={`pretty__visual${cap.visualClass ? ` ${cap.visualClass}` : ""}`}
+                        >
+                          <SmartImage
+                            src={cap.imageUrl}
+                            alt=""
+                            loading="lazy"
+                            aria-hidden="true"
+                            class="pretty__visual"
+                          />
+                        </div>
+                      )}
+                    </div>
+                  </div>
+                </div>
+              </button>
+            ))
+          }
+        </div>
+      </div>
+    </aside>
+    <div class="h-h-spacer-4"></div>
+  </div>
+</section>

@@ -1,0 +1,62 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_4429_4045)">
+<rect width="1200" height="800" fill="#66E8FA"/>
+<circle cx="155.814" cy="133.558" r="71.814" fill="#171818"/>
+<circle cx="155.814" cy="133.558" r="12.6279" fill="white"/>
+<circle cx="333.442" cy="133.558" r="71.814" fill="#171818"/>
+<circle cx="333.442" cy="133.558" r="12.6279" fill="white"/>
+<circle cx="511.07" cy="133.558" r="71.814" fill="#171818"/>
+<circle cx="511.07" cy="133.558" r="12.6279" fill="white"/>
+<circle cx="688.698" cy="133.558" r="71.814" fill="white"/>
+<circle cx="688.698" cy="133.558" r="12.6279" fill="#171818"/>
+<circle cx="866.326" cy="133.558" r="71.814" fill="#171818"/>
+<circle cx="866.326" cy="133.558" r="12.6279" fill="white"/>
+<circle cx="1043.95" cy="133.558" r="71.814" fill="white"/>
+<circle cx="1043.95" cy="133.558" r="12.6279" fill="#171818"/>
+<circle cx="155.814" cy="311.186" r="71.814" fill="#171818"/>
+<circle cx="155.814" cy="311.186" r="12.6279" fill="white"/>
+<circle cx="333.442" cy="311.186" r="71.814" fill="#171818"/>
+<circle cx="333.442" cy="311.186" r="12.6279" fill="white"/>
+<circle cx="511.07" cy="311.186" r="71.814" fill="#171818"/>
+<circle cx="511.07" cy="311.186" r="12.6279" fill="white"/>
+<circle cx="688.698" cy="311.186" r="71.814" fill="white"/>
+<circle cx="688.698" cy="311.187" r="12.6279" fill="#171818"/>
+<circle cx="866.326" cy="311.186" r="71.814" fill="white"/>
+<circle cx="866.325" cy="311.187" r="12.6279" fill="#171818"/>
+<circle cx="1043.95" cy="311.186" r="71.814" fill="#171818"/>
+<circle cx="1043.95" cy="311.186" r="12.6279" fill="white"/>
+<circle cx="155.814" cy="488.814" r="71.814" fill="#171818"/>
+<circle cx="155.814" cy="488.813" r="12.6279" fill="white"/>
+<circle cx="333.442" cy="488.814" r="71.814" fill="white"/>
+<circle cx="333.442" cy="488.813" r="12.6279" fill="#171818"/>
+<circle cx="511.07" cy="488.814" r="71.814" fill="#171818"/>
+<circle cx="511.07" cy="488.813" r="12.6279" fill="white"/>
+<circle cx="688.698" cy="488.814" r="71.814" fill="#171818"/>
+<circle cx="688.698" cy="488.813" r="23.0576" fill="white"/>
+<circle cx="866.326" cy="488.814" r="71.814" fill="#171818"/>
+<circle cx="866.326" cy="488.813" r="12.6279" fill="white"/>
+<circle cx="1043.95" cy="488.814" r="71.814" fill="white"/>
+<circle cx="1043.95" cy="488.813" r="12.6279" fill="#171818"/>
+<circle cx="155.814" cy="666.442" r="71.814" fill="white"/>
+<circle cx="155.813" cy="666.442" r="12.6279" fill="#171818"/>
+<circle cx="333.442" cy="666.442" r="71.814" fill="white"/>
+<circle cx="333.442" cy="666.442" r="12.6279" fill="#171818"/>
+<circle cx="511.07" cy="666.442" r="71.814" fill="#171818"/>
+<circle cx="511.07" cy="666.441" r="25.3506" fill="white"/>
+<circle cx="688.698" cy="666.442" r="71.814" fill="white"/>
+<circle cx="688.698" cy="666.442" r="12.6279" fill="#171818"/>
+<circle cx="866.326" cy="666.442" r="71.814" fill="white"/>
+<circle cx="866.325" cy="666.442" r="12.6279" fill="#171818"/>
+<circle cx="1043.95" cy="666.442" r="71.814" fill="#171818"/>
+<circle cx="1043.95" cy="666.441" r="12.6279" fill="white"/>
+<path d="M-49.3145 131.489H153.813V489.029L331.997 310.712H510.071V665.463" stroke="white" stroke-width="2"/>
+<path d="M866.318 -46.5156V133.036L1044.61 311.332L866.318 489.629H689.277" stroke="white" stroke-width="2"/>
+<path d="M687.486 -22.7402V134.743L864.655 311.912H687.486" stroke="#171818" stroke-width="2"/>
+<path d="M152.373 843.234V667.352H330.628V490.195" stroke="#171818" stroke-width="2"/>
+</g>
+<defs>
+<clipPath id="clip0_4429_4045">
+<rect width="1200" height="800" fill="white"/>
+</clipPath>
+</defs>
+</svg>

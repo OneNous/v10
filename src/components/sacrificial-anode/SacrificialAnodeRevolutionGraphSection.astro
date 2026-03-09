@@ -1,0 +1,105 @@
+---
+// MVNO Revolution Graph Section - extracted from reference HTML
+---
+
+<section data-section="" id="" style="" class="section">
+  <div color-mode="dark" class="padding-section">
+    <div class="h-h-spacer-4"></div>
+    <aside class="container-small">
+      <div class="flex-section centered">
+        <div class="flex-gap-0-25">
+          <div class="subtitle opacity-30">(</div>
+          <div class="subtitle">The Cost of Coil Failure</div>
+          <div class="subtitle opacity-30">)</div>
+        </div>
+        <div class="flex-vertical flex-gap-1-5 max-w-80ch">
+          <h2 data-letters-slide-up="" data-split-words="" class="text-balance">
+            Prevent Costly HVAC Coil Failures – Save Thousands in Replacement
+            Costs
+          </h2>
+          <p line-slide-up="" data-split-words="" class="p-body text-balance">
+            HVAC coil failures cost property owners <strong class="is-text-200"
+              >$850-$2,400 in out-of-pocket expenses</strong
+            > even with warranty coverage, plus 1-3 weeks without cooling during peak
+            season. The HVAC industry spends billions annually on premature coil replacements.
+            CoilShield's proven cathodic protection technology prevents these failures,
+            extending coil life by 10+ years and eliminating costly downtime. This
+            isn't just maintenance—it's protection that pays for itself.
+          </p>
+        </div>
+      </div>
+      <div class="h-h-spacer-4"></div>
+      <div class="h-h-spacer-2 hide-on-desktop"></div>
+      <div class="revolution__outter">
+        <div class="revolution__wrapper">
+          <div class="dotted-bg-wrap">
+            <div class="dotted-bg"></div>
+          </div>
+          <div class="revolution__inner">
+            {
+              [1, 2, 3, 4, 5, 6, 7, 8, 9].map((num) => (
+                <div class={`revolution_pillar is-${num}`}>
+                  <div class={`pillar-inner${num === 9 ? " is-last" : ""}`}>
+                    {num === 9 && (
+                      <div class="div-block-2">
+                        <div class="revolution__metric">2,400</div>
+                      </div>
+                    )}
+                  </div>
+                </div>
+              ))
+            }
+          </div>
+          <div class="revolution-scale">
+            {
+              [2400, 2200, 2000, 1800, 1600, 1400, 1200, 1000, 850].map(
+                (value) => (
+                  <div class="revolution__data">
+                    <div class="subtitle">{value}</div>
+                  </div>
+                ),
+              )
+            }
+          </div>
+          <div class="revolution-label">
+            <div class="subtitle is-graph-label">
+              Cost in dollars (out-of-pocket)
+            </div>
+          </div>
+        </div>
+        <div class="revolution__wrapper-years">
+          <div class="revolution__inner">
+            <div class="revolution__years first">
+              <div class="subtitle">2023</div>
+            </div>
+            <div class="revolution__years hide-on-mobile">
+              <div class="subtitle">2024</div>
+            </div>
+            <div class="revolution__years hide-on-mobile">
+              <div class="subtitle">2025</div>
+            </div>
+            <div class="revolution__years hide-on-mobile">
+              <div class="subtitle">2026</div>
+            </div>
+            <div class="revolution__years">
+              <div class="subtitle">2027<br /></div>
+            </div>
+            <div class="revolution__years hide-on-mobile">
+              <div class="subtitle">2028</div>
+            </div>
+            <div class="revolution__years hide-on-mobile">
+              <div class="subtitle">2029</div>
+            </div>
+            <div class="revolution__years hide-on-mobile">
+              <div class="subtitle">2030</div>
+            </div>
+            <div class="revolution__years last">
+              <div class="subtitle">2031</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </aside>
+    <div class="h-h-spacer-4"></div>
+  </div>
+</section>

@@ -1,0 +1,177 @@
+---
+import { productShowcase } from "@data/productShowcase";
+import SectionHeader from "@components/shared/SectionHeader.astro";
+import SmartImage from "@components/shared/SmartImage.astro";
+import { CONTAINER_WIDTHS } from "@config/constants";
+
+// Sticky card visuals: chatgpt/2 SVGs in order (sticky1 = first, sticky4 = last) for GSAP
+const stickyCardImages = [
+  "/assets/images/chatgpt/2/sticky1.svg",
+  "/assets/images/chatgpt/2/sticky2.svg",
+  "/assets/images/chatgpt/2/sticky3.svg",
+  "/assets/images/chatgpt/2/sticky4.svg",
+];
+---
+
+<section class="section section-sticky-cards">
+  <div color-mode="dark" class="padding-section">
+    <div class="section-spacer"></div>
+    <aside class="container-small">
+      <SectionHeader
+        subtitle="Prevention Beats Replacement"
+        heading="The CoilShield Value Proposition"
+        description="It's not about avoiding warranty claims—it's about never needing that warranty claim in the first place. Prevention beats replacement, even when someone else pays for the part. Never spend two weeks without AC. Never write a check for $1,000+ in labor and refrigerant. Never lie awake at 3 AM in a pool of sweat."
+        maxWidth={CONTAINER_WIDTHS.medium}
+        headingClass="text-center"
+        descriptionClass="text-center"
+      />
+      <div class="spacer-3"></div>
+      <div class="spacer-2 hide-on-tablet mt-2em"></div>
+      <div class="sticky__card-wrap">
+        {
+          productShowcase.map((feature, index) => (
+            <div class="sticky-card">
+              <div
+                class={`large__card${feature.reversed && feature.reversedClasses ? ` ${feature.reversedClasses.split(" ")[0]}` : ""}`}
+              >
+                <div
+                  class={`col-33${feature.reversed && feature.reversedClasses ? ` ${feature.reversedClasses.split(" ")[1]}` : ""}`}
+                >
+                  <div
+                    data-card-info-variant="large-card"
+                    id=""
+                    color-mode=""
+                    data-animate=""
+                    class="et__card w-variant-f1ef21be-a35c-50f3-636f-dc12a20ed685"
+                  >
+                    <div class="flex-vertical flex-gap-0-5 z-index-1">
+                      <h3 class="heading-style-h5" style={feature.titleStyle}>
+                        <div set:html={feature.title} />
+                      </h3>
+                      <p
+                        class={`is--short p-small${feature.reversed ? " text-balance" : ""}`}
+                        set:html={feature.description}
+                      />
+                    </div>
+                    <div class="flex-gap-0-5">
+                      <div class="p-mono-large w-variant-f1ef21be-a35c-50f3-636f-dc12a20ed685">
+                        {feature.number}
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div
+                  class={`col-66${feature.reversed && feature.reversedClasses ? ` ${feature.reversedClasses.split(" ")[2]}` : ""}`}
+                >
+                  <div
+                    class={`visual__el with-bg${feature.reversed && feature.reversedClasses ? ` ${feature.reversedClasses.split(" ")[3]}` : ""}`}
+                  >
+                    <div class="dotted-bg-wrap is-rounded">
+                      <div class="dotted-bg" />
+                    </div>
+                    <div
+                      class={`large-card-inner__visual_el${feature.reversed && feature.reversedClasses ? ` ${feature.reversedClasses.split(" ")[4]}` : ""}`}
+                    >
+                      <div
+                        class={`visual__el-wrap${feature.reversed && feature.reversedClasses ? ` ${feature.reversedClasses.split(" ")[5]}` : ""}`}
+                      >
+                        {feature.imageUrl && (
+                          <SmartImage
+                            src={feature.imageUrl}
+                            alt=""
+                            class="image_test hide-on-desktop"
+                            loading="lazy"
+                            sizes="(max-width: 1200px) 100vw, 1200px"
+                          />
+                        )}
+                        <div class="sticky-card__visual-wrap">
+                          <div class="sticky-card__visual is-stack">
+                            <img
+                              src={stickyCardImages[index]}
+                              alt=""
+                              loading="lazy"
+                              class="sticky-card__img w-full h-full"
+                            />
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="sticky-card-overlay" />
+            </div>
+          ))
+        }
+      </div>
+    </aside>
+    <div class="section-spacer"></div>
+  </div>
+</section>
+
+<style>
+  /* Hard fallback for sticky stack behavior (avoids container-query/breakpoint var mismatches). */
+  @media screen and (min-width: 1024px) {
+    .section.section-sticky-cards {
+      min-height: auto;
+      overflow: visible !important;
+    }
+
+    .section.section-sticky-cards > .padding-section {
+      position: relative !important;
+      inset: auto !important;
+      height: auto !important;
+      min-height: 100vh !important;
+      overflow: visible !important;
+    }
+
+    .section.section-sticky-cards
+      .sticky-card:has(.sticky-card__visual-wrap)
+      .image_test.hide-on-desktop {
+      display: none !important;
+      visibility: hidden !important;
+      opacity: 0 !important;
+      pointer-events: none !important;
+    }
+
+    .section.section-sticky-cards .sticky-card {
+      position: sticky !important;
+      top: 6em !important;
+      transform-origin: 50% 0 !important;
+    }
+
+    .section.section-sticky-cards .sticky-card:nth-child(1) {
+      z-index: 1;
+    }
+    .section.section-sticky-cards .sticky-card:nth-child(2) {
+      z-index: 2;
+    }
+    .section.section-sticky-cards .sticky-card:nth-child(3) {
+      z-index: 3;
+    }
+    .section.section-sticky-cards .sticky-card:nth-child(4) {
+      z-index: 4;
+    }
+
+    .section.section-sticky-cards .sticky__card-wrap {
+      display: flex !important;
+      flex-flow: column !important;
+      grid-column-gap: 2.5em !important;
+      grid-row-gap: 2.5em !important;
+      position: relative !important;
+    }
+
+    .section.section-sticky-cards .sticky-card .sticky-card-overlay {
+      position: absolute !important;
+      inset: 0% !important;
+      z-index: 1 !important;
+    }
+  }
+
+  @media screen and (max-width: 1023px) {
+    .section.section-sticky-cards .sticky-card {
+      position: relative !important;
+      top: auto !important;
+    }
+  }
+</style>

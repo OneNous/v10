@@ -1,0 +1,216 @@
+---
+import { Image } from "astro:assets";
+import { getImage } from "@utils/getImage";
+
+const mapImg = getImage("graphics/67b5b9ca8b12c60a4f5396ac_MapEt.png");
+const bulgariaImg = getImage("graphics/67ae56fd9566892a16c46353_Bulgaria.png");
+const italyImg = getImage("graphics/67ae56fd4e72335d36a1b8a9_Italy.png");
+const belgiumImg = getImage("graphics/67c6d8ea8ac4f8963733b10c_BelgiumPinn.png");
+const serbiaImg = getImage("graphics/67c6d9a6e3d846f31d1ee5fb_SerbiaPin.png");
+const usaImg = getImage("graphics/67ae56fd4db8cc6d269b3b4f_USA.png");
+
+const locations = [
+  {
+    id: "bulgaria",
+    country: "Bulgaria",
+    location: "38B Cherkovna St. Oborishte, Sofia 1505, Bulgaria",
+    locationUrl: "https://maps.app.goo.gl/efXGhBJGNGzKqrr48",
+    email: "bulgaria@coilshield.com",
+    emailEncoded: "9cf5f2faf3dcf9fafaf3eee8f9f0b2fff3f1",
+  },
+  {
+    id: "serbia",
+    country: "Serbia",
+    location: "4 Beogradskog Bataljona St. Beograd 11030, Serbia",
+    locationUrl: "https://maps.app.goo.gl/jVj63qArEpMmUibu7",
+    email: "serbia@coilshield.com",
+    emailEncoded: "91f8fff7fed1f4f7f7fee3e5f4fdbff2fefc",
+  },
+  {
+    id: "italy",
+    country: "Italy",
+    location: "8 Biancamano Sq. Milano 20121 MI, Italy",
+    locationUrl: "https://maps.app.goo.gl/zagp28azMk3qr4h97",
+    email: "italy@coilshield.com",
+    emailEncoded: "85ecebe3eac5e0e3e3eaf7f1e0e9abe6eae8",
+  },
+  {
+    id: "belgium",
+    country: "Belgium",
+    location: "177 Chausse de la Hulpe, Brussels, Belgium",
+    locationUrl: "https://maps.app.goo.gl/RJZWqRQa2sB25r1T6",
+    email: "belgium@coilshield.com",
+    emailEncoded: "c7aea9a1a887a2a1a1a8b5b3a2abe9a4a8aa",
+  },
+  {
+    id: "usa",
+    country: "USA",
+    location: "506 Inglewood Ave So, St. Louis Park, MN 55416",
+    locationUrl: "https://maps.app.goo.gl/W8pUHSuFV7gHkRuc6",
+    email: "usa@coilshield.com",
+    emailEncoded: "cda4a3aba28da8ababa2bfb9a8a1e3aea2a0",
+  },
+];
+---
+
+<div color-mode="dark" class="contact__map">
+  <div data-show="false" class="map__info-wrapper">
+    <div
+      data-cursor="close"
+      data-close="map-info"
+      circle-close=""
+      class="map__overlay"
+    >
+    </div>
+    <div color-mode="grey" class="map__collection w-dyn-list">
+      <div role="list" class="map__list w-dyn-items">
+        {
+          locations.map((loc) => (
+            <div
+              data-show="false"
+              data-location={loc.id}
+              role="listitem"
+              class="map__item w-dyn-item"
+            >
+              <div class="flex-vertical flex-gap-3">
+                <h3 class="heading-style-h4">{loc.country}</h3>
+                <div class="separator opacity-02" />
+                <div class="flex-vertical flex-gap-0-5">
+                  <div class="subtitle">Location</div>
+                  <a
+                    href={loc.locationUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="flex-vertical flex-gap-0-5 w-inline-block"
+                  >
+                    <div class="p-body is__map_link text-balance">
+                      {loc.location}
+                    </div>
+                  </a>
+                </div>
+                <div class="flex-vertical flex-gap-0-5">
+                  <div class="subtitle">contact us</div>
+                  <a
+                    href={`/cdn-cgi/l/email-protection#${loc.emailEncoded}`}
+                    class="flex-vertical flex-gap-0-5 w-inline-block"
+                  >
+                    <div class="p-body is__map_link">
+                      <span
+                        class="__cf_email__"
+                        data-cfemail={loc.emailEncoded}
+                      >
+                        {loc.email}
+                      </span>
+                    </div>
+                  </a>
+                </div>
+                <div data-close="map-info" class="close__map">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="100%"
+                    viewBox="0 0 17 17"
+                    fill="none"
+                    class="map__close-x"
+                  >
+                    <path
+                      fill-rule="evenodd"
+                      clip-rule="evenodd"
+                      d="M9.68399 8.2621L16.3286 1.61694L14.9143 0.202787L8.26972 6.84795L1.62509 0.203857L0.210938 1.61813L6.85556 8.26222L0.210938 14.9074L1.62521 16.3215L8.26983 9.67638L14.9155 16.3215L16.3297 14.9073L9.68399 8.2621Z"
+                      fill="currentColor"
+                    />
+                  </svg>
+                  <div class="close__bg" />
+                </div>
+              </div>
+            </div>
+          ))
+        }
+      </div>
+    </div>
+  </div>
+
+  <div data-enter="false" data-shape="circle" class="globe">
+    <div class="globe__container">
+      <div class="globe__map">
+        <Image
+          src={mapImg}
+          alt="World map showing CoilShield office locations"
+          loading="lazy"
+          decoding="async"
+          format="webp"
+          quality={80}
+        />
+      </div>
+      <div class="globe__tooltips w-embed">
+        <svg
+          width="2957"
+          height="1430"
+          viewBox="0 0 2957 1430"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <g id="tooltips">
+            <rect
+              id="frame"
+              width="2956.22"
+              height="1430"
+              fill="#D9D9D9"
+              fill-opacity="0.25"></rect>
+            <rect
+              id="usa"
+              x="516"
+              y="445"
+              width="116"
+              height="50"
+              fill="#D9D9D9"></rect>
+            <rect
+              id="belgium"
+              x="1171"
+              y="289"
+              width="178"
+              height="48"
+              fill="#D9D9D9"></rect>
+            <rect
+              id="italy"
+              x="1320"
+              y="401"
+              width="146"
+              height="48"
+              fill="#D9D9D9"></rect>
+            <rect
+              id="serbia"
+              x="1406"
+              y="279"
+              width="162"
+              height="48"
+              fill="#D9D9D9"></rect>
+            <rect
+              id="bulgaria"
+              x="1511"
+              y="350"
+              width="194"
+              height="48"
+              fill="#D9D9D9"></rect>
+          </g>
+        </svg>
+      </div>
+      <div class="globe__countries">
+        <div data-country="bulgaria" class="country">
+          <Image src={bulgariaImg} alt="Bulgaria" loading="lazy" decoding="async" format="webp" quality={80} />
+        </div>
+        <div data-country="italy" class="country">
+          <Image src={italyImg} alt="Italy" loading="lazy" decoding="async" format="webp" quality={80} />
+        </div>
+        <div data-country="belgium" class="country">
+          <Image src={belgiumImg} alt="Belgium" loading="lazy" decoding="async" format="webp" quality={80} />
+        </div>
+        <div data-country="serbia" class="country">
+          <Image src={serbiaImg} alt="Serbia" loading="lazy" decoding="async" format="webp" quality={80} />
+        </div>
+        <div data-country="usa" class="country">
+          <Image src={usaImg} alt="USA" loading="lazy" decoding="async" format="webp" quality={80} />
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

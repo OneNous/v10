@@ -1,0 +1,80 @@
+---
+/**
+ * Shared icon/info card component.
+ * Replaces repeated inline markup using data-card-info-variant.
+ */
+type CardInfoVariant = "icon-card" | "large-card";
+
+interface Props {
+  variant?: CardInfoVariant;
+  iconSrc?: string;
+  heading: string;
+  description?: string;
+  animate?: string;
+  colorMode?: string;
+  iconBgClass?: string;
+  class?: string;
+  /** Webflow variant hash class — preserved for CSS compatibility during migration */
+  wVariantClass?: string;
+}
+
+const {
+  variant = "icon-card",
+  iconSrc,
+  heading,
+  description,
+  animate = "",
+  colorMode = "",
+  iconBgClass = "",
+  class: className = "",
+  wVariantClass = "w-variant-c18c063d-89fb-d187-e067-5327cfda8649",
+} = Astro.props;
+
+const cardClasses = ["cs__card", wVariantClass, className]
+  .filter(Boolean)
+  .join(" ");
+const iconWrapClasses = ["card__icon-wrap", wVariantClass]
+  .filter(Boolean)
+  .join(" ");
+const iconBgClasses = ["card__icon-bg", iconBgClass, wVariantClass]
+  .filter(Boolean)
+  .join(" ");
+---
+
+<div
+  data-card-info-variant={variant}
+  id=""
+  color-mode={colorMode}
+  data-animate={animate}
+  class={cardClasses}
+>
+  {
+    iconSrc && variant === "icon-card" && (
+      <div class={iconWrapClasses}>
+        <div
+          id=""
+          style="background-color: var(--color--background-secondary);"
+          class={iconBgClasses}
+        />
+        <img
+          src={iconSrc}
+          loading="lazy"
+          alt=""
+          aria-hidden="true"
+          class="icon__svg"
+        />
+      </div>
+    )
+  }
+  <div class="flex-vertical flex-gap-0-5 relative z-1">
+    <h3 class="heading-style-h5">
+      <div set:html={heading} />
+    </h3>
+    {
+      description && (
+        <p class="max-w-60ch p-small text-balance">{description}</p>
+      )
+    }
+    <slot />
+  </div>
+</div>

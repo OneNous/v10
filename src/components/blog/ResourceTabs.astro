@@ -1,0 +1,59 @@
+---
+interface Props {
+  currentTab: "blog" | "reviews" | "faq" | "news";
+}
+
+const { currentTab } = Astro.props;
+---
+
+<section color-mode="dark" class="section">
+  <div style="background: var(--color--faded)" class="padding-section">
+    <div class="h-h-spacer-8"></div>
+    <div class="h-h-spacer-4"></div>
+    <aside class="container-small">
+      <div data-resources="nav-resources" data-hero="" class="container-inner">
+        <div class="flex-section">
+          <div class="tabs-wrap">
+            <div class="tab__single">
+              <a
+                href="/categories/blog"
+                aria-current={currentTab === "blog" ? "page" : undefined}
+                class={`tab__link-single w-inline-block${currentTab === "blog" ? " w--current" : ""}`}
+              >
+                <div class="button__text is-borderless">Blog</div>
+                <div class="tab__active-bg-wrap">
+                  <div class="tab__active-bg"></div>
+                </div>
+              </a>
+            </div>
+            <div class="tab__single">
+              <a
+                href="/case-studies"
+                aria-current={currentTab === "reviews" ? "page" : undefined}
+                class={`tab__link-single w-inline-block${currentTab === "reviews" ? " w--current" : ""}`}
+              >
+                <div class="button__text is-borderless">Reviews</div>
+                <div class="tab__active-bg-wrap">
+                  <div class="tab__active-bg"></div>
+                </div>
+              </a>
+            </div>
+            <div class="tab__single">
+              <a
+                href="/faq"
+                aria-current={currentTab === "faq" ? "page" : undefined}
+                class={`tab__link-single w-inline-block${currentTab === "faq" ? " w--current" : ""}`}
+              >
+                <div class="button__text is-borderless">FAQ</div>
+                <div class="tab__active-bg-wrap">
+                  <div class="tab__active-bg"></div>
+                </div>
+              </a>
+            </div>
+          </div>
+          <div class="h-h-spacer-2"></div>
+        </div>
+      </div>
+    </aside>
+  </div>
+</section>

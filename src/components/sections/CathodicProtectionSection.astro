@@ -1,0 +1,152 @@
+---
+import ResponsiveBentoLayout from "@components/shared/ResponsiveBentoLayout.astro";
+
+interface BentoCard {
+  row: number;
+  col: string;
+  title: string;
+  description: string;
+  riveUrl: string;
+  imageUrl: string;
+  wrapperClass?: string;
+}
+
+const bentoCards: BentoCard[] = [
+  {
+    row: 1,
+    col: "33",
+    title: "Passive Protection",
+    description:
+      "Sacrificial anode systems work automatically with no power required. Magnesium anode has an electrochemical potential of -1.6 volts, making it strongly 'anodic' compared to both aluminum and copper. When you connect magnesium to your coil system, the magnesium corrodes instead.",
+    riveUrl:
+      "/assets/images/graphics/67eabe04512ce29a391f1c8f_home___bento___launch.riv",
+    imageUrl: "/assets/images/icons/67ac7c3f85e907f8edb90b8b_LaunchBento.svg",
+  },
+  {
+    row: 1,
+    col: "66",
+    title: "<strong>Active Control</strong>",
+    description:
+      "ICCP systems provide precise, adjustable protection with real-time monitoring. External power supply drives protective current through an inert anode, allowing precise control of protection levels. Works even in challenging conditions where sacrificial systems might struggle.",
+    riveUrl: "/assets/images/graphics/home___bento___business_plan (1).riv",
+    imageUrl: "/assets/images/icons/67ac7bd0f7cbce9d93123833_BP mobile.svg",
+    wrapperClass: "is-bigger",
+  },
+  {
+    row: 2,
+    col: "66",
+    title: "<strong>Self-Regulating Protection</strong>",
+    description:
+      "CoilShield's protection activates automatically when the coil is wet—which is exactly when corrosion occurs. Dry coil = no electrolyte = no corrosion = protection not needed. Wet coil = electrolyte present = corrosion possible = protection active. The system is inherently self-regulating.",
+    riveUrl:
+      "/assets/images/graphics/67eabe04a9adbc4bb69179e2_home___bento___performance.riv",
+    imageUrl:
+      "/assets/images/icons/67ac7f33c64c18598e9358be_Performance Mobile.svg",
+    wrapperClass: "is-bigger",
+  },
+  {
+    row: 2,
+    col: "33",
+    title: "<strong>10+ Year Lifespan</strong>",
+    description:
+      "Long-lasting protection that extends coil life well beyond typical replacement cycles. The same technology protecting trillions of dollars of infrastructure worldwide. Every new ship, every major pipeline, every underground tank uses the same electrochemical principles.",
+    riveUrl:
+      "/assets/images/graphics/67eba32013c4292f5dbd55b0_home___bento___cost (2).riv",
+    imageUrl: "/assets/images/icons/67ac802e9b2b1323a3ce791e_Metric.svg",
+  },
+  {
+    row: 3,
+    col: "33",
+    title: "<strong>Easy Installation</strong>",
+    description:
+      "Installs on the suction line—accessible without disassembling the air handler. No system modifications, no refrigerant handling, no electrical work (for sacrificial systems). Straightforward for any qualified HVAC technician.",
+    riveUrl:
+      "/assets/images/graphics/67eabe044ccd47ce4732cded_home___bento___chat (2).riv",
+    imageUrl: "/assets/images/graphics/67ad2c16477bce360a1f5e32_ChatMob.webp",
+  },
+  {
+    row: 3,
+    col: "66",
+    title: "<strong>Proven Technology</strong>",
+    description:
+      "The global cathodic protection market exceeds $5 billion annually. This isn't experimental technology. This isn't theoretical chemistry. This is proven engineering that prevents corrosion on trillions of dollars of infrastructure worldwide.",
+    riveUrl:
+      "/assets/images/graphics/67eabe04b8befb8a3707dc96_home___bento___flexibility.riv",
+    imageUrl:
+      "/assets/images/icons/67ac8744fcbaf9f6c913621a_FlexibilityMob.svg",
+    wrapperClass: "is-bigger",
+  },
+];
+---
+
+<section class="section">
+  <div color-mode="grey" data-padding="" class="padding-section">
+    <div class="h-h-spacer-4"></div>
+    <aside class="container-small">
+      <div class="flex-section centered">
+        <div data-animate="stagger-subtitle" class="flex-gap-0-25">
+          <div class="subtitle opacity-30">(</div>
+          <div class="subtitle">The Science That Stops Corrosion Cold</div>
+          <div class="subtitle opacity-30">)</div>
+        </div>
+        <div class="flex-vertical flex-gap-1-5 max-w-60ch">
+          <h2
+            data-letters-slide-up=""
+            data-split-words=""
+            class="section__heading text-balance text-center"
+          >
+            200 Years of
+            <span class="text-brand-accent">Proven Technology</span>
+          </h2>
+          <p
+            line-slide-up=""
+            data-split-words=""
+            class="p-body text-balance text-center"
+          >
+            In 1824, Sir Humphry Davy solved copper ship hull corrosion by
+            attaching blocks of iron. The iron corroded instead of the
+            copper—sacrificing itself to protect the valuable hull. Two hundred
+            years later, this same technology protects every oil pipeline, every
+            ship's hull, and now your HVAC coils. The global cathodic protection
+            market exceeds $5 billion annually.
+          </p>
+        </div>
+      </div>
+      <div class="h-h-spacer-3"></div>
+      <div class="h-h-spacer-3 hide-on-tablet"></div>
+      <ResponsiveBentoLayout>
+        {
+          [1, 2, 3].map((rowNum) => (
+            <div class="cards__holder is-bento">
+              <div class="cards__inner">
+                {bentoCards
+                  .filter((card) => card.row === rowNum)
+                  .map((card) => (
+                    <div class={`col-${card.col} is-bento`}>
+                      <div
+                        id=""
+                        color-mode=""
+                        data-animate=""
+                        class="et__card is__bento"
+                      >
+                        <div class="flex-vertical flex-gap-0-5 relative z-1 bento-13">
+                          <h3 class="heading-style-h5">
+                            <div set:html={card.title} />
+                          </h3>
+                          <p
+                            class="max-w-60ch p-small"
+                            set:html={card.description}
+                          />
+                        </div>
+                      </div>
+                    </div>
+                  ))}
+              </div>
+            </div>
+          ))
+        }
+      </ResponsiveBentoLayout>
+    </aside>
+    <div class="h-h-spacer-4"></div>
+  </div>
+</section>

@@ -1,0 +1,82 @@
+---
+/**
+ * OptimizedImage Component
+ * Enhanced image component with WebP support, srcset, lazy loading, and proper attributes
+ * Use this instead of regular <img> tags for better performance and accessibility
+ */
+interface Props {
+  /** Image source URL */
+  src: string;
+  /** Alt text (required for accessibility) */
+  alt: string;
+  /** Width in pixels */
+  width?: number;
+  /** Height in pixels */
+  height?: number;
+  /** Loading strategy - defaults to lazy */
+  loading?: "lazy" | "eager";
+  /** CSS classes */
+  class?: string;
+  /** Sizes attribute for responsive images */
+  sizes?: string;
+  /** Decorative image (hides from screen readers) */
+  decorative?: boolean;
+  /** Fetch priority hint */
+  fetchpriority?: "high" | "low" | "auto";
+  /** WebP version (if available) */
+  webpSrc?: string;
+  /** AVIF version (if available, best compression) */
+  avifSrc?: string;
+  /** 2x/3x retina versions */
+  src2x?: string;
+  src3x?: string;
+}
+
+const {
+  src,
+  alt,
+  width,
+  height,
+  loading = "lazy",
+  class: className = "",
+  sizes,
+  decorative = false,
+  fetchpriority,
+  webpSrc,
+  avifSrc,
+  src2x,
+  src3x,
+} = Astro.props;
+
+// Build srcset for responsive/retina images
+let srcset = "";
+if (src2x || src3x) {
+  const parts: string[] = [];
+  parts.push(`${src} 1x`);
+  if (src2x) parts.push(`${src2x} 2x`);
+  if (src3x) parts.push(`${src3x} 3x`);
+  srcset = parts.join(", ");
+}
+
+// Default sizes if not provided
+const defaultSizes = sizes || (width ? `${width}px` : "100vw");
+---
+
+<picture>
+  {avifSrc && <source srcset={avifSrc} type="image/avif" />}
+  {webpSrc && <source srcset={webpSrc} type="image/webp" />}
+  <img
+    src={src}
+    alt={decorative ? "" : alt}
+    width={width}
+    height={height}
+    loading={loading}
+    decoding="async"
+    class={className}
+    sizes={defaultSizes}
+    srcset={srcset || undefined}
+    fetchpriority={fetchpriority}
+    aria-hidden={decorative}
+    {...decorative && { role: "presentation" }}
+  />
+</picture>

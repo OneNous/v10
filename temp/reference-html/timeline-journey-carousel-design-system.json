@@ -1,0 +1,1113 @@
+{
+  "designSystem": {
+    "name": "Timeline Journey Carousel",
+    "description": "A horizontal scrolling timeline carousel displaying process phases with progress tracking, colored icon badges, and smooth scroll interactions",
+
+    "colors": {
+      "backgrounds": {
+        "page": "#2A2F35",
+        "card": "#363C42",
+        "cardBorder": "rgba(255, 255, 255, 0.05)",
+        "cardHover": "#3F4449"
+      },
+      "iconBadges": {
+        "pink": {
+          "background": "#FFB8C9",
+          "icon": "#2D3339"
+        },
+        "yellow": {
+          "background": "#FFD699",
+          "icon": "#2D3339"
+        },
+        "limeGreen": {
+          "background": "#D4F5A8",
+          "icon": "#2D3339"
+        },
+        "cyan": {
+          "background": "#A0F5F5",
+          "icon": "#2D3339"
+        },
+        "purple": {
+          "background": "#D8B5FF",
+          "icon": "#2D3339"
+        }
+      },
+      "progressBar": {
+        "track": "#3F4449",
+        "fill": "#66e8fa",
+        "gradient": "linear-gradient(90deg, #66e8fa 0%, #4DD4D4 100%)"
+      },
+      "text": {
+        "heading": "#FFFFFF",
+        "body": "#B8C5D3",
+        "muted": "#6B7280",
+        "label": "#9CA3AF"
+      },
+      "indicators": {
+        "dot": "#FFFFFF",
+        "dotActive": "#66e8fa"
+      },
+      "navigation": {
+        "dropdownIconColor": "#66e8fa",
+        "menuDotsColor": "#6B7280",
+        "separatorColor": "rgba(255, 255, 255, 0.08)"
+      }
+    },
+
+    "interactionStates": {
+      "cursor": {
+        "default": "auto",
+        "pointer": {
+          "elements": ["cards", "navigation-buttons", "phase-cards"],
+          "cursor": "pointer"
+        },
+        "grab": {
+          "elements": ["timeline-carousel"],
+          "cursor": "grab",
+          "active": "grabbing"
+        },
+        "notAllowed": {
+          "elements": ["disabled-buttons"],
+          "cursor": "not-allowed"
+        }
+      },
+      "focus": {
+        "global": {
+          "outlineColor": "#66e8fa",
+          "outlineWidth": "2px",
+          "outlineOffset": "2px",
+          "outlineStyle": "solid"
+        },
+        "cards": {
+          "focusVisible": {
+            "borderColor": "#66e8fa",
+            "boxShadow": "0 0 0 3px rgba(95, 227, 227, 0.3)",
+            "outline": "none"
+          }
+        },
+        "navigationButtons": {
+          "focusVisible": {
+            "outline": "2px solid #66e8fa",
+            "outlineOffset": "2px"
+          }
+        },
+        "ctaButton": {
+          "focusVisible": {
+            "outline": "2px solid #2D3339",
+            "outlineOffset": "2px",
+            "boxShadow": "0 0 0 4px rgba(95, 227, 227, 0.4)"
+          }
+        }
+      },
+      "disabled": {
+        "buttons": {
+          "opacity": 0.4,
+          "cursor": "not-allowed",
+          "pointerEvents": "none"
+        }
+      },
+      "hover": {
+        "cards": {
+          "borderColor": "rgba(255, 255, 255, 0.08)",
+          "transform": "translateY(-4px)",
+          "transition": "all 300ms ease-out"
+        },
+        "navigationButtons": {
+          "background": "rgba(255, 255, 255, 0.05)",
+          "color": "#FFFFFF"
+        },
+        "ctaButton": {
+          "background": "#4DD4D4",
+          "boxShadow": "0 6px 16px rgba(95, 227, 227, 0.35)",
+          "transform": "translateY(-2px)"
+        }
+      },
+      "active": {
+        "cards": {
+          "transform": "translateY(-2px) scale(0.98)"
+        },
+        "buttons": {
+          "transform": "scale(0.95)"
+        }
+      }
+    },
+
+    "accessibility": {
+      "reducedMotion": {
+        "query": "@media (prefers-reduced-motion: reduce)",
+        "overrides": {
+          "animations": "none",
+          "transitions": "none",
+          "scrollBehavior": "auto",
+          "transform": "none",
+          "exceptions": {
+            "opacityFades": true
+          }
+        }
+      },
+      "textSelection": {
+        "backgroundColor": "rgba(95, 227, 227, 0.3)",
+        "color": "#FFFFFF"
+      },
+      "ariaLabels": {
+        "timeline": "MVNO launch journey timeline",
+        "progressBar": "Journey progress indicator",
+        "phaseCard": "Phase {number}: {title}",
+        "navigation": "Main navigation menu"
+      },
+      "focusManagement": {
+        "skipToContent": {
+          "display": "Show on focus",
+          "background": "#66e8fa",
+          "color": "#2D3339"
+        }
+      }
+    },
+
+    "typography": {
+      "fontFamily": {
+        "primary": "-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, sans-serif",
+        "mono": "'SF Mono', 'Monaco', 'Courier New', monospace"
+      },
+      "scale": {
+        "heroHeading": {
+          "fontSize": "72px",
+          "lineHeight": "1.1",
+          "fontWeight": "700",
+          "letterSpacing": "-0.02em",
+          "color": "#FFFFFF"
+        },
+        "heroSubheading": {
+          "fontSize": "20px",
+          "lineHeight": "1.6",
+          "fontWeight": "400",
+          "letterSpacing": "0",
+          "color": "#B8C5D3"
+        },
+        "overline": {
+          "fontSize": "11px",
+          "lineHeight": "1.2",
+          "fontWeight": "600",
+          "letterSpacing": "0.15em",
+          "textTransform": "uppercase",
+          "color": "#6B7280"
+        },
+        "cardTitle": {
+          "fontSize": "24px",
+          "lineHeight": "1.3",
+          "fontWeight": "600",
+          "letterSpacing": "-0.01em",
+          "color": "#FFFFFF"
+        },
+        "cardBody": {
+          "fontSize": "16px",
+          "lineHeight": "1.6",
+          "fontWeight": "400",
+          "letterSpacing": "0",
+          "color": "#B8C5D3"
+        },
+        "progressLabel": {
+          "fontSize": "11px",
+          "lineHeight": "1",
+          "fontWeight": "600",
+          "letterSpacing": "0.1em",
+          "textTransform": "uppercase",
+          "color": "#6B7280",
+          "fontFamily": "'SF Mono', monospace"
+        }
+      }
+    },
+
+    "spacing": {
+      "section": {
+        "paddingTop": "80px",
+        "paddingBottom": "120px",
+        "paddingX": "80px"
+      },
+      "carousel": {
+        "gap": "24px",
+        "scrollPadding": "80px"
+      },
+      "card": {
+        "padding": "48px 40px",
+        "gap": "24px"
+      },
+      "progressBar": {
+        "marginTop": "80px",
+        "marginBottom": "40px"
+      }
+    },
+
+    "borderRadius": {
+      "card": "24px",
+      "iconBadge": "20px",
+      "progressBar": "2px"
+    },
+
+    "shadows": {
+      "card": "0 4px 16px rgba(0, 0, 0, 0.1)",
+      "cardHover": "0 8px 24px rgba(0, 0, 0, 0.15)",
+      "iconBadge": "0 2px 8px rgba(0, 0, 0, 0.08)",
+      "precise": {
+        "card": {
+          "default": {
+            "offsetX": "0px",
+            "offsetY": "4px",
+            "blurRadius": "16px",
+            "spreadRadius": "0px",
+            "color": "rgba(0, 0, 0, 0.1)"
+          },
+          "hover": {
+            "offsetX": "0px",
+            "offsetY": "8px",
+            "blurRadius": "24px",
+            "spreadRadius": "0px",
+            "color": "rgba(0, 0, 0, 0.15)"
+          }
+        },
+        "iconBadge": {
+          "offsetX": "0px",
+          "offsetY": "2px",
+          "blurRadius": "8px",
+          "spreadRadius": "0px",
+          "color": "rgba(0, 0, 0, 0.08)"
+        },
+        "stickyNavigation": {
+          "offsetX": "0px",
+          "offsetY": "8px",
+          "blurRadius": "32px",
+          "spreadRadius": "0px",
+          "color": "rgba(0, 0, 0, 0.3)"
+        },
+        "ctaButton": {
+          "offsetX": "0px",
+          "offsetY": "4px",
+          "blurRadius": "12px",
+          "spreadRadius": "0px",
+          "color": "rgba(95, 227, 227, 0.25)"
+        },
+        "ctaButtonHover": {
+          "offsetX": "0px",
+          "offsetY": "6px",
+          "blurRadius": "16px",
+          "spreadRadius": "0px",
+          "color": "rgba(95, 227, 227, 0.35)"
+        }
+      }
+    },
+
+    "zIndexSystem": {
+      "base": 1,
+      "cards": 10,
+      "iconBadges": 15,
+      "progressBar": 20,
+      "dotIndicator": 25,
+      "stickyNavigation": 100,
+      "dropdown": 200,
+      "modal": 1000
+    },
+
+    "backdropFilters": {
+      "cards": {
+        "blur": "10px",
+        "saturation": "100%"
+      },
+      "stickyNavigation": {
+        "blur": "20px",
+        "background": "rgba(45, 51, 57, 0.95)",
+        "saturation": "100%"
+      }
+    },
+
+    "scrollConfiguration": {
+      "scrollSnapType": "x proximity",
+      "scrollSnapAlign": "start",
+      "scrollBehavior": "smooth",
+      "scrollPadding": "80px",
+      "overflowX": "auto",
+      "overflowY": "hidden",
+      "webkitOverflowScrolling": "touch",
+      "horizontalWheelScroll": true
+    },
+
+    "transformOrigins": {
+      "cardHover": {
+        "origin": "center center",
+        "transform": "translateY(-4px)"
+      },
+      "ctaButtonHover": {
+        "origin": "center center",
+        "transform": "translateY(-2px)"
+      },
+      "buttonActive": {
+        "origin": "center center",
+        "transform": "scale(0.95)"
+      },
+      "iconFloat": {
+        "origin": "center center",
+        "animation": "float 2.5s ease-in-out infinite"
+      },
+      "modalEntrance": {
+        "origin": "center center",
+        "transform": "scale(0.95)"
+      }
+    },
+
+    "transitionTimings": {
+      "cardHover": {
+        "duration": "300ms",
+        "easing": "ease-out",
+        "properties": ["transform", "border-color", "box-shadow"]
+      },
+      "cardEntrance": {
+        "duration": "600ms",
+        "easing": "cubic-bezier(0.25, 0.1, 0.25, 1)",
+        "properties": ["opacity", "transform"]
+      },
+      "navigationButtonHover": {
+        "duration": "200ms",
+        "easing": "ease-out",
+        "properties": ["background-color", "color"]
+      },
+      "ctaButtonHover": {
+        "duration": "250ms",
+        "easing": "ease-out",
+        "properties": ["background-color", "box-shadow", "transform"]
+      },
+      "progressBarFill": {
+        "duration": "300ms",
+        "easing": "cubic-bezier(0.25, 0.1, 0.25, 1)",
+        "property": "width"
+      },
+      "dotIndicator": {
+        "duration": "300ms",
+        "easing": "ease",
+        "properties": ["background-color", "opacity", "transform"]
+      },
+      "horizontalScroll": {
+        "duration": "800ms",
+        "easing": "cubic-bezier(0.25, 0.1, 0.25, 1)"
+      }
+    },
+
+    "iconSpecifications": {
+      "strokeWidth": {
+        "thin": "1.5px",
+        "regular": "2px",
+        "bold": "2.5px"
+      },
+      "sizes": {
+        "xs": "16px",
+        "sm": "20px",
+        "md": "24px",
+        "lg": "32px",
+        "xl": "48px"
+      },
+      "style": {
+        "lineJoin": "round",
+        "lineCap": "round",
+        "fill": "none"
+      },
+      "specific": {
+        "arrowUp": {
+          "size": "20px",
+          "strokeWidth": "2px"
+        },
+        "plus": {
+          "size": "14px",
+          "strokeWidth": "2px",
+          "color": "#66e8fa"
+        },
+        "phaseIcons": {
+          "size": "32px",
+          "strokeWidth": "2px",
+          "color": "#2D3339"
+        }
+      }
+    },
+
+    "carouselBehavior": {
+      "type": "horizontal-scroll-timeline",
+      "scrollType": "smooth-momentum",
+      "snapType": "proximity",
+      "snapAlign": "start",
+      "navigation": {
+        "arrows": false,
+        "dots": true,
+        "dotStyle": "minimal",
+        "progressBar": true,
+        "dragToScroll": true
+      },
+      "interaction": {
+        "dragEnabled": true,
+        "mouseWheelEnabled": true,
+        "touchEnabled": true,
+        "keyboardEnabled": true,
+        "horizontalWheelScroll": true
+      },
+      "animation": {
+        "duration": "800ms",
+        "easing": "cubic-bezier(0.25, 0.1, 0.25, 1)",
+        "scrollSync": {
+          "enabled": true,
+          "syncProgressBar": true,
+          "syncDotIndicator": true
+        }
+      }
+    },
+
+    "cardStructure": {
+      "layout": "vertical",
+      "sections": [
+        {
+          "name": "icon",
+          "position": "top",
+          "marginBottom": "32px"
+        },
+        {
+          "name": "content",
+          "display": "flex",
+          "flexDirection": "column",
+          "gap": "16px"
+        }
+      ],
+      "dimensions": {
+        "width": "380px",
+        "minWidth": "340px",
+        "maxWidth": "400px",
+        "minHeight": "320px",
+        "aspectRatio": "auto"
+      },
+      "styling": {
+        "background": "#363C42",
+        "border": "1px solid rgba(255, 255, 255, 0.05)",
+        "borderRadius": "24px",
+        "padding": "48px 40px",
+        "backdropFilter": "blur(10px)",
+        "hover": {
+          "borderColor": "rgba(255, 255, 255, 0.08)",
+          "transform": "translateY(-4px)"
+        }
+      }
+    },
+
+    "timelinePhases": [
+      {
+        "id": "phase-01",
+        "order": 1,
+        "title": "Vision Alignment",
+        "description": "Your goals and vision take center stage, shaping the entire strategy.",
+        "icon": {
+          "type": "eye",
+          "color": "#2D3339",
+          "background": "#D4F5A8",
+          "size": "32px"
+        },
+        "category": "Planning"
+      },
+      {
+        "id": "phase-02",
+        "order": 2,
+        "title": "Technical Blueprint",
+        "description": "A custom solution is designed, encompassing network infrastructure and vital systems.",
+        "icon": {
+          "type": "blueprint",
+          "color": "#2D3339",
+          "background": "#A0F5F5",
+          "size": "32px"
+        },
+        "category": "Design"
+      },
+      {
+        "id": "phase-03",
+        "order": 3,
+        "title": "Partnership & Compliance",
+        "description": "Contracts and legal complexities are handled with expertise, ensuring full compliance.",
+        "icon": {
+          "type": "briefcase",
+          "color": "#2D3339",
+          "background": "#D8B5FF",
+          "size": "32px"
+        },
+        "category": "Legal"
+      },
+      {
+        "id": "phase-04",
+        "order": 4,
+        "title": "Platform Setup",
+        "description": "Your MVNO platform is configured with your branding, products, and customer portal, ready to go.",
+        "icon": {
+          "type": "target-shield",
+          "color": "#2D3339",
+          "background": "#FFB8C9",
+          "size": "32px"
+        },
+        "category": "Configuration"
+      },
+      {
+        "id": "phase-05",
+        "order": 5,
+        "title": "Testing & Quality Assurance",
+        "description": "Rigorous testing guarantees a smooth and successful launch.",
+        "icon": {
+          "type": "document-check",
+          "color": "#2D3339",
+          "background": "#FFD699",
+          "size": "32px"
+        },
+        "category": "Quality"
+      },
+      {
+        "id": "phase-06",
+        "order": 6,
+        "title": "Training & Knowledge Transfer",
+        "description": "Your team gains the knowledge and tools for confident MVNO management.",
+        "icon": {
+          "type": "presentation",
+          "color": "#2D3339",
+          "background": "#D4F5A8",
+          "size": "32px"
+        },
+        "category": "Education"
+      },
+      {
+        "id": "phase-07",
+        "order": 7,
+        "title": "Launch & Market Entry",
+        "description": "A seamless go-live is orchestrated, with full support for a strong market entry.",
+        "icon": {
+          "type": "rocket",
+          "color": "#2D3339",
+          "background": "#A0F5F5",
+          "size": "32px"
+        },
+        "category": "Launch"
+      },
+      {
+        "id": "phase-08",
+        "order": 8,
+        "title": "Ongoing Optimization",
+        "description": "Continuous support and optimization help you achieve sustained growth and success.",
+        "icon": {
+          "type": "speedometer",
+          "color": "#2D3339",
+          "background": "#D8B5FF",
+          "size": "32px"
+        },
+        "category": "Growth"
+      }
+    ],
+
+    "progressBarComponent": {
+      "structure": {
+        "container": {
+          "width": "100%",
+          "height": "2px",
+          "background": "#3F4449",
+          "borderRadius": "2px",
+          "position": "relative",
+          "marginTop": "80px",
+          "marginBottom": "24px"
+        },
+        "fill": {
+          "height": "100%",
+          "background": "linear-gradient(90deg, #66e8fa 0%, #4DD4D4 100%)",
+          "borderRadius": "2px",
+          "transition": "width 0.3s cubic-bezier(0.25, 0.1, 0.25, 1)",
+          "width": "0%"
+        },
+        "labels": {
+          "display": "flex",
+          "justifyContent": "space-between",
+          "marginTop": "16px",
+          "fontSize": "11px",
+          "fontWeight": "600",
+          "letterSpacing": "0.1em",
+          "textTransform": "uppercase",
+          "color": "#6B7280",
+          "fontFamily": "'SF Mono', monospace"
+        }
+      },
+      "behavior": {
+        "syncWithScroll": true,
+        "updateOnIntersection": true,
+        "animationDuration": "300ms"
+      }
+    },
+
+    "dotIndicator": {
+      "structure": {
+        "size": "12px",
+        "background": "#FFFFFF",
+        "opacity": 0.3,
+        "borderRadius": "50%",
+        "transition": "all 0.3s ease",
+        "active": {
+          "background": "#66e8fa",
+          "opacity": 1,
+          "transform": "scale(1.2)"
+        }
+      },
+      "positioning": {
+        "position": "absolute",
+        "top": "variable",
+        "left": "variable",
+        "zIndex": 10
+      }
+    },
+
+    "iconBadge": {
+      "structure": {
+        "width": "80px",
+        "height": "80px",
+        "borderRadius": "20px",
+        "display": "flex",
+        "alignItems": "center",
+        "justifyContent": "center",
+        "boxShadow": "0 2px 8px rgba(0, 0, 0, 0.08)",
+        "transition": "transform 0.3s ease"
+      },
+      "iconSize": "32px",
+      "hover": {
+        "transform": "translateY(-4px)",
+        "boxShadow": "0 4px 16px rgba(0, 0, 0, 0.12)"
+      }
+    },
+
+    "heroSection": {
+      "layout": {
+        "display": "grid",
+        "gridTemplateColumns": "1fr 1fr",
+        "gap": "80px",
+        "alignItems": "center",
+        "marginBottom": "80px",
+        "paddingX": "80px"
+      },
+      "leftColumn": {
+        "maxWidth": "600px",
+        "content": {
+          "overline": {
+            "text": "[ SIMPLE, SEAMLESS, SUCCESSFUL ]",
+            "fontSize": "11px",
+            "fontWeight": "600",
+            "letterSpacing": "0.15em",
+            "color": "#6B7280",
+            "marginBottom": "24px",
+            "fontFamily": "'SF Mono', monospace"
+          },
+          "heading": {
+            "text": "Your MVNO Journey: Simple, Seamless, Successful",
+            "fontSize": "72px",
+            "fontWeight": "700",
+            "lineHeight": "1.1",
+            "letterSpacing": "-0.02em",
+            "color": "#FFFFFF",
+            "marginBottom": "32px"
+          },
+          "subheading": {
+            "text": "Effortel engineers MVNO success for Communication Service Providers with its proven LaunchPad program, providing the expertise, technology, and support.",
+            "fontSize": "20px",
+            "fontWeight": "400",
+            "lineHeight": "1.6",
+            "color": "#B8C5D3"
+          }
+        }
+      },
+      "rightColumn": {
+        "display": "flex",
+        "justifyContent": "flex-end",
+        "alignItems": "flex-start",
+        "content": {
+          "firstCard": {
+            "visible": "partial",
+            "icon": {
+              "type": "eye",
+              "background": "#D4F5A8",
+              "color": "#2D3339",
+              "size": "32px"
+            }
+          }
+        }
+      }
+    },
+
+    "launchPadSection": {
+      "container": {
+        "background": "#B4C5D0",
+        "borderRadius": "32px 32px 0 0",
+        "padding": "80px",
+        "marginTop": "120px"
+      },
+      "content": {
+        "overline": {
+          "text": "[ MVNO LAUNCHPAD — ACCELERATE YOUR JOURNEY ]",
+          "fontSize": "11px",
+          "fontWeight": "600",
+          "letterSpacing": "0.15em",
+          "color": "#6B7280",
+          "marginBottom": "32px",
+          "fontFamily": "'SF Mono', monospace"
+        },
+        "heading": {
+          "text": "The Effortel LaunchPad: Accelerating Your MVNO Advantage",
+          "fontSize": "56px",
+          "fontWeight": "700",
+          "lineHeight": "1.1",
+          "letterSpacing": "-0.02em",
+          "color": "#2D3339",
+          "maxWidth": "900px"
+        }
+      }
+    },
+
+    "animations": {
+      "cardEntrance": {
+        "keyframes": [
+          {
+            "offset": 0,
+            "transform": "translateX(60px)",
+            "opacity": 0
+          },
+          {
+            "offset": 1,
+            "transform": "translateX(0)",
+            "opacity": 1
+          }
+        ],
+        "duration": "600ms",
+        "easing": "cubic-bezier(0.25, 0.1, 0.25, 1)",
+        "trigger": "scroll-intersection"
+      },
+      "cardHover": {
+        "properties": {
+          "transform": "translateY(-4px)",
+          "boxShadow": "0 8px 24px rgba(0, 0, 0, 0.15)",
+          "borderColor": "rgba(255, 255, 255, 0.08)"
+        },
+        "duration": "300ms",
+        "easing": "ease-out"
+      },
+      "progressBarFill": {
+        "properties": {
+          "width": "calculated-from-scroll-position"
+        },
+        "duration": "300ms",
+        "easing": "cubic-bezier(0.25, 0.1, 0.25, 1)"
+      },
+      "iconFloat": {
+        "keyframes": [
+          {
+            "offset": 0,
+            "transform": "translateY(0px)"
+          },
+          {
+            "offset": 0.5,
+            "transform": "translateY(-6px)"
+          },
+          {
+            "offset": 1,
+            "transform": "translateY(0px)"
+          }
+        ],
+        "duration": "2500ms",
+        "easing": "ease-in-out",
+        "iterationCount": "infinite",
+        "delay": "staggered"
+      }
+    },
+
+    "scrollBehavior": {
+      "scrollCalculations": {
+        "totalCards": 8,
+        "visibleCards": 3.5,
+        "cardWidth": "380px",
+        "gap": "24px",
+        "scrollableWidth": "calculated",
+        "progressPercentage": "scrollLeft / (scrollWidth - clientWidth) * 100"
+      },
+      "intersectionObserver": {
+        "threshold": [0, 0.25, 0.5, 0.75, 1],
+        "rootMargin": "0px 0px -100px 0px"
+      },
+      "smoothScroll": {
+        "behavior": "smooth",
+        "momentum": true,
+        "friction": 0.92
+      }
+    },
+
+    "stickyNavigation": {
+      "structure": {
+        "position": "fixed",
+        "bottom": "40px",
+        "left": "50%",
+        "transform": "translateX(-50%)",
+        "zIndex": 100,
+        "background": "rgba(45, 51, 57, 0.95)",
+        "backdropFilter": "blur(20px)",
+        "borderRadius": "24px",
+        "padding": "20px 32px",
+        "border": "1px solid rgba(255, 255, 255, 0.08)",
+        "boxShadow": "0 8px 32px rgba(0, 0, 0, 0.3)",
+        "display": "flex",
+        "gap": "24px",
+        "alignItems": "center"
+      },
+      "buttons": [
+        {
+          "type": "icon-button",
+          "icon": "arrow-up",
+          "label": "Back to top",
+          "ariaLabel": "Scroll to top",
+          "background": "transparent",
+          "border": "1px solid #3F4449",
+          "borderRadius": "12px",
+          "padding": "12px",
+          "size": "44px",
+          "iconSize": "20px",
+          "color": "#FFFFFF",
+          "hover": {
+            "background": "#3F4449",
+            "borderColor": "#4A5158"
+          }
+        },
+        {
+          "type": "dropdown-button",
+          "label": "PRODUCTS",
+          "hasDropdown": true,
+          "active": false,
+          "background": "transparent",
+          "color": "#B8C5D3",
+          "fontSize": "13px",
+          "fontWeight": "600",
+          "letterSpacing": "0.05em",
+          "padding": "12px 16px",
+          "borderRadius": "12px",
+          "icon": {
+            "type": "plus",
+            "size": "14px",
+            "position": "right",
+            "marginLeft": "8px"
+          },
+          "hover": {
+            "background": "rgba(255, 255, 255, 0.05)",
+            "color": "#FFFFFF"
+          }
+        },
+        {
+          "type": "dropdown-button",
+          "label": "SOLUTIONS",
+          "hasDropdown": true,
+          "active": false,
+          "background": "transparent",
+          "color": "#B8C5D3",
+          "fontSize": "13px",
+          "fontWeight": "600",
+          "letterSpacing": "0.05em",
+          "padding": "12px 16px",
+          "borderRadius": "12px",
+          "icon": {
+            "type": "plus",
+            "size": "14px",
+            "position": "right",
+            "marginLeft": "8px"
+          },
+          "hover": {
+            "background": "rgba(255, 255, 255, 0.05)",
+            "color": "#FFFFFF"
+          }
+        },
+        {
+          "type": "dropdown-button",
+          "label": "RESOURCES",
+          "hasDropdown": true,
+          "active": false,
+          "background": "transparent",
+          "color": "#B8C5D3",
+          "fontSize": "13px",
+          "fontWeight": "600",
+          "letterSpacing": "0.05em",
+          "padding": "12px 16px",
+          "borderRadius": "12px",
+          "icon": {
+            "type": "plus",
+            "size": "14px",
+            "position": "right",
+            "marginLeft": "8px"
+          },
+          "hover": {
+            "background": "rgba(255, 255, 255, 0.05)",
+            "color": "#FFFFFF"
+          }
+        },
+        {
+          "type": "text-button",
+          "label": "SERVICES",
+          "hasDropdown": false,
+          "active": false,
+          "background": "transparent",
+          "color": "#B8C5D3",
+          "fontSize": "13px",
+          "fontWeight": "600",
+          "letterSpacing": "0.05em",
+          "padding": "12px 16px",
+          "borderRadius": "12px",
+          "hover": {
+            "background": "rgba(255, 255, 255, 0.05)",
+            "color": "#FFFFFF"
+          }
+        },
+        {
+          "type": "primary-button",
+          "label": "BOOK A MEETING",
+          "style": "cta",
+          "background": "#66e8fa",
+          "color": "#2D3339",
+          "borderRadius": "12px",
+          "padding": "12px 24px",
+          "fontSize": "13px",
+          "fontWeight": "600",
+          "letterSpacing": "0.05em",
+          "boxShadow": "0 4px 12px rgba(95, 227, 227, 0.25)",
+          "hover": {
+            "background": "#4DD4D4",
+            "boxShadow": "0 6px 16px rgba(95, 227, 227, 0.35)",
+            "transform": "translateY(-2px)"
+          }
+        }
+      ],
+      "animation": {
+        "entrance": {
+          "from": {
+            "opacity": 0,
+            "transform": "translateX(-50%) translateY(20px)"
+          },
+          "to": {
+            "opacity": 1,
+            "transform": "translateX(-50%) translateY(0)"
+          },
+          "duration": "400ms",
+          "easing": "cubic-bezier(0.25, 0.1, 0.25, 1)"
+        }
+      }
+    },
+
+    "responsiveBreakpoints": {
+      "mobile": {
+        "maxWidth": "768px",
+        "section": {
+          "paddingX": "24px"
+        },
+        "carousel": {
+          "scrollPadding": "24px",
+          "gap": "16px"
+        },
+        "card": {
+          "width": "280px",
+          "minWidth": "260px",
+          "padding": "32px 24px"
+        },
+        "heroSection": {
+          "gridTemplateColumns": "1fr",
+          "gap": "40px"
+        },
+        "typography": {
+          "heroHeading": {
+            "fontSize": "42px"
+          },
+          "cardTitle": {
+            "fontSize": "20px"
+          }
+        }
+      },
+      "tablet": {
+        "minWidth": "769px",
+        "maxWidth": "1024px",
+        "card": {
+          "width": "320px"
+        },
+        "heroSection": {
+          "gridTemplateColumns": "1fr 1fr",
+          "gap": "60px"
+        }
+      },
+      "desktop": {
+        "minWidth": "1025px",
+        "card": {
+          "width": "380px"
+        }
+      },
+      "ultrawide": {
+        "minWidth": "1920px",
+        "card": {
+          "width": "400px"
+        }
+      }
+    },
+
+    "implementation": {
+      "recommended": {
+        "framework": "React with Framer Motion or GSAP ScrollTrigger",
+        "scrollLibrary": "Custom horizontal scroll or Embla Carousel",
+        "progressTracking": "IntersectionObserver + scroll position",
+        "stateManagement": "React useState for current phase index"
+      },
+      "structure": {
+        "container": "overflow-x-auto with custom scrollbar styling",
+        "cards": "flex layout with gap, no-wrap",
+        "progressBar": "fixed or sticky position, synced with scroll",
+        "dotIndicator": "absolute positioned, updates on scroll"
+      },
+      "performance": {
+        "lazyLoad": false,
+        "virtualScrolling": false,
+        "gpuAcceleration": true,
+        "willChange": ["transform", "opacity"],
+        "scrollOptimization": "passive event listeners"
+      },
+      "accessibility": {
+        "keyboardNavigation": true,
+        "ariaLabels": true,
+        "focusIndicators": true,
+        "reducedMotion": "respect prefers-reduced-motion",
+        "semanticHTML": "use <nav> for timeline navigation"
+      },
+      "notes": [
+        "Sync progress bar with horizontal scroll position",
+        "Use transform: translateX() for smooth GPU-accelerated scrolling",
+        "Implement momentum scrolling for natural feel",
+        "Track visible card index for progress updates",
+        "Add scroll snapping for better card alignment",
+        "Use IntersectionObserver to trigger card animations",
+        "Implement horizontal mouse wheel scroll",
+        "Hide scrollbar but maintain functionality",
+        "Add touch gesture support for mobile",
+        "Calculate progress as: (scrollLeft / (scrollWidth - clientWidth)) * 100",
+        "Update dot indicator position based on scroll progress"
+      ]
+    },
+
+    "cssVariables": {
+      "--carousel-gap": "24px",
+      "--card-width": "380px",
+      "--scroll-progress": "0",
+      "--visible-cards": "3.5",
+      "--current-index": "0",
+      "--total-cards": "8",
+      "--progress-fill-width": "0%"
+    },
+
+    "customScrollbar": {
+      "webkit": {
+        "width": "0px",
+        "height": "0px"
+      },
+      "track": {
+        "background": "transparent"
+      },
+      "thumb": {
+        "background": "transparent"
+      }
+    }
+  }
+}

@@ -1,0 +1,120 @@
+---
+import SmartImage from "@components/shared/SmartImage.astro";
+import { getImage } from "@utils/getImage";
+
+const mnoCapabilities = [
+  {
+    id: "billing",
+    title: "Billing",
+    icon: "/assets/images/icons/6752eb5f691796371f775ca9_Coins.svg",
+    heading: "Real-Time Convergent Billing",
+    description:
+      "Ensure accurate and instantaneous billing across all services.",
+    imageUrl: getImage("graphics/67ad075f4dc61c9155ee625b_Billing.webp"),
+    iconWrap: "is-1",
+  },
+  {
+    id: "ai-crm",
+    title: "AI CRM",
+    icon: "/assets/images/icons/679230ec95d2ef235050f1ca_UserSwitch.svg",
+    heading: "Intelligent Customer Management",
+    description:
+      "Gain AI-powered insights to predict customer needs and personalize their experiences.",
+    imageUrl: getImage("graphics/67ad0a8ae60fef7782f58da8_CRM_visual.webp"),
+    iconWrap: "is-2",
+    visualClass: "is-1",
+  },
+  {
+    id: "no-code",
+    title: 'No<span class="opacity-30">/</span>LOW Code',
+    icon: "/assets/images/icons/67923077a621bdd956c6f30a_System.svg",
+    heading: "Low-Code/No-Code Capabilities",
+    description:
+      "Simplify product and service management with our intuitive interface for rapid configuration.",
+    imageUrl: "/assets/images/graphics/67adec3c1f0b6b8669dfd041_Nocode.avif",
+    iconWrap: "is-3",
+    visualClass: "is-1",
+  },
+  {
+    id: "multi-tenant",
+    title: "Multi-tenant",
+    icon: "/assets/images/icons/67923077e7daac26e6f8720f_UsersThree.svg",
+    heading: "Multi-tenant Platform",
+    description:
+      "Efficiently manage multiple MVNOs on a single, scalable platform, minimizing infrastructure costs.",
+    imageUrl: getImage("graphics/67ad09ad81af6329c7da2858_MultiTenant.webp"),
+    iconWrap: "is-4",
+    visualClass: "is-1",
+  },
+];
+---
+
+<section class="section">
+  <div color-mode="grey" class="padding-section">
+    <div class="h-h-spacer-4"></div>
+    <aside class="container-small">
+      <div data-animate="fade-in-small" class="pretty__slider perspective-top">
+        <div class="pretty__content__bg"></div>
+        <div class="pretty__buttons-wrap">
+          {
+            mnoCapabilities.map((cap, index) => (
+              <button
+                class={`pretty__button-outter${index === 0 ? " active" : ""}`}
+              >
+                <div class="pretty__button">
+                  <div class="pretty__button-inner">
+                    <div class="pretty__bg-wrap">
+                      <div class="pretty__bg opacity-40" />
+                      <div class="pretty__time-line" />
+                    </div>
+                    <div class={`pretty__icon-wrap ${cap.iconWrap}`}>
+                      <img
+                        src={cap.icon}
+                        loading="lazy"
+                        alt=""
+                        aria-hidden="true"
+                        class="pretty__icon"
+                      />
+                    </div>
+                    <div
+                      class="button__text is-pretty-slider"
+                      set:html={cap.title}
+                    />
+                  </div>
+                  <div class="pretty__content-wrap">
+                    <div class="pretty__content-inner">
+                      <div class="pretty__content">
+                        <div class="pretty__content-item">
+                          <h3 class="heading-style-h4-5">{cap.heading}</h3>
+                          <p class="p-body" set:html={cap.description} />
+                        </div>
+                      </div>
+                    </div>
+                    <div class="pretty__visual-wrap">
+                      <div class="pretty__visual-inner">
+                        {cap.imageUrl && (
+                          <div
+                            class={`pretty__visual${cap.visualClass ? ` ${cap.visualClass}` : ""}`}
+                          >
+                            <SmartImage
+                              src={cap.imageUrl}
+                              alt=""
+                              loading="lazy"
+                              aria-hidden="true"
+                              class="pretty__visual"
+                            />
+                          </div>
+                        )}
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </button>
+            ))
+          }
+        </div>
+      </div>
+    </aside>
+    <div class="h-h-spacer-4"></div>
+  </div>
+</section>

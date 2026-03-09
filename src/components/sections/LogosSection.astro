@@ -1,0 +1,126 @@
+---
+import { Image } from "astro:assets";
+import { clients } from "@data/clients";
+---
+
+<section color-mode="dark" class="section is-logos">
+  <div class="padding-section no-bg logos-section__intro">
+    <div class="h-h-spacer-4"></div>
+    <aside class="container-small flex-vertical flex-gap-2">
+      <div class="clinets__wrap logos-section__epidemic">
+        <div class="subtitle text-center">The Coil Failure Epidemic</div>
+        <p
+          class="p-body text-balance text-center"
+          style="margin-top: 1rem; max-width: 70ch; margin-inline: auto;"
+        >
+          Evaporator coil failures from corrosion are happening thousands of
+          times per day across North America. This isn't rare. This isn't
+          unusual. This is an epidemic.
+        </p>
+      </div>
+    </aside>
+    <div class="h-h-spacer-4"></div>
+  </div>
+  <div class="clinets__wrap">
+    <div class="clients__marquee">
+      <div class="clients__stopper animate-marquee">
+        <div class="clients_track">
+          <div class="clients__collection w-dyn-list">
+            <div role="list" class="clients__list w-dyn-items">
+              {
+                clients.map((client) => (
+                  <div role="listitem" class="client__card w-dyn-item">
+                    <div class="client__logo">
+                      <Image
+                        src={client.logo}
+                        alt={client.name}
+                        loading="lazy"
+                        decoding="async"
+                        class="client__logo-image"
+                        widths={[200, 400]}
+                        sizes="200px"
+                        format="webp"
+                        quality={80}
+                      />
+                    </div>
+                    <a
+                      data-view=""
+                      href={client.link}
+                      class={`client__link w-inline-block${!client.hasStudy ? " w-condition-invisible" : ""}`}
+                    >
+                      <div class="flex-between">
+                        <div class="subtitle is-client">Read study</div>
+                        <div class="client__arrow-wrap">
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="100%"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                          >
+                            <path
+                              fill-rule="evenodd"
+                              clip-rule="evenodd"
+                              d="M17.0884 10.9172L5.06093 22.9447L0.729368 18.6131L12.7569 6.58563L0.885245 6.58563L0.885246 0.459878L18.3136 0.45988C21.0201 0.45988 23.2142 2.65392 23.2142 5.36042L23.2144 22.945H17.0887L17.0884 10.9172Z"
+                              fill="currentColor"
+                            />
+                          </svg>
+                        </div>
+                      </div>
+                    </a>
+                  </div>
+                ))
+              }
+            </div>
+          </div>
+          <div class="clients__collection w-dyn-list">
+            <div role="list" class="clients__list w-dyn-items">
+              {
+                clients.map((client) => (
+                  <div role="listitem" class="client__card w-dyn-item">
+                    <div class="client__logo">
+                      <Image
+                        src={client.logo}
+                        alt={client.name}
+                        loading="lazy"
+                        decoding="async"
+                        class="client__logo-image"
+                        widths={[200, 400]}
+                        sizes="200px"
+                        format="webp"
+                        quality={80}
+                      />
+                    </div>
+                    <a
+                      data-view=""
+                      href={client.link}
+                      class={`client__link w-inline-block${!client.hasStudy ? " w-condition-invisible" : ""}`}
+                    >
+                      <div class="flex-between">
+                        <div class="subtitle is-client">Read study</div>
+                        <div class="client__arrow-wrap">
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="100%"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                          >
+                            <path
+                              fill-rule="evenodd"
+                              clip-rule="evenodd"
+                              d="M17.0884 10.9172L5.06093 22.9447L0.729368 18.6131L12.7569 6.58563L0.885245 6.58563L0.885246 0.459878L18.3136 0.45988C21.0201 0.45988 23.2142 2.65392 23.2142 5.36042L23.2144 22.945H17.0887L17.0884 10.9172Z"
+                              fill="currentColor"
+                            />
+                          </svg>
+                        </div>
+                      </div>
+                    </a>
+                  </div>
+                ))
+              }
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

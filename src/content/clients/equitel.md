@@ -1,0 +1,8 @@
+---
+pageTitle: "Equitel ICCP Protection Success | CoilShield Case Study"
+pageDescription: "Learn how CoilShield's ICCP system delivered reliable corrosion protection for Equitel's critical HVAC infrastructure."
+heroTitle: "Equitel – ICCP Protection for Critical Infrastructure"
+thumbnailColor: "#e32429"
+---
+
+<h2>Context and Challenge</h2><p>Equitel required dependable HVAC protection for facilities where coil failures could impact operations. Corrosive environments and continuous runtime were accelerating wear, leading to premature failures and unplanned maintenance.</p><h2>Solution</h2><p>CoilShield's ICCP system was installed to provide active corrosion prevention with real-time monitoring. The system's adjustable current control and professional installation ensured optimal protection levels for Equitel's infrastructure.</p><p>The implementation featured:</p><ul role="list"><li>ICCP systems with real-time monitoring</li><li>Professional installation by certified technicians</li><li>Adjustable protection levels for varying conditions</li><li>Remote monitoring capabilities</li></ul><h2>Results and Impact</h2><p>Ongoing protection with zero coil failures since installation:</p><ul role="list"><li>Zero failures: Reliable operation without coil replacements</li><li>Cost avoidance: Reduced replacement and labor costs</li><li>Operational continuity: No service disruptions</li><li>Extended equipment life</li></ul><h2>Customer Testimonial</h2><p>"CoilShield's ICCP protection has given us the reliability we need. No more unexpected coil failures—just consistent performance and peace of mind for our critical infrastructure."</p>

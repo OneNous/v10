@@ -1,0 +1,59 @@
+---
+import ResponsiveCardsLayout from "@components/shared/ResponsiveCardsLayout.astro";
+import SectionHeader from "@components/shared/SectionHeader.astro";
+import IconCard from "@components/shared/IconCard.astro";
+
+interface Props {
+  subtitle?: string;
+  heading: string;
+  description?: string;
+  colorMode?: "grey" | "dark";
+  sectionClass?: string;
+  wrapperClass?: string;
+  iconCardItems: Array<{
+    iconSrc: string;
+    heading: string;
+    description: string;
+  }>;
+}
+
+const {
+  subtitle,
+  heading,
+  description,
+  colorMode = "grey",
+  sectionClass = "section overlapping relative z-2",
+  wrapperClass = "light-section",
+  iconCardItems,
+} = Astro.props;
+---
+
+<section class={sectionClass}>
+  <div color-mode={colorMode} class="padding-section">
+    <div class="h-h-spacer-4"></div>
+    <div class="h-h-spacer-4"></div>
+    <aside class="container-small">
+      <SectionHeader
+        subtitle={subtitle || ""}
+        heading={heading}
+        description={description}
+        showSubtitle={!!subtitle}
+        maxWidth="70ch"
+      />
+      <div class="h-h-spacer-3"></div>
+      <div class="h-h-spacer-2 hide-on-tablet"></div>
+      <ResponsiveCardsLayout wrapperClass={wrapperClass}>
+        {
+          iconCardItems.map((item: (typeof iconCardItems)[number]) => (
+            <IconCard
+              iconSrc={item.iconSrc}
+              heading={item.heading}
+              description={item.description}
+            />
+          ))
+        }
+      </ResponsiveCardsLayout>
+    </aside>
+    <div class="h-h-spacer-4"></div>
+  </div>
+</section>

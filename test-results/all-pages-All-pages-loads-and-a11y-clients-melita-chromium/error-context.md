@@ -1,0 +1,229 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+    - generic [ref=e2]:
+        - banner:
+            - navigation "Main navigation":
+                - generic [ref=e4]:
+                    - link "CoilShield logo CoilShield" [ref=e5]:
+                        - /url: /
+                        - generic [ref=e6]:
+                            - img "CoilShield logo" [ref=e7]
+                            - generic [ref=e11]: CoilShield
+                    - generic [ref=e12]:
+                        - button "How It Works" [ref=e13]:
+                            - generic [ref=e14]: How It Works
+                            - img [ref=e16]
+                        - button "Products" [ref=e18]:
+                            - generic [ref=e19]: Products
+                            - img [ref=e21]
+                        - button "resources" [ref=e23]:
+                            - generic [ref=e24]: resources
+                            - img [ref=e26]
+                        - link "Shop" [ref=e28]:
+                            - /url: https://shop.coil-shield.com/collections/all
+                            - generic [ref=e29]: Shop
+                    - generic [ref=e30]:
+                        - link "Shopping cart" [ref=e31]:
+                            - /url: https://shop.coil-shield.com/cart
+                            - img [ref=e32]
+                        - link "Account" [ref=e34]:
+                            - /url: https://shop.coil-shield.com/account
+                            - img [ref=e35]
+                - generic [ref=e39]:
+                    - link "Return to top" [ref=e40]:
+                        - /url: "#"
+                        - img [ref=e42]
+                    - button "How It Works" [ref=e44]:
+                        - generic [ref=e45]: How It Works
+                        - img [ref=e47]
+                    - button "Products" [ref=e49]:
+                        - generic [ref=e50]: Products
+                        - img [ref=e52]
+                    - button "resources" [ref=e54]:
+                        - generic [ref=e55]: resources
+                        - img [ref=e57]
+                    - link "Shop" [ref=e59]:
+                        - /url: https://shop.coil-shield.com/collections/all
+                        - generic [ref=e60]: Shop
+        - main [ref=e62]:
+            - complementary [ref=e67]:
+                - generic [ref=e68]:
+                    - generic [ref=e69]:
+                        - link "case studies" [ref=e72]:
+                            - /url: /case-studies
+                            - generic [ref=e73]: case studies
+                            - img [ref=e75]:
+                                - img [ref=e76]
+                            - img [ref=e79]:
+                                - img [ref=e80]
+                        - generic [ref=e82]:
+                            - button "Share icons" [ref=e83]:
+                                - generic "Share in X" [ref=e84]:
+                                    - img [ref=e86]
+                                - generic "Share in Likedin" [ref=e88]:
+                                    - img [ref=e90]
+                                - generic "Share in Facebook" [ref=e93]:
+                                    - img [ref=e95]
+                                - generic [ref=e100]:
+                                    - img [ref=e102]
+                                    - img [ref=e109]
+                            - button "Copy URL" [ref=e112]:
+                                - generic [ref=e115]:
+                                    - img [ref=e117]
+                                    - img [ref=e122]
+                    - heading "Coastal Facility – Corrosion Prevention in Salt Air" [level=1] [ref=e127]
+            - complementary [ref=e138]:
+                - generic [ref=e140]:
+                    - generic [ref=e142]:
+                        - heading "Context and Challenge" [level=2] [ref=e143]
+                        - paragraph [ref=e144]: A facility located less than 5 miles from the Atlantic coast was experiencing coil failures every 3-4 years. Salt air accelerated corrosion, leading to $1,500–$3,500 in replacement costs per failure plus weeks of downtime.
+                        - heading "Solution" [level=2] [ref=e145]
+                        - paragraph [ref=e146]: CoilShield's ICCP system was installed to provide corrosion prevention in the aggressive coastal environment. The system's adjustable current control allows precise protection levels, with real-time monitoring to ensure optimal performance.
+                        - paragraph [ref=e147]: ‍
+                        - paragraph [ref=e148]: "The implementation featured:"
+                        - list [ref=e149]:
+                            - listitem [ref=e150]: Professional ICCP system installation
+                            - listitem [ref=e151]: Real-time monitoring and current adjustment
+                            - listitem [ref=e152]: Protection specifically designed for coastal environments
+                            - listitem [ref=e153]: Remote monitoring capabilities for peace of mind
+                        - heading "Results and Impact" [level=2] [ref=e154]
+                        - paragraph [ref=e155]: "Four years of operation without a single coil failure:"
+                        - list [ref=e156]:
+                            - listitem [ref=e157]: "Zero failures: Four years of reliable operation in aggressive coastal environment"
+                            - listitem [ref=e158]: "Cost avoidance: Saved $6,000+ in avoided replacements"
+                            - listitem [ref=e159]: "Reliability: Continuous operation without service disruptions"
+                            - listitem [ref=e160]: "Peace of mind: No worry about unexpected failures during peak seasons"
+                        - heading "Customer Testimonial" [level=2] [ref=e161]
+                        - paragraph [ref=e162]: '"Living near the coast, we had repeat coil failures. CoilShield''s cathodic protection gave us prevention that works. Four years without a single failure—proof that prevention beats replacement even in the toughest environments."'
+                    - generic [ref=e164]:
+                        - generic [ref=e165]:
+                            - generic [ref=e166]: in this article
+                            - generic [ref=e167]:
+                                - generic [ref=e168]: "00"
+                                - generic [ref=e169]: "%"
+                        - generic [ref=e172]:
+                            - link "Context and Challenge" [ref=e174]:
+                                - /url: "#context-and-challenge"
+                            - link "Solution" [ref=e176]:
+                                - /url: "#solution"
+                            - link "Results and Impact" [ref=e178]:
+                                - /url: "#results-and-impact"
+                            - link "Customer Testimonial" [ref=e180]:
+                                - /url: "#customer-testimonial"
+                        - generic [ref=e183]:
+                            - generic [ref=e184]: share
+                            - generic [ref=e185]:
+                                - generic [ref=e186]:
+                                    - generic "Share in X" [ref=e187]:
+                                        - img [ref=e189]
+                                    - generic "Share in Linkedin" [ref=e191]:
+                                        - img [ref=e193]
+                                    - generic "Share in Facebook" [ref=e196]:
+                                        - img [ref=e198]
+                                    - button "Share buttons" [ref=e201]:
+                                        - generic [ref=e203]:
+                                            - img [ref=e205]
+                                            - img [ref=e212]
+                                - button "Copy URL" [ref=e215]:
+                                    - generic [ref=e218]:
+                                        - img [ref=e220]
+                                        - img [ref=e225]
+            - contentinfo [ref=e229]:
+                - generic [ref=e230]:
+                    - generic [ref=e234]:
+                        - generic:
+                            - heading [level=2]
+                    - generic [ref=e236]:
+                        - generic [ref=e237]:
+                            - generic [ref=e238]: How It Works
+                            - generic [ref=e239]:
+                                - link "Overview" [ref=e241]:
+                                    - /url: /products/ems
+                                - link "Coil Failure Modes" [ref=e243]:
+                                    - /url: /products/ems/customer-management
+                                - link "Protection Principles" [ref=e245]:
+                                    - /url: /products/ems/product-resource-management
+                                - link "Installation Guide" [ref=e247]:
+                                    - /url: /products/ems/real-time-service-management-control
+                                - link "Technical Specs" [ref=e249]:
+                                    - /url: /products/ems/third-party-integration
+                                - link "Maintenance & Care" [ref=e251]:
+                                    - /url: /products/ems/maintenance
+                        - generic [ref=e252]:
+                            - generic [ref=e253]: Products
+                            - generic [ref=e254]:
+                                - link "Sacrificial Anode" [ref=e256]:
+                                    - /url: /solutions/sacrificial-anode
+                                - link "ICCP Device" [ref=e258]:
+                                    - /url: /solutions/iccp-device
+                                - link "Shop" [ref=e260]:
+                                    - /url: https://shop.coil-shield.com/collections/all
+                        - generic [ref=e261]:
+                            - generic [ref=e262]: Resources
+                            - generic [ref=e263]:
+                                - link "Blog" [ref=e265]:
+                                    - /url: /categories/blog
+                                - link "Reviews" [ref=e267]:
+                                    - /url: /case-studies
+                                - link "FAQ" [ref=e269]:
+                                    - /url: /faq
+                                - link "Newsletter" [ref=e271]:
+                                    - /url: https://shop.coil-shield.com/contact
+                        - generic [ref=e272]:
+                            - generic [ref=e273]: Company
+                            - generic [ref=e274]:
+                                - link "About" [ref=e276]:
+                                    - /url: /about
+                                - link "Contact" [ref=e278]:
+                                    - /url: /contact
+                        - generic [ref=e279]:
+                            - generic [ref=e280]: Legal
+                            - generic [ref=e281]:
+                                - link "Cookie policy" [ref=e283]:
+                                    - /url: /legal/cookie-policy
+                                - link "Privacy policy" [ref=e285]:
+                                    - /url: /legal/privacy-policy
+                                - link "Terms of use" [ref=e287]:
+                                    - /url: /legal/terms-of-use
+                                - link "Sitemap" [ref=e289]:
+                                    - /url: /sitemap
+                    - complementary [ref=e291]:
+                        - generic [ref=e292]:
+                            - generic [ref=e293]:
+                                - heading "Protect Your HVAC Investment." [level=2] [ref=e296]
+                                - generic [ref=e300]:
+                                    - link "CoilShield on X" [ref=e301]:
+                                        - /url: https://x.com/CoilShield
+                                        - img [ref=e303]
+                                    - link "CoilShield on LinkedIn" [ref=e305]:
+                                        - /url: https://www.linkedin.com/company/coilshield/posts/?feedView=all
+                                        - img [ref=e307]
+                                    - link "CoilShield on Facebook" [ref=e310]:
+                                        - /url: https://www.facebook.com/CoilShield
+                                        - img [ref=e312]
+                            - generic [ref=e316]:
+                                - link "CoilShield home" [ref=e317]:
+                                    - /url: /
+                                - link "Design & Dev by Onion" [ref=e318]:
+                                    - /url: https://www.onioncreative.studio/
+    - generic:
+        - paragraph: This is text
+    - text: "* *"
+    - generic [ref=e322]:
+        - button "Menu" [ref=e323]:
+            - img [ref=e325]
+            - generic: Menu
+        - button "Inspect" [ref=e329]:
+            - img [ref=e331]
+            - generic: Inspect
+        - button "Audit" [ref=e333]:
+            - generic [ref=e334]:
+                - img [ref=e335]
+                - img [ref=e338]
+            - generic: Audit
+        - button "Settings" [ref=e341]:
+            - img [ref=e343]
+            - generic: Settings
+```

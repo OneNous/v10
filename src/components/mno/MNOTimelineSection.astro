@@ -1,0 +1,116 @@
+---
+// MNO Timeline Section - extracted from reference HTML
+interface TimelineItem {
+  year: string;
+  content: string;
+}
+
+interface Props {
+  items: TimelineItem[];
+  startYear?: string;
+  endYear?: string;
+}
+
+const { items } = Astro.props;
+---
+
+<section class="section">
+  <div color-mode="dark" class="padding-section">
+    <div class="h-h-spacer-4"></div>
+    <aside class="container-small">
+      <div class="flex-section centered">
+        <div data-animate="stagger-subtitle" class="flex-gap-0-25">
+          <div class="subtitle opacity-30">(</div>
+          <div class="subtitle">Our Journey</div>
+          <div class="subtitle opacity-30">)</div>
+        </div>
+        <div class="flex-vertical flex-gap-1-5 max-w-70ch">
+          <h2
+            data-letters-slide-up=""
+            data-split-words=""
+            class="section__heading text-balance"
+          >
+            Professional Installation & Support
+          </h2>
+          <p line-slide-up="" data-split-words="" class="p-body text-balance">
+            Our ICCP systems are professionally installed by certified
+            technicians with comprehensive training and ongoing support. Get
+            expert guidance every step of the way.
+          </p>
+        </div>
+      </div>
+      <div class="h-h-spacer-4"></div>
+      <div class="h-h-spacer-2 hide-on-tablet"></div>
+      <div class="timeline__content-collection swiper">
+        <div class="swiper-wrapper slider-new">
+          {
+            items.map((item: TimelineItem) => (
+              <div class="swiper-slide timeline__item">
+                <div class="flex-vertical flex-gap-0-5">
+                  <div class="subtitle is-text-700">{item.year}</div>
+                  <p class="p-small">{item.content}</p>
+                </div>
+              </div>
+            ))
+          }
+        </div>
+      </div>
+      <div
+        class="timeline__years-collection swiper timneline__years-collection"
+      >
+        <div class="swiper-wrapper">
+          {
+            items.map((item: TimelineItem) => (
+              <div class="swiper-slide timeline__year-tiem">
+                <div class="subtitle">{item.year}</div>
+              </div>
+            ))
+          }
+        </div>
+      </div>
+      <div class="slider-related__button">
+        <div class="slider__buttons-wrap">
+          <button
+            aria-label="Previous slide"
+            class="slider-main__button-rel swiper-prev"
+          >
+            <div class="arrow__bg"></div>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="100%"
+              viewBox="0 0 26 30"
+              fill="none"
+              class="product__slider-arrow reversed"
+            >
+              <path
+                fill-rule="evenodd"
+                clip-rule="evenodd"
+                d="M16.3506 17.7723L0.833984 17.7723L0.833984 12.1842L16.3506 12.1842L8.69285 4.52644L12.6443 0.575031L23.8864 11.8172C25.6322 13.563 25.6323 16.3936 23.8865 18.1394L12.5437 29.4824L8.59231 25.531L16.3506 17.7723Z"
+                fill="currentColor"></path>
+            </svg>
+          </button>
+          <button
+            aria-label="Next slide"
+            class="slider-main__button-rel swiper-next"
+          >
+            <div class="arrow__bg"></div>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="100%"
+              viewBox="0 0 26 30"
+              fill="none"
+              class="product__slider-arrow"
+            >
+              <path
+                fill-rule="evenodd"
+                clip-rule="evenodd"
+                d="M16.3506 17.7723L0.833984 17.7723L0.833984 12.1842L16.3506 12.1842L8.69285 4.52644L12.6443 0.575031L23.8864 11.8172C25.6322 13.563 25.6323 16.3936 23.8865 18.1394L12.5437 29.4824L8.59231 25.531L16.3506 17.7723Z"
+                fill="currentColor"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </aside>
+    <div class="h-h-spacer-4"></div>
+  </div>
+</section>

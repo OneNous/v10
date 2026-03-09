@@ -1,0 +1,45 @@
+---
+/**
+ * Shared tag component for blog/resource listings.
+ * Replaces repeated inline markup using data-tag-variant.
+ */
+type TagVariant = "primary" | "secondary";
+
+interface Props {
+  variant?: TagVariant;
+  text?: string;
+  count?: number;
+  scramble?: boolean;
+  filterField?: string;
+}
+
+const {
+  variant = "primary",
+  text,
+  count,
+  scramble = false,
+  filterField = "",
+} = Astro.props;
+
+const isPrimary = variant === "primary";
+const tagClasses = isPrimary ? "tag" : "tag secondary is-counter";
+---
+
+{
+  isPrimary ? (
+    <div
+      data-scramble={scramble ? "" : undefined}
+      data-tag-variant="primary"
+      class={tagClasses}
+    >
+      <div fs-cmsfilter-field={filterField || "tag"} class="subtitle is-tag">
+        {text}
+      </div>
+    </div>
+  ) : (
+    <div data-tag-variant="secondary" class={tagClasses}>
+      <div class="subtitle is-tag">+</div>
+      <div class="subtitle is-tag tag-count">{count}</div>
+    </div>
+  )
+}

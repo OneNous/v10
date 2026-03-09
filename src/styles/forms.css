@@ -1,0 +1,67 @@
+/**
+ * Form Accessibility & Best Practices
+ * Enhanced form styling for better accessibility and UX
+ */
+
+/* Ensure all form inputs have visible focus states */
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="url"],
+input[type="password"],
+input[type="search"],
+input[type="number"],
+input[type="date"],
+input[type="time"],
+input[type="datetime-local"],
+input[type="month"],
+input[type="week"],
+textarea,
+select {
+  /* Focus styles are handled by accessibility.css */
+}
+
+/* Improve checkbox and radio accessibility */
+input[type="checkbox"],
+input[type="radio"] {
+  width: 1.2em;
+  height: 1.2em;
+  cursor: pointer;
+}
+
+/* Ensure labels are properly associated */
+label {
+  cursor: pointer;
+}
+
+/* Form error states */
+input:invalid:not(:focus):not(:placeholder-shown),
+textarea:invalid:not(:focus):not(:placeholder-shown) {
+  border-color: #ef4444;
+}
+
+/* Required field indicator */
+input[required]::after,
+textarea[required]::after {
+  content: " *";
+  color: #ef4444;
+}
+
+/* Improve form field spacing */
+.form__input,
+.form_50-wrap {
+  margin-bottom: 1rem;
+}
+
+/* Screen reader only labels (when label text is visible elsewhere) */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}

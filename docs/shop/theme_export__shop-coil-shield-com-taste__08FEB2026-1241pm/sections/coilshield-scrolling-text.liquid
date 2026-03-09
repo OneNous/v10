@@ -1,0 +1,183 @@
+{% comment %}
+  CoilShield scrolling text section – CSS-only marquee.
+  Ref: https://www.shopify.com/partners/blog/text-animation-css
+{% endcomment %}
+
+{%- style -%}
+  .coilshield-scroll-{{ section.id }} {
+    overflow: hidden;
+    padding: {{ section.settings.padding_top | times: 0.5 | round: 0 }}px 0 {{ section.settings.padding_bottom | times: 0.5 | round: 0 }}px;
+  }
+  @media screen and (min-width: 750px) {
+    .coilshield-scroll-{{ section.id }} {
+      padding-top: {{ section.settings.padding_top }}px;
+      padding-bottom: {{ section.settings.padding_bottom }}px;
+    }
+  }
+  .coilshield-scroll-{{ section.id }} #scroll-inner {
+    --coilshield-scroll-gap: {{ section.settings.gap }}px;
+    animation: coilshield-scroll-{{ section.id }} {{ section.settings.speed }}s linear infinite;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .coilshield-scroll-{{ section.id }} #scroll-inner {
+      animation: none;
+    }
+  }
+  {%- assign line_count = section.blocks.size -%}
+  {%- if section.settings.opening != blank -%}{%- assign line_count = line_count | plus: 1 -%}{%- endif -%}
+  {%- if section.settings.closing != blank -%}{%- assign line_count = line_count | plus: 1 -%}{%- endif -%}
+  {%- if line_count == 0 -%}{%- assign line_count = 1 -%}{%- endif -%}
+  @keyframes coilshield-scroll-{{ section.id }} {
+    0% { transform: translateY(0); }
+    100% { transform: translateY(calc(-{{ line_count }} * (1.35em + {{ section.settings.gap }}px))); }
+  }
+{%- endstyle -%}
+
+<div class="coilshield-scroll coilshield-scroll-{{ section.id }} color-{{ section.settings.color_scheme }} gradient" {{ section.shopify_attributes }}>
+  <div class="page-width">
+    <div class="coilshield-scroll__wrapper">
+      <div id="scroll-inner" class="coilshield-scroll__inner">
+        {%- if section.settings.opening != blank -%}
+          <div class="coilshield-scroll__line h5">{{ section.settings.opening | escape }}</div>
+        {%- endif -%}
+        {%- for block in section.blocks -%}
+          {%- if block.settings.text != blank -%}
+            <div class="coilshield-scroll__line h5" {{ block.shopify_attributes }}>{{ block.settings.text | escape }}</div>
+          {%- endif -%}
+        {%- endfor -%}
+        {%- if section.settings.closing != blank -%}
+          <div class="coilshield-scroll__line h5">{{ section.settings.closing | escape }}</div>
+        {%- endif -%}
+        {%- comment -%} Duplicate first line so loop is seamless {%- endcomment -%}
+        {%- if section.settings.opening != blank -%}
+          <div class="coilshield-scroll__line h5" aria-hidden="true">{{ section.settings.opening | escape }}</div>
+        {%- elsif section.blocks.size > 0 and section.blocks.first.settings.text != blank -%}
+          <div class="coilshield-scroll__line h5" aria-hidden="true">{{ section.blocks.first.settings.text | escape }}</div>
+        {%- endif -%}
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+  .coilshield-scroll__wrapper {
+    overflow: hidden;
+    text-align: center;
+    height: 1.35em;
+    line-height: 1.35;
+  }
+  .coilshield-scroll__inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--coilshield-scroll-gap, 8px);
+  }
+  .coilshield-scroll__line {
+    margin: 0;
+    white-space: nowrap;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: rgb(var(--color-foreground));
+    flex-shrink: 0;
+    line-height: 1.35;
+    min-height: 1.35em;
+  }
+</style>
+
+{% schema %}
+{
+  "name": "Scrolling text",
+  "tag": "section",
+  "class": "section-coilshield-scrolling",
+  "settings": [
+    {
+      "type": "text",
+      "id": "opening",
+      "label": "Opening line",
+      "default": "Prevention beats replacement"
+    },
+    {
+      "type": "text",
+      "id": "closing",
+      "label": "Closing line",
+      "default": "Shop CoilShield"
+    },
+    {
+      "type": "range",
+      "id": "speed",
+      "min": 3,
+      "max": 12,
+      "step": 1,
+      "unit": "s",
+      "label": "Cycle speed",
+      "default": 6
+    },
+    {
+      "type": "range",
+      "id": "gap",
+      "min": 0,
+      "max": 24,
+      "step": 2,
+      "unit": "px",
+      "label": "Line gap",
+      "default": 8
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "Color scheme",
+      "default": "scheme-4"
+    },
+    {
+      "type": "header",
+      "content": "Section padding"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "Top padding",
+      "default": 12
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "min": 0,
+      "max": 100,
+      "step": 4,
+      "unit": "px",
+      "label": "Bottom padding",
+      "default": 12
+    }
+  ],
+  "blocks": [
+    {
+      "type": "line",
+      "name": "Line",
+      "settings": [
+        {
+          "type": "text",
+          "id": "text",
+          "label": "Text"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Scrolling text",
+      "blocks": [
+        { "type": "line", "settings": { "text": "200 years of proven tech" } },
+        { "type": "line", "settings": { "text": "Cathodic protection for HVAC" } },
+        { "type": "line", "settings": { "text": "Free shipping — Shop now" } }
+      ]
+    }
+  ],
+  "enabled_on": {
+    "groups": ["header"]
+  }
+}
+{% endschema %}

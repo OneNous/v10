@@ -1,0 +1,160 @@
+---
+import Globe from "../shared/Globe.astro";
+
+const offices = [
+  {
+    country: "Bulgaria",
+    location: "38B Cherkovna St. Oborishte, Sofia 1505, Bulgaria",
+    locationUrl: "https://maps.app.goo.gl/efXGhBJGNGzKqrr48",
+    email: "bulgaria@coilshield.com",
+    emailEncoded: "f69f989099b6939090998482939ad895999b",
+  },
+  {
+    country: "Serbia",
+    location: "4 Beogradskog Bataljona St. Beograd 11030, Serbia",
+    locationUrl: "https://maps.app.goo.gl/jVj63qArEpMmUibu7",
+    email: "serbia@coilshield.com",
+    emailEncoded: "bcd5d2dad3fcd9dadad3cec8d9d092dfd3d1",
+  },
+  {
+    country: "Italy",
+    location: "8 Biancamano Sq. Milano 20121 MI, Italy",
+    locationUrl: "https://maps.app.goo.gl/zagp28azMk3qr4h97",
+    email: "italy@coilshield.com",
+    emailEncoded: "d0b9beb6bf90b5b6b6bfa2a4b5bcfeb3bfbd",
+  },
+  {
+    country: "Belgium",
+    location: "177 Chausse de la Hulpe, Brussels, Belgium",
+    locationUrl: "https://maps.app.goo.gl/RJZWqRQa2sB25r1T6",
+    email: "belgium@coilshield.com",
+    emailEncoded: "274e49414867424141485553424b0944484a",
+  },
+  {
+    country: "USA",
+    location: "506 Inglewood Ave So, St. Louis Park, MN 55416",
+    locationUrl: "https://maps.app.goo.gl/W8pUHSuFV7gHkRuc6",
+    email: "usa@coilshield.com",
+    emailEncoded: "deb7b0b8b19ebbb8b8b1acaabbb2f0bdb1b3",
+  },
+];
+---
+
+<section class="section">
+  <div color-mode="grey" class="padding-section">
+    <div class="h-h-spacer-4"></div>
+    <aside class="container-small">
+      <div class="flex-section">
+        <div data-animate="stagger-subtitle" class="flex-gap-0-25">
+          <div class="subtitle opacity-30">(</div>
+          <div class="subtitle">COILSHIELD GLOBALLY</div>
+          <div class="subtitle opacity-30">)</div>
+        </div>
+        <div class="flex-vertical flex-gap-1-5 max-w-60ch">
+          <h2
+            data-letters-slide-up=""
+            data-split-words=""
+            class="section__heading text-balance"
+          >
+            Protecting HVAC systems worldwide
+          </h2>
+
+          <div class="offices__mobile">
+            <div class="h-h-spacer-2"></div>
+            <div class="cards__wrapper">
+              <div color-mode="" class="cards__holder w-dyn-list">
+                <div role="list" class="job__list w-dyn-items">
+                  {
+                    offices.map((office) => (
+                      <div
+                        role="listitem"
+                        class="qa_card w-dyn-item offices__qa-card"
+                      >
+                        <button
+                          type="button"
+                          class="qa_card_btn"
+                          aria-expanded="false"
+                          aria-controls={`office-${office.country.toLowerCase().replace(/\s+/g, "-")}`}
+                        >
+                          <div class="qa__bg-wrapper">
+                            <div class="qa__bg" />
+                          </div>
+                          <div class="qa__content-wrapper">
+                            <h3 class="heading-style-h5 text-balance">
+                              {office.country}
+                            </h3>
+                          </div>
+                          <div class="qa__icon-holder">
+                            <svg
+                              xmlns="http://www.w3.org/2000/svg"
+                              width="100%"
+                              viewBox="0 0 21 21"
+                              fill="none"
+                              class="qa__question-icon"
+                            >
+                              <path
+                                d="M10.3867 20.3953V0.455261"
+                                stroke="currentColor"
+                                stroke-width="2"
+                              />
+                              <path
+                                d="M0.415435 10.425L20.3555 10.425"
+                                stroke="currentColor"
+                                stroke-width="2"
+                              />
+                            </svg>
+                          </div>
+                        </button>
+                        <div
+                          id={`office-${office.country.toLowerCase().replace(/\s+/g, "-")}`}
+                          class="qa__hider"
+                          role="region"
+                          aria-label={`${office.country} contact details`}
+                        >
+                          <div class="h-h-spacer-2" />
+                          <div class="flex-vertical flex-gap-2 is-2">
+                            <div class="separator opacity-02" />
+                            <div class="flex-vertical flex-gap-0-5">
+                              <div class="subtitle">Location</div>
+                              <a
+                                href={office.locationUrl}
+                                class="flex-vertical flex-gap-0-5 w-inline-block"
+                              >
+                                <div class="p-body">{office.location}</div>
+                              </a>
+                            </div>
+                            <div class="flex-vertical flex-gap-0-5">
+                              <div class="subtitle">contact us</div>
+                              <a
+                                href={`/cdn-cgi/l/email-protection#${office.emailEncoded}`}
+                                class="flex-vertical flex-gap-0-5 w-inline-block"
+                              >
+                                <div class="p-body">
+                                  <span
+                                    class="__cf_email__"
+                                    data-cfemail={office.emailEncoded}
+                                  >
+                                    {office.email}
+                                  </span>
+                                </div>
+                              </a>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    ))
+                  }
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </aside>
+    <Globe />
+    <div></div>
+    <div class="h-h-spacer-3"></div>
+    <div class="h-h-spacer-2 hide-on-tablet"></div>
+    <div class="h-h-spacer-4"></div>
+  </div>
+</section>

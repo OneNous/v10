@@ -1,0 +1,19 @@
+﻿Starting detailed HTML comparison...
+
+python : Traceback (most recent call last):
+At C:\Users\vashe\AppData\Local\Temp\ps-script-0e220349-28c0-42a9-89b8-7bd16fa87a15.ps1:81 char:1
++ python detailed-html-comparison.py 2>&1 | Out-File -FilePath detailed ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "C:\Users\vashe\OneDrive\Desktop\v10\detailed-html-comparison.py", line 317, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\vashe\OneDrive\Desktop\v10\detailed-html-comparison.py", line 272, in main
+    print(f"Comparing {html_file_name} \u2194 {astro_file_name}...")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2194' in position 20: character maps to <undefined>

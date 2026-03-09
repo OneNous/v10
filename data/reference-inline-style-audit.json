@@ -1,0 +1,99 @@
+{
+  "summary": {
+    "referenceFiles": 54,
+    "referenceInlineStyleCount": 466,
+    "referenceInlineStyleUnique": 31,
+    "srcInlineStyleUnique": 28,
+    "missingInlineStyleUnique": 22
+  },
+  "missingInlineStyles": [
+    {
+      "style": "background-color:var(--color--background-secondary);",
+      "count": 65
+    },
+    {
+      "style": "display:none;visibility:hidden",
+      "count": 52
+    },
+    {
+      "style": "background:var(--swatch--n-300)",
+      "count": 36
+    },
+    {
+      "style": "height: 100%; width: 100%",
+      "count": 16
+    },
+    {
+      "style": "max-width:60ch",
+      "count": 12
+    },
+    {
+      "style": "width:10ch;",
+      "count": 7
+    },
+    {
+      "style": "background:",
+      "count": 4
+    },
+    {
+      "style": "background-color:#f68c31",
+      "count": 3
+    },
+    {
+      "style": "background-color:#e32429",
+      "count": 3
+    },
+    {
+      "style": "background-color:#3bbefd",
+      "count": 3
+    },
+    {
+      "style": "background-color:#cb1479",
+      "count": 3
+    },
+    {
+      "style": "width: 10ch",
+      "count": 3
+    },
+    {
+      "style": "max-width:648pxpx",
+      "count": 3
+    },
+    {
+      "style": "max-width:648px",
+      "count": 2
+    },
+    {
+      "style": "width:12ch;",
+      "count": 2
+    },
+    {
+      "style": "max-width:90ch",
+      "count": 1
+    },
+    {
+      "style": "background-color:#0373c4",
+      "count": 1
+    },
+    {
+      "style": "display: none; visibility: hidden",
+      "count": 1
+    },
+    {
+      "style": "-webkit-transform: translate3d(0, 2em, 0) scale3d(1, 1, 1)\n                  rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);\n                -moz-transform: translate3d(0, 2em, 0) scale3d(1, 1, 1)\n                  rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);\n                -ms-transform: translate3d(0, 2em, 0) scale3d(1, 1, 1)\n                  rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);\n                transform: translate3d(0, 2em, 0) scale3d(1, 1, 1) rotateX(0)\n                  rotateY(0) rotateZ(0) skew(0, 0);\n                opacity: 0;",
+      "count": 1
+    },
+    {
+      "style": "max-width: 60ch",
+      "count": 1
+    },
+    {
+      "style": "width:16ch;",
+      "count": 1
+    },
+    {
+      "style": "width:14ch;",
+      "count": 1
+    }
+  ]
+}

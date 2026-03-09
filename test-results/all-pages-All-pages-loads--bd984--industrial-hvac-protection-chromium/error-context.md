@@ -1,0 +1,257 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+    - generic [ref=e2]:
+        - banner:
+            - navigation "Main navigation":
+                - generic [ref=e4]:
+                    - link "CoilShield logo CoilShield" [ref=e5]:
+                        - /url: /
+                        - generic [ref=e6]:
+                            - img "CoilShield logo" [ref=e7]
+                            - generic [ref=e11]: CoilShield
+                    - generic [ref=e12]:
+                        - button "How It Works" [ref=e13]:
+                            - generic [ref=e14]: How It Works
+                            - img [ref=e16]
+                        - button "Products" [ref=e18]:
+                            - generic [ref=e19]: Products
+                            - img [ref=e21]
+                        - button "resources" [ref=e23]:
+                            - generic [ref=e24]: resources
+                            - img [ref=e26]
+                        - link "Shop" [ref=e28]:
+                            - /url: https://shop.coil-shield.com/collections/all
+                            - generic [ref=e29]: Shop
+                    - generic [ref=e30]:
+                        - link "Shopping cart" [ref=e31]:
+                            - /url: https://shop.coil-shield.com/cart
+                            - img [ref=e32]
+                        - link "Account" [ref=e34]:
+                            - /url: https://shop.coil-shield.com/account
+                            - img [ref=e35]
+                - generic [ref=e39]:
+                    - link "Return to top" [ref=e40]:
+                        - /url: "#"
+                        - img [ref=e42]
+                    - button "How It Works" [ref=e44]:
+                        - generic [ref=e45]: How It Works
+                        - img [ref=e47]
+                    - button "Products" [ref=e49]:
+                        - generic [ref=e50]: Products
+                        - img [ref=e52]
+                    - button "resources" [ref=e54]:
+                        - generic [ref=e55]: resources
+                        - img [ref=e57]
+                    - link "Shop" [ref=e59]:
+                        - /url: https://shop.coil-shield.com/collections/all
+                        - generic [ref=e60]: Shop
+        - main [ref=e62]:
+            - complementary [ref=e67]:
+                - generic [ref=e68]:
+                    - generic [ref=e69]:
+                        - link "blog" [ref=e72]:
+                            - /url: /categories/blog
+                            - generic [ref=e73]: blog
+                            - img [ref=e75]:
+                                - img [ref=e76]
+                            - img [ref=e79]:
+                                - img [ref=e80]
+                        - generic [ref=e82]:
+                            - button "Share icons" [ref=e83]:
+                                - generic "Share in X" [ref=e84]:
+                                    - img [ref=e86]
+                                - generic "Share in Likedin" [ref=e88]:
+                                    - img [ref=e90]
+                                - generic "Share in Facebook" [ref=e93]:
+                                    - img [ref=e95]
+                                - generic [ref=e100]:
+                                    - img [ref=e102]
+                                    - img [ref=e109]
+                            - button "Copy URL" [ref=e112]:
+                                - generic [ref=e115]:
+                                    - img [ref=e117]
+                                    - img [ref=e122]
+                    - 'heading "Industrial HVAC Protection: When Chemical Exposure Destroys Your System" [level=1] [ref=e127]'
+                    - generic [ref=e129]:
+                        - generic [ref=e130]:
+                            - generic [ref=e131]: "7"
+                            - generic [ref=e132]: min read
+                        - generic [ref=e133]: /
+                        - generic [ref=e134]: April 4, 2025
+            - complementary [ref=e145]:
+                - generic [ref=e147]:
+                    - generic [ref=e149]:
+                        - heading "Industrial Environments Face Unique Challenges" [level=2] [ref=e150]
+                        - paragraph [ref=e151]: Any commercial or industrial setting with chemical exposure—manufacturing facilities, water treatment plants, laboratories—falls outside warranty protection.
+                        - heading "Manufacturer Warranty Exclusions" [level=2] [ref=e152]
+                        - paragraph [ref=e153]:
+                            - strong [ref=e154]: "Carrier/Bryant excludes:"
+                        - blockquote [ref=e155]: '"Failure or damage due to... corrosive environments"'
+                        - paragraph [ref=e156]:
+                            - strong [ref=e157]: "Rheem/Ruud excludes:"
+                        - blockquote [ref=e158]: '"Damages, malfunctions, or failures caused by... contaminated or corrosive atmosphere"'
+                        - paragraph [ref=e159]: If you operate HVAC equipment in an industrial or chemical environment, your coil failures may not be covered at all.
+                        - heading "Why Industrial Environments Are So Aggressive" [level=2] [ref=e160]
+                        - paragraph [ref=e161]: "Industrial and chemical environments create multiple corrosion threats:"
+                        - list [ref=e162]:
+                            - listitem [ref=e163]:
+                                - strong [ref=e164]: Chemical vapors
+                                - text: from manufacturing processes create highly aggressive conditions
+                            - listitem [ref=e165]:
+                                - strong [ref=e166]: Contaminated air
+                                - text: carries particulates that accelerate corrosion
+                            - listitem [ref=e167]:
+                                - strong [ref=e168]: High humidity
+                                - text: from industrial processes means constant condensation
+                            - listitem [ref=e169]:
+                                - strong [ref=e170]: Temperature extremes
+                                - text: create thermal stress that accelerates corrosion
+                            - listitem [ref=e171]:
+                                - strong [ref=e172]: Continuous operation
+                                - text: means coils are constantly exposed to aggressive conditions
+                        - heading "The CoilShield Solution" [level=2] [ref=e173]
+                        - paragraph [ref=e174]: For industrial and chemical environments, CoilShield uses proven cathodic protection to help prevent coil failure. We don't replace or extend manufacturer warranty—we focus on prevention so you can avoid the cost and disruption of premature replacement.
+                        - paragraph [ref=e175]: Our professional ICCP (Impressed Current Cathodic Protection) system is ideal for these aggressive environments. With real-time monitoring and adjustable current control, ICCP provides precise corrosion prevention even in the most challenging conditions.
+                        - heading "Prevention Beats Replacement" [level=2] [ref=e176]
+                        - paragraph [ref=e177]: Don't wait for your HVAC system to fail in an industrial environment. Protect it now with CoilShield's proven cathodic protection technology.
+                        - paragraph [ref=e178]:
+                            - strong [ref=e179]: Learn more about CoilShield protection for industrial facilities today.
+                        - generic [ref=e180]:
+                            - paragraph [ref=e181]: Was this helpful?
+                            - generic [ref=e182]:
+                                - button "Yes" [ref=e183]
+                                - button "No" [ref=e184]
+                    - generic [ref=e186]:
+                        - generic [ref=e187]:
+                            - generic [ref=e188]: in this article
+                            - generic [ref=e189]:
+                                - generic [ref=e190]: "00"
+                                - generic [ref=e191]: "%"
+                        - generic [ref=e194]:
+                            - link "Industrial Environments Face Unique Challenges" [ref=e196]:
+                                - /url: "#industrial-environments-face-unique-challenges"
+                            - link "Manufacturer Warranty Exclusions" [ref=e198]:
+                                - /url: "#manufacturer-warranty-exclusions"
+                            - link "Why Industrial Environments Are So Aggressive" [ref=e200]:
+                                - /url: "#why-industrial-environments-are-so-aggressive"
+                            - link "The CoilShield Solution" [ref=e202]:
+                                - /url: "#the-coilshield-solution"
+                            - link "Prevention Beats Replacement" [ref=e204]:
+                                - /url: "#prevention-beats-replacement"
+                        - generic [ref=e207]:
+                            - generic [ref=e208]: share
+                            - generic [ref=e209]:
+                                - generic [ref=e210]:
+                                    - generic "Share in X" [ref=e211]:
+                                        - img [ref=e213]
+                                    - generic "Share in Linkedin" [ref=e215]:
+                                        - img [ref=e217]
+                                    - generic "Share in Facebook" [ref=e220]:
+                                        - img [ref=e222]
+                                    - button "Share buttons" [ref=e225]:
+                                        - generic [ref=e227]:
+                                            - img [ref=e229]
+                                            - img [ref=e236]
+                                - button "Copy URL" [ref=e239]:
+                                    - generic [ref=e242]:
+                                        - img [ref=e244]
+                                        - img [ref=e249]
+            - contentinfo [ref=e253]:
+                - generic [ref=e254]:
+                    - generic [ref=e258]:
+                        - generic:
+                            - heading [level=2]
+                    - generic [ref=e260]:
+                        - generic [ref=e261]:
+                            - generic [ref=e262]: How It Works
+                            - generic [ref=e263]:
+                                - link "Overview" [ref=e265]:
+                                    - /url: /products/ems
+                                - link "Coil Failure Modes" [ref=e267]:
+                                    - /url: /products/ems/customer-management
+                                - link "Protection Principles" [ref=e269]:
+                                    - /url: /products/ems/product-resource-management
+                                - link "Installation Guide" [ref=e271]:
+                                    - /url: /products/ems/real-time-service-management-control
+                                - link "Technical Specs" [ref=e273]:
+                                    - /url: /products/ems/third-party-integration
+                                - link "Maintenance & Care" [ref=e275]:
+                                    - /url: /products/ems/maintenance
+                        - generic [ref=e276]:
+                            - generic [ref=e277]: Products
+                            - generic [ref=e278]:
+                                - link "Sacrificial Anode" [ref=e280]:
+                                    - /url: /solutions/sacrificial-anode
+                                - link "ICCP Device" [ref=e282]:
+                                    - /url: /solutions/iccp-device
+                                - link "Shop" [ref=e284]:
+                                    - /url: https://shop.coil-shield.com/collections/all
+                        - generic [ref=e285]:
+                            - generic [ref=e286]: Resources
+                            - generic [ref=e287]:
+                                - link "Blog" [ref=e289]:
+                                    - /url: /categories/blog
+                                - link "Reviews" [ref=e291]:
+                                    - /url: /case-studies
+                                - link "FAQ" [ref=e293]:
+                                    - /url: /faq
+                                - link "Newsletter" [ref=e295]:
+                                    - /url: https://shop.coil-shield.com/contact
+                        - generic [ref=e296]:
+                            - generic [ref=e297]: Company
+                            - generic [ref=e298]:
+                                - link "About" [ref=e300]:
+                                    - /url: /about
+                                - link "Contact" [ref=e302]:
+                                    - /url: /contact
+                        - generic [ref=e303]:
+                            - generic [ref=e304]: Legal
+                            - generic [ref=e305]:
+                                - link "Cookie policy" [ref=e307]:
+                                    - /url: /legal/cookie-policy
+                                - link "Privacy policy" [ref=e309]:
+                                    - /url: /legal/privacy-policy
+                                - link "Terms of use" [ref=e311]:
+                                    - /url: /legal/terms-of-use
+                                - link "Sitemap" [ref=e313]:
+                                    - /url: /sitemap
+                    - complementary [ref=e315]:
+                        - generic [ref=e316]:
+                            - generic [ref=e317]:
+                                - heading "Protect Your HVAC Investment." [level=2] [ref=e320]
+                                - generic [ref=e324]:
+                                    - link "CoilShield on X" [ref=e325]:
+                                        - /url: https://x.com/CoilShield
+                                        - img [ref=e327]
+                                    - link "CoilShield on LinkedIn" [ref=e329]:
+                                        - /url: https://www.linkedin.com/company/coilshield/posts/?feedView=all
+                                        - img [ref=e331]
+                                    - link "CoilShield on Facebook" [ref=e334]:
+                                        - /url: https://www.facebook.com/CoilShield
+                                        - img [ref=e336]
+                            - generic [ref=e340]:
+                                - link "CoilShield home" [ref=e341]:
+                                    - /url: /
+                                - link "Design & Dev by Onion" [ref=e342]:
+                                    - /url: https://www.onioncreative.studio/
+    - generic:
+        - paragraph: This is text
+    - text: "* *"
+    - generic [ref=e346]:
+        - button "Menu" [ref=e347]:
+            - img [ref=e349]
+            - generic: Menu
+        - button "Inspect" [ref=e353]:
+            - img [ref=e355]
+            - generic: Inspect
+        - button "Audit" [ref=e357]:
+            - generic [ref=e358]:
+                - img [ref=e359]
+                - img [ref=e362]
+            - generic: Audit
+        - button "Settings" [ref=e365]:
+            - img [ref=e367]
+            - generic: Settings
+```

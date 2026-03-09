@@ -1,0 +1,43 @@
+/**
+ * CoilShield brand alignment for Taste theme
+ * Matches main site (coil-shield.com) typography and accent.
+ * Fonts are in theme assets/ so they load same-origin (no CORS when theme runs on localhost or store).
+ */
+@font-face {
+  font-family: "Satoshi Variable";
+  src: url("Satoshi-Variable.woff2") format("woff2");
+  font-weight: 300 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Et Mono";
+  src: url("et_mono.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root,
+body {
+  --font-heading-family: "Satoshi Variable", sans-serif;
+  --font-body-family: "Satoshi Variable", sans-serif;
+  --font-family--monospaced: "Et Mono", Impact, monospace;
+}
+
+/* Buttons: Et Mono to match main site (THEME_CSS_AUDIT) */
+.button,
+.button--primary,
+.button--secondary,
+.button--tertiary {
+  font-family: var(--font-family--monospaced, "Et Mono", Impact, monospace);
+}
+
+/* Match reference: FAQ / collapsible section caption in uppercase */
+.collapsible-content .caption-with-letter-spacing {
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* Product page buttons use same dark primary / outline secondary as rest of site (see coilshield-main.css). */

@@ -1,0 +1,32 @@
+{% doc %}
+  CoilShield app embed – activate in Theme settings → App embeds.
+  Injected before </body>. Fixed-position footer badge linking to main site or sacrificial-anode page.
+  Set "Main website URL" in the embed settings so the link goes to the main site (e.g. https://coil-shield.com).
+
+  @example
+  Enable in Theme settings → App embeds → CoilShield.
+{% enddoc %}
+{% assign main_url = block.settings.main_site_url | strip %}
+{% if main_url != blank %}
+  {% assign link_url = main_url | append: '/solutions/sacrificial-anode' %}
+{% else %}
+  {% assign link_url = '/solutions/sacrificial-anode' %}
+{% endif %}
+<div class="coilshield-embed" style="position: fixed; bottom: 0; right: 0; padding: 0.5rem 0.75rem; background: #0f172a; color: #f8fafc; font-size: 0.75rem; border-radius: 6px 0 0 0; z-index: 9999; opacity: 0.9;">
+  <a href="{{ link_url }}" style="color: inherit; text-decoration: none;">CoilShield</a>
+</div>
+
+{% schema %}
+{
+  "name": "CoilShield",
+  "target": "body",
+  "settings": [
+    {
+      "type": "url",
+      "id": "main_site_url",
+      "label": "Main website URL",
+      "info": "Full URL of your main site (e.g. https://coil-shield.com). The badge link goes here when set; otherwise uses a relative path."
+    }
+  ]
+}
+{% endschema %}

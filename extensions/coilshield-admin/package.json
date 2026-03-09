@@ -1,0 +1,15 @@
+{
+  "name": "coilshield-admin",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "shopify app build"
+  },
+  "dependencies": {
+    "preact": "^10.19.0"
+  },
+  "devDependencies": {
+    "@shopify/cli": "^3.78.0"
+  }
+}

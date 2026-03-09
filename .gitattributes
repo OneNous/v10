@@ -1,0 +1,12 @@
+# Normalize line endings to LF for consistency (CI and cross-platform)
+* text=auto eol=lf
+
+# Explicitly treat as binary (no conversion)
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.webp binary
+*.woff binary
+*.woff2 binary

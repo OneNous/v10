@@ -1,0 +1,621 @@
+---
+import Tag from "@components/shared/Tag.astro";
+
+interface Props {
+  posts: Array<{
+    slug: string;
+    title: string;
+    thumbnail: string;
+    thumbnailAlt?: string;
+    primaryTag: string;
+    additionalTags?: number;
+    readTime: string;
+    publishDate: string;
+    tags?: string[];
+  }>;
+}
+
+const { posts } = Astro.props;
+---
+
+<section color-mode="grey" class="section">
+  <div class="padding-section is-blog-gallery">
+    <div class="h-h-spacer-8"></div>
+    <aside class="container-small">
+      <div class="flex-section">
+        <h2 class="heading-style-h2">All Articles</h2>
+        <div></div>
+        <div fs-cmsfilter-element="filters" class="resources__wrap w-form">
+          <form
+            id="email-form"
+            name="email-form"
+            data-name="Email Form"
+            method="get"
+            data-stagger-transition="true"
+            class="tag__form"
+          >
+            <div class="flex-vertical flex-gap-1">
+              <div class="flex-gap-0-5 hide-on-tablet">
+                <div class="subtitle trim">Filter</div>
+                <div fs-cmsfilter-element="clear" class="subtitle filter-clear">
+                  (clear)
+                </div>
+              </div>
+              <div class="flex-between is-fitlers">
+                <div class="resource__filter_outter">
+                  <div class="resource__filter-button">
+                    <div class="flex-gap-0-5 hide-on-desktop">
+                      <svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="100%"
+                        viewBox="0 0 26 25"
+                        fill="none"
+                        class="filter__icon"
+                      >
+                        <path
+                          fill-rule="evenodd"
+                          clip-rule="evenodd"
+                          d="M4 11.1963C2.89543 11.1963 2 12.0917 2 13.1963C2 14.3009 2.89543 15.1963 4 15.1963C5.10457 15.1963 6 14.3009 6 13.1963C6 12.0917 5.10457 11.1963 4 11.1963ZM0 13.1963C0 10.9871 1.79086 9.19629 4 9.19629C6.20914 9.19629 8 10.9871 8 13.1963C8 15.4054 6.20914 17.1963 4 17.1963C1.79086 17.1963 0 15.4054 0 13.1963Z"
+                          fill="currentColor"></path>
+                        <path
+                          fill-rule="evenodd"
+                          clip-rule="evenodd"
+                          d="M13 5.19629C11.8954 5.19629 11 6.09172 11 7.19629C11 8.30086 11.8954 9.19629 13 9.19629C14.1046 9.19629 15 8.30086 15 7.19629C15 6.09172 14.1046 5.19629 13 5.19629ZM9 7.19629C9 4.98715 10.7909 3.19629 13 3.19629C15.2091 3.19629 17 4.98715 17 7.19629C17 9.40543 15.2091 11.1963 13 11.1963C10.7909 11.1963 9 9.40543 9 7.19629Z"
+                          fill="currentColor"></path>
+                        <path
+                          fill-rule="evenodd"
+                          clip-rule="evenodd"
+                          d="M22 15.1963C20.8954 15.1963 20 16.0917 20 17.1963C20 18.3009 20.8954 19.1963 22 19.1963C23.1046 19.1963 24 18.3009 24 17.1963C24 16.0917 23.1046 15.1963 22 15.1963ZM18 17.1963C18 14.9871 19.7909 13.1963 22 13.1963C24.2091 13.1963 26 14.9871 26 17.1963C26 19.4054 24.2091 21.1963 22 21.1963C19.7909 21.1963 18 19.4054 18 17.1963Z"
+                          fill="currentColor"></path>
+                        <path
+                          fill-rule="evenodd"
+                          clip-rule="evenodd"
+                          d="M4 0.196289C4.55228 0.196289 5 0.644004 5 1.19629V10.1963C5 10.7486 4.55228 11.1963 4 11.1963C3.44772 11.1963 3 10.7486 3 10.1963V1.19629C3 0.644004 3.44772 0.196289 4 0.196289Z"
+                          fill="currentColor"></path>
+                        <path
+                          fill-rule="evenodd"
+                          clip-rule="evenodd"
+                          d="M22 0.196289C22.5523 0.196289 23 0.644004 23 1.19629V14.1963C23 14.7486 22.5523 15.1963 22 15.1963C21.4477 15.1963 21 14.7486 21 14.1963V1.19629C21 0.644004 21.4477 0.196289 22 0.196289Z"
+                          fill="currentColor"></path>
+                        <path
+                          fill-rule="evenodd"
+                          clip-rule="evenodd"
+                          d="M13 0.196289C13.5523 0.196289 14 0.644004 14 1.19629V4.19629C14 4.74857 13.5523 5.19629 13 5.19629C12.4477 5.19629 12 4.74857 12 4.19629V1.19629C12 0.644004 12.4477 0.196289 13 0.196289Z"
+                          fill="currentColor"></path>
+                        <path
+                          fill-rule="evenodd"
+                          clip-rule="evenodd"
+                          d="M4 15.1963C4.55228 15.1963 5 15.644 5 16.1963V23.1963C5 23.7486 4.55228 24.1963 4 24.1963C3.44772 24.1963 3 23.7486 3 23.1963V16.1963C3 15.644 3.44772 15.1963 4 15.1963Z"
+                          fill="currentColor"></path>
+                        <path
+                          fill-rule="evenodd"
+                          clip-rule="evenodd"
+                          d="M22 19.1963C22.5523 19.1963 23 19.644 23 20.1963V23.1963C23 23.7486 22.5523 24.1963 22 24.1963C21.4477 24.1963 21 23.7486 21 23.1963V20.1963C21 19.644 21.4477 19.1963 22 19.1963Z"
+                          fill="currentColor"></path>
+                        <path
+                          fill-rule="evenodd"
+                          clip-rule="evenodd"
+                          d="M13 9.19629C13.5523 9.19629 14 9.644 14 10.1963V23.1963C14 23.7486 13.5523 24.1963 13 24.1963C12.4477 24.1963 12 23.7486 12 23.1963V10.1963C12 9.644 12.4477 9.19629 13 9.19629Z"
+                          fill="currentColor"></path>
+                      </svg>
+                      <div class="subtitle is-text-700 trim">Filter</div>
+                    </div>
+                  </div>
+                  <div class="spacer-05 hide-on-desktop"></div>
+                  <div class="resource__filter-wrap">
+                    <div
+                      fs-cmsfilter-element="clear"
+                      class="subtitle filter-clear is__blog-clear"
+                    >
+                      (clear)
+                    </div>
+                    <div class="tabs__wrap-outter w-dyn-list">
+                      <div role="list" class="tabs-wrap is-tabs w-dyn-items">
+                        <div
+                          role="listitem"
+                          class="tab__single is-category w-dyn-item"
+                        >
+                          <label
+                            data-scramble="true"
+                            class="w-checkbox tab__link-single is-tag"
+                          >
+                            <div class="tab__active-bg-wrap">
+                              <div class="tab__active-bg is-tag"></div>
+                            </div>
+                            <input
+                              type="checkbox"
+                              id="checkbox-5g"
+                              name="checkbox-5g"
+                              data-name="Checkbox 5G"
+                              class="w-checkbox-input cms__checkbox"
+                            />
+                            <span
+                              fs-cmsfilter-field="tag"
+                              class="subtitle w-form-label"
+                              data-for="checkbox-5g">5G</span
+                            >
+                          </label>
+                        </div>
+                        <div
+                          role="listitem"
+                          class="tab__single is-category w-dyn-item"
+                        >
+                          <label
+                            data-scramble="true"
+                            class="w-checkbox tab__link-single is-tag"
+                          >
+                            <div class="tab__active-bg-wrap">
+                              <div class="tab__active-bg is-tag"></div>
+                            </div>
+                            <input
+                              type="checkbox"
+                              id="checkbox-industrial"
+                              name="checkbox-industrial"
+                              data-name="Checkbox Industrial"
+                              class="w-checkbox-input cms__checkbox"
+                            />
+                            <span
+                              fs-cmsfilter-field="tag"
+                              class="subtitle w-form-label"
+                              data-for="checkbox-industrial">Industrial</span
+                            >
+                          </label>
+                        </div>
+                        <div
+                          role="listitem"
+                          class="tab__single is-category w-dyn-item"
+                        >
+                          <label
+                            data-scramble="true"
+                            class="w-checkbox tab__link-single is-tag"
+                          >
+                            <div class="tab__active-bg-wrap">
+                              <div class="tab__active-bg is-tag"></div>
+                            </div>
+                            <input
+                              type="checkbox"
+                              id="checkbox-business"
+                              name="checkbox-business"
+                              data-name="Checkbox Business"
+                              class="w-checkbox-input cms__checkbox"
+                            />
+                            <span
+                              fs-cmsfilter-field="tag"
+                              class="subtitle w-form-label"
+                              data-for="checkbox-business">Business</span
+                            >
+                          </label>
+                        </div>
+                        <div
+                          role="listitem"
+                          class="tab__single is-category w-dyn-item"
+                        >
+                          <label
+                            data-scramble="true"
+                            class="w-checkbox tab__link-single is-tag"
+                          >
+                            <div class="tab__active-bg-wrap">
+                              <div class="tab__active-bg is-tag"></div>
+                            </div>
+                            <input
+                              type="checkbox"
+                              id="checkbox-connectivity"
+                              name="checkbox-connectivity"
+                              data-name="Checkbox Connectivity"
+                              class="w-checkbox-input cms__checkbox"
+                            />
+                            <span
+                              fs-cmsfilter-field="tag"
+                              class="subtitle w-form-label"
+                              data-for="checkbox-connectivity"
+                              >Connectivity</span
+                            >
+                          </label>
+                        </div>
+                        <div
+                          role="listitem"
+                          class="tab__single is-category w-dyn-item"
+                        >
+                          <label
+                            data-scramble="true"
+                            class="w-checkbox tab__link-single is-tag"
+                          >
+                            <div class="tab__active-bg-wrap">
+                              <div class="tab__active-bg is-tag"></div>
+                            </div>
+                            <input
+                              type="checkbox"
+                              id="checkbox-cybersecurity"
+                              name="checkbox-cybersecurity"
+                              data-name="Checkbox Cybersecurity"
+                              class="w-checkbox-input cms__checkbox"
+                            />
+                            <span
+                              fs-cmsfilter-field="tag"
+                              class="subtitle w-form-label"
+                              data-for="checkbox-cybersecurity"
+                              >Cybersecurity</span
+                            >
+                          </label>
+                        </div>
+                        <div
+                          role="listitem"
+                          class="tab__single is-category w-dyn-item"
+                        >
+                          <label
+                            data-scramble="true"
+                            class="w-checkbox tab__link-single is-tag"
+                          >
+                            <div class="tab__active-bg-wrap">
+                              <div class="tab__active-bg is-tag"></div>
+                            </div>
+                            <input
+                              type="checkbox"
+                              id="checkbox-digital"
+                              name="checkbox-digital"
+                              data-name="Checkbox Digital"
+                              class="w-checkbox-input cms__checkbox"
+                            />
+                            <span
+                              fs-cmsfilter-field="tag"
+                              class="subtitle w-form-label"
+                              data-for="checkbox-digital"
+                              >Digital Transformation</span
+                            >
+                          </label>
+                        </div>
+                        <div
+                          role="listitem"
+                          class="tab__single is-category w-dyn-item"
+                        >
+                          <label
+                            data-scramble="true"
+                            class="w-checkbox tab__link-single is-tag"
+                          >
+                            <div class="tab__active-bg-wrap">
+                              <div class="tab__active-bg is-tag"></div>
+                            </div>
+                            <input
+                              type="checkbox"
+                              id="checkbox-iot"
+                              name="checkbox-iot"
+                              data-name="Checkbox IoT"
+                              class="w-checkbox-input cms__checkbox"
+                            />
+                            <span
+                              fs-cmsfilter-field="tag"
+                              class="subtitle w-form-label"
+                              data-for="checkbox-iot">IoT</span
+                            >
+                          </label>
+                        </div>
+                        <div
+                          role="listitem"
+                          class="tab__single is-category w-dyn-item"
+                        >
+                          <label
+                            data-scramble="true"
+                            class="w-checkbox tab__link-single is-tag"
+                          >
+                            <div class="tab__active-bg-wrap">
+                              <div class="tab__active-bg is-tag"></div>
+                            </div>
+                            <input
+                              type="checkbox"
+                              id="checkbox-mno"
+                              name="checkbox-mno"
+                              data-name="Checkbox MNO"
+                              class="w-checkbox-input cms__checkbox"
+                            />
+                            <span
+                              fs-cmsfilter-field="tag"
+                              class="subtitle w-form-label"
+                              data-for="checkbox-mno">Sacrificial Anode</span
+                            >
+                          </label>
+                        </div>
+                        <div
+                          role="listitem"
+                          class="tab__single is-category w-dyn-item"
+                        >
+                          <label
+                            data-scramble="true"
+                            class="w-checkbox tab__link-single is-tag"
+                          >
+                            <div class="tab__active-bg-wrap">
+                              <div class="tab__active-bg is-tag"></div>
+                            </div>
+                            <input
+                              type="checkbox"
+                              id="checkbox-mvne"
+                              name="checkbox-mvne"
+                              data-name="Checkbox MVNE"
+                              class="w-checkbox-input cms__checkbox"
+                            />
+                            <span
+                              fs-cmsfilter-field="tag"
+                              class="subtitle w-form-label"
+                              data-for="checkbox-mvne">MVNE</span
+                            >
+                          </label>
+                        </div>
+                        <div
+                          role="listitem"
+                          class="tab__single is-category w-dyn-item"
+                        >
+                          <label
+                            data-scramble="true"
+                            class="w-checkbox tab__link-single is-tag"
+                          >
+                            <div class="tab__active-bg-wrap">
+                              <div class="tab__active-bg is-tag"></div>
+                            </div>
+                            <input
+                              type="checkbox"
+                              id="checkbox-residential"
+                              name="checkbox-residential"
+                              data-name="Checkbox Residential"
+                              class="w-checkbox-input cms__checkbox"
+                            />
+                            <span
+                              fs-cmsfilter-field="tag"
+                              class="subtitle w-form-label"
+                              data-for="checkbox-residential">Residential</span
+                            >
+                          </label>
+                        </div>
+                        <div
+                          role="listitem"
+                          class="tab__single is-category w-dyn-item"
+                        >
+                          <label
+                            data-scramble="true"
+                            class="w-checkbox tab__link-single is-tag"
+                          >
+                            <div class="tab__active-bg-wrap">
+                              <div class="tab__active-bg is-tag"></div>
+                            </div>
+                            <input
+                              type="checkbox"
+                              id="checkbox-trends"
+                              name="checkbox-trends"
+                              data-name="Checkbox Trends"
+                              class="w-checkbox-input cms__checkbox"
+                            />
+                            <span
+                              fs-cmsfilter-field="tag"
+                              class="subtitle w-form-label"
+                              data-for="checkbox-trends">Market trends</span
+                            >
+                          </label>
+                        </div>
+                        <div
+                          role="listitem"
+                          class="tab__single is-category w-dyn-item"
+                        >
+                          <label
+                            data-scramble="true"
+                            class="w-checkbox tab__link-single is-tag"
+                          >
+                            <div class="tab__active-bg-wrap">
+                              <div class="tab__active-bg is-tag"></div>
+                            </div>
+                            <input
+                              type="checkbox"
+                              id="checkbox-iccp"
+                              name="checkbox-iccp"
+                              data-name="Checkbox ICCP"
+                              class="w-checkbox-input cms__checkbox"
+                            />
+                            <span
+                              fs-cmsfilter-field="tag"
+                              class="subtitle w-form-label"
+                              data-for="checkbox-iccp">ICCP</span
+                            >
+                          </label>
+                        </div>
+                        <div
+                          role="listitem"
+                          class="tab__single is-category w-dyn-item"
+                        >
+                          <label
+                            data-scramble="true"
+                            class="w-checkbox tab__link-single is-tag"
+                          >
+                            <div class="tab__active-bg-wrap">
+                              <div class="tab__active-bg is-tag"></div>
+                            </div>
+                            <input
+                              type="checkbox"
+                              id="checkbox-coastal"
+                              name="checkbox-coastal"
+                              data-name="Checkbox Coastal"
+                              class="w-checkbox-input cms__checkbox"
+                            />
+                            <span
+                              fs-cmsfilter-field="tag"
+                              class="subtitle w-form-label"
+                              data-for="checkbox-coastal">Coastal</span
+                            >
+                          </label>
+                        </div>
+                        <div
+                          role="listitem"
+                          class="tab__single is-category w-dyn-item"
+                        >
+                          <label
+                            data-scramble="true"
+                            class="w-checkbox tab__link-single is-tag"
+                          >
+                            <div class="tab__active-bg-wrap">
+                              <div class="tab__active-bg is-tag"></div>
+                            </div>
+                            <input
+                              type="checkbox"
+                              id="checkbox-commercial"
+                              name="checkbox-commercial"
+                              data-name="Checkbox Commercial"
+                              class="w-checkbox-input cms__checkbox"
+                            />
+                            <span
+                              fs-cmsfilter-field="tag"
+                              class="subtitle w-form-label"
+                              data-for="checkbox-commercial">Commercial</span
+                            >
+                          </label>
+                        </div>
+                        <div
+                          role="listitem"
+                          class="tab__single is-category w-dyn-item"
+                        >
+                          <label
+                            data-scramble="true"
+                            class="w-checkbox tab__link-single is-tag"
+                          >
+                            <div class="tab__active-bg-wrap">
+                              <div class="tab__active-bg is-tag"></div>
+                            </div>
+                            <input
+                              type="checkbox"
+                              id="checkbox-esim"
+                              name="checkbox-esim"
+                              data-name="Checkbox eSim"
+                              class="w-checkbox-input cms__checkbox"
+                            />
+                            <span
+                              fs-cmsfilter-field="tag"
+                              class="subtitle w-form-label"
+                              data-for="checkbox-esim">eSim</span
+                            >
+                          </label>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="h-h-spacer-2 hide-on-desktop"></div>
+                  </div>
+                </div>
+                <div class="tab__link-single is-search">
+                  <button
+                    data-animate="demo-form"
+                    data-lenis="stop"
+                    aria-label="Search blog posts"
+                    type="button"
+                    class="search__wrapper"
+                  >
+                    <img
+                      src="/assets/images/icons/67658719be5d98bcca3c12ba_SearchIcon.svg"
+                      loading="lazy"
+                      alt=""
+                      aria-hidden="true"
+                      width="24"
+                      height="24"
+                    />
+                  </button>
+                </div>
+              </div>
+            </div>
+          </form>
+          <div class="w-form-done">
+            <div>Thank you! Your submission has been received!</div>
+          </div>
+          <div class="w-form-fail">
+            <div>Oops! Something went wrong while submitting the form.</div>
+          </div>
+          <div class="h-h-spacer-4 hide-on-tablet"></div>
+          <div class="h-h-spacer-2 hide-on-desktop"></div>
+          <div class="container-inner">
+            <div class="w-dyn-list">
+              <div
+                fs-cmsfilter-duration="250"
+                fs-cmsfilter-element="list"
+                fs-cmsfilter-easing="ease"
+                role="list"
+                class="blog__grid is-33 w-dyn-items"
+              >
+                {
+                  posts.map((post: (typeof posts)[number]) => (
+                    <div
+                      role="listitem"
+                      class="resources__list-item w-dyn-item"
+                    >
+                      <div class="blog__wrapper">
+                        <a
+                          href={`/resources/${post.slug}`}
+                          class="blog__link w-inline-block"
+                        />
+                        <div class="blog__thumb is-event">
+                          <div class="blog__overlay" />
+                          <img
+                            src={post.thumbnail}
+                            loading="lazy"
+                            alt={post.thumbnailAlt || post.title}
+                            class="blog__thumbnail"
+                            width="400"
+                            height="300"
+                          />
+                        </div>
+                        <div class="blog-content">
+                          <div class="flex-gap-0-25">
+                            <Tag
+                              variant="primary"
+                              text={post.primaryTag}
+                              scramble
+                            />
+                            {post.additionalTags && post.additionalTags > 0 && (
+                              <Tag
+                                variant="secondary"
+                                count={post.additionalTags}
+                              />
+                            )}
+                          </div>
+                          <h2
+                            fs-cmsfilter-field="heading"
+                            class="blog__heading text-balance clamp-4lines"
+                          >
+                            {post.title}
+                          </h2>
+                          <div class="flex-vertical margin__top-auto">
+                            <div class="flex-gap-0-25 opacity-40">
+                              <p class="p-small">{post.readTime}</p>
+                              <p class="p-small">min</p>
+                            </div>
+                            <p class="p-small">{post.publishDate}</p>
+                          </div>
+                        </div>
+                        <div class="hide w-dyn-list">
+                          <div role="list" class="w-dyn-items">
+                            {post.tags?.map((tag: string) => (
+                              <div
+                                fs-cmsfilter-field="tag"
+                                role="listitem"
+                                class="blog-tag w-dyn-item"
+                              >
+                                <div>{tag}</div>
+                              </div>
+                            ))}
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  ))
+                }
+              </div>
+              <div fs-cmsfilter-element="empty" class="resources__empty-state">
+                <div class="empty__bg"></div>
+                <h3 class="heading-style-h4-5">No results found</h3>
+                <div
+                  data-scramble="true"
+                  fs-cmsfilter-element="clear"
+                  class="clear__wrap"
+                >
+                  <a href="#" class="subtitle is-text-700">Clear all filters</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </aside>
+    <div class="h-h-spacer-8"></div>
+  </div>
+</section>

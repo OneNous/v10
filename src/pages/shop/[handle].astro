@@ -1,0 +1,69 @@
+---
+/**
+ * Product page: redirects to the themed store (PUBLIC_SHOP_URL or shop.coil-shield.com).
+ * Commerce lives on the store; see docs/shop/THEMED_STORE_COMMERCE.md.
+ */
+export const prerender = true;
+import { siteConfig } from "@config/site";
+import { getProductByHandle, PRODUCT_HANDLES } from "@data/products";
+
+export function getStaticPaths() {
+  return PRODUCT_HANDLES.map((handle) => ({ params: { handle } }));
+}
+
+const { handle } = Astro.params;
+const base = siteConfig.shopBaseUrl || "https://shop.coil-shield.com";
+const productUrl = `${base.replace(/\/$/, "")}/products/${handle ?? ""}`;
+
+// Ensure we only redirect for known handles; otherwise 404
+const handleStr = handle ?? "";
+const knownHandle = (PRODUCT_HANDLES as readonly string[]).includes(handleStr);
+const redirectUrl = knownHandle ? productUrl : null;
+const staticProduct = getProductByHandle(handleStr);
+const title = staticProduct
+  ? `${staticProduct.name} | CoilShield`
+  : "Product | CoilShield";
+---
+
+{
+  redirectUrl ? (
+    <html lang="en">
+      <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>{title}</title>
+        <link rel="canonical" href={redirectUrl} />
+        <meta http-equiv="refresh" content={`0;url=${redirectUrl}`} />
+        <script is:inline define:vars={{ redirectUrl }}>
+          window.location.replace(redirectUrl);
+        </script>
+      </head>
+      <body>
+        <p>
+          Redirecting to <a href={redirectUrl}>product</a>…
+        </p>
+      </body>
+    </html>
+  ) : (
+    <html lang="en">
+      <head>
+        <meta charset="utf-8" />
+        <title>Not found | CoilShield</title>
+      </head>
+      <body>
+        <p>
+          Product not found.{" "}
+          <a
+            href={
+              siteConfig.shopBaseUrl
+                ? `${siteConfig.shopBaseUrl}/collections/all`
+                : "/shop"
+            }
+          >
+            Back to shop
+          </a>
+        </p>
+      </body>
+    </html>
+  )
+}

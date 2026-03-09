@@ -1,0 +1,342 @@
+/**
+ * CoilShield contact page – aligned with main site (ContactHero + contact.css)
+ * Two-column: LEFT = dark charcoal + ( contact us ) + headline + benefit cards + back link;
+ * RIGHT = light form box with Contact us heading and Shopify contact form.
+ * Uses theme tokens; section gets rounded corners from coilshield-main.css.
+ */
+
+.coilshield-contact {
+  --cs-contact-gap: 1.5rem;
+  --cs-contact-card-gap: 1.25rem;
+  --cs-left-bg: var(--swatch--n-800, #22282a);
+  --cs-left-text: var(--swatch--n-200, #e4edf1);
+  --cs-left-text-body: var(--swatch--n-400, #b1c5ce);
+  --cs-form-wrap-bg: var(--swatch--n-200, #e4edf1);
+  --cs-form-wrap-border: rgba(34, 40, 42, 0.12);
+  --cs-form-input-border: var(--swatch--n-300, #d5e1e7);
+  --cs-form-placeholder: var(--swatch--n-600, #5f6f77);
+}
+
+.coilshield-contact {
+  background: var(--cs-left-bg);
+  color: var(--cs-left-text);
+}
+
+/* Inner: max-width like main site container-small (100em / 90rem) */
+.coilshield-contact__inner {
+  max-width: min(90rem, 100%);
+  margin-inline: auto;
+  padding-inline: 1.5rem;
+  padding-top: 2.5rem;
+  padding-bottom: 2.5rem;
+}
+
+/* Multi-column: content left, form right from tablet up */
+@media screen and (min-width: 750px) {
+  .coilshield-contact__grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    align-items: start;
+    min-height: 0;
+  }
+}
+
+@media screen and (min-width: 990px) {
+  .coilshield-contact__grid {
+    gap: 3rem;
+  }
+}
+
+/* ========== LEFT COLUMN – dark, main site typography ========== */
+.coilshield-contact__left {
+  background: var(--cs-left-bg);
+  color: var(--cs-left-text);
+  padding: 0 0 2.5rem 0;
+}
+
+@media screen and (min-width: 750px) {
+  .coilshield-contact__left {
+    padding: 0 1.5rem 0 0;
+  }
+}
+
+@media screen and (min-width: 990px) {
+  .coilshield-contact__left {
+    padding: 0 2rem 0 0;
+  }
+}
+
+.coilshield-contact__intro {
+  margin-bottom: 2rem;
+}
+
+/* Subtitle: "( contact us )" – dimmed parentheses like main site */
+.coilshield-contact__subtitle {
+  font-size: 40px;
+  color: var(--cs-left-text-body);
+  margin: 0 0 0.5rem;
+  letter-spacing: 0.02em;
+  text-transform: lowercase;
+}
+
+.coilshield-contact__subtitle-dim {
+  opacity: 0.4;
+}
+
+/* Title – main site heading-style-h1 */
+.coilshield-contact__title {
+  font-family:
+    var(--font-heading-family), var(--font-family--display), sans-serif;
+  font-size: clamp(1.75rem, 4vw, 2.75rem);
+  font-weight: 700;
+  color: var(--cs-left-text);
+  margin: 0 0 1rem;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+.coilshield-contact__lead {
+  font-size: 15px;
+  color: var(--cs-left-text-body);
+  line-height: 1.55;
+  margin: 0 0 2rem;
+  max-width: 52ch;
+}
+
+/* Benefit cards – single column on small screens, 2 columns from 750px */
+.coilshield-contact__cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--cs-contact-card-gap);
+}
+
+@media screen and (min-width: 750px) {
+  .coilshield-contact__cards {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--cs-contact-card-gap);
+  }
+}
+
+.coilshield-contact__card {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  padding: 0.5rem 0;
+}
+
+.coilshield-contact__card-icon {
+  flex-shrink: 0;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 0.5rem;
+  background: var(--swatch--a-400, #66e8fa);
+  opacity: 0.9;
+}
+
+.coilshield-contact__card-body h3 {
+  font-family:
+    var(--font-heading-family), var(--font-family--display), sans-serif;
+  font-size: 1.0625rem;
+  font-weight: 600;
+  color: var(--cs-left-text);
+  margin: 0 0 0.35rem;
+  line-height: 1.25;
+}
+
+.coilshield-contact__card-body p {
+  font-size: 0.875rem;
+  color: var(--cs-left-text-body);
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* Back to main website – main site link style */
+.coilshield-contact__back-link {
+  margin-top: 2.5rem;
+  margin-bottom: 0;
+  font-size: 0.9375rem;
+}
+
+.coilshield-contact__back-link a {
+  color: var(--color--accent, var(--swatch--a-400));
+  text-decoration: none;
+}
+
+.coilshield-contact__back-link a:hover {
+  text-decoration: underline;
+}
+
+/* ========== RIGHT COLUMN – form ========== */
+.coilshield-contact__right {
+  padding: 2rem 0 2rem 0;
+}
+
+@media screen and (min-width: 750px) {
+  .coilshield-contact__right {
+    padding: 0 0 0 1rem;
+  }
+}
+
+@media screen and (min-width: 990px) {
+  .coilshield-contact__right {
+    padding: 0 0 0 1.5rem;
+  }
+}
+
+/* Form wrapper – light box, pill radius, shadow (main site talent__outter) */
+.coilshield-contact__form-wrap {
+  background: var(--cs-form-wrap-bg);
+  border: 1px solid var(--cs-form-wrap-border);
+  border-radius: 1.5rem;
+  padding: 2rem 1.5rem;
+  color: var(--swatch--n-800, #22282a);
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+  max-height: 85vh;
+  overflow-y: auto;
+}
+
+@media screen and (min-width: 750px) {
+  .coilshield-contact__form-wrap {
+    padding: 2.25rem 2rem;
+    position: sticky;
+    top: 2rem;
+  }
+}
+
+/* "Contact us" – tab style, bottom border */
+.coilshield-contact__form-title {
+  font-family:
+    var(--font-heading-family), var(--font-family--display), sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin: 0 0 1.5rem;
+  padding-bottom: 0.75rem;
+  color: var(--swatch--n-800);
+  border-bottom: 1px solid var(--cs-form-input-border);
+}
+
+/* Form layout – consistent alignment for label + input */
+.coilshield-contact__form .field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1.25rem;
+}
+
+.coilshield-contact__form-row {
+  display: grid;
+  gap: 1rem 1.25rem;
+}
+
+@media screen and (min-width: 750px) {
+  .coilshield-contact__form-row--half {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  /* Prevent narrow columns from truncating placeholder text */
+  .coilshield-contact__form-row--half .field {
+    min-width: 0;
+  }
+}
+
+/* Inputs – rounded, border, placeholder style (main site form__input) */
+/* Use hex colors so labels/placeholders stay visible regardless of theme overrides */
+.coilshield-contact__form .field__input,
+.coilshield-contact__form .text-area {
+  width: 100%;
+  min-width: 0;
+  padding: 0.75rem 1rem;
+  font-size: 15px;
+  border: 1px solid var(--cs-form-input-border);
+  border-radius: var(--inputs-radius, 0.5rem);
+  background: #fff !important;
+  color: #2b2b2b !important;
+  font-family: var(--font-body-family), var(--font-family--body), sans-serif;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.coilshield-contact__form .field__input:focus,
+.coilshield-contact__form .text-area:focus {
+  outline: none;
+  border-color: var(--color--accent);
+  box-shadow: 0 0 0 1px var(--color--accent);
+}
+
+/* Keep normal padding (theme uses large top padding for floating labels) */
+.coilshield-contact__form .field__input,
+.coilshield-contact__form .field__input:focus,
+.coilshield-contact__form .field__input:not(:placeholder-shown),
+.coilshield-contact__form .text-area,
+.coilshield-contact__form .text-area:focus,
+.coilshield-contact__form .text-area:not(:placeholder-shown) {
+  padding: 0.75rem 1rem !important;
+}
+
+/* Theme sets placeholder opacity: 0 (floating labels). Force placeholders visible for this form. */
+.coilshield-contact__form .field__input::placeholder,
+.coilshield-contact__form .text-area::placeholder {
+  color: #5f6f77 !important;
+  opacity: 1 !important;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  font-size: 14px;
+}
+
+/* Contact form: hide labels visually, keep placeholders only (labels stay for screen readers) */
+.coilshield-contact__form .field__label {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
+
+.coilshield-contact__form .text-area {
+  min-height: 140px;
+  resize: vertical;
+}
+
+.coilshield-contact__submit {
+  margin-top: 1.5rem;
+}
+
+/* Form messages */
+.coilshield-contact__form .form__message {
+  margin-bottom: 1rem;
+  padding: 0.75rem 1rem;
+  border-radius: var(--inputs-radius, 0.5rem);
+  font-size: 0.9375rem;
+}
+
+.coilshield-contact__form .form-status-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Mobile – single column, stacked */
+@media screen and (max-width: 749px) {
+  .coilshield-contact__inner {
+    padding-inline: 1rem;
+  }
+
+  .coilshield-contact__left {
+    padding: 0 0 2rem;
+  }
+
+  .coilshield-contact__right {
+    padding: 2rem 0 2rem;
+  }
+
+  .coilshield-contact__form-wrap {
+    max-height: none;
+  }
+}

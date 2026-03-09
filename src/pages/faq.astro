@@ -1,0 +1,351 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import SimpleHero from "../components/hero/SimpleHero.astro";
+import { faqs, faqCategories } from "@data/faq";
+
+const categoriesWithFaqs = faqCategories.map((category) => ({
+  name: category,
+  faqs: faqs.filter((faq) => faq.category === category),
+}));
+---
+
+<BaseLayout
+  title="FAQ | CoilShield Protection Systems - Frequently Asked Questions"
+  description="Get answers to common questions about CoilShield cathodic protection systems. Learn about installation, maintenance, performance, costs, and how CoilShield extends HVAC coil life by 10+ years."
+>
+  <SimpleHero
+    title="Frequently Asked Questions"
+    subtitle="Everything You Need to Know About CoilShield"
+    description="Find answers to common questions about CoilShield cathodic protection systems, installation, maintenance, performance, and costs. Can't find what you're looking for? Contact us for personalized assistance."
+  />
+
+  <!-- FAQ Navigation Section -->
+  <section class="section">
+    <div color-mode="grey" class="padding-section">
+      <div class="h-h-spacer-4"></div>
+      <aside class="container-small">
+        <div class="flex-section centered">
+          <div class="flex-gap-0-25">
+            <div class="subtitle opacity-30">(</div>
+            <div class="subtitle">Browse by Category</div>
+            <div class="subtitle opacity-30">)</div>
+          </div>
+          <div class="flex-vertical flex-gap-1-5 max-w-80ch">
+            <h2
+              data-letters-slide-up=""
+              data-split-words=""
+              class="section__heading text-balance"
+            >
+              Quick Navigation
+            </h2>
+            <p class="p-body text-balance">
+              Jump to the category that answers your question, or scroll through
+              all questions below.
+            </p>
+          </div>
+        </div>
+        <div class="h-h-spacer-2"></div>
+        <div class="faq-nav-grid">
+          {
+            faqCategories.map((category) => (
+              <a
+                href={`#category-${category.toLowerCase().replace(/\s+/g, "-").replace(/&/g, "and")}`}
+                class="faq-nav-item"
+              >
+                <div class="heading-style-h6">{category}</div>
+                <div class="p-small opacity-70">
+                  {faqs.filter((faq) => faq.category === category).length}{" "}
+                  questions
+                </div>
+              </a>
+            ))
+          }
+        </div>
+      </aside>
+      <div class="h-h-spacer-4"></div>
+    </div>
+  </section>
+
+  <!-- FAQ Accordion Section -->
+  <section class="section">
+    <div color-mode="dark" class="padding-section">
+      <div class="h-h-spacer-4"></div>
+      <aside class="container-small">
+        {
+          categoriesWithFaqs.map((categoryData) => (
+            <div
+              id={`category-${categoryData.name.toLowerCase().replace(/\s+/g, "-").replace(/&/g, "and")}`}
+              class="faq-category-section"
+            >
+              <div class="h-h-spacer-3" />
+              <div class="flex-section">
+                <div class="flex-gap-0-25">
+                  <div class="subtitle opacity-30">(</div>
+                  <div class="subtitle">{categoryData.name}</div>
+                  <div class="subtitle opacity-30">)</div>
+                </div>
+                <h2 class="heading-style-h4">{categoryData.name}</h2>
+              </div>
+              <div class="h-h-spacer-2" />
+              <div class="faq-accordion-wrapper">
+                {categoryData.faqs.map((faq, index) => (
+                  <div class="faq-item">
+                    <button
+                      class="faq-question"
+                      data-faq-toggle={`faq-${categoryData.name.toLowerCase().replace(/\s+/g, "-").replace(/&/g, "and")}-${index}`}
+                      aria-expanded="false"
+                    >
+                      <div class="faq-question-text">
+                        <h3 class="heading-style-h5">{faq.question}</h3>
+                      </div>
+                      <div class="faq-icon">
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="100%"
+                          viewBox="0 0 21 21"
+                          fill="none"
+                        >
+                          <path
+                            d="M10.3867 20.3953V0.455261"
+                            stroke="currentColor"
+                            stroke-width="2"
+                          />
+                          <path
+                            d="M0.415435 10.425L20.3555 10.425"
+                            stroke="currentColor"
+                            stroke-width="2"
+                          />
+                        </svg>
+                      </div>
+                    </button>
+                    <div
+                      class="faq-answer"
+                      id={`faq-${categoryData.name.toLowerCase().replace(/\s+/g, "-").replace(/&/g, "and")}-${index}`}
+                      aria-hidden="true"
+                    >
+                      <div class="faq-answer-content">
+                        <p class="p-body">{faq.answer}</p>
+                      </div>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          ))
+        }
+      </aside>
+      <div class="h-h-spacer-4"></div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="section is-cta">
+    <div color-mode="blue" class="padding-section is-cta">
+      <aside class="container-small">
+        <div
+          color-mode="grey"
+          data-cursor="Don't be shy"
+          class="cta__inner-wrap"
+        >
+          <div class="cta__text-wrap">
+            <div class="cta-heading-wrap">
+              <h2
+                data-letters-slide-up=""
+                data-split-words=""
+                class="heading-style-h3"
+              >
+                Still have questions? <span class="text-brand-accent"
+                  >We're here to help.</span
+                >
+              </h2>
+            </div>
+            <p
+              line-slide-up=""
+              data-split-words=""
+              class="max-w-60ch p-small text-balance"
+            >
+              Can't find the answer you're looking for? Our team is ready to
+              help you understand how CoilShield can protect your HVAC
+              investment. Contact us today for personalized assistance.
+            </p>
+          </div>
+          <a href="/contact" class="cta__button w-inline-block">
+            <div class="cta__btn-icon is-hidden">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="100%"
+                viewBox="0 0 27 31"
+                fill="none"
+                class="cta__arrow"
+              >
+                <path
+                  fill-rule="evenodd"
+                  clip-rule="evenodd"
+                  d="M17.0612 18.4689L0.874023 18.4689L0.874023 12.6393L17.0612 12.6393L9.07253 4.65057L13.1947 0.528392L24.9227 12.2564C26.744 14.0777 26.744 17.0305 24.9227 18.8518L13.0898 30.6851L8.96763 26.5629L17.0612 18.4689Z"
+                  fill="currentColor"></path>
+              </svg>
+            </div>
+            <div color-mode="dark" class="cta__btn-text">
+              <div class="heading-style-h4">Contact Us</div>
+            </div>
+            <div class="cta__btn-icon">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="100%"
+                viewBox="0 0 27 31"
+                fill="none"
+                class="cta__arrow"
+              >
+                <path
+                  fill-rule="evenodd"
+                  clip-rule="evenodd"
+                  d="M17.0612 18.4689L0.874023 18.4689L0.874023 12.6393L17.0612 12.6393L9.07253 4.65057L13.1947 0.528392L24.9227 12.2564C26.744 14.0777 26.744 17.0305 24.9227 18.8518L13.0898 30.6851L8.96763 26.5629L17.0612 18.4689Z"
+                  fill="currentColor"></path>
+              </svg>
+            </div>
+          </a>
+        </div>
+      </aside>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .faq-nav-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1em;
+    margin-top: 2em;
+  }
+
+  .faq-nav-item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5em;
+    padding: 1.5em;
+    background: var(--color--background, #fff);
+    border-radius: 8px;
+    transition:
+      transform 0.2s ease,
+      box-shadow 0.2s ease;
+    text-decoration: none;
+    color: inherit;
+  }
+
+  .faq-nav-item:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  }
+
+  .faq-category-section {
+    scroll-margin-top: 2em;
+  }
+
+  .faq-accordion-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+  }
+
+  .faq-item {
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    overflow: hidden;
+    background: var(--color--background, rgba(255, 255, 255, 0.02));
+  }
+
+  .faq-question {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5em;
+    background: transparent;
+    border: none;
+    text-align: left;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+  }
+
+  .faq-question:hover {
+    background: rgba(255, 255, 255, 0.05);
+  }
+
+  .faq-question[aria-expanded="true"] {
+    background: rgba(255, 255, 255, 0.05);
+  }
+
+  .faq-question-text {
+    flex: 1;
+    padding-right: 1em;
+  }
+
+  .faq-icon {
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+    transition: transform 0.3s ease;
+    color: currentColor;
+  }
+
+  .faq-question[aria-expanded="true"] .faq-icon {
+    transform: rotate(45deg);
+  }
+
+  .faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+  }
+
+  .faq-answer[aria-hidden="false"] {
+    max-height: 1000px;
+  }
+
+  .faq-answer-content {
+    padding: 0 1.5em 1.5em 1.5em;
+  }
+
+  @media (max-width: 767px) {
+    .faq-nav-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
+
+<script>
+  // FAQ Accordion functionality
+  document.addEventListener("DOMContentLoaded", () => {
+    const faqButtons = document.querySelectorAll("[data-faq-toggle]");
+
+    faqButtons.forEach((button) => {
+      button.addEventListener("click", () => {
+        const targetId = button.getAttribute("data-faq-toggle");
+        if (!targetId) return;
+
+        const answer = document.getElementById(targetId);
+        const isExpanded = button.getAttribute("aria-expanded") === "true";
+
+        // Close all other FAQs
+        faqButtons.forEach((otherButton) => {
+          if (otherButton !== button) {
+            const otherTargetId = otherButton.getAttribute("data-faq-toggle");
+            if (otherTargetId) {
+              const otherAnswer = document.getElementById(otherTargetId);
+              otherButton.setAttribute("aria-expanded", "false");
+              if (otherAnswer) {
+                otherAnswer.setAttribute("aria-hidden", "true");
+              }
+            }
+          }
+        });
+
+        // Toggle current FAQ
+        button.setAttribute("aria-expanded", String(!isExpanded));
+        if (answer) {
+          answer.setAttribute("aria-hidden", String(isExpanded));
+        }
+      });
+    });
+  });
+</script>

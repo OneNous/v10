@@ -1,0 +1,284 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+    - generic [ref=e2]:
+        - banner:
+            - navigation "Main navigation":
+                - generic [ref=e4]:
+                    - link "CoilShield logo CoilShield" [ref=e5]:
+                        - /url: /
+                        - generic [ref=e6]:
+                            - img "CoilShield logo" [ref=e7]
+                            - generic [ref=e11]: CoilShield
+                    - generic [ref=e12]:
+                        - button "How It Works" [ref=e13]:
+                            - generic [ref=e14]: How It Works
+                            - img [ref=e16]
+                        - button "Products" [ref=e18]:
+                            - generic [ref=e19]: Products
+                            - img [ref=e21]
+                        - button "resources" [ref=e23]:
+                            - generic [ref=e24]: resources
+                            - img [ref=e26]
+                        - link "Shop" [ref=e28]:
+                            - /url: https://shop.coil-shield.com/collections/all
+                            - generic [ref=e29]: Shop
+                    - generic [ref=e30]:
+                        - link "Shopping cart" [ref=e31]:
+                            - /url: https://shop.coil-shield.com/cart
+                            - img [ref=e32]
+                        - link "Account" [ref=e34]:
+                            - /url: https://shop.coil-shield.com/account
+                            - img [ref=e35]
+                - generic [ref=e39]:
+                    - link "Return to top" [ref=e40]:
+                        - /url: "#"
+                        - img [ref=e42]
+                    - button "How It Works" [ref=e44]:
+                        - generic [ref=e45]: How It Works
+                        - img [ref=e47]
+                    - button "Products" [ref=e49]:
+                        - generic [ref=e50]: Products
+                        - img [ref=e52]
+                    - button "resources" [ref=e54]:
+                        - generic [ref=e55]: resources
+                        - img [ref=e57]
+                    - link "Shop" [ref=e59]:
+                        - /url: https://shop.coil-shield.com/collections/all
+                        - generic [ref=e60]: Shop
+        - main [ref=e62]:
+            - complementary [ref=e67]:
+                - generic [ref=e68]:
+                    - generic [ref=e69]:
+                        - link "blog" [ref=e72]:
+                            - /url: /categories/blog
+                            - generic [ref=e73]: blog
+                            - img [ref=e75]:
+                                - img [ref=e76]
+                            - img [ref=e79]:
+                                - img [ref=e80]
+                        - generic [ref=e82]:
+                            - button "Share icons" [ref=e83]:
+                                - generic "Share in X" [ref=e84]:
+                                    - img [ref=e86]
+                                - generic "Share in Likedin" [ref=e88]:
+                                    - img [ref=e90]
+                                - generic "Share in Facebook" [ref=e93]:
+                                    - img [ref=e95]
+                                - generic [ref=e100]:
+                                    - img [ref=e102]
+                                    - img [ref=e109]
+                            - button "Copy URL" [ref=e112]:
+                                - generic [ref=e115]:
+                                    - img [ref=e117]
+                                    - img [ref=e122]
+                    - 'heading "New Construction and VOCs: How Formicary Corrosion Destroys HVAC Coils" [level=1] [ref=e127]'
+                    - generic [ref=e129]:
+                        - generic [ref=e130]:
+                            - generic [ref=e131]: "8"
+                            - generic [ref=e132]: min read
+                        - generic [ref=e133]: /
+                        - generic [ref=e134]: March 19, 2025
+            - complementary [ref=e145]:
+                - generic [ref=e147]:
+                    - generic [ref=e149]:
+                        - heading "The Hidden Threat in New Homes" [level=2] [ref=e150]
+                        - paragraph [ref=e151]: New homes are full of volatile organic compounds off-gassing from paint, adhesives, carpets, plywood, and insulation. These compounds include formic acid and acetic acid—drivers of "formicary corrosion" that creates microscopic tunnels through copper tubing.
+                        - paragraph [ref=e152]: You can't see it until the coil fails.
+                        - heading "What Is Formicary Corrosion?" [level=2] [ref=e153]
+                        - paragraph [ref=e154]: Formicary corrosion is the most insidious type of corrosion—microscopic tunnels that branch through the metal like ant colonies. Organic acids from VOCs (formic acid, acetic acid) create branching tunnels inside copper tubes.
+                        - paragraph [ref=e155]: Unlike galvanic corrosion, which attacks from the outside, formicary corrosion attacks from within. The tunnels start at the inner surface of the copper tube and branch outward, creating a network of microscopic passages that eventually lead to leaks.
+                        - heading "Why New Construction Is Vulnerable" [level=2] [ref=e156]
+                        - paragraph [ref=e157]: "New homes are particularly vulnerable because:"
+                        - list [ref=e158]:
+                            - listitem [ref=e159]:
+                                - strong [ref=e160]: Fresh paint
+                                - text: releases formic acid and acetic acid as it cures
+                            - listitem [ref=e161]:
+                                - strong [ref=e162]: Adhesives and sealants
+                                - text: contain VOCs that off-gas for months or years
+                            - listitem [ref=e163]:
+                                - strong [ref=e164]: Carpets and padding
+                                - text: release VOCs, especially when new
+                            - listitem [ref=e165]:
+                                - strong [ref=e166]: Plywood and particleboard
+                                - text: contain formaldehyde and other VOCs
+                            - listitem [ref=e167]:
+                                - strong [ref=e168]: Insulation materials
+                                - text: can release VOCs
+                        - paragraph [ref=e169]: These compounds circulate through your home's air, condense on your evaporator coil, and create the acidic environment that drives formicary corrosion.
+                        - 'heading "Spray Foam Insulation: The Hidden Corrosion Accelerator" [level=2] [ref=e170]'
+                        - paragraph [ref=e171]: Spray foam insulation creates an especially aggressive environment for formicary corrosion. Unlike traditional insulation, closed-cell spray foam creates an airtight seal that traps VOCs inside your home's building envelope.
+                        - heading "Why Spray Foam Is Particularly Dangerous" [level=3] [ref=e172]
+                        - list [ref=e173]:
+                            - listitem [ref=e174]:
+                                - strong [ref=e175]: "Trapped VOCs:"
+                                - text: The airtight seal prevents VOCs from escaping, creating concentrated acidic vapors
+                            - listitem [ref=e176]:
+                                - strong [ref=e177]: "Continuous Exposure:"
+                                - text: VOCs circulate through your HVAC system for months or years after installation
+                            - listitem [ref=e178]:
+                                - strong [ref=e179]: "Accelerated Corrosion:"
+                                - text: Higher VOC concentrations mean faster formicary corrosion development
+                            - listitem [ref=e180]:
+                                - strong [ref=e181]: "No Escape Route:"
+                                - text: Unlike homes with traditional insulation where VOCs can dissipate, spray foam homes trap these corrosive compounds
+                        - paragraph [ref=e182]:
+                            - strong [ref=e183]: "The Result:"
+                            - text: Homes with spray foam insulation experience coil failures 2-3x faster than traditional construction due to the concentrated VOC environment.
+                        - paragraph [ref=e184]:
+                            - strong [ref=e185]: "CoilShield Protection:"
+                            - text: Installing CoilShield from day one in spray foam homes is critical—the protection prevents formicary corrosion during the highest-risk period when VOC off-gassing is at its peak.
+                        - heading "The Invisible Threat" [level=2] [ref=e186]
+                        - paragraph [ref=e187]: "Formicary corrosion is particularly dangerous because:"
+                        - list [ref=e188]:
+                            - listitem [ref=e189]:
+                                - text: It's
+                                - strong [ref=e190]: invisible
+                                - text: —you can't see the tunnels forming inside the copper
+                            - listitem [ref=e191]:
+                                - text: It's
+                                - strong [ref=e192]: progressive
+                                - text: —once it starts, it continues until the coil fails
+                            - listitem [ref=e193]:
+                                - text: It's
+                                - strong [ref=e194]: unpredictable
+                                - text: —failure can occur anywhere from months to years after installation
+                            - listitem [ref=e195]:
+                                - text: It's
+                                - strong [ref=e196]: not covered by warranty
+                                - text: if attributed to "environmental factors"
+                        - heading "The CoilShield Solution" [level=2] [ref=e197]
+                        - paragraph [ref=e198]: CoilShield's cathodic protection prevents formicary corrosion by making the copper tube the cathode in an electrochemical cell. When the tube is cathodically protected, it cannot corrode—whether from galvanic corrosion, acidic attack, or formicary corrosion.
+                        - paragraph [ref=e199]: By installing CoilShield in new construction, you protect your HVAC system from the moment it's installed, preventing VOCs from causing formicary corrosion in the first place.
+                        - heading "Prevention Beats Replacement" [level=2] [ref=e200]
+                        - paragraph [ref=e201]: Don't wait for formicary corrosion to destroy your new home's HVAC coil. Protect it from day one with CoilShield's proven cathodic protection technology.
+                        - paragraph [ref=e202]:
+                            - strong [ref=e203]: Learn more about CoilShield protection for new construction today.
+                        - generic [ref=e204]:
+                            - paragraph [ref=e205]: Was this helpful?
+                            - generic [ref=e206]:
+                                - button "Yes" [ref=e207]
+                                - button "No" [ref=e208]
+                    - generic [ref=e210]:
+                        - generic [ref=e211]:
+                            - generic [ref=e212]: in this article
+                            - generic [ref=e213]:
+                                - generic [ref=e214]: "00"
+                                - generic [ref=e215]: "%"
+                        - generic [ref=e220]:
+                            - generic [ref=e221]: share
+                            - generic [ref=e222]:
+                                - generic [ref=e223]:
+                                    - generic "Share in X" [ref=e224]:
+                                        - img [ref=e226]
+                                    - generic "Share in Linkedin" [ref=e228]:
+                                        - img [ref=e230]
+                                    - generic "Share in Facebook" [ref=e233]:
+                                        - img [ref=e235]
+                                    - button "Share buttons" [ref=e238]:
+                                        - generic [ref=e240]:
+                                            - img [ref=e242]
+                                            - img [ref=e249]
+                                - button "Copy URL" [ref=e252]:
+                                    - generic [ref=e255]:
+                                        - img [ref=e257]
+                                        - img [ref=e262]
+            - contentinfo [ref=e266]:
+                - generic [ref=e267]:
+                    - generic [ref=e271]:
+                        - generic:
+                            - heading [level=2]
+                    - generic [ref=e273]:
+                        - generic [ref=e274]:
+                            - generic [ref=e275]: How It Works
+                            - generic [ref=e276]:
+                                - link "Overview" [ref=e278]:
+                                    - /url: /products/ems
+                                - link "Coil Failure Modes" [ref=e280]:
+                                    - /url: /products/ems/customer-management
+                                - link "Protection Principles" [ref=e282]:
+                                    - /url: /products/ems/product-resource-management
+                                - link "Installation Guide" [ref=e284]:
+                                    - /url: /products/ems/real-time-service-management-control
+                                - link "Technical Specs" [ref=e286]:
+                                    - /url: /products/ems/third-party-integration
+                                - link "Maintenance & Care" [ref=e288]:
+                                    - /url: /products/ems/maintenance
+                        - generic [ref=e289]:
+                            - generic [ref=e290]: Products
+                            - generic [ref=e291]:
+                                - link "Sacrificial Anode" [ref=e293]:
+                                    - /url: /solutions/sacrificial-anode
+                                - link "ICCP Device" [ref=e295]:
+                                    - /url: /solutions/iccp-device
+                                - link "Shop" [ref=e297]:
+                                    - /url: https://shop.coil-shield.com/collections/all
+                        - generic [ref=e298]:
+                            - generic [ref=e299]: Resources
+                            - generic [ref=e300]:
+                                - link "Blog" [ref=e302]:
+                                    - /url: /categories/blog
+                                - link "Reviews" [ref=e304]:
+                                    - /url: /case-studies
+                                - link "FAQ" [ref=e306]:
+                                    - /url: /faq
+                                - link "Newsletter" [ref=e308]:
+                                    - /url: https://shop.coil-shield.com/contact
+                        - generic [ref=e309]:
+                            - generic [ref=e310]: Company
+                            - generic [ref=e311]:
+                                - link "About" [ref=e313]:
+                                    - /url: /about
+                                - link "Contact" [ref=e315]:
+                                    - /url: /contact
+                        - generic [ref=e316]:
+                            - generic [ref=e317]: Legal
+                            - generic [ref=e318]:
+                                - link "Cookie policy" [ref=e320]:
+                                    - /url: /legal/cookie-policy
+                                - link "Privacy policy" [ref=e322]:
+                                    - /url: /legal/privacy-policy
+                                - link "Terms of use" [ref=e324]:
+                                    - /url: /legal/terms-of-use
+                                - link "Sitemap" [ref=e326]:
+                                    - /url: /sitemap
+                    - complementary [ref=e328]:
+                        - generic [ref=e329]:
+                            - generic [ref=e330]:
+                                - heading "Protect Your HVAC Investment." [level=2] [ref=e333]
+                                - generic [ref=e337]:
+                                    - link "CoilShield on X" [ref=e338]:
+                                        - /url: https://x.com/CoilShield
+                                        - img [ref=e340]
+                                    - link "CoilShield on LinkedIn" [ref=e342]:
+                                        - /url: https://www.linkedin.com/company/coilshield/posts/?feedView=all
+                                        - img [ref=e344]
+                                    - link "CoilShield on Facebook" [ref=e347]:
+                                        - /url: https://www.facebook.com/CoilShield
+                                        - img [ref=e349]
+                            - generic [ref=e353]:
+                                - link "CoilShield home" [ref=e354]:
+                                    - /url: /
+                                - link "Design & Dev by Onion" [ref=e355]:
+                                    - /url: https://www.onioncreative.studio/
+    - generic:
+        - paragraph: This is text
+    - text: "* *"
+    - generic [ref=e359]:
+        - button "Menu" [ref=e360]:
+            - img [ref=e362]
+            - generic: Menu
+        - button "Inspect" [ref=e366]:
+            - img [ref=e368]
+            - generic: Inspect
+        - button "Audit" [ref=e370]:
+            - generic [ref=e371]:
+                - img [ref=e372]
+                - img [ref=e375]
+            - generic: Audit
+        - button "Settings" [ref=e378]:
+            - img [ref=e380]
+            - generic: Settings
+```

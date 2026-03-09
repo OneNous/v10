@@ -1,0 +1,175 @@
+---
+/**
+ * Shopify Customer Sign-In
+ *
+ * Authenticates via Storefront API customerAccessTokenCreate.
+ * On success, stores token in httpOnly cookie and redirects to /account.
+ */
+import AuthLayout from "../../layouts/AuthLayout.astro";
+---
+
+<AuthLayout
+  title="Sign in to your Shopify Account"
+  description="Sign in with your Shopify customer account to view orders and pre-fill checkout."
+>
+  <div class="auth-card" style="max-width: 420px;">
+    <h1 class="heading-style-h3" style="margin-bottom: 0.5rem;">Sign in</h1>
+    <p class="p-body" style="opacity: 0.7; margin-bottom: 1.5rem;">
+      Use your Shopify customer account to view orders and speed up checkout.
+    </p>
+
+    <form id="shopify-sign-in-form" novalidate>
+      <div class="auth-field">
+        <label for="shopify-email" class="auth-label">Email</label>
+        <input
+          type="email"
+          id="shopify-email"
+          name="email"
+          required
+          autocomplete="email"
+          class="auth-input"
+          placeholder="you@example.com"
+        />
+      </div>
+      <div class="auth-field">
+        <label for="shopify-password" class="auth-label">Password</label>
+        <input
+          type="password"
+          id="shopify-password"
+          name="password"
+          required
+          autocomplete="current-password"
+          class="auth-input"
+          placeholder="Your password"
+        />
+      </div>
+
+      <p id="sign-in-error" class="auth-error" style="display: none;"></p>
+
+      <button type="submit" id="sign-in-btn" class="button_main auth-submit">
+        Sign in
+      </button>
+    </form>
+  </div>
+</AuthLayout>
+
+<style>
+  .auth-card {
+    margin: 3rem auto;
+    padding: 2rem;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+  }
+
+  .auth-field {
+    margin-bottom: 1rem;
+  }
+
+  .auth-label {
+    display: block;
+    font-size: 0.875rem;
+    font-weight: 500;
+    margin-bottom: 0.375rem;
+    color: rgba(255, 255, 255, 0.85);
+  }
+
+  .auth-input {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    font-size: 0.9375rem;
+    font-family: inherit;
+    background: rgba(0, 0, 0, 0.25);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 8px;
+    color: #fff;
+    transition: border-color 0.2s;
+  }
+
+  .auth-input:focus {
+    outline: none;
+    border-color: var(--swatch--a-500, #68d4e3);
+  }
+
+  .auth-error {
+    color: var(--swatch--red-400, #fc9c9c);
+    font-size: 0.875rem;
+    margin: 0.5rem 0 1rem;
+  }
+
+  .auth-submit {
+    width: 100%;
+    margin-top: 0.5rem;
+    min-height: 48px;
+    font-size: 1rem;
+  }
+
+  .auth-submit:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+</style>
+
+<script>
+  import { logger } from "@utils/logger";
+
+  const form = document.getElementById(
+    "shopify-sign-in-form",
+  ) as HTMLFormElement | null;
+  const errorEl = document.getElementById(
+    "sign-in-error",
+  ) as HTMLElement | null;
+  const submitBtn = document.getElementById(
+    "sign-in-btn",
+  ) as HTMLButtonElement | null;
+
+  form?.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    if (!submitBtn || !errorEl) return;
+
+    const email = (
+      document.getElementById("shopify-email") as HTMLInputElement
+    )?.value?.trim();
+    const password = (
+      document.getElementById("shopify-password") as HTMLInputElement
+    )?.value;
+
+    if (!email || !password) {
+      errorEl.textContent = "Please enter your email and password.";
+      errorEl.style.display = "block";
+      return;
+    }
+
+    submitBtn.disabled = true;
+    submitBtn.textContent = "Signing in…";
+    errorEl.style.display = "none";
+
+    try {
+      const res = await fetch("/api/shopify/customer-login", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        credentials: "include",
+        body: JSON.stringify({ email, password }),
+      });
+
+      const data = await res.json();
+
+      if (!res.ok) {
+        errorEl.textContent = data.error || "Sign-in failed. Please try again.";
+        errorEl.style.display = "block";
+        submitBtn.disabled = false;
+        submitBtn.textContent = "Sign in";
+        return;
+      }
+
+      // Success — redirect to account page
+      window.location.href = "/account";
+    } catch (err) {
+      logger.error("Shopify sign-in error:", err);
+      errorEl.textContent = "Network error. Please try again.";
+      errorEl.style.display = "block";
+      submitBtn.disabled = false;
+      submitBtn.textContent = "Sign in";
+    }
+  });
+</script>

@@ -1,0 +1,85 @@
+---
+import ResponsiveCardsLayout from "@components/shared/ResponsiveCardsLayout.astro";
+import IconCard from "@components/shared/IconCard.astro";
+
+const benefits = [
+  {
+    icon: "/assets/images/icons/67923077e7daac26e6f8720f_UsersThree.svg",
+    title: "Enhanced Customer Experience",
+    description:
+      "Deliver exceptional customer service with efficient and personalized interactions.",
+  },
+  {
+    icon: "/assets/images/icons/67a5d9d11f63970c030a4ea2_Speedometer.svg",
+    title: "Increased Operational Efficiency",
+    description:
+      "Automate routine tasks and streamline processes to reduce costs and improve productivity.",
+  },
+  {
+    icon: "/assets/images/icons/67a5d9d11e3c0f1d82f36b3c_RocketLaunch.svg",
+    title: "Accelerated Time-to-Market",
+    description:
+      "Quickly launch new products and services to stay ahead of the competition.",
+  },
+  {
+    icon: "/assets/images/icons/679230772f64dbfe3db065b2_CashRegister.svg",
+    title: "Improved Revenue Recognition",
+    description: "Accurate billing and revenue assurance.",
+  },
+  {
+    icon: "/assets/images/icons/67a5d9d12f72d4e411ce6975_Briefcase.svg",
+    title: "Enhanced Security and Compliance",
+    description:
+      "Protect your business with robust security measures and adherence to industry standards.",
+  },
+];
+---
+
+<section data-section="" id="" class="section overlapping">
+  <div color-mode="" data-padding="" class="padding-section">
+    <div class="h-h-spacer-4"></div>
+    <div class="h-h-spacer-4"></div>
+    <aside class="container-small">
+      <div class="flex-section centered">
+        <div data-animate="stagger-subtitle" class="flex-gap-0-25">
+          <div class="subtitle opacity-30">(</div>
+          <div class="subtitle">Improve operational efficiency</div>
+          <div class="subtitle opacity-30">)</div>
+        </div>
+        <div class="flex-vertical flex-gap-1-5 max-w-60ch">
+          <h2
+            data-letters-slide-up=""
+            data-split-words=""
+            class="section__heading text-balance"
+          >
+            Why Choose EMS?
+          </h2>
+          <p line-slide-up="" data-split-words="" class="p-body text-balance">
+            Reduce cost and deliver exceptional customer experience
+          </p>
+        </div>
+      </div>
+      <div class="h-h-spacer-3"></div>
+      <div class="h-h-spacer-2 hide-on-tablet"></div>
+      <ResponsiveCardsLayout
+        wrapperClass="light-section"
+        columnsTablet={2}
+        columnsDesktop={3}
+      >
+        {
+          benefits.map((benefit) => (
+            <IconCard
+              iconSrc={benefit.icon}
+              heading={benefit.title}
+              description={benefit.description}
+              iconBgClass="bg-brand-bg2"
+            />
+          ))
+        }
+      </ResponsiveCardsLayout>
+    </aside>
+    <div class="h-h-spacer-4"></div>
+    <div class="h-h-spacer-8"></div>
+    <div class="h-h-spacer-4"></div>
+  </div>
+</section>

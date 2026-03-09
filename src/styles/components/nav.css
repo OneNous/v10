@@ -1,0 +1,164 @@
+/**
+ * Astro-owned navigation: desktop and mobile.
+ * Replaces webflow-nav.css and webflow-mobile-nav.css when Webflow is removed.
+ * Phase 4 – Steps 11–12.
+ */
+
+@media only screen and (min-width: 1024px) {
+  .nav-component .nav__wrapper {
+    transition:
+      background-color 0.25s ease-in-out,
+      border-color 0.25s ease-in-out,
+      backdrop-filter 0.25s ease-in-out;
+  }
+
+  .nav-component[data-show-modules="true"] .nav__wrapper {
+    background-color: transparent;
+    border-color: transparent;
+    backdrop-filter: blur(0);
+  }
+
+  .nav-component .nav__spr {
+    opacity: 1;
+    visibility: visible;
+    transition: opacity 0.25s ease-in-out, visibility 0.25s ease-in-out;
+  }
+
+  .nav-component[data-show-modules="true"] .nav__spr {
+    opacity: 0;
+    visibility: hidden;
+  }
+
+  .floating__nav-modules-outter {
+    position: fixed;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 500px;
+    height: 0;
+    overflow: hidden;
+    z-index: 12;
+    transition: height 0.3s ease-in-out;
+  }
+
+  .nav-component[data-show-modules="true"] .floating__nav-modules-outter {
+    height: 23em;
+  }
+
+  .nav-component[data-module-position="top"] .floating__nav-modules-outter {
+    top: 3.7em;
+  }
+
+  .nav-component[data-module-position="bottom"] .floating__nav-modules-outter {
+    top: 100%;
+    transform: translate(-50%, calc(-100% - 4em));
+  }
+
+  .nav-component[data-module-position="top"]
+    .floating__nav-modules-outter
+    .floating__nav-modules {
+    top: 0.13em;
+    bottom: auto;
+    left: 0.13em;
+    right: 0.13em;
+  }
+}
+
+.nav-component .nav__overlay {
+  display: block;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 10;
+  transition: opacity 0.4s ease-in-out, visibility 0.4s ease-in-out;
+}
+
+.nav-component[data-show-modules="true"] .nav__overlay {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: inherit;
+}
+
+.nav-component [data-nav="logo"],
+.nav-component [data-nav="contacts"] {
+  opacity: 1;
+  visibility: visible;
+  transition: opacity 0.25s ease-in-out, visibility 0.25s ease-in-out;
+}
+
+.nav-component[data-show-modules="true"] [data-nav="logo"],
+.nav-component[data-show-modules="true"] [data-nav="contacts"] {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.nav-component [data-module-btn] .button__text,
+.nav-component [data-animate="close-nav"] .button__text {
+  transition: color 0.3s ease-out;
+}
+
+.nav-component [data-module-btn] .nav__plus {
+  transition: transform 0.25s ease-out, opacity 0.25s ease-out;
+}
+
+.nav-component[data-show-modules="true"] [data-module-btn] .button__text,
+.nav-component[data-show-modules="true"] [data-animate="close-nav"] .button__text {
+  color: var(--swatch--n-500);
+  transition: color 0.1s ease;
+}
+
+.nav-component[data-show-modules="true"]
+  [data-animate="close-nav"]
+  .button_main
+  .button__text {
+  color: var(--color--text);
+}
+
+.nav-component[data-show-modules="true"] [data-module-btn] .nav__plus {
+  opacity: 0.2;
+  transform: rotate(0);
+}
+
+.nav-component[data-show-modules="true"] [data-module-btn].active .button__text {
+  color: var(--color--text-body);
+}
+
+.nav-component[data-show-modules="true"] [data-module-btn].active .nav__plus {
+  opacity: 1;
+  transform: rotate(45deg);
+}
+
+.button_dropdown.is-nav.w-button.w--current {
+  background-color: transparent;
+}
+
+.floating__nav-wrapper .share__button-inner .share__icon {
+  transition: opacity 0.12s ease;
+  opacity: 0.75;
+}
+
+.floating__nav-wrapper .share__button-inner:hover .share__icon {
+  opacity: 1;
+}
+
+/* Mobile */
+.m-nav__links {
+  clip-path: inset(0 0 100% 0);
+  will-change: clip-path;
+  overflow: hidden;
+}
+
+.m-nav__links .m-nav__wrap {
+  transform: translateY(50px);
+  opacity: 0;
+}
+
+.mobile_nav .button_main {
+  height: 2.2em;
+  padding: 0 0.65em;
+  border-radius: var(--border-radius--0-5);
+}

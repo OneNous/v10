@@ -1,0 +1,185 @@
+---
+/**
+ * Job Opening Modal
+ * Used on career page for job listings
+ * Triggered by elements with data-animate="job-opening" within .is-job wrapper
+ * Closed by elements with data-animate="job-close"
+ *
+ * Usage:
+ * Wrap job listing in <div class="is-job">
+ *   <button data-animate="job-opening">View Details</button>
+ *   <JobModal title="Job Title" location="Location" type="Full-time">
+ *     <p>Job description content...</p>
+ *   </JobModal>
+ * </div>
+ */
+
+interface Props {
+  title: string;
+  location?: string;
+  type?: string;
+  department?: string;
+}
+
+const { title, location = "", type = "", department = "" } = Astro.props;
+---
+
+<div class="modal_job">
+  <div class="modal__overlay"></div>
+  <div class="job__description-wrapper">
+    <div class="job__sticky-bg"></div>
+
+    <div class="job__description__item is-first">
+      <div class="flex-vertical flex-gap-0-5">
+        <h2 class="heading-style-h3">{title}</h2>
+        <div class="flex-horizontal flex-gap-1">
+          {
+            location && (
+              <div class="subtitle color__text">
+                <span class="opacity-05">Location:</span> {location}
+              </div>
+            )
+          }
+          {
+            type && (
+              <div class="subtitle color__text">
+                <span class="opacity-05">Type:</span> {type}
+              </div>
+            )
+          }
+          {
+            department && (
+              <div class="subtitle color__text">
+                <span class="opacity-05">Department:</span> {department}
+              </div>
+            )
+          }
+        </div>
+      </div>
+    </div>
+
+    <div class="job__description__item">
+      <div class="job__content">
+        <slot />
+      </div>
+    </div>
+
+    <div class="job__description__item is-actions">
+      <div class="flex-horizontal flex-gap-1">
+        <a href="/contact" class="button_main w-button">
+          <span class="button__text">Apply Now</span>
+        </a>
+        <button
+          data-animate="job-close"
+          class="button_main is-secondary w-button"
+        >
+          <span class="button__text">Close</span>
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+  .modal_job {
+    z-index: 9999;
+    background-color: var(--color--background);
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    display: none;
+    position: fixed;
+    inset: 0%;
+    overflow: hidden;
+  }
+
+  .modal__overlay {
+    z-index: 1;
+    background-color: var(--color--text);
+    opacity: 0;
+    position: absolute;
+    inset: 0%;
+  }
+
+  .job__description-wrapper {
+    z-index: 2;
+    flex-direction: column;
+    width: 100%;
+    max-width: 800px;
+    height: 100dvh;
+    padding: 4em 2em;
+    display: flex;
+    overflow-y: auto;
+    position: relative;
+    opacity: 0;
+    transform: translateY(50px);
+  }
+
+  .job__sticky-bg {
+    z-index: -1;
+    background: linear-gradient(
+      to bottom,
+      var(--color--background) 0%,
+      transparent 100%
+    );
+    opacity: 0;
+    position: sticky;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 100px;
+    margin-bottom: -100px;
+    pointer-events: none;
+  }
+
+  .job__description__item {
+    padding: 2em 0;
+    border-bottom: 1px solid var(--color--button-border);
+  }
+
+  .job__description__item.is-first {
+    padding-top: 0;
+  }
+
+  .job__description__item.is-actions {
+    border-bottom: none;
+    padding-top: 2em;
+    position: sticky;
+    bottom: 0;
+    background: var(--color--background);
+  }
+
+  .job__content {
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+  }
+
+  .job__content :global(h3),
+  .job__content :global(h4) {
+    margin-top: 1em;
+  }
+
+  .job__content :global(ul),
+  .job__content :global(ol) {
+    padding-left: 1.5em;
+  }
+
+  .job__content :global(li) {
+    margin-bottom: 0.5em;
+  }
+
+  .color__text {
+    color: var(--color--text);
+  }
+
+  .opacity-05 {
+    opacity: 0.5;
+  }
+
+  @media screen and (max-width: 767px) {
+    .job__description-wrapper {
+      padding: 90px 16px 24px;
+    }
+  }
+</style>

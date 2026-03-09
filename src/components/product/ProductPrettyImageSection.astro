@@ -1,0 +1,84 @@
+---
+type PrettyImageVariant = "base";
+
+interface Props {
+  subtitle: string;
+  title: string;
+  description: string;
+  desktopImage: string;
+  mobileImage: string;
+  variant?: PrettyImageVariant;
+}
+
+const {
+  subtitle,
+  title,
+  description,
+  desktopImage,
+  mobileImage,
+  variant = "base",
+} = Astro.props;
+---
+
+<section data-pretty-image-variant={variant} class="section">
+  <div color-mode="light" class="padding-section is-preetier">
+    <div data-animate="clip-in" class="visual__el is-clipin">
+      <img
+        src={desktopImage}
+        loading="lazy"
+        data-animate="parallax-pure"
+        alt=""
+        aria-hidden="true"
+        sizes="(max-width: 767px) 100vw, 99vw"
+        srcset={`${desktopImage.replace(".webp", "-p-500.webp")} 500w, ${desktopImage.replace(".webp", "-p-800.webp")} 800w, ${desktopImage.replace(".webp", "-p-1080.webp")} 1080w, ${desktopImage.replace(".webp", "-p-1600.webp")} 1600w, ${desktopImage.replace(".webp", "-p-2000.webp")} 2000w, ${desktopImage} 2251w`}
+        class="image__full is-desktop"
+      />
+      <img
+        src={mobileImage}
+        loading="lazy"
+        data-animate="parallax-pure"
+        alt=""
+        aria-hidden="true"
+        sizes="100vw"
+        srcset={`${mobileImage.replace(".webp", "-p-500.webp")} 500w, ${mobileImage} 520w`}
+        class="image__full is-mobile"
+      />
+    </div>
+    <div class="h-h-spacer-4"></div>
+    <aside class="container-small">
+      <div class="grid-1-1 is-pretty">
+        <div class="col-50">
+          <div class="card__item">
+            <div class="card-blurrer"></div>
+            <div class="flex-section">
+              <div data-animate="stagger-subtitle" class="flex-gap-0-25">
+                <div class="subtitle is-text-body opacity-30">(</div>
+                <div class="subtitle is-text-body">{subtitle}<br /></div>
+                <div class="subtitle is-text-body opacity-30">)</div>
+              </div>
+              <div class="flex-vertical flex-gap-1-5">
+                <h2
+                  data-letters-slide-up=""
+                  data-split-words=""
+                  class="heading-style-h3 text-balance"
+                >
+                  {title}
+                </h2>
+                <p
+                  line-slide-up=""
+                  data-split-words=""
+                  class="p-body is-stronger text-balance"
+                >
+                  {description}
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-50 is-empty"></div>
+      </div>
+    </aside>
+    <div class="h-h-spacer-4 hide-on-tablet"></div>
+    <div class="h-h-spacer-2 hide-on-desktop"></div>
+  </div>
+</section>

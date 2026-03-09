@@ -1,0 +1,148 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import ProductDetailHero from "@components/hero/ProductDetailHero.astro";
+const desktopImg = "/assets/images/graphics/67ad39b58b4a2b05b52f2aaa_Customers.avif";
+const mobileImg = "/assets/images/graphics/67adaeb36d1c26f058557939_customMobile.avif";
+import IconCardsSection from "@components/sections/IconCardsSection.astro";
+import BlogContentSection from "../../../components/blog/BlogContentSection.astro";
+import CTASection from "@components/sections/CTASection.astro";
+
+const iconCardItems = [
+  {
+    iconSrc: "/assets/images/icons/679230ec95d2ef235050f1ca_UserSwitch.svg",
+    heading: "<strong>Minimal Maintenance</strong>",
+    description:
+      "Sacrificial anode systems require no ongoing maintenance. Simply verify the anode is in place during routine HVAC service. Anode replacement typically needed after 10+ years.",
+  },
+  {
+    iconSrc: "/assets/images/icons/67a504c8ad1ced94c077c942_Interaction.svg",
+    heading: "<strong>ICCP Monitoring</strong>",
+    description:
+      "ICCP systems include monitoring capabilities. Check protection levels via the controller display. Most systems require no adjustment after initial setup.",
+  },
+  {
+    iconSrc: "/assets/images/icons/6792270cc2fb450b26af0f76_HandCoins.svg",
+    heading: "<strong>Visual Inspection</strong>",
+    description:
+      "During annual HVAC maintenance, your technician can visually inspect the anode. Replacement is only needed when significant material loss is observed (typically 10+ years).",
+  },
+  {
+    iconSrc: "/assets/images/icons/67923077a621bdd956c6f30a_System.svg",
+    heading: "<strong>No Service Interruptions</strong>",
+    description:
+      "CoilShield protection continues working throughout its lifespan. No service interruptions or system downtime required for maintenance.",
+  },
+];
+
+const content = `
+<h2>Maintenance & Care</h2>
+
+<p>One of the key advantages of CoilShield protection systems is their minimal maintenance requirements. Unlike many HVAC components that require regular service, CoilShield systems are designed for long-term, trouble-free operation.</p>
+
+<h3>Sacrificial Anode System Maintenance</h3>
+
+<p><strong>Maintenance Required: Minimal to None</strong></p>
+
+<p>Sacrificial anode systems operate passively and require virtually no maintenance:</p>
+
+<ul role="list">
+<li><strong>Visual inspection:</strong> During routine annual HVAC service, your technician can check that the anode clamp is secure and the anode is still in place</li>
+<li><strong>Anode replacement:</strong> Typically needed after 10+ years of service, depending on operating conditions</li>
+<li><strong>No adjustments:</strong> No settings to check, no levels to monitor</li>
+<li><strong>No cleaning:</strong> The anode doesn't require cleaning or special care</li>
+</ul>
+
+<h3>When to Replace the Anode</h3>
+
+<p>Anode replacement is needed when:</p>
+
+<ul role="list">
+<li>Visual inspection shows significant material loss (typically after 10+ years)</li>
+<li>The anode has corroded substantially but not completely</li>
+<li>You're experiencing system issues (rare—anodes typically fail safe)</li>
+</ul>
+
+<p><strong>Replacement is straightforward:</strong> Simply unclamp the old anode and clamp the new one in place. No system modifications required. Installation takes 10-15 minutes.</p>
+
+<h3>ICCP System Maintenance</h3>
+
+<p><strong>Maintenance Required: Periodic Monitoring</strong></p>
+
+<p>ICCP systems include monitoring capabilities:</p>
+
+<ul role="list">
+<li><strong>Controller display:</strong> Check protection levels via the controller's display panel</li>
+<li><strong>Remote monitoring:</strong> Many systems include remote monitoring capabilities for critical facilities</li>
+<li><strong>Annual inspection:</strong> Professional inspection recommended annually to verify optimal operation</li>
+<li><strong>Rare adjustments:</strong> Most systems maintain optimal protection automatically</li>
+</ul>
+
+<h3>What Doesn't Need Maintenance</h3>
+
+<p>CoilShield systems do NOT require:</p>
+
+<ul role="list">
+<li>Regular cleaning</li>
+<li>Lubrication</li>
+<li>Refrigerant system access</li>
+<li>Electrical adjustments (except ICCP initial setup)</li>
+<li>Seasonal adjustments</li>
+<li>Chemical treatments</li>
+</ul>
+
+<h3>Troubleshooting</h3>
+
+<p><strong>If protection seems ineffective:</strong></p>
+
+<ul role="list">
+<li>Verify anode is securely clamped to suction line</li>
+<li>Check for good electrical contact between anode and line</li>
+<li>Ensure anode is positioned to be covered by condensate during operation</li>
+<li>For ICCP systems, verify power supply is operating and current output is in normal range</li>
+</ul>
+
+<p><strong>If you have concerns:</strong> Contact CoilShield support or your installing contractor. Most issues are resolved through simple visual inspection and verification of installation.</p>
+
+<h3>Long-Term Care</h3>
+
+<p>CoilShield systems are designed for long-term operation. With proper installation and minimal maintenance, you can expect:</p>
+
+<ul role="list">
+<li><strong>10+ years</strong> of protection from sacrificial anode systems</li>
+<li><strong>20+ years</strong> of protection from ICCP systems</li>
+<li><strong>Continuous protection</strong> throughout the system lifespan</li>
+<li><strong>Peace of mind</strong> knowing your coils are protected</li>
+</ul>
+
+<p>The same technology that's protected infrastructure for 200 years is now protecting your HVAC system—with the same reliability and minimal maintenance.</p>
+`;
+---
+
+<BaseLayout
+  title="Maintenance & Care | How CoilShield Works"
+  description="Learn about maintenance requirements for CoilShield protection systems. Minimal maintenance required for sacrificial anode systems, periodic monitoring for ICCP systems."
+>
+  <ProductDetailHero
+    backLink="/products/ems"
+    backLinkText="return to overview"
+    title="Maintenance & Care"
+    description="Minimal maintenance requirements for long-term CoilShield protection system operation"
+    desktopImage={desktopImg}
+    mobileImage={mobileImg}
+    imageAlt="CoilShield Maintenance and Care"
+  />
+
+  <IconCardsSection
+    heading="Maintenance Requirements"
+    iconCardItems={iconCardItems}
+  />
+
+  <BlogContentSection content={content} />
+
+  <CTASection
+    heading="Ready to learn more about maintenance?"
+    description="Contact us today to learn more about proper care for your CoilShield system."
+    buttonText="Contact Us"
+    buttonLink="/contact"
+  />
+</BaseLayout>

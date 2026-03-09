@@ -1,0 +1,289 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+    - generic [ref=e2]:
+        - banner:
+            - navigation "Main navigation":
+                - generic [ref=e4]:
+                    - link "CoilShield logo CoilShield" [ref=e5]:
+                        - /url: /
+                        - generic [ref=e6]:
+                            - img "CoilShield logo" [ref=e7]
+                            - generic [ref=e11]: CoilShield
+                    - generic [ref=e12]:
+                        - button "How It Works" [ref=e13]:
+                            - generic [ref=e14]: How It Works
+                            - img [ref=e16]
+                        - button "Products" [ref=e18]:
+                            - generic [ref=e19]: Products
+                            - img [ref=e21]
+                        - button "resources" [ref=e23]:
+                            - generic [ref=e24]: resources
+                            - img [ref=e26]
+                        - link "Shop" [ref=e28]:
+                            - /url: https://shop.coil-shield.com/collections/all
+                            - generic [ref=e29]: Shop
+                    - generic [ref=e30]:
+                        - link "Shopping cart" [ref=e31]:
+                            - /url: https://shop.coil-shield.com/cart
+                            - img [ref=e32]
+                        - link "Account" [ref=e34]:
+                            - /url: https://shop.coil-shield.com/account
+                            - img [ref=e35]
+                - generic [ref=e39]:
+                    - link "Return to top" [ref=e40]:
+                        - /url: "#"
+                        - img [ref=e42]
+                    - button "How It Works" [ref=e44]:
+                        - generic [ref=e45]: How It Works
+                        - img [ref=e47]
+                    - button "Products" [ref=e49]:
+                        - generic [ref=e50]: Products
+                        - img [ref=e52]
+                    - button "resources" [ref=e54]:
+                        - generic [ref=e55]: resources
+                        - img [ref=e57]
+                    - link "Shop" [ref=e59]:
+                        - /url: https://shop.coil-shield.com/collections/all
+                        - generic [ref=e60]: Shop
+        - main [ref=e62]:
+            - complementary [ref=e67]:
+                - generic [ref=e68]:
+                    - generic [ref=e69]:
+                        - link "blog" [ref=e72]:
+                            - /url: /categories/blog
+                            - generic [ref=e73]: blog
+                            - img [ref=e75]:
+                                - img [ref=e76]
+                            - img [ref=e79]:
+                                - img [ref=e80]
+                        - generic [ref=e82]:
+                            - button "Share icons" [ref=e83]:
+                                - generic "Share in X" [ref=e84]:
+                                    - img [ref=e86]
+                                - generic "Share in Likedin" [ref=e88]:
+                                    - img [ref=e90]
+                                - generic "Share in Facebook" [ref=e93]:
+                                    - img [ref=e95]
+                                - generic [ref=e100]:
+                                    - img [ref=e102]
+                                    - img [ref=e109]
+                            - button "Copy URL" [ref=e112]:
+                                - generic [ref=e115]:
+                                    - img [ref=e117]
+                                    - img [ref=e122]
+                    - heading "Who Needs CoilShield Most? Environment-Specific Protection Guide" [level=1] [ref=e127]
+                    - generic [ref=e129]:
+                        - generic [ref=e130]:
+                            - generic [ref=e131]: "11"
+                            - generic [ref=e132]: min read
+                        - generic [ref=e133]: /
+                        - generic [ref=e134]: February 14, 2025
+            - complementary [ref=e145]:
+                - generic [ref=e147]:
+                    - generic [ref=e149]:
+                        - heading "Everyone With an Air Conditioner" [level=2] [ref=e150]
+                        - paragraph [ref=e151]: Let's start there. Every evaporator coil operates in a wet environment. Every one has condensate acting as an electrolyte. Every one with copper-to-aluminum contact has an active galvanic cell. Every one is corroding, slowly, from the day it's installed.
+                        - paragraph [ref=e152]: The coastal home might fail in 5 years. The inland home might last 15. But the mechanism is the same. The destination is the same. The only question is when.
+                        - 'heading "Especially: Challenging Environments" [level=2] [ref=e153]'
+                        - heading "Coastal Properties (Within 15 Miles of Salt Water)" [level=3] [ref=e154]
+                        - paragraph [ref=e155]: Salt air doesn't stop at the beach. Elevated chloride levels exist miles inland. Warranty exclusions specifically target these installations. Equipment life is dramatically shortened.
+                        - paragraph [ref=e156]:
+                            - strong [ref=e157]: "Mitsubishi Electric warranty states:"
+                        - blockquote [ref=e158]: '"THIS LIMITED WARRANTY DOES NOT COVER: operating the System in a corrosive or wet environment... including sea- or salt-water"'
+                        - paragraph [ref=e159]:
+                            - strong [ref=e160]: "Trane/American Standard requires:"
+                        - blockquote [ref=e161]: '"Indoor and outdoor coils will only be covered if a Sea Coast Kit is installed"'
+                        - paragraph [ref=e162]: If you live within a few miles of the ocean and didn't pay extra for special coastal protection at time of purchase, your coil failure may not be covered at all.
+                        - heading "Pool and Spa Facilities" [level=3] [ref=e163]
+                        - paragraph [ref=e164]: Chlorine is explicitly excluded in nearly every warranty. Indoor pool buildings are HVAC graveyards—the combination of humidity, heat, and chlorine vapor is extraordinarily aggressive.
+                        - paragraph [ref=e165]:
+                            - strong [ref=e166]: "Lennox explicitly excludes:"
+                        - blockquote [ref=e167]: '"Installation or operation in a corrosive atmosphere, or otherwise in contact with corrosive materials (e.g., chlorine, fluorine...)"'
+                        - paragraph [ref=e168]:
+                            - strong [ref=e169]: "Fujitsu excludes:"
+                        - blockquote [ref=e170]: '"Chlorinated water or vapor (such as in an enclosed pool area)"'
+                        - heading "Agricultural Operations" [level=3] [ref=e171]
+                        - paragraph [ref=e172]: Livestock facilities generate ammonia. Fertilizer storage releases corrosive vapors. These environments are explicitly excluded from warranty coverage, and equipment failure is expected rather than surprising.
+                        - paragraph [ref=e173]:
+                            - strong [ref=e174]: "Lennox excludes:"
+                        - blockquote [ref=e175]: '"...recycled waste water, urine, fertilizers, or other damaging substances or chemicals"'
+                        - heading "Humid Climates" [level=3] [ref=e176]
+                        - paragraph [ref=e177]: Houston, Miami, New Orleans, Atlanta, Tampa—anywhere with high humidity means more condensation, more electrolyte, more corrosion current. Systems run more hours, produce more condensate, and corrode faster.
+                        - heading "New Construction & Spray Foam Houses ⚠️ HIGHEST RISK" [level=3] [ref=e178]:
+                            - text: New Construction & Spray Foam Houses ⚠️
+                            - strong [ref=e179]: HIGHEST RISK
+                        - paragraph [ref=e180]: New homes are full of volatile organic compounds off-gassing from paint, adhesives, carpets, plywood, and insulation. These compounds include formic acid and acetic acid—drivers of "formicary corrosion" that creates microscopic tunnels through copper tubing. You can't see it until the coil fails.
+                        - paragraph [ref=e181]:
+                            - strong [ref=e182]: "But spray foam insulation creates an even more dangerous environment:"
+                        - list [ref=e183]:
+                            - listitem [ref=e184]:
+                                - strong [ref=e185]: Spray foam traps VOCs
+                                - text: inside the building envelope, creating concentrated acidic vapors
+                            - listitem [ref=e186]:
+                                - strong [ref=e187]: Airtight seal prevents escape
+                                - text: of corrosive compounds, forcing them to circulate through your HVAC system
+                            - listitem [ref=e188]:
+                                - strong [ref=e189]: Accelerated corrosion
+                                - text: "- spray foam homes experience coil failures 2-3x faster than traditional construction"
+                            - listitem [ref=e190]:
+                                - strong [ref=e191]: No warranty protection
+                                - text: '- manufacturers exclude "environmental factors" that include VOC exposure'
+                        - paragraph [ref=e192]:
+                            - strong [ref=e193]: If you have a new home with spray foam insulation, CoilShield protection is not optional—it's essential.
+                            - text: The combination of trapped VOCs and continuous HVAC operation creates the perfect storm for formicary corrosion.
+                        - heading "Industrial/Chemical Environments" [level=3] [ref=e194]
+                        - paragraph [ref=e195]:
+                            - strong [ref=e196]: "Carrier/Bryant excludes:"
+                        - blockquote [ref=e197]: '"Failure or damage due to... corrosive environments"'
+                        - paragraph [ref=e198]: Any commercial or industrial setting with chemical exposure—manufacturing facilities, water treatment plants, laboratories—falls outside warranty protection.
+                        - 'heading "Especially: Anyone Who Values Their Time and Comfort" [level=2] [ref=e199]'
+                        - list [ref=e200]:
+                            - listitem [ref=e201]: The family that can't afford two weeks without AC in August
+                            - listitem [ref=e202]: The remote worker whose productivity depends on a comfortable home office
+                            - listitem [ref=e203]: The household with elderly members or infants
+                            - listitem [ref=e204]: The business that can't close for a week waiting for HVAC repairs
+                            - listitem [ref=e205]: Anyone who's ever experienced AC failure and swore "never again"
+                        - heading "The Bottom Line" [level=2] [ref=e206]
+                        - paragraph [ref=e207]:
+                            - text: For
+                            - strong [ref=e208]: normal residential installations
+                            - text: ", warranty will likely cover the part—but you still face $850-$2,400 in labor and refrigerant costs, plus 1-3 weeks without AC."
+                        - paragraph [ref=e209]:
+                            - text: For
+                            - strong [ref=e210]: challenging environments
+                            - text: (coastal, pools, agricultural, industrial), many manufacturers exclude coverage—check your warranty.
+                        - paragraph [ref=e211]:
+                            - text: But for everyone—
+                            - strong [ref=e212]: you still face the labor costs, the refrigerant costs, the downtime, and the misery
+                            - text: when a coil fails. CoilShield helps prevent that failure in the first place.
+                        - paragraph [ref=e213]: "We don't replace or extend manufacturer warranty. We focus on prevention: proven cathodic protection so you can avoid the cost and disruption of premature coil replacement."
+                        - paragraph [ref=e214]:
+                            - strong [ref=e215]: Find out which CoilShield system is right for your environment today.
+                        - generic [ref=e216]:
+                            - paragraph [ref=e217]: Was this helpful?
+                            - generic [ref=e218]:
+                                - button "Yes" [ref=e219]
+                                - button "No" [ref=e220]
+                    - generic [ref=e222]:
+                        - generic [ref=e223]:
+                            - generic [ref=e224]: in this article
+                            - generic [ref=e225]:
+                                - generic [ref=e226]: "00"
+                                - generic [ref=e227]: "%"
+                        - generic [ref=e232]:
+                            - generic [ref=e233]: share
+                            - generic [ref=e234]:
+                                - generic [ref=e235]:
+                                    - generic "Share in X" [ref=e236]:
+                                        - img [ref=e238]
+                                    - generic "Share in Linkedin" [ref=e240]:
+                                        - img [ref=e242]
+                                    - generic "Share in Facebook" [ref=e245]:
+                                        - img [ref=e247]
+                                    - button "Share buttons" [ref=e250]:
+                                        - generic [ref=e252]:
+                                            - img [ref=e254]
+                                            - img [ref=e261]
+                                - button "Copy URL" [ref=e264]:
+                                    - generic [ref=e267]:
+                                        - img [ref=e269]
+                                        - img [ref=e274]
+            - contentinfo [ref=e278]:
+                - generic [ref=e279]:
+                    - generic [ref=e283]:
+                        - generic:
+                            - heading [level=2]
+                    - generic [ref=e285]:
+                        - generic [ref=e286]:
+                            - generic [ref=e287]: How It Works
+                            - generic [ref=e288]:
+                                - link "Overview" [ref=e290]:
+                                    - /url: /products/ems
+                                - link "Coil Failure Modes" [ref=e292]:
+                                    - /url: /products/ems/customer-management
+                                - link "Protection Principles" [ref=e294]:
+                                    - /url: /products/ems/product-resource-management
+                                - link "Installation Guide" [ref=e296]:
+                                    - /url: /products/ems/real-time-service-management-control
+                                - link "Technical Specs" [ref=e298]:
+                                    - /url: /products/ems/third-party-integration
+                                - link "Maintenance & Care" [ref=e300]:
+                                    - /url: /products/ems/maintenance
+                        - generic [ref=e301]:
+                            - generic [ref=e302]: Products
+                            - generic [ref=e303]:
+                                - link "Sacrificial Anode" [ref=e305]:
+                                    - /url: /solutions/sacrificial-anode
+                                - link "ICCP Device" [ref=e307]:
+                                    - /url: /solutions/iccp-device
+                                - link "Shop" [ref=e309]:
+                                    - /url: https://shop.coil-shield.com/collections/all
+                        - generic [ref=e310]:
+                            - generic [ref=e311]: Resources
+                            - generic [ref=e312]:
+                                - link "Blog" [ref=e314]:
+                                    - /url: /categories/blog
+                                - link "Reviews" [ref=e316]:
+                                    - /url: /case-studies
+                                - link "FAQ" [ref=e318]:
+                                    - /url: /faq
+                                - link "Newsletter" [ref=e320]:
+                                    - /url: https://shop.coil-shield.com/contact
+                        - generic [ref=e321]:
+                            - generic [ref=e322]: Company
+                            - generic [ref=e323]:
+                                - link "About" [ref=e325]:
+                                    - /url: /about
+                                - link "Contact" [ref=e327]:
+                                    - /url: /contact
+                        - generic [ref=e328]:
+                            - generic [ref=e329]: Legal
+                            - generic [ref=e330]:
+                                - link "Cookie policy" [ref=e332]:
+                                    - /url: /legal/cookie-policy
+                                - link "Privacy policy" [ref=e334]:
+                                    - /url: /legal/privacy-policy
+                                - link "Terms of use" [ref=e336]:
+                                    - /url: /legal/terms-of-use
+                                - link "Sitemap" [ref=e338]:
+                                    - /url: /sitemap
+                    - complementary [ref=e340]:
+                        - generic [ref=e341]:
+                            - generic [ref=e342]:
+                                - heading "Protect Your HVAC Investment." [level=2] [ref=e345]
+                                - generic [ref=e349]:
+                                    - link "CoilShield on X" [ref=e350]:
+                                        - /url: https://x.com/CoilShield
+                                        - img [ref=e352]
+                                    - link "CoilShield on LinkedIn" [ref=e354]:
+                                        - /url: https://www.linkedin.com/company/coilshield/posts/?feedView=all
+                                        - img [ref=e356]
+                                    - link "CoilShield on Facebook" [ref=e359]:
+                                        - /url: https://www.facebook.com/CoilShield
+                                        - img [ref=e361]
+                            - generic [ref=e365]:
+                                - link "CoilShield home" [ref=e366]:
+                                    - /url: /
+                                - link "Design & Dev by Onion" [ref=e367]:
+                                    - /url: https://www.onioncreative.studio/
+    - generic:
+        - paragraph: This is text
+    - text: "* *"
+    - generic [ref=e371]:
+        - button "Menu" [ref=e372]:
+            - img [ref=e374]
+            - generic: Menu
+        - button "Inspect" [ref=e378]:
+            - img [ref=e380]
+            - generic: Inspect
+        - button "Audit" [ref=e382]:
+            - generic [ref=e383]:
+                - img [ref=e384]
+                - img [ref=e387]
+            - generic: Audit
+        - button "Settings" [ref=e390]:
+            - img [ref=e392]
+            - generic: Settings
+```

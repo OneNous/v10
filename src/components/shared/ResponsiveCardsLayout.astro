@@ -1,0 +1,71 @@
+---
+interface Props {
+  trigger?: string;
+  wrapperClass?: string;
+  gridClass?: string;
+  columnsTablet?: number;
+  columnsDesktop?: number;
+  gap?: string;
+}
+
+const {
+  trigger = "fade-in-small",
+  wrapperClass = "",
+  gridClass = "",
+  columnsTablet = 2,
+  columnsDesktop = 3,
+  gap = "1rem",
+} = Astro.props;
+
+const gridStyle = [
+  `--responsive-cards-columns-tablet:${columnsTablet}`,
+  `--responsive-cards-columns-desktop:${columnsDesktop}`,
+  `--responsive-cards-gap:${gap}`,
+].join(";");
+---
+
+<div
+  data-animate={trigger}
+  class:list={["cards__wrapper perspective-top responsive-cards", wrapperClass]}
+>
+  <div class:list={["responsive-cards__grid", gridClass]} style={gridStyle}>
+    <slot />
+  </div>
+</div>
+
+<style>
+  .responsive-cards__grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--responsive-cards-gap);
+    min-width: 0;
+  }
+
+  @media screen and (min-width: 40rem) {
+    .responsive-cards__grid {
+      grid-template-columns: repeat(
+        var(--responsive-cards-columns-tablet),
+        minmax(0, 1fr)
+      );
+    }
+  }
+
+  @media screen and (min-width: 64rem) {
+    .responsive-cards__grid {
+      grid-template-columns: repeat(
+        var(--responsive-cards-columns-desktop),
+        minmax(0, 1fr)
+      );
+    }
+  }
+
+  .responsive-cards__grid :global(.cs__card) {
+    height: 100%;
+    min-width: 0;
+  }
+
+  .responsive-cards__grid :global(.cs__card.solutions) {
+    min-width: 0;
+    height: 100%;
+  }
+</style>

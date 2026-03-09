@@ -1,0 +1,271 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+    - generic [ref=e2]:
+        - banner:
+            - navigation "Main navigation":
+                - generic [ref=e4]:
+                    - link "CoilShield logo CoilShield" [ref=e5]:
+                        - /url: /
+                        - generic [ref=e6]:
+                            - img "CoilShield logo" [ref=e7]
+                            - generic [ref=e11]: CoilShield
+                    - generic [ref=e12]:
+                        - button "How It Works" [ref=e13]:
+                            - generic [ref=e14]: How It Works
+                            - img [ref=e16]
+                        - button "Products" [ref=e18]:
+                            - generic [ref=e19]: Products
+                            - img [ref=e21]
+                        - button "resources" [ref=e23]:
+                            - generic [ref=e24]: resources
+                            - img [ref=e26]
+                        - link "Shop" [ref=e28]:
+                            - /url: https://shop.coil-shield.com/collections/all
+                            - generic [ref=e29]: Shop
+                    - generic [ref=e30]:
+                        - link "Shopping cart" [ref=e31]:
+                            - /url: https://shop.coil-shield.com/cart
+                            - img [ref=e32]
+                        - link "Account" [ref=e34]:
+                            - /url: https://shop.coil-shield.com/account
+                            - img [ref=e35]
+                - generic [ref=e39]:
+                    - link "Return to top" [ref=e40]:
+                        - /url: "#"
+                        - img [ref=e42]
+                    - button "How It Works" [ref=e44]:
+                        - generic [ref=e45]: How It Works
+                        - img [ref=e47]
+                    - button "Products" [ref=e49]:
+                        - generic [ref=e50]: Products
+                        - img [ref=e52]
+                    - button "resources" [ref=e54]:
+                        - generic [ref=e55]: resources
+                        - img [ref=e57]
+                    - link "Shop" [ref=e59]:
+                        - /url: https://shop.coil-shield.com/collections/all
+                        - generic [ref=e60]: Shop
+        - main [ref=e62]:
+            - complementary [ref=e67]:
+                - generic [ref=e68]:
+                    - generic [ref=e69]:
+                        - link "blog" [ref=e72]:
+                            - /url: /categories/blog
+                            - generic [ref=e73]: blog
+                            - img [ref=e75]:
+                                - img [ref=e76]
+                            - img [ref=e79]:
+                                - img [ref=e80]
+                        - generic [ref=e82]:
+                            - button "Share icons" [ref=e83]:
+                                - generic "Share in X" [ref=e84]:
+                                    - img [ref=e86]
+                                - generic "Share in Likedin" [ref=e88]:
+                                    - img [ref=e90]
+                                - generic "Share in Facebook" [ref=e93]:
+                                    - img [ref=e95]
+                                - generic [ref=e100]:
+                                    - img [ref=e102]
+                                    - img [ref=e109]
+                            - button "Copy URL" [ref=e112]:
+                                - generic [ref=e115]:
+                                    - img [ref=e117]
+                                    - img [ref=e122]
+                    - 'heading "Understanding Galvanic Corrosion: The Hidden Threat to Your HVAC Coils" [level=1] [ref=e127]'
+                    - generic [ref=e129]:
+                        - generic [ref=e130]:
+                            - generic [ref=e131]: "9"
+                            - generic [ref=e132]: min read
+                        - generic [ref=e133]: /
+                        - generic [ref=e134]: February 24, 2025
+            - complementary [ref=e145]:
+                - generic [ref=e147]:
+                    - generic [ref=e149]:
+                        - heading "The Galvanic Cell in Your Air Handler" [level=2] [ref=e150]
+                        - paragraph [ref=e151]: "Modern evaporator coils are engineering marvels of efficiency. They're also electrochemical time bombs. Here's why:"
+                        - paragraph [ref=e152]: "To maximize heat transfer while minimizing cost, manufacturers build coils from:"
+                        - list [ref=e153]:
+                            - listitem [ref=e154]:
+                                - strong [ref=e155]: Aluminum tubes
+                                - text: (excellent heat transfer, lightweight, inexpensive)
+                            - listitem [ref=e156]:
+                                - strong [ref=e157]: Aluminum fins
+                                - text: (maximize surface area)
+                            - listitem [ref=e158]:
+                                - strong [ref=e159]: Copper connections
+                                - text: (required for refrigerant line brazing)
+                        - paragraph [ref=e160]: The problem? When copper and aluminum are in contact in the presence of an electrolyte (like condensate water), they form a galvanic cell—essentially, a battery.
+                        - heading "How Galvanic Corrosion Works" [level=2] [ref=e161]
+                        - paragraph [ref=e162]: In a galvanic cell, two different metals are connected in the presence of an electrolyte (a solution that conducts electricity). The more "active" metal (aluminum) becomes the anode and corrodes, while the more "noble" metal (copper) becomes the cathode and is protected.
+                        - paragraph [ref=e163]: Current flows. Electrons move. And the aluminum—being more "active" electrochemically—corrodes preferentially to protect the more "noble" copper.
+                        - paragraph [ref=e164]: Your coil is literally eating itself at every copper-to-aluminum joint, every hour it operates.
+                        - heading "The Condensate Electrolyte" [level=2] [ref=e165]
+                        - paragraph [ref=e166]: "Your evaporator coil works by being cold—cold enough that water vapor in your home's air condenses onto its surface. This condensate isn't pure distilled water. It contains:"
+                        - list [ref=e167]:
+                            - listitem [ref=e168]: Dissolved carbon dioxide from the air (making it slightly acidic)
+                            - listitem [ref=e169]: Dissolved oxygen (enabling oxidation reactions)
+                            - listitem [ref=e170]: Dust, pollen, and particulates from the air
+                            - listitem [ref=e171]: Volatile organic compounds from household products
+                        - paragraph [ref=e172]: This condensate coats your coil surfaces constantly during operation. And it doesn't just sit there—it creates an active electrochemical environment.
+                        - heading "How Thin Is the Line?" [level=2] [ref=e173]
+                        - paragraph [ref=e174]:
+                            - text: "The Carrier 37MHRAQ mini-split specification sheet lists the evaporator tube wall thickness:"
+                            - strong [ref=e175]: 0.24mm
+                        - paragraph [ref=e176]:
+                            - text: That's
+                            - strong [ref=e177]: 0.00945 inches
+                            - text: . Less than 1/100th of an inch.
+                        - paragraph [ref=e178]: That's all that separates your refrigerant from your living room. That's all that stands between "comfortable" and "catastrophic." And galvanic corrosion is working on that barrier every day, every condensation cycle, every summer.
+                        - 'heading "The Solution: Cathodic Protection" [level=2] [ref=e179]'
+                        - paragraph [ref=e180]: CoilShield uses cathodic protection to reverse this process. By making your coil the cathode in an electrochemical cell, corrosion becomes thermodynamically impossible.
+                        - paragraph [ref=e181]:
+                            - text: Our sacrificial anode system uses magnesium, which has an electrochemical potential of
+                            - strong [ref=e182]: "-1.6 volts"
+                            - text: ', making it strongly "anodic" compared to both aluminum and copper.'
+                        - paragraph [ref=e183]: When you connect magnesium to your coil system, the magnesium corrodes instead. Your coil becomes the cathode—the protected electrode. The galvanic corrosion that was attacking your coil now attacks the sacrificial anode instead.
+                        - paragraph [ref=e184]: No power required. No maintenance except eventual anode replacement. The same technology that's protected ships for 200 years.
+                        - heading "Prevention Beats Replacement" [level=2] [ref=e185]
+                        - paragraph [ref=e186]: Don't wait for galvanic corrosion to destroy your coil. Protect it now with CoilShield's proven cathodic protection technology.
+                        - paragraph [ref=e187]:
+                            - strong [ref=e188]: Learn more about how CoilShield prevents galvanic corrosion today.
+                        - generic [ref=e189]:
+                            - paragraph [ref=e190]: Was this helpful?
+                            - generic [ref=e191]:
+                                - button "Yes" [ref=e192]
+                                - button "No" [ref=e193]
+                    - generic [ref=e195]:
+                        - generic [ref=e196]:
+                            - generic [ref=e197]: in this article
+                            - generic [ref=e198]:
+                                - generic [ref=e199]: "00"
+                                - generic [ref=e200]: "%"
+                        - generic [ref=e203]:
+                            - link "The Galvanic Cell in Your Air Handler" [ref=e205]:
+                                - /url: "#the-galvanic-cell-in-your-air-handler"
+                            - link "How Galvanic Corrosion Works" [ref=e207]:
+                                - /url: "#how-galvanic-corrosion-works"
+                            - link "The Condensate Electrolyte" [ref=e209]:
+                                - /url: "#the-condensate-electrolyte"
+                            - link "How Thin Is the Line?" [ref=e211]:
+                                - /url: "#how-thin-is-the-line?"
+                            - 'link "The Solution: Cathodic Protection" [ref=e213]':
+                                - /url: "#the-solution:-cathodic-protection"
+                            - link "Prevention Beats Replacement" [ref=e215]:
+                                - /url: "#prevention-beats-replacement"
+                        - generic [ref=e218]:
+                            - generic [ref=e219]: share
+                            - generic [ref=e220]:
+                                - generic [ref=e221]:
+                                    - generic "Share in X" [ref=e222]:
+                                        - img [ref=e224]
+                                    - generic "Share in Linkedin" [ref=e226]:
+                                        - img [ref=e228]
+                                    - generic "Share in Facebook" [ref=e231]:
+                                        - img [ref=e233]
+                                    - button "Share buttons" [ref=e236]:
+                                        - generic [ref=e238]:
+                                            - img [ref=e240]
+                                            - img [ref=e247]
+                                - button "Copy URL" [ref=e250]:
+                                    - generic [ref=e253]:
+                                        - img [ref=e255]
+                                        - img [ref=e260]
+            - contentinfo [ref=e264]:
+                - generic [ref=e265]:
+                    - generic [ref=e269]:
+                        - generic:
+                            - heading [level=2]
+                    - generic [ref=e271]:
+                        - generic [ref=e272]:
+                            - generic [ref=e273]: How It Works
+                            - generic [ref=e274]:
+                                - link "Overview" [ref=e276]:
+                                    - /url: /products/ems
+                                - link "Coil Failure Modes" [ref=e278]:
+                                    - /url: /products/ems/customer-management
+                                - link "Protection Principles" [ref=e280]:
+                                    - /url: /products/ems/product-resource-management
+                                - link "Installation Guide" [ref=e282]:
+                                    - /url: /products/ems/real-time-service-management-control
+                                - link "Technical Specs" [ref=e284]:
+                                    - /url: /products/ems/third-party-integration
+                                - link "Maintenance & Care" [ref=e286]:
+                                    - /url: /products/ems/maintenance
+                        - generic [ref=e287]:
+                            - generic [ref=e288]: Products
+                            - generic [ref=e289]:
+                                - link "Sacrificial Anode" [ref=e291]:
+                                    - /url: /solutions/sacrificial-anode
+                                - link "ICCP Device" [ref=e293]:
+                                    - /url: /solutions/iccp-device
+                                - link "Shop" [ref=e295]:
+                                    - /url: https://shop.coil-shield.com/collections/all
+                        - generic [ref=e296]:
+                            - generic [ref=e297]: Resources
+                            - generic [ref=e298]:
+                                - link "Blog" [ref=e300]:
+                                    - /url: /categories/blog
+                                - link "Reviews" [ref=e302]:
+                                    - /url: /case-studies
+                                - link "FAQ" [ref=e304]:
+                                    - /url: /faq
+                                - link "Newsletter" [ref=e306]:
+                                    - /url: https://shop.coil-shield.com/contact
+                        - generic [ref=e307]:
+                            - generic [ref=e308]: Company
+                            - generic [ref=e309]:
+                                - link "About" [ref=e311]:
+                                    - /url: /about
+                                - link "Contact" [ref=e313]:
+                                    - /url: /contact
+                        - generic [ref=e314]:
+                            - generic [ref=e315]: Legal
+                            - generic [ref=e316]:
+                                - link "Cookie policy" [ref=e318]:
+                                    - /url: /legal/cookie-policy
+                                - link "Privacy policy" [ref=e320]:
+                                    - /url: /legal/privacy-policy
+                                - link "Terms of use" [ref=e322]:
+                                    - /url: /legal/terms-of-use
+                                - link "Sitemap" [ref=e324]:
+                                    - /url: /sitemap
+                    - complementary [ref=e326]:
+                        - generic [ref=e327]:
+                            - generic [ref=e328]:
+                                - heading "Protect Your HVAC Investment." [level=2] [ref=e331]
+                                - generic [ref=e335]:
+                                    - link "CoilShield on X" [ref=e336]:
+                                        - /url: https://x.com/CoilShield
+                                        - img [ref=e338]
+                                    - link "CoilShield on LinkedIn" [ref=e340]:
+                                        - /url: https://www.linkedin.com/company/coilshield/posts/?feedView=all
+                                        - img [ref=e342]
+                                    - link "CoilShield on Facebook" [ref=e345]:
+                                        - /url: https://www.facebook.com/CoilShield
+                                        - img [ref=e347]
+                            - generic [ref=e351]:
+                                - link "CoilShield home" [ref=e352]:
+                                    - /url: /
+                                - link "Design & Dev by Onion" [ref=e353]:
+                                    - /url: https://www.onioncreative.studio/
+    - generic:
+        - paragraph: This is text
+    - text: "* *"
+    - generic [ref=e357]:
+        - button "Menu" [ref=e358]:
+            - img [ref=e360]
+            - generic: Menu
+        - button "Inspect" [ref=e364]:
+            - img [ref=e366]
+            - generic: Inspect
+        - button "Audit" [ref=e368]:
+            - generic [ref=e369]:
+                - img [ref=e370]
+                - img [ref=e373]
+            - generic: Audit
+        - button "Settings" [ref=e376]:
+            - img [ref=e378]
+            - generic: Settings
+```

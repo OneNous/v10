@@ -1,0 +1,109 @@
+---
+interface CaseStudyItem {
+  title: string;
+  metric: string;
+  metricLabel: string;
+  logoSrc: string;
+  logoAlt: string;
+  link?: string;
+  isComingSoon?: boolean;
+}
+
+interface Props {
+  colorMode?: string;
+  subtitle: string;
+  heading: string;
+  caseStudies: CaseStudyItem[];
+}
+
+const { colorMode = "dark", subtitle, heading, caseStudies } = Astro.props;
+---
+
+<section data-section="" id="" class="section">
+  <div color-mode={colorMode} data-padding="" class="padding-section">
+    <div class="h-h-spacer-4"></div>
+    <aside class="container-small">
+      <div class="flex-section">
+        <div class="flex-gap-0-25">
+          <div class="subtitle opacity-30">(</div>
+          <div class="subtitle">{subtitle}</div>
+          <div class="subtitle opacity-30">)</div>
+        </div>
+        <h2
+          data-letters-slide-up=""
+          data-split-words=""
+          class="section__heading text-balance"
+        >
+          {heading}
+        </h2>
+      </div>
+      <div class="h-h-spacer-4"></div>
+      <div
+        data-animate="fade-in-small"
+        class="cards__wrapper case-studies-wrap perspective-top w-dyn-list"
+      >
+        <div role="list" class="cards-holder-cms w-dyn-items">
+          {
+            caseStudies.map((study: CaseStudyItem) => (
+              <div
+                data-cursor={study.isComingSoon ? "Coming Soon" : "Explore"}
+                role="listitem"
+                class="cs__card is-study w-dyn-item"
+              >
+                <div class="dotted-bg-wrap is-rounded">
+                  <div class="dotted-bg" />
+                </div>
+                <div class="flex-between centered">
+                  <h3 class="heading-style-h5 heading-style-h5">
+                    {study.title}
+                  </h3>
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="100%"
+                    viewBox="0 0 26 30"
+                    fill="none"
+                    class="study__arrow-wrap"
+                  >
+                    <path
+                      fill-rule="evenodd"
+                      clip-rule="evenodd"
+                      d="M17.0884 10.9172L5.06093 22.9447L0.729369 18.6131L12.7569 6.58563L0.885245 6.58563L0.885246 0.459878L18.3136 0.459881C21.0201 0.45988 23.2142 2.65392 23.2142 5.36042L23.2144 22.945L17.0887 22.945L17.0884 10.9172Z"
+                      fill="currentColor"
+                    />
+                  </svg>
+                </div>
+                <div class="cs__wrap">
+                  <div class="subtitle color__text is-metric">
+                    {study.metric}
+                  </div>
+                  <div class="subtitle">{study.metricLabel}</div>
+                </div>
+                <div class="award__wrapper">
+                  <div class="study__bg" />
+                  <div class="award__outter is-case-studies">
+                    <img
+                      src={study.logoSrc}
+                      loading="lazy"
+                      alt={study.logoAlt}
+                      class="client__logo-image is-case-studies"
+                    />
+                  </div>
+                </div>
+                {study.link && (
+                  <a
+                    data-view=""
+                    href={study.link}
+                    class={`testimonial__slider-link w-inline-block ${
+                      study.isComingSoon ? "w-condition-invisible" : ""
+                    }`}
+                  />
+                )}
+              </div>
+            ))
+          }
+        </div>
+      </div>
+    </aside>
+    <div class="h-h-spacer-4"></div>
+  </div>
+</section>

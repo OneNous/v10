@@ -1,0 +1,31 @@
+/**
+ * Astro-owned layout: containers.
+ * Replaces Webflow .container-small, .container-full, .container-inner when framework is removed.
+ * Phase 3 – Step 8. All values from variables.css.
+ */
+
+.container-small,
+.container-full,
+.container-inner {
+  position: relative;
+}
+
+.container-small {
+  width: 100%;
+  max-width: 100em;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: var(--container--small);
+  padding-right: var(--container--small);
+}
+
+.container-full {
+  width: 100%;
+  max-width: 100em;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 0;
+  padding-right: 0;
+}
+
+/* Responsive: overrides come from variables.css (--container--small at tablet/mobile) */

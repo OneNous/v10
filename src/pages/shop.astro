@@ -1,0 +1,29 @@
+---
+/**
+ * Shop index – redirects to external storefront (PUBLIC_SHOP_URL).
+ * In-site shop has been removed; all shop/cart/product links use the external URL.
+ */
+export const prerender = true;
+import { siteConfig } from "@config/site";
+
+const shopIndexUrl = siteConfig.shopBaseUrl
+  ? `${siteConfig.shopBaseUrl}/collections/all`
+  : "https://shop.coil-shield.com/collections/all";
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Shop | CoilShield</title>
+    <link rel="canonical" href={shopIndexUrl} />
+    <meta http-equiv="refresh" content={`0;url=${shopIndexUrl}`} />
+    <script is:inline define:vars={{ shopIndexUrl }}>
+      window.location.replace(shopIndexUrl);
+    </script>
+  </head>
+  <body>
+    <p>Redirecting to <a href={shopIndexUrl}>CoilShield Shop</a>…</p>
+  </body>
+</html>

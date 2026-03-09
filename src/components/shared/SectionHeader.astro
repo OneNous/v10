@@ -1,0 +1,59 @@
+---
+import type { SectionHeaderProps } from "../../types/components";
+import { CONTAINER_WIDTHS } from "@config/constants";
+
+interface Props extends SectionHeaderProps {}
+
+const {
+  subtitle,
+  heading,
+  description,
+  maxWidth = CONTAINER_WIDTHS.medium,
+  headingClass = "",
+  descriptionClass = "",
+  showSubtitle = true,
+} = Astro.props;
+
+const maxWidthClass =
+  maxWidth === CONTAINER_WIDTHS.small
+    ? "max-w-70ch"
+    : maxWidth === CONTAINER_WIDTHS.medium
+      ? "max-w-80ch"
+      : maxWidth === CONTAINER_WIDTHS.large
+        ? "max-w-100ch"
+        : "";
+---
+
+<div class="flex-section centered">
+  {
+    showSubtitle && (
+      <div data-animate="stagger-subtitle" class="flex-gap-0-25">
+        <div class="subtitle opacity-30">(</div>
+        <div class="subtitle">{subtitle}</div>
+        <div class="subtitle opacity-30">)</div>
+      </div>
+    )
+  }
+  <div
+    class={`flex-vertical flex-gap-1-5 ${maxWidthClass || ""}`}
+    style={maxWidthClass ? undefined : `max-width: ${maxWidth}`}
+  >
+    <h2
+      data-letters-slide-up=""
+      data-split-words=""
+      class={`section__heading text-balance ${headingClass}`}
+      set:html={heading}
+    />
+    {
+      description && (
+        <p
+          line-slide-up=""
+          data-split-words=""
+          class={`p-large text-balance ${descriptionClass}`}
+        >
+          {description}
+        </p>
+      )
+    }
+  </div>
+</div>

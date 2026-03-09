@@ -1,0 +1,219 @@
+---
+/**
+ * Demo Request Modal
+ * Triggered by elements with data-animate="demo-form"
+ * Closed by elements with data-animate="demo-form-close"
+ */
+---
+
+<div class="modal">
+  <div class="modal__overlay"></div>
+  <div class="modal-wrapper">
+    <div class="modal__inner">
+      <div class="flex-vertical flex-gap-1">
+        <div class="flex-vertical flex-gap-0-5">
+          <h3 class="heading-style-h4">Request a Demo</h3>
+          <p class="p-body opacity-70">
+            See how CoilShield can protect your HVAC investment. Fill out the
+            form below and our team will get back to you shortly.
+          </p>
+        </div>
+
+        <form class="w-form" id="demo-request-form">
+          <div class="form__grid">
+            <input
+              type="text"
+              class="form__input w-input"
+              name="name"
+              placeholder="Your Name*"
+              required
+            />
+            <input
+              type="email"
+              class="form__input w-input"
+              name="email"
+              placeholder="Email*"
+              required
+            />
+            <input
+              type="text"
+              class="form__input w-input"
+              name="company"
+              placeholder="Company"
+            />
+            <input
+              type="tel"
+              class="form__input w-input"
+              name="phone"
+              placeholder="Phone Number"
+            />
+            <textarea
+              class="form__input is-text-area w-input"
+              name="message"
+              placeholder="Tell us about your project..."
+              style="grid-column: span 2;"></textarea>
+          </div>
+
+          <div class="flex-horizontal flex-gap-1 margin-top-1">
+            <button type="submit" class="button_main w-button">
+              <span class="button__text">Submit Request</span>
+            </button>
+            <button
+              type="button"
+              data-animate="demo-form-close"
+              class="button_main is-secondary w-button"
+            >
+              <span class="button__text">Cancel</span>
+            </button>
+          </div>
+        </form>
+
+        <div class="w-form-done">
+          <div class="flex-vertical flex-gap-0-5">
+            <h4 class="heading-style-h5">Thank you!</h4>
+            <p class="p-body">
+              We'll be in touch shortly to schedule your demo.
+            </p>
+          </div>
+        </div>
+
+        <div class="w-form-fail">
+          <p class="p-body">
+            Something went wrong. Please try again or contact us directly.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <button
+      data-animate="demo-form-close"
+      class="form__closer"
+      aria-label="Close modal"
+    >
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        width="16"
+        height="16"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        class="x-mark-icon"
+      >
+        <line x1="18" y1="6" x2="6" y2="18"></line>
+        <line x1="6" y1="6" x2="18" y2="18"></line>
+      </svg>
+    </button>
+  </div>
+</div>
+
+<style>
+  .modal {
+    z-index: 9999;
+    justify-content: center;
+    align-items: center;
+    padding-top: 5em;
+    display: none;
+    position: fixed;
+    inset: 0%;
+  }
+
+  .modal__overlay {
+    z-index: 1;
+    background-color: var(--color--text);
+    opacity: 0;
+    position: absolute;
+    inset: 0%;
+  }
+
+  .modal-wrapper {
+    z-index: 2;
+    border-radius: var(--border-radius--0-5);
+    background-color: var(--color--background);
+    opacity: 0;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 50%;
+    max-width: 600px;
+    padding: 3em;
+    display: flex;
+    position: relative;
+    transform: translateY(100px);
+  }
+
+  .modal__inner {
+    flex-flow: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    width: 100%;
+    height: 100%;
+    display: flex;
+  }
+
+  .form__closer {
+    background-color: var(--color--faded-color);
+    cursor: pointer;
+    border-radius: 1000px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 3em;
+    height: 3em;
+    display: flex;
+    position: absolute;
+    inset: 1em 1em auto auto;
+    border: none;
+    transition: background-color 0.2s ease;
+  }
+
+  .form__closer:hover {
+    background-color: var(--color--button-border);
+  }
+
+  .x-mark-icon {
+    transform-origin: 50%;
+    color: var(--color--text);
+    width: 1em;
+    height: 1em;
+  }
+
+  .form__grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1em;
+    width: 100%;
+  }
+
+  .margin-top-1 {
+    margin-top: 1em;
+  }
+
+  .w-form-done,
+  .w-form-fail {
+    display: none;
+  }
+
+  @media screen and (max-width: 991px) {
+    .modal-wrapper {
+      width: 80%;
+    }
+  }
+
+  @media screen and (max-width: 767px) {
+    .modal-wrapper {
+      width: 95%;
+      padding: 2em;
+    }
+
+    .form__grid {
+      grid-template-columns: 1fr;
+    }
+
+    .form__grid textarea {
+      grid-column: span 1 !important;
+    }
+  }
+</style>

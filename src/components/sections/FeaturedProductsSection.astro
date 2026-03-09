@@ -1,0 +1,105 @@
+---
+/**
+ * Featured products from Shopify Storefront API.
+ * Renders only when products and shopBaseUrl are provided (used on homepage when store is configured).
+ */
+import type { ShopifyProduct } from "@utils/shopify";
+
+interface ProductCard {
+  handle: string;
+  title: string;
+  price: string;
+  imageUrl: string;
+  imageAlt: string;
+}
+
+interface Props {
+  products: ShopifyProduct[];
+  shopBaseUrl: string;
+}
+
+const { products, shopBaseUrl } = Astro.props;
+const base = shopBaseUrl.replace(/\/$/, "");
+
+const productCards: ProductCard[] = products.map((p: ShopifyProduct) => ({
+  handle: p.handle,
+  title: p.title,
+  price: p.price,
+  imageUrl: p.imageUrl,
+  imageAlt: p.imageAlt || p.title,
+}));
+---
+
+<section
+  class="section is-featured-products"
+  aria-labelledby="featured-products-heading"
+>
+  <div class="h-h-spacer-4"></div>
+  <div class="padding-section">
+    <div class="container-small">
+      <h2
+        id="featured-products-heading"
+        class="heading-style-h3"
+        style="margin-bottom: 1.5rem;"
+      >
+        Featured products
+      </h2>
+      <div
+        class="w-layout-grid"
+        style="display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 1.5rem;"
+      >
+        {
+          productCards.map((p: ProductCard) => (
+            <a
+              href={`${base}/products/${p.handle}`}
+              class="featured-product-card"
+              style="display: block; background: var(--color-bg-secondary, #1a1d1e); border-radius: 8px; overflow: hidden; text-decoration: none; color: inherit; transition: transform 0.2s, box-shadow 0.2s;"
+            >
+              <div style="aspect-ratio: 1; overflow: hidden; background: var(--color-bg-tertiary, #22282a);">
+                {p.imageUrl ? (
+                  <img
+                    src={p.imageUrl}
+                    alt={p.imageAlt}
+                    width="280"
+                    height="280"
+                    loading="lazy"
+                    decoding="async"
+                    style="width: 100%; height: 100%; object-fit: cover;"
+                  />
+                ) : (
+                  <div style="width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; color: #64748b; font-size: 0.875rem;">
+                    No image
+                  </div>
+                )}
+              </div>
+              <div style="padding: 1rem;">
+                <h3 style="font-size: 1rem; font-weight: 600; margin: 0 0 0.25rem; line-height: 1.3;">
+                  {p.title}
+                </h3>
+                <p style="margin: 0; font-size: 0.9375rem; color: var(--color-text-muted, #94a3b8);">
+                  {p.price}
+                </p>
+              </div>
+            </a>
+          ))
+        }
+      </div>
+      <p style="margin-top: 1.25rem; margin-bottom: 0;">
+        <a
+          href={`${base}/collections/all`}
+          class="text-link"
+          style="color: #66e8fa;"
+        >
+          View all products →
+        </a>
+      </p>
+    </div>
+  </div>
+</section>
+
+<style>
+  .featured-product-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+  }
+</style>

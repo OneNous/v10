@@ -1,0 +1,268 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+    - generic [ref=e2]:
+        - banner:
+            - navigation "Main navigation":
+                - generic [ref=e4]:
+                    - link "CoilShield logo CoilShield" [ref=e5]:
+                        - /url: /
+                        - generic [ref=e6]:
+                            - img "CoilShield logo" [ref=e7]
+                            - generic [ref=e11]: CoilShield
+                    - generic [ref=e12]:
+                        - button "How It Works" [ref=e13]:
+                            - generic [ref=e14]: How It Works
+                            - img [ref=e16]
+                        - button "Products" [ref=e18]:
+                            - generic [ref=e19]: Products
+                            - img [ref=e21]
+                        - button "resources" [ref=e23]:
+                            - generic [ref=e24]: resources
+                            - img [ref=e26]
+                        - link "Shop" [ref=e28]:
+                            - /url: https://shop.coil-shield.com/collections/all
+                            - generic [ref=e29]: Shop
+                    - generic [ref=e30]:
+                        - link "Shopping cart" [ref=e31]:
+                            - /url: https://shop.coil-shield.com/cart
+                            - img [ref=e32]
+                        - link "Account" [ref=e34]:
+                            - /url: https://shop.coil-shield.com/account
+                            - img [ref=e35]
+                - generic [ref=e39]:
+                    - link "Return to top" [ref=e40]:
+                        - /url: "#"
+                        - img [ref=e42]
+                    - button "How It Works" [ref=e44]:
+                        - generic [ref=e45]: How It Works
+                        - img [ref=e47]
+                    - button "Products" [ref=e49]:
+                        - generic [ref=e50]: Products
+                        - img [ref=e52]
+                    - button "resources" [ref=e54]:
+                        - generic [ref=e55]: resources
+                        - img [ref=e57]
+                    - link "Shop" [ref=e59]:
+                        - /url: https://shop.coil-shield.com/collections/all
+                        - generic [ref=e60]: Shop
+        - main [ref=e62]:
+            - complementary [ref=e67]:
+                - generic [ref=e68]:
+                    - generic [ref=e71]:
+                        - link "return to overview" [ref=e72]:
+                            - /url: /products/ems
+                            - generic [ref=e73]: return to overview
+                            - img [ref=e75]:
+                                - img [ref=e76]
+                            - img [ref=e79]:
+                                - img [ref=e80]
+                        - generic [ref=e82]:
+                            - heading "Installation Guide" [level=1] [ref=e83]
+                            - paragraph [ref=e84]: Step-by-step instructions for installing CoilShield protection systems on your HVAC equipment
+                    - img "CoilShield Installation" [ref=e87]
+            - complementary [ref=e94]:
+                - heading "Installation Steps" [level=2] [ref=e97]
+            - complementary [ref=e109]:
+                - generic [ref=e111]:
+                    - generic [ref=e113]:
+                        - heading "Installation Guide" [level=2] [ref=e114]
+                        - paragraph [ref=e115]:
+                            - text: CoilShield installation is straightforward for any qualified HVAC technician. The system installs on the
+                            - strong [ref=e116]: suction line
+                            - text: —the large copper pipe that carries cold refrigerant vapor from your evaporator coil back to the outdoor unit.
+                        - heading "Why the Suction Line?" [level=3] [ref=e117]
+                        - paragraph [ref=e118]: "The suction line is the ideal installation point because it is:"
+                        - list [ref=e119]:
+                            - listitem [ref=e120]:
+                                - strong [ref=e121]: "Accessible:"
+                                - text: No need to disassemble the air handler
+                            - listitem [ref=e122]:
+                                - strong [ref=e123]: "In direct metallic contact:"
+                                - text: Connected to the evaporator coil
+                            - listitem [ref=e124]:
+                                - strong [ref=e125]: "Cold and wet:"
+                                - text: Covered in condensation during operation, providing the electrolyte needed for protection
+                        - heading "Installation Requirements" [level=3] [ref=e126]
+                        - paragraph [ref=e127]:
+                            - strong [ref=e128]: "Sacrificial Anode Systems:"
+                        - list [ref=e129]:
+                            - listitem [ref=e130]: No electrical work required
+                            - listitem [ref=e131]: No refrigerant handling required
+                            - listitem [ref=e132]: No system modifications
+                            - listitem [ref=e133]: "Installation time: 15-20 minutes"
+                            - listitem [ref=e134]: Can be done during routine maintenance
+                        - paragraph [ref=e135]:
+                            - strong [ref=e136]: "ICCP Systems:"
+                        - list [ref=e137]:
+                            - listitem [ref=e138]: Requires electrical connection (120V or 240V)
+                            - listitem [ref=e139]: Professional installation recommended
+                            - listitem [ref=e140]: Controller mounting required
+                            - listitem [ref=e141]: Reference electrode installation
+                            - listitem [ref=e142]: "Installation time: 2-4 hours"
+                        - heading "Installation Steps for Sacrificial Anode Systems" [level=3] [ref=e143]
+                        - list [ref=e144]:
+                            - listitem [ref=e145]:
+                                - strong [ref=e146]: Locate the suction line
+                                - text: '- The large copper pipe exiting the air handler, typically 3/8" to 7/8" diameter'
+                            - listitem [ref=e147]:
+                                - strong [ref=e148]: Clean attachment point
+                                - text: "- Ensure the area where the clamp will attach is clean and dry"
+                            - listitem [ref=e149]:
+                                - strong [ref=e150]: Position anode
+                                - text: "- Place the magnesium anode so it will be covered by condensate during operation"
+                            - listitem [ref=e151]:
+                                - strong [ref=e152]: Attach clamp
+                                - text: "- Secure the stainless steel clamp firmly to ensure good electrical contact"
+                            - listitem [ref=e153]:
+                                - strong [ref=e154]: Verify contact
+                                - text: "- Ensure the anode is in good metallic contact with the suction line"
+                        - heading "After Installation" [level=3] [ref=e155]
+                        - paragraph [ref=e156]: Once installed, CoilShield protection activates automatically when the system operates and condensation forms. No adjustment needed. No maintenance required except eventual anode replacement (typically 10+ years for sacrificial systems).
+                        - paragraph [ref=e157]:
+                            - strong [ref=e158]: "The system is self-regulating:"
+                            - text: Protection is active when the coil is wet (when corrosion can occur) and inactive when dry (when corrosion cannot occur).
+                    - generic [ref=e160]:
+                        - generic [ref=e161]:
+                            - generic [ref=e162]: in this article
+                            - generic [ref=e163]:
+                                - generic [ref=e164]: "00"
+                                - generic [ref=e165]: "%"
+                        - generic [ref=e170]:
+                            - generic [ref=e171]: share
+                            - generic [ref=e172]:
+                                - generic [ref=e173]:
+                                    - generic "Share in X" [ref=e174]:
+                                        - img [ref=e176]
+                                    - generic "Share in Linkedin" [ref=e178]:
+                                        - img [ref=e180]
+                                    - generic "Share in Facebook" [ref=e183]:
+                                        - img [ref=e185]
+                                    - button "Share buttons" [ref=e188]:
+                                        - generic [ref=e190]:
+                                            - img [ref=e192]
+                                            - img [ref=e199]
+                                - button "Copy URL" [ref=e202]:
+                                    - generic [ref=e205]:
+                                        - img [ref=e207]
+                                        - img [ref=e212]
+            - generic:
+                - generic:
+                    - complementary:
+                        - generic [ref=e216]:
+                            - generic [ref=e217]:
+                                - heading "Prevention Beats Replacement. Every Single Time." [level=2] [ref=e219]
+                                - paragraph [ref=e220]:
+                                    - generic [ref=e221]: Your air conditioning system is
+                                    - generic [ref=e222]: essential infrastructure. Not optional.
+                                    - generic [ref=e223]: Not a luxury. Essential. When your
+                                    - generic [ref=e224]: coil fails—and eventually, without
+                                    - generic [ref=e225]: protection, it will—you face
+                                    - generic [ref=e226]: significant out-of-pocket costs
+                                    - generic [ref=e227]: ($850-$2,400 even with warranty),
+                                    - generic [ref=e228]: days or weeks without cooling, and
+                                    - generic [ref=e229]: disruption to your work and family's
+                                    - generic [ref=e230]: comfort. Or you can prevent all of
+                                    - generic [ref=e231]: that.
+                                    - strong [ref=e233]: "CoilShield: Because your comfort shouldn't depend on luck."
+                            - link "Shop Systems" [ref=e234]:
+                                - /url: /services
+                                - img [ref=e236]
+                                - generic [ref=e239]: Shop Systems
+                                - img [ref=e241]
+            - contentinfo [ref=e243]:
+                - generic [ref=e244]:
+                    - generic [ref=e248]:
+                        - generic:
+                            - heading [level=2]
+                    - generic [ref=e250]:
+                        - generic [ref=e251]:
+                            - generic [ref=e252]: How It Works
+                            - generic [ref=e253]:
+                                - link "Overview" [ref=e255]:
+                                    - /url: /products/ems
+                                - link "Coil Failure Modes" [ref=e257]:
+                                    - /url: /products/ems/customer-management
+                                - link "Protection Principles" [ref=e259]:
+                                    - /url: /products/ems/product-resource-management
+                                - link "Installation Guide" [ref=e261]:
+                                    - /url: /products/ems/real-time-service-management-control
+                                - link "Technical Specs" [ref=e263]:
+                                    - /url: /products/ems/third-party-integration
+                                - link "Maintenance & Care" [ref=e265]:
+                                    - /url: /products/ems/maintenance
+                        - generic [ref=e266]:
+                            - generic [ref=e267]: Products
+                            - generic [ref=e268]:
+                                - link "Sacrificial Anode" [ref=e270]:
+                                    - /url: /solutions/sacrificial-anode
+                                - link "ICCP Device" [ref=e272]:
+                                    - /url: /solutions/iccp-device
+                                - link "Shop" [ref=e274]:
+                                    - /url: https://shop.coil-shield.com/collections/all
+                        - generic [ref=e275]:
+                            - generic [ref=e276]: Resources
+                            - generic [ref=e277]:
+                                - link "Blog" [ref=e279]:
+                                    - /url: /categories/blog
+                                - link "Reviews" [ref=e281]:
+                                    - /url: /case-studies
+                                - link "FAQ" [ref=e283]:
+                                    - /url: /faq
+                                - link "Newsletter" [ref=e285]:
+                                    - /url: https://shop.coil-shield.com/contact
+                        - generic [ref=e286]:
+                            - generic [ref=e287]: Company
+                            - generic [ref=e288]:
+                                - link "About" [ref=e290]:
+                                    - /url: /about
+                                - link "Contact" [ref=e292]:
+                                    - /url: /contact
+                        - generic [ref=e293]:
+                            - generic [ref=e294]: Legal
+                            - generic [ref=e295]:
+                                - link "Cookie policy" [ref=e297]:
+                                    - /url: /legal/cookie-policy
+                                - link "Privacy policy" [ref=e299]:
+                                    - /url: /legal/privacy-policy
+                                - link "Terms of use" [ref=e301]:
+                                    - /url: /legal/terms-of-use
+                                - link "Sitemap" [ref=e303]:
+                                    - /url: /sitemap
+                    - complementary [ref=e305]:
+                        - generic [ref=e306]:
+                            - generic [ref=e307]:
+                                - heading "Protect Your HVAC Investment." [level=2] [ref=e310]
+                                - generic [ref=e314]:
+                                    - link "CoilShield on X" [ref=e315]:
+                                        - /url: https://x.com/CoilShield
+                                        - img [ref=e317]
+                                    - link "CoilShield on LinkedIn" [ref=e319]:
+                                        - /url: https://www.linkedin.com/company/coilshield/posts/?feedView=all
+                                        - img [ref=e321]
+                                    - link "CoilShield on Facebook" [ref=e324]:
+                                        - /url: https://www.facebook.com/CoilShield
+                                        - img [ref=e326]
+                            - generic [ref=e330]:
+                                - link "CoilShield home" [ref=e331]:
+                                    - /url: /
+                                - link "Design & Dev by Onion" [ref=e332]:
+                                    - /url: https://www.onioncreative.studio/
+    - generic:
+        - paragraph: This is text
+    - text: "* *"
+    - generic [ref=e336]:
+        - button "Menu" [ref=e337]:
+            - img [ref=e339]
+            - generic: Menu
+        - button "Inspect" [ref=e343]:
+            - img [ref=e345]
+            - generic: Inspect
+        - button "Audit" [ref=e347]:
+            - img [ref=e349]
+            - generic: Audit
+        - button "Settings" [ref=e352]:
+            - img [ref=e354]
+            - generic: Settings
+```

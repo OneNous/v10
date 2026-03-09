@@ -1,0 +1,162 @@
+---
+import { Image } from "astro:assets";
+import heroFallback from "@/assets/images/graphics/67ab354a46a20fc65c38ca9c_Hero CoilShield.png";
+---
+
+<section class="section is-home-hero">
+  <div color-mode="dark" class="padding-section is-home-hero">
+    <div class="h-h-spacer-8"></div>
+    <div class="h-h-spacer-2"></div>
+    <aside class="container-small relative z-1 text-center">
+      <div class="flex-section is-hero centered max-w-70ch" data-hero="">
+        <div class="flex-gap-0-25">
+          <div class="subtitle opacity-30">(</div>
+          <div class="subtitle">HVAC CORROSION PROTECTION</div>
+          <div class="subtitle opacity-30">)</div>
+        </div>
+        <div>
+          <h1
+            class="section__heading text-balance text-center"
+            style="text-align: center;"
+          >
+            Protect Your HVAC Coils from Corrosion
+          </h1>
+        </div>
+        <p
+          class="p-large text-balance text-center"
+          style="margin-top: 1.5rem; max-width: 70ch; text-align: center;"
+        >
+          Your air conditioning system is essential infrastructure. Not
+          optional. Not a luxury. Essential. When your evaporator coil fails
+          from corrosion, everything fails. CoilShield uses proven cathodic
+          protection technology—the same technology protecting ships and
+          pipelines for 200 years—to prevent premature coil failure and extend
+          equipment life by 10+ years.
+        </p>
+        <div class="flex-gap-0-5 buttons__wrap is-hero">
+          <a
+            target=""
+            data-scramble=""
+            data-animate=""
+            data-lenis=""
+            data-button-variant="secondary"
+            href="/services"
+            class="button_main w-variant-ef92524e-2929-2d2e-1b57-671e6c26d67c w-inline-block"
+          >
+            <div
+              class="button__text w-variant-ef92524e-2929-2d2e-1b57-671e6c26d67c"
+            >
+              Browse Products
+            </div>
+            <div class="h-arrow-wrap">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="100%"
+                viewBox="0 0 31 31"
+                fill="none"
+                class="arrow w-variant-ef92524e-2929-2d2e-1b57-671e6c26d67c is-hidden"
+                aria-hidden="true"
+              >
+                <path
+                  fill-rule="evenodd"
+                  clip-rule="evenodd"
+                  d="M18.9493 17.8324L3.43262 17.8324L3.43262 12.2443L18.9493 12.2443L11.2915 4.5865L15.2429 0.63509L26.4851 11.8772C28.2309 13.6231 28.2309 16.4536 26.4851 18.1995L15.1423 29.5425L11.1909 25.5911L18.9493 17.8324Z"
+                  fill="currentColor"></path>
+              </svg>
+            </div>
+            <div
+              class="arrow-wrap w-variant-ef92524e-2929-2d2e-1b57-671e6c26d67c"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="100%"
+                viewBox="0 0 31 31"
+                fill="none"
+                class="arrow-parent arrow w-variant-ef92524e-2929-2d2e-1b57-671e6c26d67c"
+                aria-hidden="true"
+              >
+                <path
+                  fill-rule="evenodd"
+                  clip-rule="evenodd"
+                  d="M18.9493 17.8324L3.43262 17.8324L3.43262 12.2443L18.9493 12.2443L11.2915 4.5865L15.2429 0.63509L26.4851 11.8772C28.2309 13.6231 28.2309 16.4536 26.4851 18.1995L15.1423 29.5425L11.1909 25.5911L18.9493 17.8324Z"
+                  fill="currentColor"></path>
+              </svg>
+            </div>
+          </a>
+          <a
+            target=""
+            data-scramble=""
+            data-animate=""
+            data-lenis=""
+            data-button-variant="primary"
+            href="/solutions/sacrificial-anode"
+            class="button_main w-inline-block"
+          >
+            <div class="button__text">Learn How It Works</div>
+            <div class="h-arrow-wrap">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="100%"
+                viewBox="0 0 31 31"
+                fill="none"
+                class="arrow is-hidden"
+                aria-hidden="true"
+              >
+                <path
+                  fill-rule="evenodd"
+                  clip-rule="evenodd"
+                  d="M18.9493 17.8324L3.43262 17.8324L3.43262 12.2443L18.9493 12.2443L11.2915 4.5865L15.2429 0.63509L26.4851 11.8772C28.2309 13.6231 28.2309 16.4536 26.4851 18.1995L15.1423 29.5425L11.1909 25.5911L18.9493 17.8324Z"
+                  fill="currentColor"></path>
+              </svg>
+            </div>
+            <div class="arrow-wrap">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="100%"
+                viewBox="0 0 31 31"
+                fill="none"
+                class="arrow-parent arrow"
+                aria-hidden="true"
+              >
+                <path
+                  fill-rule="evenodd"
+                  clip-rule="evenodd"
+                  d="M18.9493 17.8324L3.43262 17.8324L3.43262 12.2443L18.9493 12.2443L11.2915 4.5865L15.2429 0.63509L26.4851 11.8772C28.2309 13.6231 28.2309 16.4536 26.4851 18.1995L15.1423 29.5425L11.1909 25.5911L18.9493 17.8324Z"
+                  fill="currentColor"></path>
+              </svg>
+            </div>
+          </a>
+        </div>
+      </div>
+    </aside>
+  </div>
+  <div class="rive__hero">
+    <!-- Fallback image when Rive fails to load or JS disabled -->
+    <Image
+      src={heroFallback}
+      alt=""
+      class="hero-rive-fallback"
+      width={2008}
+      height={1128}
+      loading="eager"
+      decoding="async"
+      fetchpriority="high"
+      format="webp"
+      quality={80}
+    />
+    <div
+      class="rive-home-hero"
+      data-rive-url="/assets/images/graphics/67fcd6723fc31467b9091cee_Home_hero-riv.riv"
+      data-rive-state-machine="State Machine 1"
+      data-rive-artboard="Artboard"
+      data-rive-autoplay="true"
+      data-rive-is-touch-scroll-enabled="false"
+      data-rive-automatically-handle-events="false"
+      data-rive-fit="cover"
+      data-rive-alignment="center"
+      data-animation-type="rive"
+    >
+      <canvas style="height: 100%; width: 100%"></canvas>
+    </div>
+  </div>
+</section>

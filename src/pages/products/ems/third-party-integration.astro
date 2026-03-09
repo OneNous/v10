@@ -1,0 +1,145 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import ProductDetailHero from "@components/hero/ProductDetailHero.astro";
+const desktopImg = "/assets/images/graphics/67adb1dea6ea2f4660b1e158_IntegrationsInner.avif";
+const mobileImg = "/assets/images/graphics/67adb1defb61810dca26f641_IntegrationsInnerMob.avif";
+import IconCardsSection from "@components/sections/IconCardsSection.astro";
+import BlogContentSection from "../../../components/blog/BlogContentSection.astro";
+import CTASection from "@components/sections/CTASection.astro";
+
+const iconCardItems = [
+  {
+    iconSrc: "/assets/images/icons/67923077a621bdd956c6f30a_System.svg",
+    heading: "<strong>Sacrificial Anode System</strong>",
+    description:
+      "Magnesium anode, stainless steel clamp, mounting hardware. No power required. 10+ year anode lifespan. Suitable for residential and light commercial applications.",
+  },
+  {
+    iconSrc: "/assets/images/icons/6788f8f2b5c530fce4dfe354_System.svg",
+    heading: "<strong>ICCP System</strong>",
+    description:
+      "Titanium anode, power supply controller, reference electrode, monitoring system. Requires 120V or 240V power. Professional installation. Real-time monitoring capabilities.",
+  },
+];
+
+const content = `
+<h2>Technical Specifications</h2>
+
+<h3>Sacrificial Anode System Specifications</h3>
+
+<table style="width: 100%; border-collapse: collapse; margin: 1.5em 0;">
+<tr style="border-bottom: 1px solid #ddd;">
+<td style="padding: 0.75em; font-weight: 600;">Anode Material</td>
+<td style="padding: 0.75em;">High-purity magnesium (99.9%)</td>
+</tr>
+<tr style="border-bottom: 1px solid #ddd;">
+<td style="padding: 0.75em; font-weight: 600;">Clamp Material</td>
+<td style="padding: 0.75em;">Stainless steel (316 grade)</td>
+</tr>
+<tr style="border-bottom: 1px solid #ddd;">
+<td style="padding: 0.75em; font-weight: 600;">Driving Voltage</td>
+<td style="padding: 0.75em;">-1.6V (vs. standard hydrogen electrode)</td>
+</tr>
+<tr style="border-bottom: 1px solid #ddd;">
+<td style="padding: 0.75em; font-weight: 600;">Power Requirement</td>
+<td style="padding: 0.75em;">None—passive system</td>
+</tr>
+<tr style="border-bottom: 1px solid #ddd;">
+<td style="padding: 0.75em; font-weight: 600;">Anode Lifespan</td>
+<td style="padding: 0.75em;">10+ years typical</td>
+</tr>
+<tr style="border-bottom: 1px solid #ddd;">
+<td style="padding: 0.75em; font-weight: 600;">Installation Time</td>
+<td style="padding: 0.75em;">15-20 minutes</td>
+</tr>
+<tr style="border-bottom: 1px solid #ddd;">
+<td style="padding: 0.75em; font-weight: 600;">Compatibility</td>
+<td style="padding: 0.75em;">All HVAC systems, all coil types</td>
+</tr>
+<tr>
+<td style="padding: 0.75em; font-weight: 600;">Protection Coverage</td>
+<td style="padding: 0.75em;">Galvanic, electrochemical, formicary, environmental corrosion</td>
+</tr>
+</table>
+
+<h3>ICCP System Specifications</h3>
+
+<table style="width: 100%; border-collapse: collapse; margin: 1.5em 0;">
+<tr style="border-bottom: 1px solid #ddd;">
+<td style="padding: 0.75em; font-weight: 600;">Anode Material</td>
+<td style="padding: 0.75em;">Mixed metal oxide (MMO) coated titanium</td>
+</tr>
+<tr style="border-bottom: 1px solid #ddd;">
+<td style="padding: 0.75em; font-weight: 600;">Power Supply</td>
+<td style="padding: 0.75em;">120V or 240V AC input, regulated DC output</td>
+</tr>
+<tr style="border-bottom: 1px solid #ddd;">
+<td style="padding: 0.75em; font-weight: 600;">Current Range</td>
+<td style="padding: 0.75em;">0-5A adjustable</td>
+</tr>
+<tr style="border-bottom: 1px solid #ddd;">
+<td style="padding: 0.75em; font-weight: 600;">Monitoring</td>
+<td style="padding: 0.75em;">Reference electrode with remote monitoring capability</td>
+</tr>
+<tr style="border-bottom: 1px solid #ddd;">
+<td style="padding: 0.75em; font-weight: 600;">Anode Lifespan</td>
+<td style="padding: 0.75em;">20+ years typical</td>
+</tr>
+<tr style="border-bottom: 1px solid #ddd;">
+<td style="padding: 0.75em; font-weight: 600;">Installation Time</td>
+<td style="padding: 0.75em;">2-4 hours (professional installation)</td>
+</tr>
+<tr style="border-bottom: 1px solid #ddd;">
+<td style="padding: 0.75em; font-weight: 600;">Applications</td>
+<td style="padding: 0.75em;">Commercial, industrial, critical facilities</td>
+</tr>
+<tr>
+<td style="padding: 0.75em; font-weight: 600;">Protection Coverage</td>
+<td style="padding: 0.75em;">All corrosion types with precise, adjustable control</td>
+</tr>
+</table>
+
+<h3>Universal Compatibility</h3>
+
+<p>Both systems work with:</p>
+<ul role="list">
+<li>All HVAC manufacturers (Carrier, Trane, Lennox, Rheem, Goodman, etc.)</li>
+<li>All coil types (aluminum, copper, mixed-metal)</li>
+<li>All system sizes (residential to industrial)</li>
+<li>All refrigerant types (R-410A, R-32, R-134a, etc.)</li>
+<li>Split systems, packaged units, mini-splits, VRF systems</li>
+</ul>
+
+<h3>Warranty and Support</h3>
+
+<p><strong>Sacrificial Anode System:</strong> Comprehensive warranty covering materials and workmanship. Typical anode replacement cycle: 10+ years.</p>
+
+<p><strong>ICCP System:</strong> Professional installation warranty plus comprehensive system warranty. Extended service agreements available for critical applications.</p>
+`;
+---
+
+<BaseLayout
+  title="Technical Specifications | How CoilShield Works"
+  description="Complete technical specifications for CoilShield sacrificial anode and ICCP protection systems. Learn about materials, performance characteristics, and compatibility."
+>
+  <ProductDetailHero
+    backLink="/products/ems"
+    backLinkText="return to overview"
+    title="Technical Specifications"
+    description="Complete technical specifications for CoilShield protection systems"
+    desktopImage={desktopImg}
+    mobileImage={mobileImg}
+    imageAlt="CoilShield Technical Specifications"
+  />
+
+  <IconCardsSection heading="System Types" iconCardItems={iconCardItems} />
+
+  <BlogContentSection content={content} />
+
+  <CTASection
+    heading="Ready to learn more about technical specifications?"
+    description="Contact us today to discuss your specific application requirements and get detailed technical information."
+    buttonText="Contact Us"
+    buttonLink="/contact"
+  />
+</BaseLayout>

@@ -1,0 +1,38 @@
+{
+  "extends": "astro/tsconfigs/strict",
+  "include": [".astro/types.d.ts", "src/env.d.ts", "**/*"],
+  "exclude": [
+    "dist",
+    "node_modules",
+    "docs/logo",
+    "docs/shoptemplate",
+    "docs/shop/theme_export__shop-coil-shield-com-taste__08FEB2026-1241pm",
+    "extensions",
+    "public",
+    "temp",
+    "tools",
+    "**/*.test.ts",
+    "**/*.spec.ts",
+    "tests",
+    "src/test",
+    "playwright.config.ts",
+    "vitest.config.ts"
+  ],
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["src/*"],
+      "@components/*": ["src/components/*"],
+      "@utils/*": ["src/utils/*"],
+      "@data/*": ["src/data/*"],
+      "@types/*": ["src/types/*"],
+      "@styles/*": ["src/styles/*"],
+      "@config/*": ["src/config/*"],
+      "@constants/*": ["src/constants/*"],
+      "@templates/*": ["src/templates/*"],
+      "@scripts/*": ["src/scripts/*"]
+    },
+    "jsx": "react-jsx",
+    "jsxImportSource": "preact"
+  }
+}

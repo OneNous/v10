@@ -1,0 +1,31 @@
+---
+interface TabItem {
+  label: string;
+  href: string;
+  isActive?: boolean;
+}
+
+interface Props {
+  tabs: TabItem[];
+}
+
+const { tabs } = Astro.props;
+---
+
+<div class="tabs-wrap">
+  {
+    tabs.map((tab: TabItem) => (
+      <div class="tab__single">
+        <a
+          href={tab.href}
+          class={`tab__link-single w-inline-block ${tab.isActive ? "w--current" : ""}`}
+        >
+          <div class="button__text is-borderless">{tab.label}</div>
+          <div class="tab__active-bg-wrap">
+            <div class="tab__active-bg" />
+          </div>
+        </a>
+      </div>
+    ))
+  }
+</div>

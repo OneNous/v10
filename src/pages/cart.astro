@@ -1,0 +1,28 @@
+---
+/**
+ * Cart – redirects to external storefront cart (PUBLIC_SHOP_URL).
+ */
+export const prerender = true;
+import { siteConfig } from "@config/site";
+
+const cartUrl = siteConfig.shopBaseUrl
+  ? `${siteConfig.shopBaseUrl}/cart`
+  : "https://shop.coil-shield.com/cart";
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cart | CoilShield</title>
+    <link rel="canonical" href={cartUrl} />
+    <meta http-equiv="refresh" content={`0;url=${cartUrl}`} />
+    <script is:inline define:vars={{ cartUrl }}>
+      window.location.replace(cartUrl);
+    </script>
+  </head>
+  <body>
+    <p>Redirecting to <a href={cartUrl}>Cart</a>…</p>
+  </body>
+</html>

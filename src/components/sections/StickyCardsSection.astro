@@ -1,0 +1,150 @@
+---
+import SectionHeader from "@components/shared/SectionHeader.astro";
+import SmartImage from "@components/shared/SmartImage.astro";
+import type { StickyCard } from "@/types";
+
+type LargeCardVariant = "normal" | "normal-reversed";
+type CardInfoVariant = "large-card";
+
+interface Props {
+  subtitle: string;
+  heading: string;
+  description?: string;
+  cards: StickyCard[];
+}
+
+const { subtitle, heading, description, cards } = Astro.props;
+
+/** Webflow variant hash — preserved for CSS compatibility during migration */
+const CARD_VARIANT_CLASS = "w-variant-f1ef21be-a35c-50f3-636f-dc12a20ed685";
+
+/** Build class string with optional reversed modifier */
+function withReversed(base: string, card: StickyCard): string {
+  return card.reversed && card.reversedClasses
+    ? `${base} ${card.reversedClasses}`
+    : base;
+}
+
+/** Compute layout variant from card direction */
+function layoutVariant(card: StickyCard): LargeCardVariant {
+  return card.reversed ? "normal-reversed" : "normal";
+}
+---
+
+<section class="section">
+  <div color-mode="dark" class="padding-section">
+    <div class="h-h-spacer-4"></div>
+    <aside class="container-small">
+      <SectionHeader
+        subtitle={subtitle}
+        heading={heading}
+        description={description}
+      />
+      <div class="h-h-spacer-3"></div>
+      <div class="h-h-spacer-2 hide-on-tablet"></div>
+      <div class="sticky__card-wrap">
+        {
+          cards.map((card: StickyCard) => (
+            <div class="sticky-card">
+              <div
+                data-large-card-variant={layoutVariant(card)}
+                class="large__card"
+              >
+                {/* Info column */}
+                <div class={withReversed("col-33", card)}>
+                  <div
+                    data-card-info-variant={
+                      "large-card" satisfies CardInfoVariant
+                    }
+                    class={`cs__card ${CARD_VARIANT_CLASS}`}
+                  >
+                    <div class="flex-vertical flex-gap-0-5 relative z-1">
+                      <h3
+                        class:list={[
+                          "heading-style-h5",
+                          card.reversed && "title-width-constrained",
+                        ]}
+                      >
+                        <div>{card.title}</div>
+                      </h3>
+                      <p
+                        class:list={[
+                          "max-w-60ch p-small",
+                          card.reversed && "text-balance",
+                        ]}
+                        set:html={card.description}
+                      />
+                    </div>
+                    <div class="flex-gap-0-5">
+                      <div class={`p-mono-large ${CARD_VARIANT_CLASS}`}>
+                        {card.number}
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                {/* Visual column */}
+                <div class={withReversed("col-66", card)}>
+                  <div class="visual__el with-bg">
+                    <div class="dotted-bg-wrap is-rounded">
+                      <div class="dotted-bg" />
+                    </div>
+                    <div
+                      class={withReversed("large-card-inner__visual_el", card)}
+                    >
+                      <div class={withReversed("visual__el-wrap", card)}>
+                        <SmartImage
+                          src={card.imageUrl}
+                          alt=""
+                          loading="lazy"
+                          class="image_test hide-on-tablet"
+                        />
+                        <SmartImage
+                          src={card.mobileImageUrl}
+                          alt=""
+                          loading="lazy"
+                          class="image_test hide-on-desktop"
+                        />
+                        {card.riveUrl && (
+                          <div class="rive__visua-wrap">
+                            <div class="rive_wrapper is-stack">
+                              <div
+                                class="rive__bento"
+                                data-rive-url={card.riveUrl}
+                                data-rive-state-machine="State Machine 1"
+                                data-rive-artboard="Artboard"
+                                data-rive-autoplay="true"
+                                data-rive-is-touch-scroll-enabled="false"
+                                data-rive-automatically-handle-events="false"
+                                data-rive-fit="contain"
+                                data-rive-alignment="center"
+                                data-animation-type="rive"
+                              >
+                                <canvas style="height: 100%; width: 100%" />
+                              </div>
+                            </div>
+                          </div>
+                        )}
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="sticky-card-overlay" />
+            </div>
+          ))
+        }
+        <div class="sticky-card">
+          <div class="sticky-card-overlay"></div>
+        </div>
+      </div>
+    </aside>
+    <div class="h-h-spacer-4"></div>
+  </div>
+</section>
+
+<style>
+  .title-width-constrained {
+    width: 10ch;
+  }
+</style>

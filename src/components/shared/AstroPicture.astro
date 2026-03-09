@@ -1,0 +1,65 @@
+---
+/**
+ * AstroPicture Component
+ * Uses Astro's built-in Picture component for responsive images with multiple formats
+ * Provides AVIF and WebP with fallback to original format
+ */
+import { Picture } from "astro:assets";
+import type { ImageMetadata } from "astro";
+
+interface Props {
+  /** Image source - must be an imported asset for optimization */
+  src: ImageMetadata;
+  /** Alt text for accessibility */
+  alt: string;
+  /** Width in pixels */
+  width?: number;
+  /** Height in pixels */
+  height?: number;
+  /** Loading strategy */
+  loading?: "lazy" | "eager";
+  /** CSS class for the img element */
+  class?: string;
+  /** CSS class for the picture element */
+  pictureClass?: string;
+  /** Image formats to generate (defaults to avif, webp + original) */
+  formats?: ("avif" | "webp" | "png" | "jpg" | "jpeg" | "gif")[];
+  /** Quality 1-100 */
+  quality?: number;
+  /** Sizes attribute for responsive images */
+  sizes?: string;
+  /** Multiple widths for srcset generation */
+  widths?: number[];
+  /** Picture attributes (data-* attributes, etc.) */
+  pictureAttributes?: Record<string, string>;
+}
+
+const {
+  src,
+  alt,
+  width,
+  height,
+  loading = "lazy",
+  class: className = "",
+  pictureClass = "",
+  formats = ["avif", "webp"],
+  quality = 80,
+  sizes = "(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 800px",
+  widths = [400, 800, 1200, 1600],
+  pictureAttributes = {},
+} = Astro.props;
+---
+
+<Picture
+  src={src}
+  alt={alt}
+  width={width}
+  height={height}
+  loading={loading}
+  class={className}
+  pictureAttributes={{ class: pictureClass, ...pictureAttributes }}
+  formats={formats}
+  quality={quality}
+  sizes={sizes}
+  widths={widths}
+/>

@@ -1,0 +1,314 @@
+{
+  "home.html": {
+    "reference": {
+      "h1_count": 1,
+      "h2_count": 6,
+      "image_count": 30,
+      "h1_headings": [
+        "Streamline Operations, Skyrocket Revenue, and Delight Customers"
+      ],
+      "h2_headings": [
+        "Unparalleled BSS/OSS Capabilities",
+        "Intuitive Interface and Effortless Self-Management",
+        "From Vision to Reality: Launching Your MVNO",
+        "Recognized for Excellence in BSS/OSS and MVNE Solutions",
+        "Ready to transform your MVNO?"
+      ]
+    },
+    "astro": {
+      "h1_count": 0,
+      "h2_count": 0,
+      "image_count": 0,
+      "h1_headings": [],
+      "h2_headings": []
+    }
+  },
+  "about.html": {
+    "reference": {
+      "h1_count": 1,
+      "h2_count": 7,
+      "image_count": 30,
+      "h1_headings": ["Effortel: Pioneering the Future of Telecom"],
+      "h2_headings": [
+        "A Team of Visionary Leaders Driving Innovation",
+        "The Effortel Advantage: Tailored Solutions for Unparalleled Success",
+        "Empowering Your Business with Unmatched Agility and Efficiency",
+        "Voices of Success. What do our partners say?",
+        "Recognized for Excellence in BSS/OSS and MVNE Solutions"
+      ]
+    },
+    "astro": {
+      "h1_count": 0,
+      "h2_count": 1,
+      "image_count": 5,
+      "h1_headings": [],
+      "h2_headings": [
+        "The Effortel Advantage: Tailored Solutions for Unparalleled Success"
+      ]
+    }
+  },
+  "services.html": {
+    "reference": {
+      "h1_count": 2,
+      "h2_count": 4,
+      "image_count": 30,
+      "h1_headings": [
+        "Effortel: Services for growth",
+        "Global Reach, Seamless Integrations, Data-Driven Success, and Regulatory Confidence"
+      ],
+      "h2_headings": [
+        "Empowering Communication Service Providers",
+        "Award-Winning OSS/BSS Platform",
+        "Ready to launch your MVNO?",
+        "Take Your Brand Mobile."
+      ]
+    },
+    "astro": {
+      "h1_count": 1,
+      "h2_count": 2,
+      "image_count": 7,
+      "h1_headings": [
+        "Global Reach, Seamless Integrations, Data-Driven Success, and Regulatory Confidence"
+      ],
+      "h2_headings": [
+        "Empowering Communication Service Providers",
+        "Award-Winning OSS/BSS Platform"
+      ]
+    }
+  },
+  "contact.html": {
+    "reference": {
+      "h1_count": 1,
+      "h2_count": 3,
+      "image_count": 23,
+      "h1_headings": ["Unlock Your Telecom Potential with Effortel"],
+      "h2_headings": [
+        "Unlock Your Telecomm Potential with Effortel",
+        "We&#x27;ve grown globally",
+        "Take Your Brand Mobile."
+      ]
+    },
+    "astro": {
+      "h1_count": 0,
+      "h2_count": 0,
+      "image_count": 0,
+      "h1_headings": [],
+      "h2_headings": []
+    }
+  },
+  "career.html": {
+    "reference": {
+      "h1_count": 1,
+      "h2_count": 7,
+      "image_count": 30,
+      "h1_headings": [
+        "Ignite Your Passion at Effortel: Where Your Career Takes Flight"
+      ],
+      "h2_headings": [
+        "Our Values Are the Cornerstone of Our Success",
+        "Your Growth is Our Investment: Unleash Your Full Potential",
+        "Effortel Employee Benefits. Your Well-being Matters",
+        "Join a Global Community of Innovators",
+        "Nurturing Talent, Achieving Success: Effortel&#x27;s Growth Story"
+      ]
+    },
+    "astro": {
+      "h1_count": 1,
+      "h2_count": 5,
+      "image_count": 9,
+      "h1_headings": [
+        "Ignite Your Passion at Effortel: Where Your Career Takes Flight"
+      ],
+      "h2_headings": [
+        "Our Values Are the Cornerstone of Our Success",
+        "Your Growth is Our Investment: Unleash Your Full Potential",
+        "Effortel Employee Benefits. Your Well-being Matters",
+        "Nurturing Talent, Achieving Success: Effortel's Growth Story",
+        "Are you ready to ignite your passion and make a lasting impact?"
+      ]
+    }
+  },
+  "case-studies.html": {
+    "reference": {
+      "h1_count": 1,
+      "h2_count": 3,
+      "image_count": 30,
+      "h1_headings": ["Success Stories – How Effortel Transforms Businesses"],
+      "h2_headings": [
+        "You are in great company",
+        "And many more happy clients...",
+        "Take Your Brand Mobile."
+      ]
+    },
+    "astro": {
+      "h1_count": 0,
+      "h2_count": 0,
+      "image_count": 0,
+      "h1_headings": [],
+      "h2_headings": []
+    }
+  },
+  "events.html": {
+    "reference": {
+      "h1_count": 2,
+      "h2_count": 1,
+      "image_count": 9,
+      "h1_headings": [
+        "Meet Us at Global Events in your Region",
+        "Explore Our Upcoming Events and Save the Dates"
+      ],
+      "h2_headings": ["Take Your Brand Mobile."]
+    },
+    "astro": {
+      "h1_count": 1,
+      "h2_count": 0,
+      "image_count": 0,
+      "h1_headings": ["Join Us at Industry Events"],
+      "h2_headings": []
+    }
+  },
+  "book-a-meeting.html": {
+    "reference": {
+      "h1_count": 1,
+      "h2_count": 3,
+      "image_count": 23,
+      "h1_headings": ["Unlock Your Telecom Potential with Effortel"],
+      "h2_headings": [
+        "Unlock Your Telecomm Potential with Effortel",
+        "We&#x27;ve grown globally",
+        "Take Your Brand Mobile."
+      ]
+    },
+    "astro": {
+      "h1_count": 0,
+      "h2_count": 0,
+      "image_count": 0,
+      "h1_headings": [],
+      "h2_headings": []
+    }
+  },
+  "categories-blog.html": {
+    "reference": {
+      "h1_count": 2,
+      "h2_count": 10,
+      "image_count": 30,
+      "h1_headings": [
+        "Insights &amp; Trends – The Future of Communications",
+        "Stay Ahead of Competition with Effortel"
+      ],
+      "h2_headings": [
+        "MVNO (Mobile Virtual Network Operator): The Ultimate Guide for Businesses",
+        "Top 10 Countries to Launch an MVNO in 2025",
+        "Revolutionizing Telecom with Next-Gen OSS/BSS Solutions",
+        "The Role of AI and Automation in Modernizing OSS/BSS",
+        "Accelerating 5G Rollouts with Cutting-Edge OSS/BSS Systems"
+      ]
+    },
+    "astro": {
+      "h1_count": 0,
+      "h2_count": 0,
+      "image_count": 0,
+      "h1_headings": [],
+      "h2_headings": []
+    }
+  },
+  "categories-news.html": {
+    "reference": {
+      "h1_count": 2,
+      "h2_count": 5,
+      "image_count": 18,
+      "h1_headings": [
+        "Insights &amp; Trends – The Future of Communications",
+        "Stay Ahead of Competition with Effortel"
+      ],
+      "h2_headings": [
+        "Effortel.com Wins &quot;Website of the Day&quot;. A global award from CSS Design Awards",
+        "Announcing the Launch of Our New Website and Refreshed Brand Identity",
+        "Effortel.com Wins &quot;Website of the Day&quot;. A global award from CSS Design Awards",
+        "Announcing the Launch of Our New Website and Refreshed Brand Identity",
+        "Take Your Brand Mobile."
+      ]
+    },
+    "astro": {
+      "h1_count": 0,
+      "h2_count": 0,
+      "image_count": 0,
+      "h1_headings": [],
+      "h2_headings": []
+    }
+  },
+  "products-ems.html": {
+    "reference": {
+      "h1_count": 3,
+      "h2_count": 3,
+      "image_count": 27,
+      "h1_headings": [
+        "OSS/BSS Solution Built for Efficiency and Growth",
+        "Unparalleled BSS/OSS Capabilities",
+        "Intuitive Interface and Effortless Self-Management"
+      ],
+      "h2_headings": [
+        "Why Choose EMS?",
+        "Ready to transform your telecom business?",
+        "Take Your Brand Mobile."
+      ]
+    },
+    "astro": {
+      "h1_count": 0,
+      "h2_count": 0,
+      "image_count": 0,
+      "h1_headings": [],
+      "h2_headings": []
+    }
+  },
+  "solutions-mvno-launchpad.html": {
+    "reference": {
+      "h1_count": 1,
+      "h2_count": 8,
+      "image_count": 30,
+      "h1_headings": ["Ignite Your MVNO with Effortel&#x27;s Proven Solutions"],
+      "h2_headings": [
+        "Your MVNO Journey: Simple, Seamless, Successful",
+        "The Effortel LaunchPad: Your Unfair Advantage",
+        "Seize the MVNO Revolution – A USD 156 Billion Opportunity Awaits",
+        "Key Insights:",
+        "Join the Elite Circle of MVNO Powerhouses"
+      ]
+    },
+    "astro": {
+      "h1_count": 0,
+      "h2_count": 0,
+      "image_count": 0,
+      "h1_headings": [],
+      "h2_headings": []
+    }
+  },
+  "solutions-mno-mobile-network-operator.html": {
+    "reference": {
+      "h1_count": 2,
+      "h2_count": 7,
+      "image_count": 30,
+      "h1_headings": [
+        "Empowering MNOs with Effortel&#x27;s Advanced MVNE Solutions",
+        "Tailored Solutions for Your Unique Needs"
+      ],
+      "h2_headings": [
+        "OSS/BSS Solutions Designed to Delight Your Subscribers",
+        "Rapid MVNO Enablement and Scalability",
+        "Overcoming Challenges, Creating Synergies, and Driving Growth",
+        "Expertise, Flexibility, and Client-Focused Partnerships",
+        "Recognized for Excellence in BSS/OSS and MVNE Solutions"
+      ]
+    },
+    "astro": {
+      "h1_count": 1,
+      "h2_count": 2,
+      "image_count": 0,
+      "h1_headings": ["Tailored Solutions for Your Unique Needs"],
+      "h2_headings": [
+        "OSS/BSS Solutions Designed to Delight Your Subscribers",
+        "Overcoming Challenges, Creating Synergies, and Driving Growth"
+      ]
+    }
+  }
+}

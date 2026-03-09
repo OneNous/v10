@@ -1,0 +1,132 @@
+/**
+ * Astro-owned layout: flex and grid utilities.
+ * Replaces Webflow .flex-section, .flex-vertical, .flex-gap-*, .grid-1-1, .col-50 when framework is removed.
+ * Phase 3 – Step 9. All gaps from variables.css.
+ */
+
+/* Flex section (column, gap) */
+.flex-section {
+  display: flex;
+  flex-flow: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: var(--common-used--size-3);
+}
+
+.flex-vertical {
+  display: flex;
+  flex-flow: column;
+  justify-content: flex-start;
+  align-items: stretch;
+  position: relative;
+}
+
+.flex-horizontal {
+  display: flex;
+  flex-flow: row;
+  justify-content: flex-start;
+  align-items: stretch;
+}
+
+/* Gap utilities (display flex + gap) */
+.flex-gap-0-125 {
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: var(--common-used--size-0-125);
+}
+
+.flex-gap-0-25 {
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: var(--common-used--size-0-25);
+}
+
+.flex-gap-0-5 {
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: var(--common-used--size-0-5);
+}
+
+.flex-gap-0-75 {
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: var(--common-used--size-0-75);
+}
+
+.flex-gap-1 {
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: var(--common-used--size-1);
+}
+
+.flex-gap-1-5 {
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  position: relative;
+  gap: var(--common-used--size-1-5);
+}
+
+.flex-gap-2 {
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: var(--common-used--size-2);
+}
+
+.flex-gap-3 {
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: var(--common-used--size-3);
+}
+
+.flex-gap-4 {
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: var(--common-used--size-4);
+}
+
+/* Alignment modifiers */
+.centered {
+  justify-content: center;
+  align-items: center;
+}
+
+.left-align {
+  justify-content: flex-start;
+  align-items: flex-start;
+  text-align: left;
+}
+
+.flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.flex-between {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Grid */
+.grid-1-1 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto;
+  grid-auto-columns: 1fr;
+  gap: 0.13em;
+}
+
+.col-50 {
+  width: 50%;
+  position: relative;
+}

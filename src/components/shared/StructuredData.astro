@@ -1,0 +1,44 @@
+---
+interface Props {
+  type?: "Organization" | "WebSite" | "Article" | "BreadcrumbList";
+  data?: Record<string, any>;
+}
+
+const { type = "Organization", data } = Astro.props;
+
+const siteUrl = import.meta.env.PUBLIC_SITE_URL || "https://yourdomain.com";
+
+const baseSchema: Record<string, any> = {
+  "@context": "https://schema.org",
+  "@type": type,
+  ...data,
+};
+
+let schema = baseSchema;
+
+if (type === "Organization") {
+  schema = {
+    ...baseSchema,
+    name: "CoilShield",
+    url: siteUrl,
+    logo: `${siteUrl}/assets/images/logos/66e55b9f58de957ca8d85785_CoilShield_logo.svg`,
+    description:
+      "Industry-leading cathodic protection systems that extend HVAC coil life by 10+ years.",
+    sameAs: [
+      // Add social media links if available
+    ],
+  };
+} else if (type === "WebSite") {
+  schema = {
+    ...baseSchema,
+    name: "CoilShield",
+    url: siteUrl,
+  };
+}
+---
+
+<script
+  is:inline
+  type="application/ld+json"
+  set:html={JSON.stringify(schema)}
+/>

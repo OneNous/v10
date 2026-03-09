@@ -1,0 +1,1681 @@
+---
+import Logo from "@components/shared/Logo.astro";
+import { siteConfig } from "@config/site";
+
+const shopHref = siteConfig.shopBaseUrl
+  ? `${siteConfig.shopBaseUrl}/collections/all`
+  : "/shop";
+const cartHref = siteConfig.shopBaseUrl
+  ? `${siteConfig.shopBaseUrl}/cart`
+  : "/cart";
+const cartOpensDrawer = !siteConfig.shopBaseUrl;
+/** Account/login live on Shopify; main site links here so we don't store personal data. */
+const accountHref = siteConfig.shopAccountUrl || "/auth/sign-in";
+---
+
+<nav class="nav-component" role="navigation" aria-label="Main navigation">
+  <div data-css="nav" class="w-embed">
+    <style>
+      @media only screen and (min-width: var(--bp-desktop)) {
+        /* 🚀 Navigation */
+        /* BG Color */
+        .nav-component .nav__wrapper {
+          --dur: 0.25s;
+          --ease: ease-in-out;
+          transition:
+            background-color var(--dur) var(--ease),
+            border-color var(--dur) var(--ease),
+            backdrop-filter,
+            backdrop-filter var(--dur) var(--ease);
+        }
+
+        .nav-component[data-show-modules="true"] .nav__wrapper {
+          background-color: transparent;
+          border-color: transparent;
+          -webkit-backdrop-filter: blur(0);
+          backdrop-filter: blur(0);
+        }
+
+        .nav-component .nav__spr {
+          --dur: 0.25s;
+          --ease: ease-in-out;
+
+          opacity: 1;
+          visibility: visible;
+          transition:
+            opacity var(--dur) var(--ease),
+            visibility var(--dur) var(--ease);
+        }
+
+        .nav-component[data-show-modules="true"] .nav__spr {
+          opacity: 0;
+          visibility: hidden;
+        }
+
+        /* Modules */
+        .floating__nav-modules-outter {
+          --dur: 0.3s;
+          --ease: ease-in-out;
+
+          position: fixed;
+          top: 0;
+          left: 50%;
+          transform: translateX(-50%);
+          width: 500px;
+          height: 0;
+          overflow: hidden;
+          z-index: 12;
+          transition: height var(--dur) var(--ease);
+        }
+
+        .nav-component[data-show-modules="true"] .floating__nav-modules-outter {
+          height: 23em;
+        }
+
+        .nav-component[data-module-position="top"]
+          .floating__nav-modules-outter {
+          top: 3.7em;
+        }
+
+        .nav-component[data-module-position="bottom"]
+          .floating__nav-modules-outter {
+          top: 100%;
+          transform: translate(-50%, calc(-100% - 4em));
+        }
+
+        .nav-component[data-module-position="top"]
+          .floating__nav-modules-outter
+          .floating__nav-modules {
+          top: 0.13em;
+          bottom: auto;
+          left: 0.13em;
+          right: 0.13em;
+        }
+      }
+
+      /* Overlay */
+      .nav-component .nav__overlay {
+        --dur: 0.4s;
+        --ease: ease-in-out;
+
+        display: block;
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        z-index: 10;
+        transition:
+          opacity var(--dur) var(--ease),
+          visibility var(--dur) var(--ease);
+      }
+
+      .nav-component[data-show-modules="true"] .nav__overlay {
+        opacity: 1;
+        visibility: visible;
+        pointer-events: inherit;
+      }
+
+      /* Nav Logo + Nav Contacts */
+      .nav-component [data-nav="logo"],
+      .nav-component [data-nav="contacts"] {
+        --dur: 0.25s;
+        --ease: ease-in-out;
+        opacity: 1;
+        visibility: visible;
+        transition:
+          opacity var(--dur) var(--ease),
+          visibility var(--dur) var(--ease);
+      }
+
+      .nav-component[data-show-modules="true"] [data-nav="logo"],
+      .nav-component[data-show-modules="true"] [data-nav="contacts"] {
+        opacity: 0;
+        visibility: hidden;
+      }
+
+      /* Nav Dropdown Links */
+      .nav-component
+        [data-module-btn]
+        .button__text
+        .nav-component
+        [data-animate="close-nav"]
+        .button__text {
+        --dur: 0.3s;
+        --ease: ease-out;
+        transition: color var(--dur) var(--ease);
+      }
+
+      .nav-component [data-module-btn] .nav__plus {
+        --dur: 0.25s;
+        --ease: ease-out;
+        transition:
+          transform var(--dur) var(--ease),
+          opacity var(--dur) var(--ease);
+      }
+
+      .nav-component[data-show-modules="true"] [data-module-btn] .button__text,
+      .nav-component[data-show-modules="true"]
+        [data-animate="close-nav"]
+        .button__text {
+        color: #77858b;
+        transition: color 0.1s ease;
+      }
+
+      .nav-component[data-show-modules="true"]
+        [data-animate="close-nav"]
+        .button_main
+        .button__text {
+        color: var(--color--text);
+      }
+
+      .nav-component[data-show-modules="true"] [data-module-btn] .nav__plus {
+        opacity: 0.2;
+        transform: rotate(0);
+      }
+
+      .nav-component[data-show-modules="true"]
+        [data-module-btn].active
+        .button__text {
+        color: var(--color--text-body);
+      }
+
+      .nav-component[data-show-modules="true"]
+        [data-module-btn].active
+        .nav__plus {
+        opacity: 1;
+        transform: rotate(45deg);
+      }
+
+      .button_dropdown.is-nav.w-button.w--current {
+        background-color: rgba(255, 255, 255, 0);
+      }
+
+      .floating__nav-wrapper .share__button-inner .share__icon {
+        transition: opacity 0.12s ease;
+        opacity: 0.75;
+      }
+
+      .floating__nav-wrapper .share__button-inner:hover .share__icon {
+        opacity: 1;
+      }
+    </style>
+  </div>
+  <div color-mode="dark" class="nav__wrapper">
+    <div class="nav__inner">
+      <a
+        data-nav="logo"
+        href="/"
+        aria-current="page"
+        class="nav__link w-inline-block w--current"
+      >
+        <Logo size={40} className="nav-logo" />
+      </a>
+      <div class="dropdown__wrapper">
+        <button
+          {...{ scramble: "true" } as any}
+          data-lenis=""
+          target=""
+          data-module-btn="how-it-works"
+          class="button_nav is-how-it-works"
+        >
+          <div class="button__text basic_secondary">How It Works</div>
+          <div class="nav__plus">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="100%"
+              viewBox="0 0 10 9"
+              fill="none"
+            >
+              <path
+                fill-rule="evenodd"
+                clip-rule="evenodd"
+                d="M4.51172 5.09998V9H5.71172V5.09998H9.61719V3.89998L5.71172 3.89998V0H4.51172V3.89998L0.617188 3.89998V5.09998H4.51172Z"
+                fill="currentColor"></path>
+            </svg>
+          </div></button
+        ><button
+          {...{ scramble: "true" } as any}
+          data-lenis=""
+          target=""
+          data-module-btn="products"
+          class="button_nav is-products"
+        >
+          <div class="button__text basic_secondary">Products</div>
+          <div class="nav__plus">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="100%"
+              viewBox="0 0 10 9"
+              fill="none"
+            >
+              <path
+                fill-rule="evenodd"
+                clip-rule="evenodd"
+                d="M4.51172 5.09998V9H5.71172V5.09998H9.61719V3.89998L5.71172 3.89998V0H4.51172V3.89998L0.617188 3.89998V5.09998H4.51172Z"
+                fill="currentColor"></path>
+            </svg>
+          </div></button
+        ><button
+          {...{ scramble: "true" } as any}
+          data-lenis=""
+          target=""
+          data-module-btn="resources"
+          class="button_nav is-resources"
+        >
+          <div class="button__text basic_secondary">resources</div>
+          <div class="nav__plus">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="100%"
+              viewBox="0 0 10 9"
+              fill="none"
+            >
+              <path
+                fill-rule="evenodd"
+                clip-rule="evenodd"
+                d="M4.51172 5.09998V9H5.71172V5.09998H9.61719V3.89998L5.71172 3.89998V0H4.51172V3.89998L0.617188 3.89998V5.09998H4.51172Z"
+                fill="currentColor"></path>
+            </svg>
+          </div></button
+        ><a
+          data-animate="close-nav"
+          {...{ scramble: "true" } as any}
+          href={shopHref}
+          class="button_nav w-inline-block"
+          ><div class="button__text basic_secondary">Shop</div></a
+        >
+      </div>
+      <div data-nav="contacts" class="flex-horizontal flex-gap-0-5">
+        <a
+          href={cartHref}
+          class="nav__button-cart cart-drawer-button w-inline-block flex items-center justify-center relative"
+          aria-label="Shopping cart"
+          {...cartOpensDrawer ? { "data-cart-drawer-open": true } : {}}
+          style="position: relative; display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px;"
+        >
+          <svg
+            class="icon icon-cart"
+            width="24"
+            height="24"
+            viewBox="11 5 20 24"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true"
+          >
+            <path
+              fill="currentColor"
+              fill-rule="evenodd"
+              d="M20.5 6.5a4.75 4.75 0 0 0-4.75 4.75v.56h-3.16l-.77 11.6a5 5 0 0 0 4.99 5.34h7.38a5 5 0 0 0 4.99-5.33l-.77-11.6h-3.16v-.57A4.75 4.75 0 0 0 20.5 6.5m3.75 5.31v-.56a3.75 3.75 0 1 0-7.5 0v.56zm-7.5 1h7.5v.56a3.75 3.75 0 1 1-7.5 0zm-1 0v.56a4.75 4.75 0 1 0 9.5 0v-.56h2.22l.71 10.67a4 4 0 0 1-3.99 4.27h-7.38a4 4 0 0 1-4-4.27l.72-10.67z"
+              clip-rule="evenodd"></path>
+          </svg>
+          <span
+            class="cart-count cart-count--absolute font-body-bolder"
+            data-cart-count
+            aria-label="0 items"
+            style="position: absolute; top: -8px; right: -8px; background: var(--color-primary, #000); color: white; border-radius: 50%; min-width: 20px; height: 20px; display: none; align-items: center; justify-content: center; font-size: 12px; font-weight: 600;"
+          ></span>
+        </a>
+        <a
+          href={accountHref}
+          id="nav-notifications"
+          class="nav__button-notifications w-inline-block"
+          aria-label="Notifications"
+          style="display: none; position: relative; width: 30px; height: 30px; align-items: center; justify-content: center;"
+        >
+          <svg
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path>
+            <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
+          </svg>
+          <span
+            id="nav-notifications-badge"
+            style="position: absolute; top: -4px; right: -4px; background: var(--swatch--a-500, #66e8fa); color: #000; border-radius: 50%; min-width: 16px; height: 16px; display: none; align-items: center; justify-content: center; font-size: 10px; font-weight: 600;"
+          ></span>
+        </a>
+        <a
+          href={accountHref}
+          id="nav-auth-link"
+          class="nav__button-sign-in nav__icon-account w-inline-block"
+          aria-label={siteConfig.shopAccountUrl ? "Account" : "Sign In"}
+          style="display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px;"
+        >
+          <svg
+            class="icon icon-account"
+            width="24"
+            height="24"
+            viewBox="0 0 18 19"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true"
+          >
+            <path
+              fill="currentColor"
+              fill-rule="evenodd"
+              d="M6 4.5a3 3 0 1 1 6 0 3 3 0 0 1-6 0m3-4a4 4 0 1 0 0 8 4 4 0 0 0 0-8m5.58 12.15c1.12.82 1.83 2.24 1.91 4.85H1.51c.08-2.6.79-4.03 1.9-4.85C4.66 11.75 6.5 11.5 9 11.5s4.35.26 5.58 1.15M9 10.5c-2.5 0-4.65.24-6.17 1.35C1.27 12.98.5 14.93.5 18v.5h17V18c0-3.07-.77-5.02-2.33-6.15-1.52-1.1-3.67-1.35-6.17-1.35"
+              clip-rule="evenodd"></path>
+          </svg>
+        </a>
+      </div>
+    </div>
+    <div class="nav__spr"></div>
+  </div>
+  <div color-mode="dark" class="floating__nav-outter">
+    <div class="floating_nav">
+      <div class="navs__wrapp-r-inner">
+        <div class="floating__nav-wrapper">
+          <a
+            href="#"
+            data-animate="close-nav"
+            data-btn="return-top"
+            class="share__button-inner is-floating-nav"
+            aria-label="Return to top"
+            ><div class="share__url is-link">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="100%"
+                viewBox="0 0 31 30"
+                fill="none"
+                class="share__icon"
+              >
+                <path
+                  fill-rule="evenodd"
+                  clip-rule="evenodd"
+                  d="M11.6467 3.59708C13.7731 1.47068 17.2207 1.47068 19.3471 3.59708L29.7747 14.0247L26.3523 17.4471L17.9169 9.01168V27.6917H13.0769V9.01168L4.64151 17.4471L1.21912 14.0247L11.6467 3.59708Z"
+                  fill="currentColor"></path>
+              </svg>
+            </div></a
+          ><button
+            {...{ scramble: "true" } as any}
+            data-lenis=""
+            target=""
+            data-module-btn="how-it-works"
+            class="button_nav is-how-it-works"
+          >
+            <div class="button__text basic_secondary">How It Works</div>
+            <div class="h-arrow-wrap basic_secondary-2">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="100%"
+                viewBox="0 0 9 10"
+                fill="none"
+                class="h-arrow-parent basic_secondary-3"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="100%"
+                  viewBox="0 0 31 31"
+                  fill="none"
+                  class="arrow basic_secondary-7 is-hidden basic_secondary-4"
+                >
+                  <path
+                    fill-rule="evenodd"
+                    clip-rule="evenodd"
+                    d="M18.9493 17.8324L3.43262 17.8324L3.43262 12.2443L18.9493 12.2443L11.2915 4.5865L15.2429 0.63509L26.4851 11.8772C28.2309 13.6231 28.2309 16.4536 26.4851 18.1995L15.1423 29.5425L11.1909 25.5911L18.9493 17.8324Z"
+                    fill="currentColor"></path>
+                </svg>
+              </svg>
+            </div>
+            <div class="arrow-wrap basic_secondary-5">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="100%"
+                viewBox="0 0 9 10"
+                fill="none"
+                class="arrow-parent basic_secondary-6"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="100%"
+                  viewBox="0 0 31 31"
+                  fill="none"
+                  class="arrow basic_secondary-7"
+                >
+                  <path
+                    fill-rule="evenodd"
+                    clip-rule="evenodd"
+                    d="M18.9493 17.8324L3.43262 17.8324L3.43262 12.2443L18.9493 12.2443L11.2915 4.5865L15.2429 0.63509L26.4851 11.8772C28.2309 13.6231 28.2309 16.4536 26.4851 18.1995L15.1423 29.5425L11.1909 25.5911L18.9493 17.8324Z"
+                    fill="currentColor"></path>
+                </svg>
+              </svg>
+            </div>
+            <div class="nav__plus">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="100%"
+                viewBox="0 0 10 9"
+                fill="none"
+              >
+                <path
+                  fill-rule="evenodd"
+                  clip-rule="evenodd"
+                  d="M4.51172 5.09998V9H5.71172V5.09998H9.61719V3.89998L5.71172 3.89998V0H4.51172V3.89998L0.617188 3.89998V5.09998H4.51172Z"
+                  fill="currentColor"></path>
+              </svg>
+            </div></button
+          ><button
+            {...{ scramble: "true" } as any}
+            data-lenis=""
+            target=""
+            data-module-btn="products"
+            class="button_nav is-products"
+          >
+            <div class="button__text basic_secondary">Products</div>
+            <div class="h-arrow-wrap basic_secondary-2">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="100%"
+                viewBox="0 0 9 10"
+                fill="none"
+                class="h-arrow-parent basic_secondary-3"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="100%"
+                  viewBox="0 0 31 31"
+                  fill="none"
+                  class="arrow basic_secondary-7 is-hidden basic_secondary-4"
+                >
+                  <path
+                    fill-rule="evenodd"
+                    clip-rule="evenodd"
+                    d="M18.9493 17.8324L3.43262 17.8324L3.43262 12.2443L18.9493 12.2443L11.2915 4.5865L15.2429 0.63509L26.4851 11.8772C28.2309 13.6231 28.2309 16.4536 26.4851 18.1995L15.1423 29.5425L11.1909 25.5911L18.9493 17.8324Z"
+                    fill="currentColor"></path>
+                </svg>
+              </svg>
+            </div>
+            <div class="arrow-wrap basic_secondary-5">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="100%"
+                viewBox="0 0 9 10"
+                fill="none"
+                class="arrow-parent basic_secondary-6"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="100%"
+                  viewBox="0 0 31 31"
+                  fill="none"
+                  class="arrow basic_secondary-7"
+                >
+                  <path
+                    fill-rule="evenodd"
+                    clip-rule="evenodd"
+                    d="M18.9493 17.8324L3.43262 17.8324L3.43262 12.2443L18.9493 12.2443L11.2915 4.5865L15.2429 0.63509L26.4851 11.8772C28.2309 13.6231 28.2309 16.4536 26.4851 18.1995L15.1423 29.5425L11.1909 25.5911L18.9493 17.8324Z"
+                    fill="currentColor"></path>
+                </svg>
+              </svg>
+            </div>
+            <div class="nav__plus">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="100%"
+                viewBox="0 0 10 9"
+                fill="none"
+              >
+                <path
+                  fill-rule="evenodd"
+                  clip-rule="evenodd"
+                  d="M4.51172 5.09998V9H5.71172V5.09998H9.61719V3.89998L5.71172 3.89998V0H4.51172V3.89998L0.617188 3.89998V5.09998H4.51172Z"
+                  fill="currentColor"></path>
+              </svg>
+            </div></button
+          ><button
+            {...{ scramble: "true" } as any}
+            data-lenis=""
+            target=""
+            data-module-btn="resources"
+            class="button_nav is-resources"
+          >
+            <div class="button__text basic_secondary">resources</div>
+            <div class="h-arrow-wrap basic_secondary-2">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="100%"
+                viewBox="0 0 9 10"
+                fill="none"
+                class="h-arrow-parent basic_secondary-3"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="100%"
+                  viewBox="0 0 31 31"
+                  fill="none"
+                  class="arrow basic_secondary-7 is-hidden basic_secondary-4"
+                >
+                  <path
+                    fill-rule="evenodd"
+                    clip-rule="evenodd"
+                    d="M18.9493 17.8324L3.43262 17.8324L3.43262 12.2443L18.9493 12.2443L11.2915 4.5865L15.2429 0.63509L26.4851 11.8772C28.2309 13.6231 28.2309 16.4536 26.4851 18.1995L15.1423 29.5425L11.1909 25.5911L18.9493 17.8324Z"
+                    fill="currentColor"></path>
+                </svg>
+              </svg>
+            </div>
+            <div class="arrow-wrap basic_secondary-5">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="100%"
+                viewBox="0 0 9 10"
+                fill="none"
+                class="arrow-parent basic_secondary-6"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="100%"
+                  viewBox="0 0 31 31"
+                  fill="none"
+                  class="arrow basic_secondary-7"
+                >
+                  <path
+                    fill-rule="evenodd"
+                    clip-rule="evenodd"
+                    d="M18.9493 17.8324L3.43262 17.8324L3.43262 12.2443L18.9493 12.2443L11.2915 4.5865L15.2429 0.63509L26.4851 11.8772C28.2309 13.6231 28.2309 16.4536 26.4851 18.1995L15.1423 29.5425L11.1909 25.5911L18.9493 17.8324Z"
+                    fill="currentColor"></path>
+                </svg>
+              </svg>
+            </div>
+            <div class="nav__plus">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="100%"
+                viewBox="0 0 10 9"
+                fill="none"
+              >
+                <path
+                  fill-rule="evenodd"
+                  clip-rule="evenodd"
+                  d="M4.51172 5.09998V9H5.71172V5.09998H9.61719V3.89998L5.71172 3.89998V0H4.51172V3.89998L0.617188 3.89998V5.09998H4.51172Z"
+                  fill="currentColor"></path>
+              </svg>
+            </div></button
+          ><a
+            data-animate="close-nav"
+            {...{ scramble: "true" } as any}
+            href={shopHref}
+            class="button_nav w-inline-block"
+            ><div class="button__text basic_secondary">Shop</div>
+            <div class="h-arrow-wrap basic_secondary-2">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="100%"
+                viewBox="0 0 9 10"
+                fill="none"
+                class="h-arrow-parent basic_secondary-3"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="100%"
+                  viewBox="0 0 31 31"
+                  fill="none"
+                  class="arrow basic_secondary-7 is-hidden basic_secondary-4"
+                >
+                  <path
+                    fill-rule="evenodd"
+                    clip-rule="evenodd"
+                    d="M18.9493 17.8324L3.43262 17.8324L3.43262 12.2443L18.9493 12.2443L11.2915 4.5865L15.2429 0.63509L26.4851 11.8772C28.2309 13.6231 28.2309 16.4536 26.4851 18.1995L15.1423 29.5425L11.1909 25.5911L18.9493 17.8324Z"
+                    fill="currentColor"></path>
+                </svg>
+              </svg>
+            </div>
+            <div class="arrow-wrap basic_secondary-5">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="100%"
+                viewBox="0 0 9 10"
+                fill="none"
+                class="arrow-parent basic_secondary-6"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="100%"
+                  viewBox="0 0 31 31"
+                  fill="none"
+                  class="arrow basic_secondary-7"
+                >
+                  <path
+                    fill-rule="evenodd"
+                    clip-rule="evenodd"
+                    d="M18.9493 17.8324L3.43262 17.8324L3.43262 12.2443L18.9493 12.2443L11.2915 4.5865L15.2429 0.63509L26.4851 11.8772C28.2309 13.6231 28.2309 16.4536 26.4851 18.1995L15.1423 29.5425L11.1909 25.5911L18.9493 17.8324Z"
+                    fill="currentColor"></path>
+                </svg>
+              </svg>
+            </div></a
+          >
+        </div>
+      </div>
+    </div>
+  </div>
+  <div data-animate="close-nav" class="nav__overlay"></div>
+  <div color-mode="dark" class="floating__nav-modules-outter">
+    <div class="floating__nav-modules">
+      <div data-module="how-it-works" class="nav__module is-how-it-works">
+        <div class="grid-1-1">
+          <a
+            href="/products/ems"
+            class="nav__module-inner is-50 is-viusal w-inline-block"
+            ><div class="dotted-bg-wrap is-rounded">
+              <div class="dotted-bg"></div>
+            </div>
+            <div class="flex-vertical flex-gap-0-5">
+              <div class="heading-style-h6">Overview</div>
+              <div class="p-tiny opacity-70">How CoilShield Works</div>
+            </div>
+            <div class="visual__el-wrap">
+              <img
+                src="/assets/images/icons/67add98983998f64684ef4bd_EmsNavVisual.svg"
+                loading="lazy"
+                alt=""
+                aria-hidden="true"
+                class="image_test"
+              />
+            </div></a
+          >
+          <div class="nav__module-inner is-50 no-bg">
+            <div class="nav_ems-module">
+              <a
+                href="/products/ems/real-time-service-management-control"
+                class="nav__module-inner is-50 is-small w-inline-block"
+                ><div class="nav__icon-wrap is-1">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="100%"
+                    viewBox="0 0 32 33"
+                    fill="none"
+                    class="image"
+                  >
+                    <path
+                      fill-rule="evenodd"
+                      clip-rule="evenodd"
+                      d="M6.88351 11.929C7.97704 14.3593 10.0306 17.2691 12.8069 20.0453C15.5831 22.8215 18.4929 24.8751 20.9232 25.9687C22.1417 26.517 23.1897 26.8012 24.0105 26.8458C24.832 26.8904 25.3085 26.6939 25.5754 26.427C25.8424 26.16 26.0389 25.6835 25.9943 24.862C25.9497 24.0412 25.6655 22.9933 25.1171 21.7747C24.0236 19.3444 21.97 16.4346 19.1938 13.6584C16.4176 10.8822 13.5078 8.82856 11.0775 7.73504C9.85891 7.18673 8.81095 6.90253 7.99014 6.85791C7.1687 6.81326 6.69218 7.00978 6.42522 7.27674C6.15826 7.5437 5.96173 8.02022 6.00638 8.84167C6.051 9.66247 6.3352 10.7104 6.88351 11.929ZM4.00933 8.95022C3.94668 7.79773 4.20085 6.67268 5.011 5.86253C5.82116 5.05238 6.94621 4.79821 8.0987 4.86086C9.25183 4.92354 10.5502 5.30463 11.8982 5.91117C14.601 7.12734 17.7055 9.34168 20.608 12.2442C23.5105 15.1467 25.7248 18.2511 26.941 20.954C27.5476 22.302 27.9286 23.6004 27.9913 24.7535C28.054 25.906 27.7998 27.031 26.9897 27.8412C26.1795 28.6513 25.0544 28.9055 23.902 28.8428C22.7488 28.7802 21.4505 28.3991 20.1025 27.7925C17.3996 26.5764 14.2951 24.362 11.3926 21.4595C8.49015 18.557 6.27582 15.4526 5.05964 12.7497C4.4531 11.4017 4.07201 10.1034 4.00933 8.95022Z"
+                      fill="currentColor"></path>
+                    <path
+                      fill-rule="evenodd"
+                      clip-rule="evenodd"
+                      d="M6.00638 24.8619C5.96173 25.6834 6.15826 26.1599 6.42522 26.4269C6.69218 26.6938 7.1687 26.8904 7.99014 26.8457C8.81095 26.8011 9.85891 26.5169 11.0775 25.9686C13.5078 24.875 16.4176 22.8214 19.1938 20.0452C21.97 17.269 24.0236 14.3592 25.1171 11.9289C25.6655 10.7103 25.9497 9.66238 25.9943 8.84157C26.0389 8.02013 25.8424 7.54361 25.5754 7.27665C25.3085 7.00969 24.832 6.81316 24.0105 6.85782C23.1897 6.90243 22.1417 7.18664 20.9232 7.73495C18.4929 8.82847 15.5831 10.8821 12.8069 13.6583C10.0306 16.4345 7.97704 19.3443 6.88351 21.7746C6.3352 22.9932 6.051 24.0411 6.00638 24.8619ZM5.05964 20.9539C6.27582 18.2511 8.49015 15.1466 11.3926 12.2441C14.2951 9.34158 17.3996 7.12725 20.1025 5.91107C21.4505 5.30453 22.7488 4.92345 23.902 4.86076C25.0544 4.79812 26.1795 5.05228 26.9897 5.86244C27.7998 6.67259 28.054 7.79764 27.9913 8.95013C27.9286 10.1033 27.5476 11.4016 26.941 12.7496C25.7248 15.4525 23.5105 18.557 20.608 21.4594C17.7055 24.3619 14.601 26.5763 11.8982 27.7924C10.5502 28.399 9.25183 28.7801 8.0987 28.8428C6.94621 28.9054 5.82116 28.6512 5.011 27.8411C4.20085 27.0309 3.94668 25.9059 4.00933 24.7534C4.07201 23.6003 4.4531 22.3019 5.05964 20.9539Z"
+                      fill="currentColor"></path>
+                    <path
+                      d="M16 18.3518C16.8284 18.3518 17.5 17.6802 17.5 16.8518C17.5 16.0234 16.8284 15.3518 16 15.3518C15.1716 15.3518 14.5 16.0234 14.5 16.8518C14.5 17.6802 15.1716 18.3518 16 18.3518Z"
+                      fill="currentColor"></path>
+                  </svg>
+                  <div class="serach__thumb-overlay"></div>
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="100%"
+                    viewBox="0 0 9 10"
+                    fill="none"
+                    class="blog__thumb-arrow is__nav"
+                  >
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="100%"
+                      viewBox="0 0 31 31"
+                      fill="none"
+                      class="arrow-nav"
+                    >
+                      <path
+                        fill-rule="evenodd"
+                        clip-rule="evenodd"
+                        d="M18.9493 17.8324L3.43262 17.8324L3.43262 12.2443L18.9493 12.2443L11.2915 4.5865L15.2429 0.63509L26.4851 11.8772C28.2309 13.6231 28.2309 16.4536 26.4851 18.1995L15.1423 29.5425L11.1909 25.5911L18.9493 17.8324Z"
+                        fill="currentColor"></path>
+                    </svg>
+                  </svg>
+                </div>
+                <div class="nav__module-text">Installation Guide</div></a
+              ><a
+                href="/products/ems/third-party-integration"
+                class="nav__module-inner is-50 is-small w-inline-block"
+                ><div class="nav__icon-wrap is-3">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="100%"
+                    viewBox="0 0 32 32"
+                    fill="none"
+                    class="image"
+                  >
+                    <g clip-path="url(#clip0_6245_14332)">
+                      <path
+                        d="M18 18L15 21"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"></path>
+                      <path
+                        d="M14 14L11 17"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"></path>
+                      <path
+                        d="M8 14L18 24"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"></path>
+                      <path
+                        d="M7.2575 24.7426L3 29.0001"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"></path>
+                      <path
+                        d="M16.4998 22.5L12.8748 26.125C12.3122 26.6876 11.5491 27.0036 10.7535 27.0036C9.95792 27.0036 9.19489 26.6876 8.63228 26.125L5.87478 23.3638C5.31336 22.8013 4.99805 22.0391 4.99805 21.2444C4.99805 20.4497 5.31336 19.6875 5.87478 19.125L9.49978 15.5"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"></path>
+                      <path
+                        d="M14 8L24 18"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"></path>
+                      <path
+                        d="M24.7427 7.2575L29.0002 3"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"></path>
+                      <path
+                        d="M22.5 16.5L26.125 12.875C26.6876 12.3124 27.0036 11.5494 27.0036 10.7538C27.0036 9.95816 26.6876 9.19513 26.125 8.63253L23.3638 5.87503C22.8013 5.31361 22.0391 4.99829 21.2444 4.99829C20.4497 4.99829 19.6875 5.31361 19.125 5.87503L15.5 9.50003"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"></path>
+                    </g>
+                  </svg>
+                  <div class="serach__thumb-overlay"></div>
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="100%"
+                    viewBox="0 0 9 10"
+                    fill="none"
+                    class="blog__thumb-arrow is__nav"
+                  >
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="100%"
+                      viewBox="0 0 31 31"
+                      fill="none"
+                      class="arrow-nav"
+                    >
+                      <path
+                        fill-rule="evenodd"
+                        clip-rule="evenodd"
+                        d="M18.9493 17.8324L3.43262 17.8324L3.43262 12.2443L18.9493 12.2443L11.2915 4.5865L15.2429 0.63509L26.4851 11.8772C28.2309 13.6231 28.2309 16.4536 26.4851 18.1995L15.1423 29.5425L11.1909 25.5911L18.9493 17.8324Z"
+                        fill="currentColor"></path>
+                    </svg>
+                  </svg>
+                </div>
+                <div class="nav__module-text">
+                  Technical Specs<br />
+                </div></a
+              >
+            </div>
+            <div class="nav_ems-module">
+              <a
+                href="/products/ems/customer-management"
+                class="nav__module-inner is-50 is-small w-inline-block"
+                ><div class="nav__icon-wrap is-4">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="100%"
+                    viewBox="0 0 32 33"
+                    fill="none"
+                    class="image"
+                  >
+                    <path
+                      fill-rule="evenodd"
+                      clip-rule="evenodd"
+                      d="M26.9075 17.1852C26.005 16.7339 25.0097 16.4994 24.0008 16.5001C23.4485 16.5005 23.0004 16.0532 23 15.5009C22.9996 14.9486 23.447 14.5005 23.9992 14.5001C25.3192 14.4991 26.6213 14.806 27.8019 15.3963C28.9825 15.9866 30.0092 16.8441 30.8005 17.9007C31.1315 18.3428 31.0415 18.9695 30.5994 19.3006C30.1573 19.6316 29.5306 19.5416 29.1995 19.0995C28.5948 18.2919 27.81 17.6364 26.9075 17.1852Z"
+                      fill="currentColor"></path>
+                    <path
+                      fill-rule="evenodd"
+                      clip-rule="evenodd"
+                      d="M7.99931 16.5001C6.99031 16.4994 5.99505 16.7339 5.09258 17.1852C4.1901 17.6364 3.4053 18.2919 2.80051 19.0995C2.46947 19.5416 1.84274 19.6316 1.40066 19.3006C0.958584 18.9695 0.86857 18.3428 1.19961 17.9007C1.99081 16.8441 3.01751 15.9866 4.19815 15.3963C5.37879 14.806 6.68082 14.4991 8.00081 14.5001C8.5531 14.5005 9.00047 14.9486 9.00006 15.5009C8.99964 16.0532 8.55159 16.5005 7.99931 16.5001Z"
+                      fill="currentColor"></path>
+                    <path
+                      fill-rule="evenodd"
+                      clip-rule="evenodd"
+                      d="M16 14.5001C13.7909 14.5001 12 16.291 12 18.5001C12 20.7093 13.7909 22.5001 16 22.5001C18.2091 22.5001 20 20.7093 20 18.5001C20 16.291 18.2091 14.5001 16 14.5001ZM10 18.5001C10 15.1864 12.6863 12.5001 16 12.5001C19.3137 12.5001 22 15.1864 22 18.5001C22 21.8138 19.3137 24.5001 16 24.5001C12.6863 24.5001 10 21.8138 10 18.5001Z"
+                      fill="currentColor"></path>
+                    <path
+                      fill-rule="evenodd"
+                      clip-rule="evenodd"
+                      d="M16.0002 24.5001C14.7602 24.5001 13.5417 24.8237 12.4652 25.4389C11.3886 26.0541 10.4912 26.9396 9.8617 28.0078C9.58131 28.4836 8.96828 28.6421 8.49247 28.3617C8.01665 28.0813 7.85823 27.4682 8.13862 26.9924C8.94483 25.6243 10.0941 24.4903 11.4729 23.7024C12.8517 22.9145 14.4122 22.5001 16.0002 22.5001C17.5882 22.5001 19.1487 22.9145 20.5274 23.7024C21.9062 24.4903 23.0555 25.6243 23.8617 26.9924C24.1421 27.4682 23.9837 28.0813 23.5079 28.3617C23.032 28.6421 22.419 28.4836 22.1386 28.0078C21.5091 26.9396 20.6117 26.0541 19.5351 25.4389C18.4586 24.8237 17.2401 24.5001 16.0002 24.5001Z"
+                      fill="currentColor"></path>
+                    <path
+                      fill-rule="evenodd"
+                      clip-rule="evenodd"
+                      d="M25.0384 8.68623C24.5122 8.4917 23.942 8.44863 23.3925 8.56192C22.843 8.6752 22.3363 8.94029 21.9299 9.32709C21.5235 9.7139 21.2337 10.2069 21.0935 10.7501C20.9554 11.2849 20.41 11.6064 19.8752 11.4684C19.3405 11.3303 19.0189 10.7849 19.157 10.2501C19.3908 9.34475 19.8737 8.52308 20.551 7.87841C21.2283 7.23374 22.0728 6.79191 22.9886 6.60311C23.9044 6.41431 24.8548 6.48609 25.7319 6.8103C26.6089 7.13452 27.3775 7.69818 27.9503 8.43727C28.5231 9.17635 28.8772 10.0612 28.9723 10.9915C29.0674 11.9217 28.8998 12.8599 28.4885 13.6996C28.0771 14.5394 27.4385 15.2469 26.6453 15.742C25.852 16.237 24.9358 16.4997 24.0007 16.5001C23.4485 16.5004 23.0005 16.0529 23.0002 15.5006C23 14.9483 23.4475 14.5004 23.9997 14.5001C24.5608 14.4998 25.1105 14.3422 25.5865 14.0452C26.0624 13.7482 26.4456 13.3237 26.6924 12.8198C26.9392 12.316 27.0397 11.7531 26.9827 11.1949C26.9256 10.6368 26.7131 10.1059 26.3695 9.66241C26.0258 9.21896 25.5647 8.88076 25.0384 8.68623Z"
+                      fill="currentColor"></path>
+                    <path
+                      fill-rule="evenodd"
+                      clip-rule="evenodd"
+                      d="M8.60771 8.56192C8.05823 8.44863 7.48799 8.4917 6.96176 8.68623C6.43552 8.88076 5.97439 9.21896 5.63071 9.66241C5.28704 10.1059 5.0746 10.6368 5.01752 11.1949C4.96044 11.7531 5.06102 12.316 5.30782 12.8198C5.55462 13.3237 5.93776 13.7482 6.41373 14.0452C6.88969 14.3422 7.43941 14.4998 8.00044 14.5001C8.55273 14.5004 9.00022 14.9483 8.99994 15.5006C8.99966 16.0529 8.55172 16.5004 7.99943 16.5001C7.06437 16.4997 6.14818 16.237 5.35491 15.742C4.56163 15.2469 3.92307 14.5394 3.51173 13.6996C3.10039 12.8599 2.93277 11.9217 3.0279 10.9915C3.12302 10.0612 3.47709 9.17635 4.04988 8.43727C4.62267 7.69818 5.39124 7.13452 6.26829 6.8103C7.14534 6.48609 8.09574 6.41431 9.01154 6.60311C9.92734 6.79191 10.7719 7.23374 11.4492 7.87841C12.1265 8.52308 12.6094 9.34475 12.8432 10.2501C12.9813 10.7849 12.6597 11.3303 12.1249 11.4684C11.5902 11.6064 11.0448 11.2849 10.9067 10.7501C10.7664 10.2069 10.4767 9.7139 10.0703 9.32709C9.66389 8.94029 9.15719 8.6752 8.60771 8.56192Z"
+                      fill="currentColor"></path>
+                  </svg>
+                  <div class="serach__thumb-overlay"></div>
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="100%"
+                    viewBox="0 0 9 10"
+                    fill="none"
+                    class="blog__thumb-arrow is__nav"
+                  >
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="100%"
+                      viewBox="0 0 31 31"
+                      fill="none"
+                      class="arrow-nav"
+                    >
+                      <path
+                        fill-rule="evenodd"
+                        clip-rule="evenodd"
+                        d="M18.9493 17.8324L3.43262 17.8324L3.43262 12.2443L18.9493 12.2443L11.2915 4.5865L15.2429 0.63509L26.4851 11.8772C28.2309 13.6231 28.2309 16.4536 26.4851 18.1995L15.1423 29.5425L11.1909 25.5911L18.9493 17.8324Z"
+                        fill="currentColor"></path>
+                    </svg>
+                  </svg>
+                </div>
+                <div class="nav__module-text">Coil Failure Modes</div></a
+              ><a
+                href="/products/ems/product-resource-management"
+                class="nav__module-inner is-50 is-small w-inline-block"
+                ><div class="nav__icon-wrap is-5">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="100%"
+                    viewBox="0 0 33 32"
+                    fill="none"
+                    class="image"
+                  >
+                    <path
+                      fill-rule="evenodd"
+                      clip-rule="evenodd"
+                      d="M14.4241 1.41932C15.6617 0.70479 17.1865 0.70479 18.4241 1.41932L28.0513 6.97758C29.2889 7.69212 30.0513 9.01262 30.0513 10.4417V21.5582C30.0513 22.9873 29.2889 24.3078 28.0513 25.0223L18.4241 30.5806C17.1865 31.2951 15.6617 31.2951 14.4241 30.5806L4.79687 25.0223C3.55927 24.3078 2.79688 22.9873 2.79688 21.5582V10.4417C2.79688 9.01262 3.55927 7.69212 4.79688 6.97758L14.4241 1.41932ZM17.4241 3.15137C16.8053 2.79411 16.0429 2.79411 15.4241 3.15137L5.79688 8.70963C5.17807 9.0669 4.79688 9.72715 4.79688 10.4417V21.5582C4.79688 22.2727 5.17807 22.933 5.79687 23.2903L15.4241 28.8485C16.0429 29.2058 16.8053 29.2058 17.4241 28.8485L27.0513 23.2903C27.6701 22.933 28.0513 22.2727 28.0513 21.5582V10.4417C28.0513 9.72715 27.6701 9.0669 27.0513 8.70963L17.4241 3.15137Z"
+                      fill="currentColor"></path>
+                    <path
+                      fill-rule="evenodd"
+                      clip-rule="evenodd"
+                      d="M16.4238 21.4136C19.4137 21.4136 21.8374 18.9898 21.8374 16C21.8374 13.0102 19.4137 10.5864 16.4238 10.5864C13.434 10.5864 11.0103 13.0102 11.0103 16C11.0103 18.9898 13.434 21.4136 16.4238 21.4136ZM16.4238 23.4136C20.5182 23.4136 23.8374 20.0944 23.8374 16C23.8374 11.9056 20.5182 8.58643 16.4238 8.58643C12.3294 8.58643 9.01025 11.9056 9.01025 16C9.01025 20.0944 12.3294 23.4136 16.4238 23.4136Z"
+                      fill="currentColor"></path>
+                  </svg>
+                  <div class="serach__thumb-overlay"></div>
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="100%"
+                    viewBox="0 0 9 10"
+                    fill="none"
+                    class="blog__thumb-arrow is__nav"
+                  >
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="100%"
+                      viewBox="0 0 31 31"
+                      fill="none"
+                      class="arrow-nav"
+                    >
+                      <path
+                        fill-rule="evenodd"
+                        clip-rule="evenodd"
+                        d="M18.9493 17.8324L3.43262 17.8324L3.43262 12.2443L18.9493 12.2443L11.2915 4.5865L15.2429 0.63509L26.4851 11.8772C28.2309 13.6231 28.2309 16.4536 26.4851 18.1995L15.1423 29.5425L11.1909 25.5911L18.9493 17.8324Z"
+                        fill="currentColor"></path>
+                    </svg>
+                  </svg>
+                </div>
+                <div class="nav__module-text">Protection Principles</div></a
+              >
+            </div>
+            <div class="nav_ems-module">
+              <a
+                href="/products/ems/maintenance"
+                class="nav__module-inner is-full is-small w-inline-block"
+                ><div class="nav__icon-wrap is-6">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="100%"
+                    viewBox="0 0 33 32"
+                    fill="none"
+                    class="image"
+                  >
+                    <path
+                      fill-rule="evenodd"
+                      clip-rule="evenodd"
+                      d="M14.4241 1.41932C15.6617 0.70479 17.1865 0.70479 18.4241 1.41932L28.0513 6.97758C29.2889 7.69212 30.0513 9.01262 30.0513 10.4417V21.5582C30.0513 22.9873 29.2889 24.3078 28.0513 25.0223L18.4241 30.5806C17.1865 31.2951 15.6617 31.2951 14.4241 30.5806L4.79687 25.0223C3.55927 24.3078 2.79688 22.9873 2.79688 21.5582V10.4417C2.79688 9.01262 3.55927 7.69212 4.79688 6.97758L14.4241 1.41932ZM17.4241 3.15137C16.8053 2.79411 16.0429 2.79411 15.4241 3.15137L5.79688 8.70963C5.17807 9.0669 4.79688 9.72715 4.79688 10.4417V21.5582C4.79688 22.2727 5.17807 22.933 5.79687 23.2903L15.4241 28.8485C16.0429 29.2058 16.8053 29.2058 17.4241 28.8485L27.0513 23.2903C27.6701 22.933 28.0513 22.2727 28.0513 21.5582V10.4417C28.0513 9.72715 27.6701 9.0669 27.0513 8.70963L17.4241 3.15137Z"
+                      fill="currentColor"></path>
+                    <path
+                      fill-rule="evenodd"
+                      clip-rule="evenodd"
+                      d="M16.4238 21.4136C19.4137 21.4136 21.8374 18.9898 21.8374 16C21.8374 13.0102 19.4137 10.5864 16.4238 10.5864C13.434 10.5864 11.0103 13.0102 11.0103 16C11.0103 18.9898 13.434 21.4136 16.4238 21.4136ZM16.4238 23.4136C20.5182 23.4136 23.8374 20.0944 23.8374 16C23.8374 11.9056 20.5182 8.58643 16.4238 8.58643C12.3294 8.58643 9.01025 11.9056 9.01025 16C9.01025 20.0944 12.3294 23.4136 16.4238 23.4136Z"
+                      fill="currentColor"></path>
+                  </svg>
+                  <div class="serach__thumb-overlay"></div>
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="100%"
+                    viewBox="0 0 9 10"
+                    fill="none"
+                    class="blog__thumb-arrow is__nav"
+                  >
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="100%"
+                      viewBox="0 0 31 31"
+                      fill="none"
+                      class="arrow-nav"
+                    >
+                      <path
+                        fill-rule="evenodd"
+                        clip-rule="evenodd"
+                        d="M18.9493 17.8324L3.43262 17.8324L3.43262 12.2443L18.9493 12.2443L11.2915 4.5865L15.2429 0.63509L26.4851 11.8772C28.2309 13.6231 28.2309 16.4536 26.4851 18.1995L15.1423 29.5425L11.1909 25.5911L18.9493 17.8324Z"
+                        fill="currentColor"></path>
+                    </svg>
+                  </svg>
+                </div>
+                <div class="nav__module-text">Maintenance &amp; Care</div></a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+      <div data-module="products" class="nav__module is-products">
+        <div class="grid-1-1">
+          <a
+            href="/solutions/sacrificial-anode"
+            class="nav__module-inner is-50 is-viusal w-inline-block"
+            ><div class="dotted-bg-wrap is-rounded">
+              <div class="dotted-bg"></div>
+            </div>
+            <div class="flex-vertical flex-gap-0-5">
+              <div class="heading-style-h6">Sacrificial Anode</div>
+              <div class="p-tiny opacity-70">Corrosion Protection System</div>
+            </div>
+            <div class="visual__el-wrap">
+              <img
+                src="/assets/images/icons/67ab6cee497486028c9d0b47_LaunchSvg.svg"
+                loading="lazy"
+                alt=""
+                aria-hidden="true"
+                class="image_test"
+              />
+            </div></a
+          ><a
+            href="/solutions/iccp-device"
+            class="nav__module-inner is-50 is-viusal w-inline-block"
+            ><div class="dotted-bg-wrap is-rounded">
+              <div class="dotted-bg"></div>
+            </div>
+            <div class="flex-vertical flex-gap-0-5">
+              <div class="heading-style-h6">ICCP Device</div>
+              <div class="p-tiny opacity-70">
+                Impressed Current Cathodic Protection
+              </div>
+            </div>
+            <div class="visual__el-wrap">
+              <img
+                src="/assets/images/icons/67ab6ce34b2f40af83d55aac_MNO_svg.svg"
+                loading="lazy"
+                alt=""
+                aria-hidden="true"
+                class="image_test"
+              />
+            </div></a
+          >
+        </div>
+      </div>
+      <div data-module="resources" class="nav__module is-resources">
+        <div class="grid-1-1">
+          <div class="nav__module-inner is-40">
+            <div class="dotted-bg-wrap is-rounded">
+              <div class="dotted-bg"></div>
+            </div>
+            <div class="subtitle">resources</div>
+            <div class="flex-vertical">
+              <div {...{ scramble: "true" } as any} class="footer-button">
+                <a
+                  href="/categories/blog"
+                  class="button_dropdown is-nav w-button">Blog</a
+                >
+              </div>
+              <div {...{ scramble: "true" } as any} class="footer-button">
+                <a href="/case-studies" class="button_dropdown is-nav w-button"
+                  >Reviews</a
+                >
+              </div>
+              <div {...{ scramble: "true" } as any} class="footer-button">
+                <a href="/faq" class="button_dropdown is-nav w-button">FAQ</a>
+              </div>
+              <div {...{ scramble: "true" } as any} class="footer-button">
+                <a href="/about" class="button_dropdown is-nav w-button"
+                  >About</a
+                >
+              </div>
+              <div {...{ scramble: "true" } as any} class="footer-button">
+                <a href="/contact" class="button_dropdown is-nav w-button"
+                  >Contact</a
+                >
+              </div>
+            </div>
+          </div>
+          <div class="nav__module-inner is-60 no-bg">
+            <div class="subtitle is-nav-label">Featured</div>
+            <div class="events__rel-list w-dyn-list">
+              <div role="list" class="w-dyn-items">
+                <div role="listitem" class="ev__sin__item w-dyn-item">
+                  <a
+                    href="/resources/how-coilshield-works"
+                    class="search__item is-nav w-inline-block"
+                    ><div class="serach__thumb is-nav">
+                      <div class="serach__thumb-overlay"></div>
+                      <img
+                        src="/assets/images/icons/68652aa4616108274170277f_LowCost.svg"
+                        loading="lazy"
+                        alt=""
+                        aria-hidden="true"
+                      /><svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="100%"
+                        viewBox="0 0 9 10"
+                        fill="none"
+                        class="blog__thumb-arrow"
+                      >
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="100%"
+                          viewBox="0 0 31 31"
+                          fill="none"
+                          class="arrow is-search"
+                        >
+                          <path
+                            fill-rule="evenodd"
+                            clip-rule="evenodd"
+                            d="M18.9493 17.8324L3.43262 17.8324L3.43262 12.2443L18.9493 12.2443L11.2915 4.5865L15.2429 0.63509L26.4851 11.8772C28.2309 13.6231 28.2309 16.4536 26.4851 18.1995L15.1423 29.5425L11.1909 25.5911L18.9493 17.8324Z"
+                            fill="currentColor"></path>
+                        </svg>
+                      </svg>
+                    </div>
+                    <div class="flex-vertical flex-gap-0-5 flex-left">
+                      <div {...{ scramble: "" } as any} class="tag is-darker">
+                        <div fs-cmsfilter-field="tag" class="subtitle is-tag">
+                          Blog
+                        </div>
+                      </div>
+                      <div class="heading-style-h6 clamp-2lines">
+                        How CoilShield Works: The Science of Cathodic Protection
+                      </div>
+                    </div></a
+                  >
+                </div>
+                <div role="listitem" class="ev__sin__item w-dyn-item">
+                  <a
+                    href="/resources/prevention-beats-replacement"
+                    class="search__item is-nav w-inline-block"
+                    ><div class="serach__thumb is-nav">
+                      <div class="serach__thumb-overlay"></div>
+                      <img
+                        src="/assets/images/icons/67d2bb362adfdfcca45d64f4_ChosingPartner.svg"
+                        loading="lazy"
+                        alt=""
+                        aria-hidden="true"
+                      /><svg
+                        xmlns="http://www.w3.org/2000/svg"
+                        width="100%"
+                        viewBox="0 0 9 10"
+                        fill="none"
+                        class="blog__thumb-arrow"
+                      >
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="100%"
+                          viewBox="0 0 31 31"
+                          fill="none"
+                          class="arrow is-search"
+                        >
+                          <path
+                            fill-rule="evenodd"
+                            clip-rule="evenodd"
+                            d="M18.9493 17.8324L3.43262 17.8324L3.43262 12.2443L18.9493 12.2443L11.2915 4.5865L15.2429 0.63509L26.4851 11.8772C28.2309 13.6231 28.2309 16.4536 26.4851 18.1995L15.1423 29.5425L11.1909 25.5911L18.9493 17.8324Z"
+                            fill="currentColor"></path>
+                        </svg>
+                      </svg>
+                    </div>
+                    <div class="flex-vertical flex-gap-0-5 flex-left">
+                      <div {...{ scramble: "" } as any} class="tag is-darker">
+                        <div fs-cmsfilter-field="tag" class="subtitle is-tag">
+                          Blog
+                        </div>
+                      </div>
+                      <div class="heading-style-h6 clamp-2lines">
+                        Prevention Beats Replacement: Why CoilShield Saves You
+                        Time and Money
+                      </div>
+                    </div></a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div color-mode="dark" class="mobile_nav">
+    <div class="m-nav__top-wrapper">
+      <div class="flex-between is-static">
+        <a
+          href="/"
+          aria-current="page"
+          class="m-nav-link w-inline-block w--current"
+        >
+          <Logo size={40} className="nav-logo" />
+        </a>
+        <div class="flex-gap-0-25">
+          <a
+            href={cartHref}
+            class="nav__button-cart cart-drawer-button w-inline-block flex items-center justify-center relative"
+            aria-label="Shopping cart"
+            {...cartOpensDrawer ? { "data-cart-drawer-open": true } : {}}
+            style="position: relative; display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px; margin-right: 0.5em;"
+          >
+            <svg
+              class="icon icon-cart"
+              width="24"
+              height="24"
+              viewBox="11 5 20 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              aria-hidden="true"
+            >
+              <path
+                fill="currentColor"
+                fill-rule="evenodd"
+                d="M20.5 6.5a4.75 4.75 0 0 0-4.75 4.75v.56h-3.16l-.77 11.6a5 5 0 0 0 4.99 5.34h7.38a5 5 0 0 0 4.99-5.33l-.77-11.6h-3.16v-.57A4.75 4.75 0 0 0 20.5 6.5m3.75 5.31v-.56a3.75 3.75 0 1 0-7.5 0v.56zm-7.5 1h7.5v.56a3.75 3.75 0 1 1-7.5 0zm-1 0v.56a4.75 4.75 0 1 0 9.5 0v-.56h2.22l.71 10.67a4 4 0 0 1-3.99 4.27h-7.38a4 4 0 0 1-4-4.27l.72-10.67z"
+                clip-rule="evenodd"></path>
+            </svg>
+            <span
+              class="cart-count cart-count--absolute font-body-bolder"
+              data-cart-count
+              aria-label="0 items"
+              style="position: absolute; top: -8px; right: -8px; background: var(--color-primary, #000); color: white; border-radius: 50%; min-width: 20px; height: 20px; display: none; align-items: center; justify-content: center; font-size: 12px; font-weight: 600;"
+            ></span>
+          </a>
+          <a
+            href={accountHref}
+            id="nav-auth-link-mobile"
+            class="nav__button-sign-in nav__icon-account w-inline-block"
+            aria-label={siteConfig.shopAccountUrl ? "Account" : "Sign In"}
+            style="display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px;"
+          >
+            <svg
+              class="icon icon-account"
+              width="24"
+              height="24"
+              viewBox="0 0 18 19"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              aria-hidden="true"
+            >
+              <path
+                fill="currentColor"
+                fill-rule="evenodd"
+                d="M6 4.5a3 3 0 1 1 6 0 3 3 0 0 1-6 0m3-4a4 4 0 1 0 0 8 4 4 0 0 0 0-8m5.58 12.15c1.12.82 1.83 2.24 1.91 4.85H1.51c.08-2.6.79-4.03 1.9-4.85C4.66 11.75 6.5 11.5 9 11.5s4.35.26 5.58 1.15M9 10.5c-2.5 0-4.65.24-6.17 1.35C1.27 12.98.5 14.93.5 18v.5h17V18c0-3.07-.77-5.02-2.33-6.15-1.52-1.1-3.67-1.35-6.17-1.35"
+                clip-rule="evenodd"></path>
+            </svg>
+          </a>
+          <div class="m-nav__links">
+            <div class="flex-between m-nav">
+              <a
+                href="/"
+                aria-current="page"
+                class="m-nav-link w-inline-block w--current"
+              >
+                <Logo size={40} className="nav-logo" />
+              </a>
+            </div>
+            <div class="m-nav__wrap">
+              <div class="h-h-spacer-1"></div>
+              <div class="subtitle">Menu</div>
+              <div class="w-embed">
+                <style>
+                  /* Closed/open state and .m-nav__wrap animation live in custom.css (tablet nav fix) */
+                  .mobile_nav .button_main {
+                    height: 2.2em;
+                    padding: 0 0.65em;
+                    border-radius: 0.5em;
+                  }
+                </style>
+              </div>
+              <div class="h-h-spacer-1"></div>
+              <div class="m-nav__links-wrap">
+                <button class="m-nav__btn is-how-it-works">
+                  <div class="button__text">How It Works</div>
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="100%"
+                    viewBox="0 0 16 17"
+                    fill="none"
+                    class="m__plus"
+                  >
+                    <path
+                      fill-rule="evenodd"
+                      clip-rule="evenodd"
+                      d="M15.4355 9.68262H0.0234375V7.68262H15.4355V9.68262Z"
+                      fill="currentColor"></path>
+                    <path
+                      fill-rule="evenodd"
+                      clip-rule="evenodd"
+                      d="M8.73437 0.976562L8.73438 16.3887L6.73438 16.3887L6.73437 0.976562L8.73437 0.976562Z"
+                      fill="currentColor"></path>
+                  </svg>
+                </button>
+                <div class="m-hidden-outter is-how-it-works">
+                  <a
+                    data-lenis="start"
+                    href="/products/ems"
+                    class="m-nav__btn-hidden is-how-it-works w-inline-block"
+                    ><div class="button__text font-normal">Overview</div></a
+                  >
+                </div>
+                <div class="m-hidden-outter is-how-it-works">
+                  <a
+                    data-lenis="start"
+                    href="/products/ems/customer-management"
+                    class="m-nav__btn-hidden is-how-it-works w-inline-block"
+                    ><div class="button__text font-normal">
+                      Coil Failure Modes
+                    </div></a
+                  >
+                </div>
+                <div class="m-hidden-outter is-how-it-works">
+                  <a
+                    data-lenis="start"
+                    href="/products/ems/product-resource-management"
+                    class="m-nav__btn-hidden is-how-it-works w-inline-block"
+                    ><div class="button__text font-normal">
+                      Protection Principles
+                    </div></a
+                  >
+                </div>
+                <div class="m-hidden-outter is-how-it-works">
+                  <a
+                    data-lenis="start"
+                    href="/products/ems/real-time-service-management-control"
+                    class="m-nav__btn-hidden is-how-it-works w-inline-block"
+                    ><div class="button__text font-normal">
+                      Installation Guide
+                    </div></a
+                  >
+                </div>
+                <div class="m-hidden-outter is-how-it-works">
+                  <a
+                    data-lenis="start"
+                    href="/products/ems/third-party-integration"
+                    class="m-nav__btn-hidden is-how-it-works w-inline-block"
+                    ><div class="button__text font-normal">
+                      Technical Specs
+                    </div></a
+                  >
+                </div>
+                <div class="m-hidden-outter is-how-it-works">
+                  <a
+                    data-lenis="start"
+                    href="/products/ems/maintenance"
+                    class="m-nav__btn-hidden is-how-it-works w-inline-block"
+                    ><div class="button__text font-normal">
+                      Maintenance & Care
+                    </div></a
+                  >
+                </div>
+                <button class="m-nav__btn is-resources">
+                  <div class="button__text">Resources</div>
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="100%"
+                    viewBox="0 0 16 17"
+                    fill="none"
+                    class="m__plus"
+                  >
+                    <path
+                      fill-rule="evenodd"
+                      clip-rule="evenodd"
+                      d="M15.4355 9.68262H0.0234375V7.68262H15.4355V9.68262Z"
+                      fill="currentColor"></path>
+                    <path
+                      fill-rule="evenodd"
+                      clip-rule="evenodd"
+                      d="M8.73437 0.976562L8.73438 16.3887L6.73438 16.3887L6.73437 0.976562L8.73437 0.976562Z"
+                      fill="currentColor"></path>
+                  </svg>
+                </button>
+                <div class="m-hidden-outter is-resources">
+                  <a
+                    data-lenis="start"
+                    href="/categories/blog"
+                    class="m-nav__btn-hidden is-resources w-inline-block"
+                    ><div class="button__text font-normal">Blog</div></a
+                  >
+                </div>
+                <div class="m-hidden-outter is-resources">
+                  <a
+                    data-lenis="start"
+                    href="/case-studies"
+                    class="m-nav__btn-hidden is-resources w-inline-block"
+                    ><div class="button__text font-normal">Reviews</div></a
+                  >
+                </div>
+                <div class="m-hidden-outter is-resources">
+                  <a
+                    data-lenis="start"
+                    href="/faq"
+                    class="m-nav__btn-hidden is-resources w-inline-block"
+                    ><div class="button__text font-normal">FAQ</div></a
+                  >
+                </div>
+                <div class="m-hidden-outter is-resources">
+                  <a
+                    data-lenis="start"
+                    href="/about"
+                    class="m-nav__btn-hidden is-resources w-inline-block"
+                    ><div class="button__text font-normal">About</div></a
+                  >
+                </div>
+                <div class="m-hidden-outter is-resources">
+                  <a
+                    data-lenis="start"
+                    href="/contact"
+                    class="m-nav__btn-hidden is-resources w-inline-block"
+                    ><div class="button__text font-normal">Contact</div></a
+                  >
+                </div>
+                <button class="m-nav__btn is-products">
+                  <div class="button__text">Products</div>
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="100%"
+                    viewBox="0 0 16 17"
+                    fill="none"
+                    class="m__plus"
+                  >
+                    <path
+                      fill-rule="evenodd"
+                      clip-rule="evenodd"
+                      d="M15.4355 9.68262H0.0234375V7.68262H15.4355V9.68262Z"
+                      fill="currentColor"></path>
+                    <path
+                      fill-rule="evenodd"
+                      clip-rule="evenodd"
+                      d="M8.73437 0.976562L8.73438 16.3887L6.73438 16.3887L6.73437 0.976562L8.73437 0.976562Z"
+                      fill="currentColor"></path>
+                  </svg>
+                </button>
+                <div class="m-hidden-outter is-products">
+                  <a
+                    data-lenis="start"
+                    href="/solutions/sacrificial-anode"
+                    class="m-nav__btn-hidden is-products w-inline-block"
+                    ><div class="button__text font-normal">
+                      Sacrificial Anode
+                    </div></a
+                  >
+                </div>
+                <div class="m-hidden-outter is-products">
+                  <a
+                    data-lenis="start"
+                    href="/solutions/iccp-device"
+                    class="m-nav__btn-hidden is-products w-inline-block"
+                    ><div class="button__text font-normal">ICCP Device</div></a
+                  >
+                </div>
+                <a
+                  data-lenis="start"
+                  href={shopHref}
+                  class="m-nav__link is-servicres w-inline-block"
+                  ><div class="button__text">Shop</div></a
+                >
+              </div>
+            </div>
+            <div class="m-nav__wrap is-social">
+              <div class="h-h-spacer-1"></div>
+              <div class="subtitle">Social</div>
+              <div class="h-h-spacer-1"></div>
+              <div class="flex-gap-0-25">
+                <a
+                  href="https://x.com/CoilShield"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Follow CoilShield on X (Twitter)"
+                  class="sm__button is-mobile-nav w-inline-block"
+                  ><div class="share__url is-link">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="100%"
+                      viewBox="0 0 16 17"
+                      fill="none"
+                      class="share__icon"
+                    >
+                      <path
+                        d="M12.0772 2.14844H14.2323L9.50036 7.53633L15.0288 14.8451H10.6904L7.29366 10.4036L3.40501 14.8451H1.24986L6.26294 9.08241L0.96875 2.14844H5.41493L8.48368 6.20575L12.0772 2.14844ZM11.3229 13.5801H12.5176L4.78712 3.36657H3.5034L11.3229 13.5801Z"
+                        fill="currentColor"></path>
+                    </svg>
+                  </div></a
+                ><a
+                  href="https://www.linkedin.com/company/coilshield/posts/?feedView=all"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Follow CoilShield on LinkedIn"
+                  class="sm__button is-mobile-nav w-inline-block"
+                  ><div class="share__url is-link">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="100%"
+                      viewBox="0 0 16 16"
+                      fill="none"
+                      class="share__icon"
+                    >
+                      <g clip-path="url(#clip0_5411_14005)">
+                        <path
+                          fill-rule="evenodd"
+                          clip-rule="evenodd"
+                          d="M14.5133 14.5133H11.8997V9.94015C11.8997 8.68562 11.3463 7.98569 10.3538 7.98569C9.2737 7.98569 8.63271 8.71503 8.63271 9.94015V14.5133H6.01911V6.01911H8.63271V6.97433C8.63271 6.97433 9.45272 5.53544 11.3005 5.53544C13.149 5.53544 14.5133 6.66343 14.5133 8.99738V14.5133ZM3.04092 4.66063C2.15948 4.66063 1.44531 3.94062 1.44531 3.05265C1.44531 2.16533 2.15948 1.44531 3.04092 1.44531C3.9217 1.44531 4.63586 2.16533 4.63586 3.05265C4.63652 3.94062 3.9217 4.66063 3.04092 4.66063ZM1.44531 14.5133H4.71231V6.01911H1.44531V14.5133Z"
+                          fill="currentColor"></path>
+                      </g>
+                      <defs>
+                        <clippath id="clip0_5411_14005">
+                          <rect
+                            width="13.068"
+                            height="13.068"
+                            fill="currentColor"
+                            transform="translate(1.46875 1.46875)"></rect>
+                        </clippath>
+                      </defs>
+                    </svg>
+                  </div></a
+                ><a
+                  href="https://www.facebook.com/CoilShield"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Follow CoilShield on Facebook"
+                  class="sm__button is-mobile-nav w-inline-block"
+                  ><div class="share__url is-link">
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="100%"
+                      viewBox="0 0 16 17"
+                      fill="none"
+                      class="share__icon"
+                    >
+                      <path
+                        fill-rule="evenodd"
+                        clip-rule="evenodd"
+                        d="M8.7432 15.2786V9.18016H10.5947L10.8971 6.46976H8.7432V5.14963C8.7432 4.45171 8.76103 3.75936 9.73629 3.75936H10.7241V1.82152C10.7241 1.79238 9.8756 1.72656 9.01721 1.72656C7.2245 1.72656 6.10199 2.84948 6.10199 4.91141V6.46976H4.12109V9.18016H6.10199V15.2786H8.7432Z"
+                        fill="currentColor"></path>
+                    </svg>
+                  </div></a
+                >
+              </div>
+            </div>
+          </div>
+          <div
+            class="m-nav__expander"
+            role="button"
+            tabindex="0"
+            aria-label="Open menu"
+            aria-expanded="false"
+          >
+            <div class="nav__expand-inner">
+              <div class="m-line is-top"></div>
+              <div class="m-line is-bot"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="cursor__wrap">
+    <div id="custom__cursor" class="custom__cursor">
+      <div class="custom__cursor-img"></div>
+    </div>
+  </div>
+  <div color-mode="grey" class="cookie">
+    <div class="flex-vertical flex-gap-0-5">
+      <div class="heading-style-h5">We use cookies!</div>
+      <div class="p-small">
+        This website uses essential
+        <a href="/legal/cookie-policy" class="is__link-underline is-cookie"
+          >Cookies</a
+        >
+        to ensure its proper operation and tracking cookies to understand how you
+        interact with it. The latter will be set only after consent.
+      </div>
+    </div>
+    <div class="flex-gap-0-5 buttons__wrap">
+      <button id="" {...{ cookie: "accept" } as any}>
+        <div
+          {...{ scramble: "true" } as any}
+          data-button-variant="basic"
+          class="button_main is-cookie w-variant-89a33225-078c-86ea-0ad0-d8504a3bf649"
+        >
+          <div class="button__text basic">accept &amp; enter</div>
+          <div class="h-arrow-wrap basic-2">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="100%"
+              viewBox="0 0 9 10"
+              fill="none"
+              class="h-arrow-parent basic-3"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="100%"
+                viewBox="0 0 31 31"
+                fill="none"
+                class="arrow basic-7 is-hidden basic-4"
+              >
+                <path
+                  fill-rule="evenodd"
+                  clip-rule="evenodd"
+                  d="M18.9493 17.8324L3.43262 17.8324L3.43262 12.2443L18.9493 12.2443L11.2915 4.5865L15.2429 0.63509L26.4851 11.8772C28.2309 13.6231 28.2309 16.4536 26.4851 18.1995L15.1423 29.5425L11.1909 25.5911L18.9493 17.8324Z"
+                  fill="currentColor"></path>
+              </svg>
+            </svg>
+          </div>
+          <div class="arrow-wrap basic-5">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="100%"
+              viewBox="0 0 9 10"
+              fill="none"
+              class="arrow-parent basic-6"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="100%"
+                viewBox="0 0 31 31"
+                fill="none"
+                class="arrow basic-7"
+              >
+                <path
+                  fill-rule="evenodd"
+                  clip-rule="evenodd"
+                  d="M18.9493 17.8324L3.43262 17.8324L3.43262 12.2443L18.9493 12.2443L11.2915 4.5865L15.2429 0.63509L26.4851 11.8772C28.2309 13.6231 28.2309 16.4536 26.4851 18.1995L15.1423 29.5425L11.1909 25.5911L18.9493 17.8324Z"
+                  fill="currentColor"></path>
+              </svg>
+            </svg>
+          </div>
+        </div></button
+      ><a
+        target=""
+        {...{ scramble: "true" } as any}
+        data-animate=""
+        data-lenis=""
+        data-button-variant="basic_secondary"
+        href="https://www.linkedin.com/company/coilshield"
+        class="button_main w-variant-24f63a8a-1187-7407-ddc2-12d95ab38660 w-inline-block"
+        ><div
+          class="button__text w-variant-24f63a8a-1187-7407-ddc2-12d95ab38660"
+        >
+          leave
+        </div>
+        <div
+          class="h-arrow-wrap w-variant-24f63a8a-1187-7407-ddc2-12d95ab38660"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="100%"
+            viewBox="0 0 9 10"
+            fill="none"
+            class="h-arrow-parent"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="100%"
+              viewBox="0 0 31 31"
+              fill="none"
+              class="arrow is-hidden"
+            >
+              <path
+                fill-rule="evenodd"
+                clip-rule="evenodd"
+                d="M18.9493 17.8324L3.43262 17.8324L3.43262 12.2443L18.9493 12.2443L11.2915 4.5865L15.2429 0.63509L26.4851 11.8772C28.2309 13.6231 28.2309 16.4536 26.4851 18.1995L15.1423 29.5425L11.1909 25.5911L18.9493 17.8324Z"
+                fill="currentColor"></path>
+            </svg>
+          </svg>
+        </div>
+        <div class="arrow-wrap w-variant-24f63a8a-1187-7407-ddc2-12d95ab38660">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="100%"
+            viewBox="0 0 9 10"
+            fill="none"
+            class="arrow-parent"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="100%"
+              viewBox="0 0 31 31"
+              fill="none"
+              class="arrow"
+            >
+              <path
+                fill-rule="evenodd"
+                clip-rule="evenodd"
+                d="M18.9493 17.8324L3.43262 17.8324L3.43262 12.2443L18.9493 12.2443L11.2915 4.5865L15.2429 0.63509L26.4851 11.8772C28.2309 13.6231 28.2309 16.4536 26.4851 18.1995L15.1423 29.5425L11.1909 25.5911L18.9493 17.8324Z"
+                fill="currentColor"></path>
+            </svg>
+          </svg>
+        </div></a
+      >
+    </div>
+  </div>
+</nav>

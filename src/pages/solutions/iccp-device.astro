@@ -1,0 +1,112 @@
+---
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import ICCPHeroTimelineSection from "@components/iccp/ICCPHeroTimelineSection.astro";
+import ICCPSystemSection from "@components/iccp/ICCPSystemSection.astro";
+import ICCPPrettySliderSection from "@components/iccp/ICCPPrettySliderSection.astro";
+import StickyCardsSection from "@components/sections/StickyCardsSection.astro";
+import PrettyImageSection from "@components/sections/PrettyImageSection.astro";
+import IconCardsSection from "@components/sections/IconCardsSection.astro";
+import BentoSection from "@components/sections/BentoSection.astro";
+import ICCPTimelineSection from "@components/iccp/ICCPTimelineSection.astro";
+import { getImage } from "@utils/getImage";
+import KeyInsightsSection from "@components/sections/KeyInsightsSection.astro";
+import { keyInsightsICCP } from "@data/keyInsights";
+import { iccpBentoCards } from "@data/iccpBentoCards";
+import AwardsSection from "@components/sections/AwardsSection.astro";
+import CTASection from "@components/sections/CTASection.astro";
+import { iccpStickyCards } from "@data/iccpStickyCards";
+import { iccpIconCards } from "@data/iccpIconCards";
+
+// Timeline items for cathodic protection technology history
+const timelineItems = [
+  {
+    year: "1824",
+    content:
+      "Sir Humphry Davy demonstrates cathodic protection for the Royal Navy, solving copper ship hull corrosion by attaching blocks of iron that corrode instead of the valuable hull. Cathodic protection was born.",
+  },
+  {
+    year: "1834",
+    content:
+      "Michael Faraday establishes the electrochemical principles still used today in cathodic protection systems worldwide.",
+  },
+  {
+    year: "1928",
+    content:
+      "First cathodic protection systems installed on U.S. gas pipelines, preventing billions in infrastructure damage.",
+  },
+  {
+    year: "1930s-Present",
+    content:
+      "Legally mandated for underground fuel storage tanks, oil/gas pipelines, and marine vessels worldwide. Every new ship, every major pipeline uses cathodic protection.",
+  },
+  {
+    year: "1950s",
+    content:
+      "Cathodic protection becomes standard for reinforced concrete structures in harsh environments, protecting bridges and buildings from corrosion.",
+  },
+  {
+    year: "1980s",
+    content:
+      "ICCP (Impressed Current Cathodic Protection) systems gain widespread adoption for large-scale infrastructure protection with precise control.",
+  },
+  {
+    year: "2000s",
+    content:
+      "Modern ICCP systems incorporate digital monitoring and remote control capabilities for critical infrastructure applications.",
+  },
+  {
+    year: "2020s",
+    content:
+      "CoilShield adapts proven cathodic protection technology for HVAC coil corrosion prevention—the first application to residential and commercial HVAC systems.",
+  },
+  {
+    year: "2024",
+    content:
+      "CoilShield launches professional ICCP systems for commercial and industrial HVAC applications, bringing 200 years of proven technology to HVAC protection.",
+  },
+  {
+    year: "2025",
+    content:
+      "ICCP protection systems protecting thousands of commercial and industrial HVAC installations nationwide, extending equipment life by 10+ years.",
+  },
+];
+---
+
+<BaseLayout
+  title="ICCP Device | CoilShield - Professional Active Protection System"
+  description="Advanced impressed current cathodic protection (ICCP) system for critical HVAC applications. Precise, adjustable protection with real-time monitoring. Professional installation available for commercial and industrial facilities."
+>
+  <ICCPHeroTimelineSection />
+  <ICCPSystemSection />
+  <ICCPPrettySliderSection />
+  <StickyCardsSection
+    subtitle="ICCP System Capabilities"
+    heading="Advanced Protection Features"
+    description="Our ICCP system provides comprehensive cathodic protection with advanced features designed for critical commercial and industrial HVAC applications."
+    cards={iccpStickyCards}
+  />
+  <PrettyImageSection
+    subtitle="Professional Installation"
+    heading="Expert Installation & Ongoing Support"
+    description="Our ICCP systems are professionally installed by certified technicians. We provide comprehensive training, real-time monitoring setup, and ongoing support to ensure optimal protection performance."
+    desktopImageUrl="/assets/images/graphics/67922ad04e4d87cb081fb4ad_MNO.avif"
+    mobileImageUrl={getImage("graphics/67c5b40f045b1dbade85bd9f_MnoMobile.jpg")}
+  />
+  <IconCardsSection
+    subtitle="Advanced Protection Features"
+    heading="Professional-Grade Protection for Critical Applications"
+    description="Our ICCP system provides advanced cathodic protection with real-time monitoring, adjustable current control, and comprehensive warranty coverage for commercial and industrial facilities."
+    colorMode="dark"
+    sectionClass="section overlapping"
+    iconCardItems={iccpIconCards}
+  />
+  <BentoSection
+    subtitle="ICCP System Advantages"
+    heading="Why Choose ICCP for Your HVAC Protection"
+    cards={iccpBentoCards}
+  />
+  <ICCPTimelineSection items={timelineItems} startYear="1820" endYear="2025" />
+  <AwardsSection />
+  <KeyInsightsSection insights={keyInsightsICCP} />
+  <CTASection />
+</BaseLayout>

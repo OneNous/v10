@@ -1,0 +1,282 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+    - generic [ref=e2]:
+        - banner:
+            - navigation "Main navigation":
+                - generic [ref=e4]:
+                    - link "CoilShield logo CoilShield" [ref=e5]:
+                        - /url: /
+                        - generic [ref=e6]:
+                            - img "CoilShield logo" [ref=e7]
+                            - generic [ref=e11]: CoilShield
+                    - generic [ref=e12]:
+                        - button "How It Works" [ref=e13]:
+                            - generic [ref=e14]: How It Works
+                            - img [ref=e16]
+                        - button "Products" [ref=e18]:
+                            - generic [ref=e19]: Products
+                            - img [ref=e21]
+                        - button "resources" [ref=e23]:
+                            - generic [ref=e24]: resources
+                            - img [ref=e26]
+                        - link "Shop" [ref=e28]:
+                            - /url: https://shop.coil-shield.com/collections/all
+                            - generic [ref=e29]: Shop
+                    - generic [ref=e30]:
+                        - link "Shopping cart" [ref=e31]:
+                            - /url: https://shop.coil-shield.com/cart
+                            - img [ref=e32]
+                        - link "Account" [ref=e34]:
+                            - /url: https://shop.coil-shield.com/account
+                            - img [ref=e35]
+                - generic [ref=e39]:
+                    - link "Return to top" [ref=e40]:
+                        - /url: "#"
+                        - img [ref=e42]
+                    - button "How It Works" [ref=e44]:
+                        - generic [ref=e45]: How It Works
+                        - img [ref=e47]
+                    - button "Products" [ref=e49]:
+                        - generic [ref=e50]: Products
+                        - img [ref=e52]
+                    - button "resources" [ref=e54]:
+                        - generic [ref=e55]: resources
+                        - img [ref=e57]
+                    - link "Shop" [ref=e59]:
+                        - /url: https://shop.coil-shield.com/collections/all
+                        - generic [ref=e60]: Shop
+        - main [ref=e62]:
+            - complementary [ref=e67]:
+                - generic [ref=e68]:
+                    - generic [ref=e71]:
+                        - link "return to overview" [ref=e72]:
+                            - /url: /products/ems
+                            - generic [ref=e73]: return to overview
+                            - img [ref=e75]:
+                                - img [ref=e76]
+                            - img [ref=e79]:
+                                - img [ref=e80]
+                        - generic [ref=e82]:
+                            - heading "Technical Specifications" [level=1] [ref=e83]
+                            - paragraph [ref=e84]: Complete technical specifications for CoilShield protection systems
+                    - img "CoilShield Technical Specifications" [ref=e87]
+            - complementary [ref=e94]:
+                - heading "System Types" [level=2] [ref=e97]
+            - complementary [ref=e109]:
+                - generic [ref=e111]:
+                    - generic [ref=e113]:
+                        - heading "Technical Specifications" [level=2] [ref=e114]
+                        - heading "Sacrificial Anode System Specifications" [level=3] [ref=e115]
+                        - table [ref=e116]:
+                            - rowgroup [ref=e117]:
+                                - row "Anode Material High-purity magnesium (99.9%)" [ref=e118]:
+                                    - cell "Anode Material" [ref=e119]
+                                    - cell "High-purity magnesium (99.9%)" [ref=e120]
+                                - row "Clamp Material Stainless steel (316 grade)" [ref=e121]:
+                                    - cell "Clamp Material" [ref=e122]
+                                    - cell "Stainless steel (316 grade)" [ref=e123]
+                                - row "Driving Voltage -1.6V (vs. standard hydrogen electrode)" [ref=e124]:
+                                    - cell "Driving Voltage" [ref=e125]
+                                    - cell "-1.6V (vs. standard hydrogen electrode)" [ref=e126]
+                                - row "Power Requirement None—passive system" [ref=e127]:
+                                    - cell "Power Requirement" [ref=e128]
+                                    - cell "None—passive system" [ref=e129]
+                                - row "Anode Lifespan 10+ years typical" [ref=e130]:
+                                    - cell "Anode Lifespan" [ref=e131]
+                                    - cell "10+ years typical" [ref=e132]
+                                - row "Installation Time 15-20 minutes" [ref=e133]:
+                                    - cell "Installation Time" [ref=e134]
+                                    - cell "15-20 minutes" [ref=e135]
+                                - row "Compatibility All HVAC systems, all coil types" [ref=e136]:
+                                    - cell "Compatibility" [ref=e137]
+                                    - cell "All HVAC systems, all coil types" [ref=e138]
+                                - row "Protection Coverage Galvanic, electrochemical, formicary, environmental corrosion" [ref=e139]:
+                                    - cell "Protection Coverage" [ref=e140]
+                                    - cell "Galvanic, electrochemical, formicary, environmental corrosion" [ref=e141]
+                        - heading "ICCP System Specifications" [level=3] [ref=e142]
+                        - table [ref=e143]:
+                            - rowgroup [ref=e144]:
+                                - row "Anode Material Mixed metal oxide (MMO) coated titanium" [ref=e145]:
+                                    - cell "Anode Material" [ref=e146]
+                                    - cell "Mixed metal oxide (MMO) coated titanium" [ref=e147]
+                                - row "Power Supply 120V or 240V AC input, regulated DC output" [ref=e148]:
+                                    - cell "Power Supply" [ref=e149]
+                                    - cell "120V or 240V AC input, regulated DC output" [ref=e150]
+                                - row "Current Range 0-5A adjustable" [ref=e151]:
+                                    - cell "Current Range" [ref=e152]
+                                    - cell "0-5A adjustable" [ref=e153]
+                                - row "Monitoring Reference electrode with remote monitoring capability" [ref=e154]:
+                                    - cell "Monitoring" [ref=e155]
+                                    - cell "Reference electrode with remote monitoring capability" [ref=e156]
+                                - row "Anode Lifespan 20+ years typical" [ref=e157]:
+                                    - cell "Anode Lifespan" [ref=e158]
+                                    - cell "20+ years typical" [ref=e159]
+                                - row "Installation Time 2-4 hours (professional installation)" [ref=e160]:
+                                    - cell "Installation Time" [ref=e161]
+                                    - cell "2-4 hours (professional installation)" [ref=e162]
+                                - row "Applications Commercial, industrial, critical facilities" [ref=e163]:
+                                    - cell "Applications" [ref=e164]
+                                    - cell "Commercial, industrial, critical facilities" [ref=e165]
+                                - row "Protection Coverage All corrosion types with precise, adjustable control" [ref=e166]:
+                                    - cell "Protection Coverage" [ref=e167]
+                                    - cell "All corrosion types with precise, adjustable control" [ref=e168]
+                        - heading "Universal Compatibility" [level=3] [ref=e169]
+                        - paragraph [ref=e170]: "Both systems work with:"
+                        - list [ref=e171]:
+                            - listitem [ref=e172]: All HVAC manufacturers (Carrier, Trane, Lennox, Rheem, Goodman, etc.)
+                            - listitem [ref=e173]: All coil types (aluminum, copper, mixed-metal)
+                            - listitem [ref=e174]: All system sizes (residential to industrial)
+                            - listitem [ref=e175]: All refrigerant types (R-410A, R-32, R-134a, etc.)
+                            - listitem [ref=e176]: Split systems, packaged units, mini-splits, VRF systems
+                        - heading "Warranty and Support" [level=3] [ref=e177]
+                        - paragraph [ref=e178]:
+                            - strong [ref=e179]: "Sacrificial Anode System:"
+                            - text: "Comprehensive warranty covering materials and workmanship. Typical anode replacement cycle: 10+ years."
+                        - paragraph [ref=e180]:
+                            - strong [ref=e181]: "ICCP System:"
+                            - text: Professional installation warranty plus comprehensive system warranty. Extended service agreements available for critical applications.
+                    - generic [ref=e183]:
+                        - generic [ref=e184]:
+                            - generic [ref=e185]: in this article
+                            - generic [ref=e186]:
+                                - generic [ref=e187]: "00"
+                                - generic [ref=e188]: "%"
+                        - generic [ref=e193]:
+                            - generic [ref=e194]: share
+                            - generic [ref=e195]:
+                                - generic [ref=e196]:
+                                    - generic "Share in X" [ref=e197]:
+                                        - img [ref=e199]
+                                    - generic "Share in Linkedin" [ref=e201]:
+                                        - img [ref=e203]
+                                    - generic "Share in Facebook" [ref=e206]:
+                                        - img [ref=e208]
+                                    - button "Share buttons" [ref=e211]:
+                                        - generic [ref=e213]:
+                                            - img [ref=e215]
+                                            - img [ref=e222]
+                                - button "Copy URL" [ref=e225]:
+                                    - generic [ref=e228]:
+                                        - img [ref=e230]
+                                        - img [ref=e235]
+            - generic:
+                - generic:
+                    - complementary:
+                        - generic [ref=e239]:
+                            - generic [ref=e240]:
+                                - heading "Prevention Beats Replacement. Every Single Time." [level=2] [ref=e242]
+                                - paragraph [ref=e243]:
+                                    - generic [ref=e244]: Your air conditioning system is
+                                    - generic [ref=e245]: essential infrastructure. Not optional.
+                                    - generic [ref=e246]: Not a luxury. Essential. When your
+                                    - generic [ref=e247]: coil fails—and eventually, without
+                                    - generic [ref=e248]: protection, it will—you face
+                                    - generic [ref=e249]: significant out-of-pocket costs
+                                    - generic [ref=e250]: ($850-$2,400 even with warranty),
+                                    - generic [ref=e251]: days or weeks without cooling, and
+                                    - generic [ref=e252]: disruption to your work and family's
+                                    - generic [ref=e253]: comfort. Or you can prevent all of
+                                    - generic [ref=e254]: that.
+                                    - strong [ref=e256]: "CoilShield: Because your comfort shouldn't depend on luck."
+                            - link "Shop Systems" [ref=e257]:
+                                - /url: /services
+                                - img [ref=e259]
+                                - generic [ref=e262]: Shop Systems
+                                - img [ref=e264]
+            - contentinfo [ref=e266]:
+                - generic [ref=e267]:
+                    - generic [ref=e271]:
+                        - generic:
+                            - heading [level=2]
+                    - generic [ref=e273]:
+                        - generic [ref=e274]:
+                            - generic [ref=e275]: How It Works
+                            - generic [ref=e276]:
+                                - link "Overview" [ref=e278]:
+                                    - /url: /products/ems
+                                - link "Coil Failure Modes" [ref=e280]:
+                                    - /url: /products/ems/customer-management
+                                - link "Protection Principles" [ref=e282]:
+                                    - /url: /products/ems/product-resource-management
+                                - link "Installation Guide" [ref=e284]:
+                                    - /url: /products/ems/real-time-service-management-control
+                                - link "Technical Specs" [ref=e286]:
+                                    - /url: /products/ems/third-party-integration
+                                - link "Maintenance & Care" [ref=e288]:
+                                    - /url: /products/ems/maintenance
+                        - generic [ref=e289]:
+                            - generic [ref=e290]: Products
+                            - generic [ref=e291]:
+                                - link "Sacrificial Anode" [ref=e293]:
+                                    - /url: /solutions/sacrificial-anode
+                                - link "ICCP Device" [ref=e295]:
+                                    - /url: /solutions/iccp-device
+                                - link "Shop" [ref=e297]:
+                                    - /url: https://shop.coil-shield.com/collections/all
+                        - generic [ref=e298]:
+                            - generic [ref=e299]: Resources
+                            - generic [ref=e300]:
+                                - link "Blog" [ref=e302]:
+                                    - /url: /categories/blog
+                                - link "Reviews" [ref=e304]:
+                                    - /url: /case-studies
+                                - link "FAQ" [ref=e306]:
+                                    - /url: /faq
+                                - link "Newsletter" [ref=e308]:
+                                    - /url: https://shop.coil-shield.com/contact
+                        - generic [ref=e309]:
+                            - generic [ref=e310]: Company
+                            - generic [ref=e311]:
+                                - link "About" [ref=e313]:
+                                    - /url: /about
+                                - link "Contact" [ref=e315]:
+                                    - /url: /contact
+                        - generic [ref=e316]:
+                            - generic [ref=e317]: Legal
+                            - generic [ref=e318]:
+                                - link "Cookie policy" [ref=e320]:
+                                    - /url: /legal/cookie-policy
+                                - link "Privacy policy" [ref=e322]:
+                                    - /url: /legal/privacy-policy
+                                - link "Terms of use" [ref=e324]:
+                                    - /url: /legal/terms-of-use
+                                - link "Sitemap" [ref=e326]:
+                                    - /url: /sitemap
+                    - complementary [ref=e328]:
+                        - generic [ref=e329]:
+                            - generic [ref=e330]:
+                                - heading "Protect Your HVAC Investment." [level=2] [ref=e333]
+                                - generic [ref=e337]:
+                                    - link "CoilShield on X" [ref=e338]:
+                                        - /url: https://x.com/CoilShield
+                                        - img [ref=e340]
+                                    - link "CoilShield on LinkedIn" [ref=e342]:
+                                        - /url: https://www.linkedin.com/company/coilshield/posts/?feedView=all
+                                        - img [ref=e344]
+                                    - link "CoilShield on Facebook" [ref=e347]:
+                                        - /url: https://www.facebook.com/CoilShield
+                                        - img [ref=e349]
+                            - generic [ref=e353]:
+                                - link "CoilShield home" [ref=e354]:
+                                    - /url: /
+                                - link "Design & Dev by Onion" [ref=e355]:
+                                    - /url: https://www.onioncreative.studio/
+    - generic:
+        - paragraph: This is text
+    - text: "* *"
+    - generic [ref=e359]:
+        - button "Menu" [ref=e360]:
+            - img [ref=e362]
+            - generic: Menu
+        - button "Inspect" [ref=e366]:
+            - img [ref=e368]
+            - generic: Inspect
+        - button "Audit" [ref=e370]:
+            - img [ref=e372]
+            - generic: Audit
+        - button "Settings" [ref=e375]:
+            - img [ref=e377]
+            - generic: Settings
+```

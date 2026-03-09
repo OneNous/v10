@@ -1,0 +1,46 @@
+---
+interface Event {
+  title: string;
+  description: string;
+  date?: string;
+  location?: string;
+  imageUrl?: string;
+  link?: string;
+}
+
+interface Props {
+  events: Event[];
+}
+
+const { events } = Astro.props;
+---
+
+<div class="flex-horizontal events__grid">
+  {
+    events.map((event: Event) => (
+      <a
+        href={event.link || "#"}
+        class="cs__card is-dynamic"
+        data-animate="fade-in-small"
+        data-view=""
+      >
+        {event.imageUrl && (
+          <div class="card__image-wrap">
+            <img
+              src={event.imageUrl}
+              alt={event.title}
+              loading="lazy"
+              class="card__image"
+            />
+          </div>
+        )}
+        <div class="flex-vertical flex-gap-1">
+          {event.date && <div class="subtitle">{event.date}</div>}
+          <h3 class="heading-style-h5">{event.title}</h3>
+          <p class="p-small text-balance">{event.description}</p>
+          {event.location && <div class="subtitle">{event.location}</div>}
+        </div>
+      </a>
+    ))
+  }
+</div>

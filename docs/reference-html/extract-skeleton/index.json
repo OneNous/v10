@@ -1,0 +1,708 @@
+{
+  "generated_at": "2026-02-02 03:11:07 UTC",
+  "source_dir": "docs/reference-html",
+  "pages": [
+    {
+      "file": "about.html",
+      "output": "docs/reference-html/extract-skeleton/about.json",
+      "counts": {
+        "elements": 1275,
+        "data_attr_elements": 82,
+        "animation_hooks": 2,
+        "inline_scripts": 30,
+        "inline_styles": 7,
+        "external_scripts": 14,
+        "external_styles": 0
+      }
+    },
+    {
+      "file": "book-a-meeting.html",
+      "output": "docs/reference-html/extract-skeleton/book-a-meeting.json",
+      "counts": {
+        "elements": 921,
+        "data_attr_elements": 93,
+        "animation_hooks": 2,
+        "inline_scripts": 31,
+        "inline_styles": 8,
+        "external_scripts": 15,
+        "external_styles": 0
+      }
+    },
+    {
+      "file": "career.html",
+      "output": "docs/reference-html/extract-skeleton/career.json",
+      "counts": {
+        "elements": 966,
+        "data_attr_elements": 96,
+        "animation_hooks": 2,
+        "inline_scripts": 30,
+        "inline_styles": 8,
+        "external_scripts": 14,
+        "external_styles": 0
+      }
+    },
+    {
+      "file": "case-studies.html",
+      "output": "docs/reference-html/extract-skeleton/case-studies.json",
+      "counts": {
+        "elements": 1080,
+        "data_attr_elements": 111,
+        "animation_hooks": 2,
+        "inline_scripts": 30,
+        "inline_styles": 7,
+        "external_scripts": 14,
+        "external_styles": 0
+      }
+    },
+    {
+      "file": "categories-blog.html",
+      "output": "docs/reference-html/extract-skeleton/categories-blog.json",
+      "counts": {
+        "elements": 1549,
+        "data_attr_elements": 145,
+        "animation_hooks": 2,
+        "inline_scripts": 31,
+        "inline_styles": 7,
+        "external_scripts": 14,
+        "external_styles": 0
+      }
+    },
+    {
+      "file": "categories-news.html",
+      "output": "docs/reference-html/extract-skeleton/categories-news.json",
+      "counts": {
+        "elements": 820,
+        "data_attr_elements": 75,
+        "animation_hooks": 2,
+        "inline_scripts": 31,
+        "inline_styles": 7,
+        "external_scripts": 14,
+        "external_styles": 0
+      }
+    },
+    {
+      "file": "cdn-cgi-l-email-protection.html",
+      "output": "docs/reference-html/extract-skeleton/cdn-cgi-l-email-protection.json",
+      "counts": {
+        "elements": 50,
+        "data_attr_elements": 3,
+        "animation_hooks": 0,
+        "inline_scripts": 3,
+        "inline_styles": 2,
+        "external_scripts": 0,
+        "external_styles": 0
+      }
+    },
+    {
+      "file": "clients-airtel.html",
+      "output": "docs/reference-html/extract-skeleton/clients-airtel.json",
+      "counts": {
+        "elements": 756,
+        "data_attr_elements": 67,
+        "animation_hooks": 2,
+        "inline_scripts": 30,
+        "inline_styles": 8,
+        "external_scripts": 14,
+        "external_styles": 0
+      }
+    },
+    {
+      "file": "clients-carrefour-mobile.html",
+      "output": "docs/reference-html/extract-skeleton/clients-carrefour-mobile.json",
+      "counts": {
+        "elements": 756,
+        "data_attr_elements": 67,
+        "animation_hooks": 2,
+        "inline_scripts": 30,
+        "inline_styles": 8,
+        "external_scripts": 14,
+        "external_styles": 0
+      }
+    },
+    {
+      "file": "clients-daily-telecom.html",
+      "output": "docs/reference-html/extract-skeleton/clients-daily-telecom.json",
+      "counts": {
+        "elements": 756,
+        "data_attr_elements": 67,
+        "animation_hooks": 2,
+        "inline_scripts": 30,
+        "inline_styles": 8,
+        "external_scripts": 14,
+        "external_styles": 0
+      }
+    },
+    {
+      "file": "clients-equitel.html",
+      "output": "docs/reference-html/extract-skeleton/clients-equitel.json",
+      "counts": {
+        "elements": 756,
+        "data_attr_elements": 67,
+        "animation_hooks": 2,
+        "inline_scripts": 30,
+        "inline_styles": 8,
+        "external_scripts": 14,
+        "external_styles": 0
+      }
+    },
+    {
+      "file": "clients-melita.html",
+      "output": "docs/reference-html/extract-skeleton/clients-melita.json",
+      "counts": {
+        "elements": 756,
+        "data_attr_elements": 67,
+        "animation_hooks": 2,
+        "inline_scripts": 30,
+        "inline_styles": 8,
+        "external_scripts": 14,
+        "external_styles": 0
+      }
+    },
+    {
+      "file": "clients-neibo.html",
+      "output": "docs/reference-html/extract-skeleton/clients-neibo.json",
+      "counts": {
+        "elements": 756,
+        "data_attr_elements": 67,
+        "animation_hooks": 2,
+        "inline_scripts": 30,
+        "inline_styles": 8,
+        "external_scripts": 14,
+        "external_styles": 0
+      }
+    },
+    {
+      "file": "clients-optima.html",
+      "output": "docs/reference-html/extract-skeleton/clients-optima.json",
+      "counts": {
+        "elements": 756,
+        "data_attr_elements": 67,
+        "animation_hooks": 2,
+        "inline_scripts": 30,
+        "inline_styles": 8,
+        "external_scripts": 14,
+        "external_styles": 0
+      }
+    },
+    {
+      "file": "clients-orange.html",
+      "output": "docs/reference-html/extract-skeleton/clients-orange.json",
+      "counts": {
+        "elements": 756,
+        "data_attr_elements": 67,
+        "animation_hooks": 2,
+        "inline_scripts": 30,
+        "inline_styles": 8,
+        "external_scripts": 14,
+        "external_styles": 0
+      }
+    },
+    {
+      "file": "clients-tele2.html",
+      "output": "docs/reference-html/extract-skeleton/clients-tele2.json",
+      "counts": {
+        "elements": 797,
+        "data_attr_elements": 67,
+        "animation_hooks": 2,
+        "inline_scripts": 30,
+        "inline_styles": 8,
+        "external_scripts": 14,
+        "external_styles": 0
+      }
+    },
+    {
+      "file": "clients-telenet.html",
+      "output": "docs/reference-html/extract-skeleton/clients-telenet.json",
+      "counts": {
+        "elements": 756,
+        "data_attr_elements": 67,
+        "animation_hooks": 2,
+        "inline_scripts": 30,
+        "inline_styles": 8,
+        "external_scripts": 14,
+        "external_styles": 0
+      }
+    },
+    {
+      "file": "clients-undo.html",
+      "output": "docs/reference-html/extract-skeleton/clients-undo.json",
+      "counts": {
+        "elements": 756,
+        "data_attr_elements": 67,
+        "animation_hooks": 2,
+        "inline_scripts": 30,
+        "inline_styles": 8,
+        "external_scripts": 14,
+        "external_styles": 0
+      }
+    },
+    {
+      "file": "clients-unomobile.html",
+      "output": "docs/reference-html/extract-skeleton/clients-unomobile.json",
+      "counts": {
+        "elements": 756,
+        "data_attr_elements": 67,
+        "animation_hooks": 2,
+        "inline_scripts": 30,
+        "inline_styles": 8,
+        "external_scripts": 14,
+        "external_styles": 0
+      }
+    },
+    {
+      "file": "clients-vodafone.html",
+      "output": "docs/reference-html/extract-skeleton/clients-vodafone.json",
+      "counts": {
+        "elements": 785,
+        "data_attr_elements": 67,
+        "animation_hooks": 2,
+        "inline_scripts": 30,
+        "inline_styles": 8,
+        "external_scripts": 14,
+        "external_styles": 0
+      }
+    },
+    {
+      "file": "clients-voo.html",
+      "output": "docs/reference-html/extract-skeleton/clients-voo.json",
+      "counts": {
+        "elements": 756,
+        "data_attr_elements": 67,
+        "animation_hooks": 2,
+        "inline_scripts": 30,
+        "inline_styles": 8,
+        "external_scripts": 14,
+        "external_styles": 0
+      }
+    },
+    {
+      "file": "contact.html",
+      "output": "docs/reference-html/extract-skeleton/contact.json",
+      "counts": {
+        "elements": 963,
+        "data_attr_elements": 105,
+        "animation_hooks": 2,
+        "inline_scripts": 31,
+        "inline_styles": 7,
+        "external_scripts": 15,
+        "external_styles": 0
+      }
+    },
+    {
+      "file": "events.html",
+      "output": "docs/reference-html/extract-skeleton/events.json",
+      "counts": {
+        "elements": 716,
+        "data_attr_elements": 66,
+        "animation_hooks": 2,
+        "inline_scripts": 31,
+        "inline_styles": 7,
+        "external_scripts": 14,
+        "external_styles": 0
+      }
+    },
+    {
+      "file": "home.html",
+      "output": "docs/reference-html/extract-skeleton/home.json",
+      "counts": {
+        "elements": 1388,
+        "data_attr_elements": 87,
+        "animation_hooks": 18,
+        "inline_scripts": 31,
+        "inline_styles": 7,
+        "external_scripts": 14,
+        "external_styles": 0
+      }
+    },
+    {
+      "file": "legal-cookie-policy.html",
+      "output": "docs/reference-html/extract-skeleton/legal-cookie-policy.json",
+      "counts": {
+        "elements": 672,
+        "data_attr_elements": 54,
+        "animation_hooks": 2,
+        "inline_scripts": 31,
+        "inline_styles": 7,
+        "external_scripts": 15,
+        "external_styles": 0
+      }
+    },
+    {
+      "file": "legal-privacy-policy.html",
+      "output": "docs/reference-html/extract-skeleton/legal-privacy-policy.json",
+      "counts": {
+        "elements": 730,
+        "data_attr_elements": 55,
+        "animation_hooks": 2,
+        "inline_scripts": 31,
+        "inline_styles": 7,
+        "external_scripts": 15,
+        "external_styles": 0
+      }
+    },
+    {
+      "file": "legal-terms-of-use.html",
+      "output": "docs/reference-html/extract-skeleton/legal-terms-of-use.json",
+      "counts": {
+        "elements": 647,
+        "data_attr_elements": 54,
+        "animation_hooks": 2,
+        "inline_scripts": 31,
+        "inline_styles": 7,
+        "external_scripts": 15,
+        "external_styles": 0
+      }
+    },
+    {
+      "file": "legal-whistleblowing-protection.html",
+      "output": "docs/reference-html/extract-skeleton/legal-whistleblowing-protection.json",
+      "counts": {
+        "elements": 727,
+        "data_attr_elements": 54,
+        "animation_hooks": 2,
+        "inline_scripts": 31,
+        "inline_styles": 7,
+        "external_scripts": 15,
+        "external_styles": 0
+      }
+    },
+    {
+      "file": "products-ems-customer-management.html",
+      "output": "docs/reference-html/extract-skeleton/products-ems-customer-management.json",
+      "counts": {
+        "elements": 660,
+        "data_attr_elements": 58,
+        "animation_hooks": 2,
+        "inline_scripts": 30,
+        "inline_styles": 7,
+        "external_scripts": 14,
+        "external_styles": 0
+      }
+    },
+    {
+      "file": "products-ems-product-resource-management.html",
+      "output": "docs/reference-html/extract-skeleton/products-ems-product-resource-management.json",
+      "counts": {
+        "elements": 675,
+        "data_attr_elements": 59,
+        "animation_hooks": 2,
+        "inline_scripts": 30,
+        "inline_styles": 7,
+        "external_scripts": 14,
+        "external_styles": 0
+      }
+    },
+    {
+      "file": "products-ems-real-time-service-management-control.html",
+      "output": "docs/reference-html/extract-skeleton/products-ems-real-time-service-management-control.json",
+      "counts": {
+        "elements": 691,
+        "data_attr_elements": 61,
+        "animation_hooks": 2,
+        "inline_scripts": 30,
+        "inline_styles": 7,
+        "external_scripts": 14,
+        "external_styles": 0
+      }
+    },
+    {
+      "file": "products-ems-third-party-integration.html",
+      "output": "docs/reference-html/extract-skeleton/products-ems-third-party-integration.json",
+      "counts": {
+        "elements": 643,
+        "data_attr_elements": 56,
+        "animation_hooks": 2,
+        "inline_scripts": 30,
+        "inline_styles": 7,
+        "external_scripts": 14,
+        "external_styles": 0
+      }
+    },
+    {
+      "file": "products-ems.html",
+      "output": "docs/reference-html/extract-skeleton/products-ems.json",
+      "counts": {
+        "elements": 896,
+        "data_attr_elements": 70,
+        "animation_hooks": 6,
+        "inline_scripts": 30,
+        "inline_styles": 7,
+        "external_scripts": 14,
+        "external_styles": 0
+      }
+    },
+    {
+      "file": "resources-accelerating-5g-rollouts-with-cutting-edge-oss-bss-systems.html",
+      "output": "docs/reference-html/extract-skeleton/resources-accelerating-5g-rollouts-with-cutting-edge-oss-bss-systems.json",
+      "counts": {
+        "elements": 969,
+        "data_attr_elements": 85,
+        "animation_hooks": 4,
+        "inline_scripts": 30,
+        "inline_styles": 8,
+        "external_scripts": 14,
+        "external_styles": 0
+      }
+    },
+    {
+      "file": "resources-empowering-seamless-connectivity-the-future-of-oss-bss.html",
+      "output": "docs/reference-html/extract-skeleton/resources-empowering-seamless-connectivity-the-future-of-oss-bss.json",
+      "counts": {
+        "elements": 944,
+        "data_attr_elements": 84,
+        "animation_hooks": 4,
+        "inline_scripts": 30,
+        "inline_styles": 8,
+        "external_scripts": 14,
+        "external_styles": 0
+      }
+    },
+    {
+      "file": "resources-esim-and-5g-a-game-changer-for-mvnos-mnos.html",
+      "output": "docs/reference-html/extract-skeleton/resources-esim-and-5g-a-game-changer-for-mvnos-mnos.json",
+      "counts": {
+        "elements": 895,
+        "data_attr_elements": 84,
+        "animation_hooks": 4,
+        "inline_scripts": 30,
+        "inline_styles": 8,
+        "external_scripts": 14,
+        "external_styles": 0
+      }
+    },
+    {
+      "file": "resources-esim-as-a-business-enabler-for-enterprises.html",
+      "output": "docs/reference-html/extract-skeleton/resources-esim-as-a-business-enabler-for-enterprises.json",
+      "counts": {
+        "elements": 897,
+        "data_attr_elements": 84,
+        "animation_hooks": 4,
+        "inline_scripts": 30,
+        "inline_styles": 8,
+        "external_scripts": 14,
+        "external_styles": 0
+      }
+    },
+    {
+      "file": "resources-esim-in-connected-vehicles-and-automotive-innovation.html",
+      "output": "docs/reference-html/extract-skeleton/resources-esim-in-connected-vehicles-and-automotive-innovation.json",
+      "counts": {
+        "elements": 911,
+        "data_attr_elements": 84,
+        "animation_hooks": 4,
+        "inline_scripts": 30,
+        "inline_styles": 8,
+        "external_scripts": 14,
+        "external_styles": 0
+      }
+    },
+    {
+      "file": "resources-how-mnos-and-mvnos-are-teaming-up-to-drive-growth-innovation-in-telecom.html",
+      "output": "docs/reference-html/extract-skeleton/resources-how-mnos-and-mvnos-are-teaming-up-to-drive-growth-innovation-in-telecom.json",
+      "counts": {
+        "elements": 973,
+        "data_attr_elements": 85,
+        "animation_hooks": 4,
+        "inline_scripts": 30,
+        "inline_styles": 8,
+        "external_scripts": 14,
+        "external_styles": 0
+      }
+    },
+    {
+      "file": "resources-how-to-choose-the-right-mvne-partner-essential-services-technologies-to-look-for.html",
+      "output": "docs/reference-html/extract-skeleton/resources-how-to-choose-the-right-mvne-partner-essential-services-technologies-to-look-for.json",
+      "counts": {
+        "elements": 976,
+        "data_attr_elements": 84,
+        "animation_hooks": 4,
+        "inline_scripts": 30,
+        "inline_styles": 8,
+        "external_scripts": 14,
+        "external_styles": 0
+      }
+    },
+    {
+      "file": "resources-lowering-mvno-customer-acquisition-cost-cac-with-madgicx-in-meta-ads.html",
+      "output": "docs/reference-html/extract-skeleton/resources-lowering-mvno-customer-acquisition-cost-cac-with-madgicx-in-meta-ads.json",
+      "counts": {
+        "elements": 1025,
+        "data_attr_elements": 84,
+        "animation_hooks": 4,
+        "inline_scripts": 30,
+        "inline_styles": 8,
+        "external_scripts": 14,
+        "external_styles": 0
+      }
+    },
+    {
+      "file": "resources-mvne-vs-mvna-vs-mvno-whats-the-difference-and-which-one-do-you-need.html",
+      "output": "docs/reference-html/extract-skeleton/resources-mvne-vs-mvna-vs-mvno-whats-the-difference-and-which-one-do-you-need.json",
+      "counts": {
+        "elements": 1124,
+        "data_attr_elements": 84,
+        "animation_hooks": 4,
+        "inline_scripts": 30,
+        "inline_styles": 8,
+        "external_scripts": 14,
+        "external_styles": 0
+      }
+    },
+    {
+      "file": "resources-mvno-customer-acquisition-strategies-growth-hacking-mobile-users.html",
+      "output": "docs/reference-html/extract-skeleton/resources-mvno-customer-acquisition-strategies-growth-hacking-mobile-users.json",
+      "counts": {
+        "elements": 959,
+        "data_attr_elements": 85,
+        "animation_hooks": 4,
+        "inline_scripts": 30,
+        "inline_styles": 8,
+        "external_scripts": 14,
+        "external_styles": 0
+      }
+    },
+    {
+      "file": "resources-mvno-mobile-virtual-network-operator-the-ultimate-guide-for-businesses.html",
+      "output": "docs/reference-html/extract-skeleton/resources-mvno-mobile-virtual-network-operator-the-ultimate-guide-for-businesses.json",
+      "counts": {
+        "elements": 1202,
+        "data_attr_elements": 85,
+        "animation_hooks": 4,
+        "inline_scripts": 30,
+        "inline_styles": 8,
+        "external_scripts": 14,
+        "external_styles": 0
+      }
+    },
+    {
+      "file": "resources-regulatory-developments-reshaping-mvnes-mvnos-mnos-key-trends-impacts.html",
+      "output": "docs/reference-html/extract-skeleton/resources-regulatory-developments-reshaping-mvnes-mvnos-mnos-key-trends-impacts.json",
+      "counts": {
+        "elements": 985,
+        "data_attr_elements": 85,
+        "animation_hooks": 4,
+        "inline_scripts": 30,
+        "inline_styles": 8,
+        "external_scripts": 14,
+        "external_styles": 0
+      }
+    },
+    {
+      "file": "resources-revolutionizing-telecom-with-next-gen-oss-bss-solutions.html",
+      "output": "docs/reference-html/extract-skeleton/resources-revolutionizing-telecom-with-next-gen-oss-bss-solutions.json",
+      "counts": {
+        "elements": 922,
+        "data_attr_elements": 84,
+        "animation_hooks": 4,
+        "inline_scripts": 30,
+        "inline_styles": 8,
+        "external_scripts": 14,
+        "external_styles": 0
+      }
+    },
+    {
+      "file": "resources-streamlining-esim-adoption-effortels-oss-bss-solutions-for-efficient-deployment.html",
+      "output": "docs/reference-html/extract-skeleton/resources-streamlining-esim-adoption-effortels-oss-bss-solutions-for-efficient-deployment.json",
+      "counts": {
+        "elements": 907,
+        "data_attr_elements": 85,
+        "animation_hooks": 4,
+        "inline_scripts": 30,
+        "inline_styles": 8,
+        "external_scripts": 14,
+        "external_styles": 0
+      }
+    },
+    {
+      "file": "resources-the-mvno-surge-a-decade-of-disrupting-telecoms-globally.html",
+      "output": "docs/reference-html/extract-skeleton/resources-the-mvno-surge-a-decade-of-disrupting-telecoms-globally.json",
+      "counts": {
+        "elements": 929,
+        "data_attr_elements": 84,
+        "animation_hooks": 4,
+        "inline_scripts": 30,
+        "inline_styles": 8,
+        "external_scripts": 14,
+        "external_styles": 0
+      }
+    },
+    {
+      "file": "resources-the-rise-of-iot-focused-mvnos-how-smart-connectivity-is-reshaping-industries.html",
+      "output": "docs/reference-html/extract-skeleton/resources-the-rise-of-iot-focused-mvnos-how-smart-connectivity-is-reshaping-industries.json",
+      "counts": {
+        "elements": 972,
+        "data_attr_elements": 84,
+        "animation_hooks": 4,
+        "inline_scripts": 30,
+        "inline_styles": 8,
+        "external_scripts": 14,
+        "external_styles": 0
+      }
+    },
+    {
+      "file": "resources-the-role-of-ai-and-automation-in-modernizing-oss-bss.html",
+      "output": "docs/reference-html/extract-skeleton/resources-the-role-of-ai-and-automation-in-modernizing-oss-bss.json",
+      "counts": {
+        "elements": 992,
+        "data_attr_elements": 85,
+        "animation_hooks": 4,
+        "inline_scripts": 30,
+        "inline_styles": 8,
+        "external_scripts": 14,
+        "external_styles": 0
+      }
+    },
+    {
+      "file": "resources-top-10-countries-to-launch-an-mvno-in-2025.html",
+      "output": "docs/reference-html/extract-skeleton/resources-top-10-countries-to-launch-an-mvno-in-2025.json",
+      "counts": {
+        "elements": 1128,
+        "data_attr_elements": 85,
+        "animation_hooks": 4,
+        "inline_scripts": 30,
+        "inline_styles": 8,
+        "external_scripts": 14,
+        "external_styles": 0
+      }
+    },
+    {
+      "file": "services.html",
+      "output": "docs/reference-html/extract-skeleton/services.json",
+      "counts": {
+        "elements": 903,
+        "data_attr_elements": 76,
+        "animation_hooks": 2,
+        "inline_scripts": 30,
+        "inline_styles": 8,
+        "external_scripts": 14,
+        "external_styles": 0
+      }
+    },
+    {
+      "file": "solutions-mno-mobile-network-operator.html",
+      "output": "docs/reference-html/extract-skeleton/solutions-mno-mobile-network-operator.json",
+      "counts": {
+        "elements": 1110,
+        "data_attr_elements": 86,
+        "animation_hooks": 7,
+        "inline_scripts": 30,
+        "inline_styles": 7,
+        "external_scripts": 14,
+        "external_styles": 0
+      }
+    },
+    {
+      "file": "solutions-mvno-launchpad.html",
+      "output": "docs/reference-html/extract-skeleton/solutions-mvno-launchpad.json",
+      "counts": {
+        "elements": 1191,
+        "data_attr_elements": 85,
+        "animation_hooks": 8,
+        "inline_scripts": 30,
+        "inline_styles": 8,
+        "external_scripts": 14,
+        "external_styles": 0
+      }
+    }
+  ]
+}

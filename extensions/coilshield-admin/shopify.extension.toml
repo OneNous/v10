@@ -1,0 +1,16 @@
+# Admin UI extension – block on product details page
+# https://shopify.dev/docs/apps/build/admin/actions-blocks/build-admin-block
+
+api_version = "2025-10"
+
+[[extensions]]
+name = "t:name"
+handle = "coilshield-admin"
+
+uid = "66ce2aaa-b6ff-406d-c614-101590bde03780f9408e"
+
+type = "ui_extension"
+
+[[extensions.targeting]]
+module = "./src/BlockExtension.js"
+target = "admin.product-details.block.render"

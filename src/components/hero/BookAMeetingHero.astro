@@ -1,0 +1,167 @@
+---
+import IconCard from "@components/shared/IconCard.astro";
+import { bookAMeetingBenefits } from "@data/bookAMeetingBenefits";
+---
+
+<section data-section="" id="" class="section no-pad-top">
+  <div color-mode="dark" class="padding-section">
+    <aside class="container-small">
+      <div data-hero="" class="grid-1-1 is-contact">
+        <div class="col-50 contact__unlock">
+          <div class="flex-section contact-desktop">
+            <div class="flex-gap-0-25">
+              <div class="subtitle opacity-30">(</div>
+              <div class="subtitle">contact us</div>
+              <div class="subtitle opacity-30">)</div>
+            </div>
+            <div class="flex-vertical flex-gap-1-5">
+              <h1 class="heading-style-h3 text-balance">
+                See How CoilShield Prevents Costly Coil Failures
+              </h1>
+              <p class="text-balance">
+                See how CoilShield's proven cathodic protection technology can
+                prevent costly coil failures and extend your HVAC equipment
+                life. Learn why prevention beats replacement—even when warranty
+                covers the part. Understand how the same technology protecting
+                ships and pipelines for 200 years now protects your comfort.
+                Schedule a personalized demo today.
+              </p>
+            </div>
+          </div>
+          <div class="flex-vertical flex-gap-4">
+            <div class="spacer-025"></div>
+            {
+              bookAMeetingBenefits.map((benefit) => (
+                <IconCard
+                  iconSrc={benefit.iconSrc}
+                  heading={benefit.heading}
+                  description={benefit.description}
+                  animate="fade-in-small"
+                  iconBgClass="bg-brand-bg2"
+                />
+              ))
+            }
+            <div class="hide-on-tablet"></div>
+            <div class="hide-on-tablet spacer-025"></div>
+          </div>
+        </div>
+
+        <div class="col-50 is-sticky is-contact">
+          <div class="h-h-spacer-8 hide-on-desktop"></div>
+          <div class="h-h-spacer-8 hide-on-desktop"></div>
+          <div class="flex-section hide-on-desktop">
+            <div class="flex-gap-0-25">
+              <div class="subtitle opacity-30">(</div>
+              <div class="subtitle">
+                CoilShield's Leading Protection Systems
+              </div>
+              <div class="subtitle opacity-30">)</div>
+            </div>
+            <div class="flex-vertical flex-gap-1-5">
+              <h2 class="heading-style-h3 text-balance">
+                Protect Your HVAC Investment with CoilShield
+              </h2>
+              <p class="text-balance">
+                Ready to extend your HVAC equipment life and reduce maintenance
+                costs? Whether you're managing a commercial facility, industrial
+                plant, or residential property, CoilShield is your trusted
+                partner for proven cathodic protection solutions.
+              </p>
+            </div>
+          </div>
+          <div color-mode="grey" class="talent__outter">
+            <div class="contact__form-wrapper">
+              <div color-mode="dark" class="tabs-wrap is-contact">
+                <div class="tab__single">
+                  <a
+                    data-tab-link="contact"
+                    href="/contact"
+                    class="tab__link-single w-inline-block"
+                  >
+                    <div class="button__text is-borderless">Contact us</div>
+                    <div class="tab__active-bg-wrap">
+                      <div class="tab__active-bg is-contact"></div>
+                    </div>
+                  </a>
+                </div>
+                <div class="tab__single">
+                  <a
+                    data-tab-link="contact"
+                    href="/contact"
+                    aria-current="page"
+                    class="tab__link-single w-inline-block w--current"
+                  >
+                    <div class="button__text is-borderless">Contact us</div>
+                    <div class="tab__active-bg-wrap">
+                      <div class="tab__active-bg is-contact"></div>
+                    </div>
+                  </a>
+                </div>
+              </div>
+              <div no-cursor="true" data-swap="contact" class="demo_wrap">
+                <div
+                  data-form="calendly"
+                  data-target="form-container"
+                  class="demo_wrap"
+                >
+                  <div class="calendly_form w-embed w-script"></div>
+                  <div class="callendly__loader">
+                    <div class="code-embed w-embed">
+                      <style>
+                        .loader {
+                          width: 36px;
+                          height: 36px;
+                          display: block;
+                          margin: 15px auto;
+                          position: relative;
+                          color: #fff;
+                          box-sizing: border-box;
+                          animation: rotation 1s linear infinite;
+                        }
+                        .loader::after,
+                        .loader::before {
+                          content: "";
+                          box-sizing: border-box;
+                          position: absolute;
+                          width: 18px;
+                          height: 18px;
+                          top: 50%;
+                          left: 50%;
+                          transform: scale(0.5) translate(0, 0);
+                          background-color: #d5e1e7;
+                          border-radius: 50%;
+                          animation: animloader 2s infinite ease-in-out;
+                        }
+                        .loader::before {
+                          background-color: #66e8fa;
+                          transform: scale(0.5) translate(-48px, -48px);
+                        }
+
+                        @keyframes rotation {
+                          0% {
+                            transform: rotate(0deg);
+                          }
+                          100% {
+                            transform: rotate(360deg);
+                          }
+                        }
+                        @keyframes animloader {
+                          50% {
+                            transform: scale(1) translate(-50%, -50%);
+                          }
+                        }
+                      </style>
+                      <span class="loader"></span>
+                    </div>
+                    <div class="loading__text">Callendly is loading...</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="h-h-spacer-4"></div>
+    </aside>
+  </div>
+</section>

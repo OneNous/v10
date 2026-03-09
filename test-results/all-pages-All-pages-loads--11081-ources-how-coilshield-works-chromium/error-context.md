@@ -1,0 +1,272 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+    - generic [ref=e2]:
+        - banner:
+            - navigation "Main navigation":
+                - generic [ref=e4]:
+                    - link "CoilShield logo CoilShield" [ref=e5]:
+                        - /url: /
+                        - generic [ref=e6]:
+                            - img "CoilShield logo" [ref=e7]
+                            - generic [ref=e11]: CoilShield
+                    - generic [ref=e12]:
+                        - button "How It Works" [ref=e13]:
+                            - generic [ref=e14]: How It Works
+                            - img [ref=e16]
+                        - button "Products" [ref=e18]:
+                            - generic [ref=e19]: Products
+                            - img [ref=e21]
+                        - button "resources" [ref=e23]:
+                            - generic [ref=e24]: resources
+                            - img [ref=e26]
+                        - link "Shop" [ref=e28]:
+                            - /url: https://shop.coil-shield.com/collections/all
+                            - generic [ref=e29]: Shop
+                    - generic [ref=e30]:
+                        - link "Shopping cart" [ref=e31]:
+                            - /url: https://shop.coil-shield.com/cart
+                            - img [ref=e32]
+                        - link "Account" [ref=e34]:
+                            - /url: https://shop.coil-shield.com/account
+                            - img [ref=e35]
+                - generic [ref=e39]:
+                    - link "Return to top" [ref=e40]:
+                        - /url: "#"
+                        - img [ref=e42]
+                    - button "How It Works" [ref=e44]:
+                        - generic [ref=e45]: How It Works
+                        - img [ref=e47]
+                    - button "Products" [ref=e49]:
+                        - generic [ref=e50]: Products
+                        - img [ref=e52]
+                    - button "resources" [ref=e54]:
+                        - generic [ref=e55]: resources
+                        - img [ref=e57]
+                    - link "Shop" [ref=e59]:
+                        - /url: https://shop.coil-shield.com/collections/all
+                        - generic [ref=e60]: Shop
+        - main [ref=e62]:
+            - complementary [ref=e67]:
+                - generic [ref=e68]:
+                    - generic [ref=e69]:
+                        - link "blog" [ref=e72]:
+                            - /url: /categories/blog
+                            - generic [ref=e73]: blog
+                            - img [ref=e75]:
+                                - img [ref=e76]
+                            - img [ref=e79]:
+                                - img [ref=e80]
+                        - generic [ref=e82]:
+                            - button "Share icons" [ref=e83]:
+                                - generic "Share in X" [ref=e84]:
+                                    - img [ref=e86]
+                                - generic "Share in Likedin" [ref=e88]:
+                                    - img [ref=e90]
+                                - generic "Share in Facebook" [ref=e93]:
+                                    - img [ref=e95]
+                                - generic [ref=e100]:
+                                    - img [ref=e102]
+                                    - img [ref=e109]
+                            - button "Copy URL" [ref=e112]:
+                                - generic [ref=e115]:
+                                    - img [ref=e117]
+                                    - img [ref=e122]
+                    - 'heading "How CoilShield Works: Installation and Protection Mechanism Explained" [level=1] [ref=e127]'
+                    - generic [ref=e129]:
+                        - generic [ref=e130]:
+                            - generic [ref=e131]: "9"
+                            - generic [ref=e132]: min read
+                        - generic [ref=e133]: /
+                        - generic [ref=e134]: February 9, 2025
+            - complementary [ref=e145]:
+                - generic [ref=e147]:
+                    - generic [ref=e149]:
+                        - heading "The Installation Point" [level=2] [ref=e150]
+                        - paragraph [ref=e151]:
+                            - text: CoilShield installs on the
+                            - strong [ref=e152]: suction line
+                            - text: "—the large copper pipe that carries cold refrigerant vapor from your evaporator coil back to the outdoor unit. This line is:"
+                        - list [ref=e153]:
+                            - listitem [ref=e154]: Accessible without disassembling the air handler
+                            - listitem [ref=e155]: In direct metallic contact with the coil
+                            - listitem [ref=e156]: Cold and wet during operation (covered in condensation)
+                        - paragraph [ref=e157]: Installation is straightforward for any qualified HVAC technician—no system modifications, no refrigerant handling, no electrical work (for sacrificial systems).
+                        - 'heading "Sacrificial Anode System: How It Works" [level=2] [ref=e158]'
+                        - paragraph [ref=e159]: "Our economical passive protection system works automatically with no power required:"
+                        - list [ref=e160]:
+                            - listitem [ref=e161]:
+                                - strong [ref=e162]: Magnesium anode clamps directly to the suction line
+                            - listitem [ref=e163]: When the system operates, condensation forms on both the anode and the coil
+                            - listitem [ref=e164]: The condensate acts as an electrolyte, completing the galvanic circuit
+                            - listitem [ref=e165]: Magnesium's high driving voltage (-1.6V) forces protective current through the system
+                            - listitem [ref=e166]: The coil becomes cathodic (protected); the anode becomes anodic (sacrificial)
+                            - listitem [ref=e167]: Corrosion attacks the replaceable anode instead of your irreplaceable coil
+                        - paragraph [ref=e168]: No power required. No maintenance except eventual anode replacement. The same technology that's protected ships for 200 years.
+                        - 'heading "ICCP System: Professional Active Protection" [level=2] [ref=e169]'
+                        - paragraph [ref=e170]: "For larger systems or more aggressive environments, our Impressed Current Cathodic Protection (ICCP) system provides precise, adjustable protection:"
+                        - list [ref=e171]:
+                            - listitem [ref=e172]:
+                                - strong [ref=e173]: Inert titanium anode connects to the refrigerant system
+                            - listitem [ref=e174]: Controller monitors protection levels via reference electrode
+                            - listitem [ref=e175]: Precisely regulated DC current maintains optimal protection
+                            - listitem [ref=e176]: Adjustable for varying conditions and larger systems
+                        - paragraph [ref=e177]: Ideal for commercial, industrial, aggressive environments.
+                        - heading "Self-Regulating Protection" [level=2] [ref=e178]
+                        - paragraph [ref=e179]: "Here's the elegant part: CoilShield's protection activates automatically when the coil is wet—which is exactly when corrosion occurs."
+                        - list [ref=e180]:
+                            - listitem [ref=e181]:
+                                - strong [ref=e182]: Dry coil
+                                - text: = no electrolyte = no corrosion = protection not needed
+                            - listitem [ref=e183]:
+                                - strong [ref=e184]: Wet coil
+                                - text: = electrolyte present = corrosion possible = protection active
+                        - paragraph [ref=e185]: The system is inherently self-regulating. Protection scales with need.
+                        - heading "Universal Compatibility" [level=2] [ref=e186]
+                        - paragraph [ref=e187]: Works with all coil types and HVAC systems from residential to commercial applications. Compatible with aluminum, copper, and mixed-metal coils. No system modifications required.
+                        - heading "10+ Year Protection" [level=2] [ref=e188]
+                        - paragraph [ref=e189]: Long-lasting protection that extends coil life well beyond typical replacement cycles. The same technology protecting trillions of dollars of infrastructure worldwide.
+                        - paragraph [ref=e190]:
+                            - strong [ref=e191]: Prevention beats replacement. Every single time.
+                        - paragraph [ref=e192]:
+                            - strong [ref=e193]: Learn more about CoilShield protection systems today.
+                        - generic [ref=e194]:
+                            - paragraph [ref=e195]: Was this helpful?
+                            - generic [ref=e196]:
+                                - button "Yes" [ref=e197]
+                                - button "No" [ref=e198]
+                    - generic [ref=e200]:
+                        - generic [ref=e201]:
+                            - generic [ref=e202]: in this article
+                            - generic [ref=e203]:
+                                - generic [ref=e204]: "00"
+                                - generic [ref=e205]: "%"
+                        - generic [ref=e208]:
+                            - link "The Installation Point" [ref=e210]:
+                                - /url: "#the-installation-point"
+                            - 'link "Sacrificial Anode System: How It Works" [ref=e212]':
+                                - /url: "#sacrificial-anode-system:-how-it-works"
+                            - 'link "ICCP System: Professional Active Protection" [ref=e214]':
+                                - /url: "#iccp-system:-professional-active-protection"
+                            - link "Self-Regulating Protection" [ref=e216]:
+                                - /url: "#self-regulating-protection"
+                            - link "Universal Compatibility" [ref=e218]:
+                                - /url: "#universal-compatibility"
+                            - link "10+ Year Protection" [ref=e220]:
+                                - /url: "#10+-year-protection"
+                        - generic [ref=e223]:
+                            - generic [ref=e224]: share
+                            - generic [ref=e225]:
+                                - generic [ref=e226]:
+                                    - generic "Share in X" [ref=e227]:
+                                        - img [ref=e229]
+                                    - generic "Share in Linkedin" [ref=e231]:
+                                        - img [ref=e233]
+                                    - generic "Share in Facebook" [ref=e236]:
+                                        - img [ref=e238]
+                                    - button "Share buttons" [ref=e241]:
+                                        - generic [ref=e243]:
+                                            - img [ref=e245]
+                                            - img [ref=e252]
+                                - button "Copy URL" [ref=e255]:
+                                    - generic [ref=e258]:
+                                        - img [ref=e260]
+                                        - img [ref=e265]
+            - contentinfo [ref=e269]:
+                - generic [ref=e270]:
+                    - generic [ref=e274]:
+                        - generic:
+                            - heading [level=2]
+                    - generic [ref=e276]:
+                        - generic [ref=e277]:
+                            - generic [ref=e278]: How It Works
+                            - generic [ref=e279]:
+                                - link "Overview" [ref=e281]:
+                                    - /url: /products/ems
+                                - link "Coil Failure Modes" [ref=e283]:
+                                    - /url: /products/ems/customer-management
+                                - link "Protection Principles" [ref=e285]:
+                                    - /url: /products/ems/product-resource-management
+                                - link "Installation Guide" [ref=e287]:
+                                    - /url: /products/ems/real-time-service-management-control
+                                - link "Technical Specs" [ref=e289]:
+                                    - /url: /products/ems/third-party-integration
+                                - link "Maintenance & Care" [ref=e291]:
+                                    - /url: /products/ems/maintenance
+                        - generic [ref=e292]:
+                            - generic [ref=e293]: Products
+                            - generic [ref=e294]:
+                                - link "Sacrificial Anode" [ref=e296]:
+                                    - /url: /solutions/sacrificial-anode
+                                - link "ICCP Device" [ref=e298]:
+                                    - /url: /solutions/iccp-device
+                                - link "Shop" [ref=e300]:
+                                    - /url: https://shop.coil-shield.com/collections/all
+                        - generic [ref=e301]:
+                            - generic [ref=e302]: Resources
+                            - generic [ref=e303]:
+                                - link "Blog" [ref=e305]:
+                                    - /url: /categories/blog
+                                - link "Reviews" [ref=e307]:
+                                    - /url: /case-studies
+                                - link "FAQ" [ref=e309]:
+                                    - /url: /faq
+                                - link "Newsletter" [ref=e311]:
+                                    - /url: https://shop.coil-shield.com/contact
+                        - generic [ref=e312]:
+                            - generic [ref=e313]: Company
+                            - generic [ref=e314]:
+                                - link "About" [ref=e316]:
+                                    - /url: /about
+                                - link "Contact" [ref=e318]:
+                                    - /url: /contact
+                        - generic [ref=e319]:
+                            - generic [ref=e320]: Legal
+                            - generic [ref=e321]:
+                                - link "Cookie policy" [ref=e323]:
+                                    - /url: /legal/cookie-policy
+                                - link "Privacy policy" [ref=e325]:
+                                    - /url: /legal/privacy-policy
+                                - link "Terms of use" [ref=e327]:
+                                    - /url: /legal/terms-of-use
+                                - link "Sitemap" [ref=e329]:
+                                    - /url: /sitemap
+                    - complementary [ref=e331]:
+                        - generic [ref=e332]:
+                            - generic [ref=e333]:
+                                - heading "Protect Your HVAC Investment." [level=2] [ref=e336]
+                                - generic [ref=e340]:
+                                    - link "CoilShield on X" [ref=e341]:
+                                        - /url: https://x.com/CoilShield
+                                        - img [ref=e343]
+                                    - link "CoilShield on LinkedIn" [ref=e345]:
+                                        - /url: https://www.linkedin.com/company/coilshield/posts/?feedView=all
+                                        - img [ref=e347]
+                                    - link "CoilShield on Facebook" [ref=e350]:
+                                        - /url: https://www.facebook.com/CoilShield
+                                        - img [ref=e352]
+                            - generic [ref=e356]:
+                                - link "CoilShield home" [ref=e357]:
+                                    - /url: /
+                                - link "Design & Dev by Onion" [ref=e358]:
+                                    - /url: https://www.onioncreative.studio/
+    - generic:
+        - paragraph: This is text
+    - text: "* *"
+    - generic [ref=e362]:
+        - button "Menu" [ref=e363]:
+            - img [ref=e365]
+            - generic: Menu
+        - button "Inspect" [ref=e369]:
+            - img [ref=e371]
+            - generic: Inspect
+        - button "Audit" [ref=e373]:
+            - generic [ref=e374]:
+                - img [ref=e375]
+                - img [ref=e378]
+            - generic: Audit
+        - button "Settings" [ref=e381]:
+            - img [ref=e383]
+            - generic: Settings
+```

@@ -1,0 +1,433 @@
+---
+/**
+ * ShopSegmentTabs – Pill / segment-control tabbed layout for the shop page
+ *
+ * Renders a compact hero with a pill-style tab bar (Residential, Commercial,
+ * Industrial, Ductless). One panel visible at a time; each panel shows a
+ * segment heading, description, and the product card for that segment.
+ *
+ * Reads optional ?segment= query param to set the initial tab.
+ * Updates history.replaceState on tab change so refresh / share keeps the
+ * same segment.
+ */
+import type { SegmentConfig } from "@config/segments";
+
+interface SegmentProduct {
+  id: string;
+  name: string;
+  description: string;
+  price: string;
+  compareAtPrice?: string;
+  imageUrl: string;
+  href: string;
+  features: string[];
+  badge?: string;
+  availableForSale?: boolean;
+  variants?: Array<{
+    id: string;
+    title: string;
+    price: string;
+    availableForSale: boolean;
+    size?: string;
+    href?: string;
+  }>;
+  shopifyId?: string;
+  shopifyHandle?: string;
+}
+
+export interface Segment {
+  config: SegmentConfig;
+  products: SegmentProduct[];
+}
+
+interface Props {
+  segments: Segment[];
+  useShopifyProducts?: boolean;
+}
+
+const { segments } = Astro.props;
+
+const initialSegment =
+  Astro.url.searchParams.get("segment") ?? segments[0]?.config.id ?? "";
+
+const hasValidInitial = segments.some(
+  (s: Segment) => s.config.id === initialSegment,
+);
+
+type SegmentWithState = Segment & { isSelected: boolean };
+
+// Pre-compute with isSelected so the template doesn't need implicit any callbacks
+const segmentsWithState: SegmentWithState[] = segments.map(
+  (seg: Segment, i: number) => ({
+    ...seg,
+    isSelected:
+      seg.config.id === initialSegment || (!hasValidInitial && i === 0),
+  }),
+);
+---
+
+<section class="shop-tabs-section" data-shop-tabs>
+  <div color-mode="dark" class="padding-section">
+    <div class="shop-tabs__hero">
+      <h1 class="heading-style-h2 shop-tabs__headline">
+        The right protection for your system
+      </h1>
+      <p class="p-body shop-tabs__subhead">
+        Choose your application to find the ideal CoilShield solution.
+      </p>
+    </div>
+
+    <!-- Tab list (pill / segment control) -->
+    <div class="shop-tabs__bar" role="tablist" aria-label="Product segments">
+      {
+        segmentsWithState.map((seg: SegmentWithState) => (
+          <button
+            type="button"
+            role="tab"
+            id={`tab-${seg.config.id}`}
+            aria-selected={seg.isSelected ? "true" : "false"}
+            aria-controls={`panel-${seg.config.id}`}
+            tabindex={seg.isSelected ? 0 : -1}
+            class:list={[
+              "shop-tabs__tab",
+              { "shop-tabs__tab--active": seg.isSelected },
+            ]}
+            data-segment={seg.config.id}
+          >
+            {seg.config.label}
+          </button>
+        ))
+      }
+    </div>
+
+    <!-- Tab panels -->
+    {
+      segmentsWithState.map((seg: SegmentWithState) => (
+        <div
+          role="tabpanel"
+          id={`panel-${seg.config.id}`}
+          aria-labelledby={`tab-${seg.config.id}`}
+          class:list={[
+            "shop-tabs__panel",
+            { "shop-tabs__panel--hidden": !seg.isSelected },
+          ]}
+          tabindex={0}
+        >
+          <div class="shop-tabs__panel-header">
+            <h2 class="heading-style-h3 shop-tabs__panel-title">
+              {seg.config.label}
+            </h2>
+            <p class="p-body shop-tabs__panel-desc">{seg.config.description}</p>
+          </div>
+          <div class="shop-tabs__grid">
+            {seg.products.map((product: SegmentProduct) => (
+              <a href={product.href} class="shop-tabs__card">
+                {product.imageUrl && (
+                  <img
+                    src={product.imageUrl}
+                    alt=""
+                    width="320"
+                    height="320"
+                    class="shop-tabs__card-img"
+                    loading="lazy"
+                  />
+                )}
+                <div class="shop-tabs__card-body">
+                  {product.badge && (
+                    <span class="shop-tabs__card-badge">{product.badge}</span>
+                  )}
+                  <h3 class="shop-tabs__card-title">{product.name}</h3>
+                  <p class="shop-tabs__card-desc">{product.description}</p>
+                  <p class="shop-tabs__card-price">
+                    {product.compareAtPrice && (
+                      <span class="shop-tabs__card-compare">
+                        {product.compareAtPrice}
+                      </span>
+                    )}
+                    {product.price}
+                  </p>
+                </div>
+              </a>
+            ))}
+          </div>
+        </div>
+      ))
+    }
+  </div>
+</section>
+
+<style>
+  /* ======================================
+     Hero
+     ====================================== */
+  .shop-tabs__hero {
+    text-align: center;
+    max-width: 42rem;
+    margin: 0 auto 2.5rem;
+    padding-top: 2rem;
+  }
+
+  .shop-tabs__headline {
+    margin: 0 0 0.5rem;
+  }
+
+  .shop-tabs__subhead {
+    margin: 0;
+    opacity: 0.8;
+    max-width: 32rem;
+    margin-inline: auto;
+  }
+
+  /* ======================================
+     Tab bar  (pill / segment control)
+     ====================================== */
+  .shop-tabs__bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    justify-content: center;
+    margin: 0 auto 2.5rem;
+    max-width: 42rem;
+  }
+
+  .shop-tabs__tab {
+    position: relative;
+    appearance: none;
+    border: 1px solid var(--swatch--n-600, #5f6f77);
+    border-radius: 9999px;
+    background: var(--swatch--n-100, #f5fcff);
+    color: var(--swatch--n-800, #22282a);
+    font-family: inherit;
+    font-size: 0.9375rem;
+    font-weight: 600;
+    padding: 0.625rem 1.5rem;
+    min-height: 44px;
+    cursor: pointer;
+    transition:
+      background 0.2s ease,
+      border-color 0.2s ease,
+      color 0.2s ease,
+      box-shadow 0.2s ease;
+    white-space: nowrap;
+    user-select: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .shop-tabs__tab:hover:not(.shop-tabs__tab--active) {
+    background: var(--swatch--n-200, #e4edf1);
+    border-color: var(--swatch--n-500, #92a6b0);
+  }
+
+  .shop-tabs__tab--active {
+    background: var(--swatch--a-500, #68d4e3);
+    border-color: var(--swatch--a-500, #68d4e3);
+    color: var(--swatch--n-900, #171818);
+  }
+
+  .shop-tabs__tab:focus-visible {
+    outline: 2px solid var(--swatch--a-400, #66e8fa);
+    outline-offset: 2px;
+  }
+
+  /* ======================================
+     Tab panels
+     ====================================== */
+  .shop-tabs__panel {
+    animation: panel-fade-in 0.25s ease;
+  }
+
+  .shop-tabs__panel--hidden {
+    display: none;
+  }
+
+  @keyframes panel-fade-in {
+    from {
+      opacity: 0;
+      transform: translateY(6px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .shop-tabs__panel-header {
+    max-width: 36rem;
+    margin: 0 auto 2rem;
+    text-align: center;
+  }
+
+  .shop-tabs__panel-title {
+    margin: 0 0 0.5rem;
+  }
+
+  .shop-tabs__panel-desc {
+    margin: 0;
+    opacity: 0.8;
+  }
+
+  /* ======================================
+     Product grid inside each panel
+     ====================================== */
+  .shop-tabs__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr));
+    gap: 1.5rem;
+    max-width: var(--page-width, 1200px);
+    margin: 0 auto;
+    padding: 0 var(--page-margin, 20px);
+  }
+
+  .shop-tabs__card {
+    display: block;
+    border: 1px solid var(--swatch--n-600, #5f6f77);
+    border-radius: 8px;
+    overflow: hidden;
+    text-decoration: none;
+    color: inherit;
+    transition:
+      border-color 0.2s ease,
+      box-shadow 0.2s ease;
+  }
+  .shop-tabs__card:hover {
+    border-color: var(--swatch--a-400, #66e8fa);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  }
+  .shop-tabs__card-img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1;
+    object-fit: cover;
+  }
+  .shop-tabs__card-body {
+    padding: 1rem;
+  }
+  .shop-tabs__card-badge {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 0.25rem 0.5rem;
+    border-radius: 4px;
+    background: var(--swatch--a-100, #e6f9fc);
+    color: var(--swatch--a-800, #0d3d42);
+    margin-bottom: 0.5rem;
+  }
+  .shop-tabs__card-title {
+    margin: 0 0 0.25rem;
+    font-size: 1.125rem;
+    font-weight: 600;
+  }
+  .shop-tabs__card-desc {
+    margin: 0 0 0.5rem;
+    font-size: 0.875rem;
+    opacity: 0.85;
+  }
+  .shop-tabs__card-price {
+    margin: 0;
+    font-weight: 600;
+  }
+  .shop-tabs__card-compare {
+    text-decoration: line-through;
+    opacity: 0.7;
+    margin-right: 0.5rem;
+  }
+
+  /* ======================================
+     Responsive
+     ====================================== */
+  @media (max-width: 640px) {
+    .shop-tabs__bar {
+      flex-direction: column;
+      align-items: stretch;
+    }
+
+    .shop-tabs__tab {
+      text-align: center;
+    }
+
+    .shop-tabs__hero {
+      padding-top: 1.5rem;
+    }
+  }
+</style>
+
+<script>
+  function initSegmentTabs() {
+    const container = document.querySelector<HTMLElement>("[data-shop-tabs]");
+    if (!container) return;
+
+    const tabs = container.querySelectorAll<HTMLButtonElement>('[role="tab"]');
+    const panels = container.querySelectorAll<HTMLElement>('[role="tabpanel"]');
+
+    if (tabs.length === 0) return;
+
+    function activateTab(tab: HTMLButtonElement) {
+      const segmentId = tab.getAttribute("data-segment");
+      if (!segmentId) return;
+
+      // Deactivate all
+      tabs.forEach((t) => {
+        t.setAttribute("aria-selected", "false");
+        t.classList.remove("shop-tabs__tab--active");
+        t.tabIndex = -1;
+      });
+
+      // Hide all panels
+      panels.forEach((p) => p.classList.add("shop-tabs__panel--hidden"));
+
+      // Activate clicked tab
+      tab.setAttribute("aria-selected", "true");
+      tab.classList.add("shop-tabs__tab--active");
+      tab.tabIndex = 0;
+
+      // Show corresponding panel
+      const panel = container!.querySelector<HTMLElement>(
+        `#panel-${segmentId}`,
+      );
+      if (panel) {
+        panel.classList.remove("shop-tabs__panel--hidden");
+      }
+
+      // Update URL without navigation
+      const url = new URL(window.location.href);
+      url.searchParams.set("segment", segmentId);
+      history.replaceState(null, "", url.toString());
+    }
+
+    // Click handler
+    tabs.forEach((tab) => {
+      tab.addEventListener("click", () => activateTab(tab));
+    });
+
+    // Keyboard navigation (arrow keys between tabs)
+    tabs.forEach((tab) => {
+      tab.addEventListener("keydown", (e: KeyboardEvent) => {
+        const tabArray = Array.from(tabs);
+        const index = tabArray.indexOf(tab);
+        let next: HTMLButtonElement | undefined;
+
+        if (e.key === "ArrowRight" || e.key === "ArrowDown") {
+          e.preventDefault();
+          next = tabArray[(index + 1) % tabArray.length];
+        } else if (e.key === "ArrowLeft" || e.key === "ArrowUp") {
+          e.preventDefault();
+          next = tabArray[(index - 1 + tabArray.length) % tabArray.length];
+        } else if (e.key === "Home") {
+          e.preventDefault();
+          next = tabArray[0];
+        } else if (e.key === "End") {
+          e.preventDefault();
+          next = tabArray[tabArray.length - 1];
+        }
+
+        if (next) {
+          next.focus();
+          activateTab(next);
+        }
+      });
+    });
+  }
+
+  document.addEventListener("DOMContentLoaded", initSegmentTabs);
+  document.addEventListener("astro:page-load", initSegmentTabs);
+</script>

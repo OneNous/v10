@@ -1,0 +1,303 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+    - generic [ref=e2]:
+        - banner:
+            - navigation "Main navigation":
+                - generic [ref=e4]:
+                    - link "CoilShield logo CoilShield" [ref=e5]:
+                        - /url: /
+                        - generic [ref=e6]:
+                            - img "CoilShield logo" [ref=e7]
+                            - generic [ref=e11]: CoilShield
+                    - generic [ref=e12]:
+                        - button "How It Works" [ref=e13]:
+                            - generic [ref=e14]: How It Works
+                            - img [ref=e16]
+                        - button "Products" [ref=e18]:
+                            - generic [ref=e19]: Products
+                            - img [ref=e21]
+                        - button "resources" [ref=e23]:
+                            - generic [ref=e24]: resources
+                            - img [ref=e26]
+                        - link "Shop" [ref=e28]:
+                            - /url: https://shop.coil-shield.com/collections/all
+                            - generic [ref=e29]: Shop
+                    - generic [ref=e30]:
+                        - link "Shopping cart" [ref=e31]:
+                            - /url: https://shop.coil-shield.com/cart
+                            - img [ref=e32]
+                        - link "Account" [ref=e34]:
+                            - /url: https://shop.coil-shield.com/account
+                            - img [ref=e35]
+                - generic [ref=e39]:
+                    - link "Return to top" [ref=e40]:
+                        - /url: "#"
+                        - img [ref=e42]
+                    - button "How It Works" [ref=e44]:
+                        - generic [ref=e45]: How It Works
+                        - img [ref=e47]
+                    - button "Products" [ref=e49]:
+                        - generic [ref=e50]: Products
+                        - img [ref=e52]
+                    - button "resources" [ref=e54]:
+                        - generic [ref=e55]: resources
+                        - img [ref=e57]
+                    - link "Shop" [ref=e59]:
+                        - /url: https://shop.coil-shield.com/collections/all
+                        - generic [ref=e60]: Shop
+        - main [ref=e62]:
+            - complementary [ref=e67]:
+                - generic [ref=e68]:
+                    - generic [ref=e69]:
+                        - link "blog" [ref=e72]:
+                            - /url: /categories/blog
+                            - generic [ref=e73]: blog
+                            - img [ref=e75]:
+                                - img [ref=e76]
+                            - img [ref=e79]:
+                                - img [ref=e80]
+                        - generic [ref=e82]:
+                            - button "Share icons" [ref=e83]:
+                                - generic "Share in X" [ref=e84]:
+                                    - img [ref=e86]
+                                - generic "Share in Likedin" [ref=e88]:
+                                    - img [ref=e90]
+                                - generic "Share in Facebook" [ref=e93]:
+                                    - img [ref=e95]
+                                - generic [ref=e100]:
+                                    - img [ref=e102]
+                                    - img [ref=e109]
+                            - button "Copy URL" [ref=e112]:
+                                - generic [ref=e115]:
+                                    - img [ref=e117]
+                                    - img [ref=e122]
+                    - 'heading "When Comfort Becomes Survival: The Real Cost of HVAC Failure" [level=1] [ref=e127]'
+                    - generic [ref=e129]:
+                        - generic [ref=e130]:
+                            - generic [ref=e131]: "8"
+                            - generic [ref=e132]: min read
+                        - generic [ref=e133]: /
+                        - generic [ref=e134]: January 14, 2025
+            - complementary [ref=e145]:
+                - generic [ref=e147]:
+                    - generic [ref=e149]:
+                        - heading "When Your AC Dies in August" [level=2] [ref=e150]
+                        - paragraph [ref=e151]: It's 3 PM on an August afternoon in Houston. The outdoor temperature reads 98°F. The humidity is 78%. Inside your home, the thermostat says 82°F—and climbing.
+                        - paragraph [ref=e152]: Your air conditioner died this morning.
+                        - paragraph [ref=e153]:
+                            - text: 'If you''ve never experienced this, let me paint the picture: 82 degrees at 70% humidity isn''t just "uncomfortable." It''s'
+                            - strong [ref=e154]: oppressive
+                            - text: . The air feels thick, heavy—like trying to breathe through a wet blanket. Sweat beads on your skin and doesn't evaporate because the air is already saturated. Your clothes stick to you. Your sheets stick to you. Sleep becomes impossible. Concentration becomes impossible. Your body is working overtime just to maintain its core temperature, and it's losing the battle.
+                        - heading "This Isn't Discomfort—It's Dangerous" [level=2] [ref=e155]
+                        - paragraph [ref=e156]:
+                            - text: For the elderly, for infants, for anyone with respiratory conditions—this isn't discomfort. It's
+                            - strong [ref=e157]: dangerous
+                            - text: . Every year, extreme heat kills more Americans than hurricanes, tornadoes, and floods combined. And it doesn't require triple-digit temperatures. It just requires humidity, inadequate cooling, and time.
+                        - paragraph [ref=e158]:
+                            - text: Your HVAC system isn't a luxury. It's the
+                            - strong [ref=e159]: mechanical heart of your home's livability
+                            - text: . And at the center of that system—doing the actual work of pulling heat and moisture from your air—is the evaporator coil.
+                        - paragraph [ref=e160]: When that coil fails, everything fails.
+                        - heading "The Real-World Timeline of Coil Failure" [level=2] [ref=e161]
+                        - paragraph [ref=e162]: 'Here''s what a "covered" warranty claim actually looks like in July:'
+                        - list [ref=e163]:
+                            - listitem [ref=e164]:
+                                - strong [ref=e165]: "Day 1 (Saturday):"
+                                - text: AC stops cooling. You notice the house is 80°F and climbing.
+                            - listitem [ref=e166]:
+                                - strong [ref=e167]: "Day 2 (Sunday):"
+                                - text: You suffer through a miserable night. Emergency service would be $300+ just for the diagnostic.
+                            - listitem [ref=e168]:
+                                - strong [ref=e169]: "Day 3 (Monday):"
+                                - text: "You call your HVAC company. Earliest available appointment: Thursday."
+                            - listitem [ref=e170]:
+                                - strong [ref=e171]: "Days 3-5:"
+                                - text: You live in your house at 85°F and 70% humidity. You can't sleep. You can't think. Your kids are cranky. Your pets are panting. Your elderly parent is at risk.
+                            - listitem [ref=e172]:
+                                - strong [ref=e173]: "Day 5 (Thursday):"
+                                - text: "Technician diagnoses a coil leak. Needs to order the part. Lead time: 3-7 business days. Oh, and they need to get warranty authorization first."
+                            - listitem [ref=e174]:
+                                - strong [ref=e175]: "Days 6-12:"
+                                - text: You wait. Still no AC. Maybe you bought a portable unit for $400 that sort of helps one room.
+                            - listitem [ref=e176]:
+                                - strong [ref=e177]: "Day 13:"
+                                - text: Part arrives. Technician scheduled for... next Tuesday.
+                            - listitem [ref=e178]:
+                                - strong [ref=e179]: "Day 16 (Tuesday):"
+                                - text: Coil replaced. System recharged. You write a check for $1,100 covering labor and refrigerant.
+                        - paragraph [ref=e180]:
+                            - strong [ref=e181]: "Total elapsed time without AC: 16 days"
+                            - strong [ref=e182]: 'Total cost despite "warranty coverage": $1,100+'
+                            - strong [ref=e183]: "Total misery: Immeasurable"
+                        - heading "The Cost Isn't Just Dollars—It's Days" [level=2] [ref=e184]
+                        - paragraph [ref=e185]: Yes, $1,000-2,000 out of pocket hurts. But most families can absorb that hit if they have to.
+                        - paragraph [ref=e186]:
+                            - text: What they can't absorb is
+                            - strong [ref=e187]: two weeks without air conditioning in the middle of summer
+                            - text: .
+                        - paragraph [ref=e188]: "Have you ever tried to:"
+                        - list [ref=e189]:
+                            - listitem [ref=e190]:
+                                - strong [ref=e191]: Sleep
+                                - text: when your bedroom is 84°F and humid? You don't sleep. You lie there in a pool of your own sweat, drifting in and out of heat-induced delirium, waking up more exhausted than when you went to bed.
+                            - listitem [ref=e192]:
+                                - strong [ref=e193]: Work from home
+                                - text: when your office is your living room and your living room is 86°F? Your laptop is overheating. You're overheating. Your productivity drops to zero.
+                            - listitem [ref=e194]:
+                                - strong [ref=e195]: Keep your kids comfortable
+                                - text: when the playroom feels like a sauna? They're irritable, they're not sleeping, they're miserable—and they're letting you know about it constantly.
+                            - listitem [ref=e196]:
+                                - strong [ref=e197]: Care for elderly parents
+                                - text: when the house is dangerously hot? Heat stroke kills. It's not theoretical. Every summer, people die in homes without adequate cooling.
+                        - heading "Prevention Beats Replacement" [level=2] [ref=e198]
+                        - paragraph [ref=e199]:
+                            - text: This is the real cost of coil failure. Not the invoice. The
+                            - strong [ref=e200]: experience
+                            - text: .
+                        - paragraph [ref=e201]:
+                            - text: "And here's the thing about that experience:"
+                            - strong [ref=e202]: it's 100% preventable
+                            - text: .
+                        - paragraph [ref=e203]: CoilShield uses proven cathodic protection technology—the same technology protecting ships and pipelines for 200 years—to prevent premature coil failure and extend equipment life by 10+ years.
+                        - paragraph [ref=e204]: Your air conditioning system is essential infrastructure. Not optional. Not a luxury. Essential.
+                        - paragraph [ref=e205]:
+                            - strong [ref=e206]: "CoilShield: Because your comfort shouldn't depend on luck."
+                        - generic [ref=e207]:
+                            - paragraph [ref=e208]: Was this helpful?
+                            - generic [ref=e209]:
+                                - button "Yes" [ref=e210]
+                                - button "No" [ref=e211]
+                    - generic [ref=e213]:
+                        - generic [ref=e214]:
+                            - generic [ref=e215]: in this article
+                            - generic [ref=e216]:
+                                - generic [ref=e217]: "00"
+                                - generic [ref=e218]: "%"
+                        - generic [ref=e221]:
+                            - link "When Your AC Dies in August" [ref=e223]:
+                                - /url: "#when-your-ac-dies-in-august"
+                            - link "This Isn't Discomfort—It's Dangerous" [ref=e225]:
+                                - /url: "#this-isn't-discomfort—it's-dangerous"
+                            - link "The Real-World Timeline of Coil Failure" [ref=e227]:
+                                - /url: "#the-real-world-timeline-of-coil-failure"
+                            - link "The Cost Isn't Just Dollars—It's Days" [ref=e229]:
+                                - /url: "#the-cost-isn't-just-dollars—it's-days"
+                            - link "Prevention Beats Replacement" [ref=e231]:
+                                - /url: "#prevention-beats-replacement"
+                        - generic [ref=e234]:
+                            - generic [ref=e235]: share
+                            - generic [ref=e236]:
+                                - generic [ref=e237]:
+                                    - generic "Share in X" [ref=e238]:
+                                        - img [ref=e240]
+                                    - generic "Share in Linkedin" [ref=e242]:
+                                        - img [ref=e244]
+                                    - generic "Share in Facebook" [ref=e247]:
+                                        - img [ref=e249]
+                                    - button "Share buttons" [ref=e252]:
+                                        - generic [ref=e254]:
+                                            - img [ref=e256]
+                                            - img [ref=e263]
+                                - button "Copy URL" [ref=e266]:
+                                    - generic [ref=e269]:
+                                        - img [ref=e271]
+                                        - img [ref=e276]
+            - contentinfo [ref=e280]:
+                - generic [ref=e281]:
+                    - generic [ref=e285]:
+                        - generic:
+                            - heading [level=2]
+                    - generic [ref=e287]:
+                        - generic [ref=e288]:
+                            - generic [ref=e289]: How It Works
+                            - generic [ref=e290]:
+                                - link "Overview" [ref=e292]:
+                                    - /url: /products/ems
+                                - link "Coil Failure Modes" [ref=e294]:
+                                    - /url: /products/ems/customer-management
+                                - link "Protection Principles" [ref=e296]:
+                                    - /url: /products/ems/product-resource-management
+                                - link "Installation Guide" [ref=e298]:
+                                    - /url: /products/ems/real-time-service-management-control
+                                - link "Technical Specs" [ref=e300]:
+                                    - /url: /products/ems/third-party-integration
+                                - link "Maintenance & Care" [ref=e302]:
+                                    - /url: /products/ems/maintenance
+                        - generic [ref=e303]:
+                            - generic [ref=e304]: Products
+                            - generic [ref=e305]:
+                                - link "Sacrificial Anode" [ref=e307]:
+                                    - /url: /solutions/sacrificial-anode
+                                - link "ICCP Device" [ref=e309]:
+                                    - /url: /solutions/iccp-device
+                                - link "Shop" [ref=e311]:
+                                    - /url: https://shop.coil-shield.com/collections/all
+                        - generic [ref=e312]:
+                            - generic [ref=e313]: Resources
+                            - generic [ref=e314]:
+                                - link "Blog" [ref=e316]:
+                                    - /url: /categories/blog
+                                - link "Reviews" [ref=e318]:
+                                    - /url: /case-studies
+                                - link "FAQ" [ref=e320]:
+                                    - /url: /faq
+                                - link "Newsletter" [ref=e322]:
+                                    - /url: https://shop.coil-shield.com/contact
+                        - generic [ref=e323]:
+                            - generic [ref=e324]: Company
+                            - generic [ref=e325]:
+                                - link "About" [ref=e327]:
+                                    - /url: /about
+                                - link "Contact" [ref=e329]:
+                                    - /url: /contact
+                        - generic [ref=e330]:
+                            - generic [ref=e331]: Legal
+                            - generic [ref=e332]:
+                                - link "Cookie policy" [ref=e334]:
+                                    - /url: /legal/cookie-policy
+                                - link "Privacy policy" [ref=e336]:
+                                    - /url: /legal/privacy-policy
+                                - link "Terms of use" [ref=e338]:
+                                    - /url: /legal/terms-of-use
+                                - link "Sitemap" [ref=e340]:
+                                    - /url: /sitemap
+                    - complementary [ref=e342]:
+                        - generic [ref=e343]:
+                            - generic [ref=e344]:
+                                - heading "Protect Your HVAC Investment." [level=2] [ref=e347]
+                                - generic [ref=e351]:
+                                    - link "CoilShield on X" [ref=e352]:
+                                        - /url: https://x.com/CoilShield
+                                        - img [ref=e354]
+                                    - link "CoilShield on LinkedIn" [ref=e356]:
+                                        - /url: https://www.linkedin.com/company/coilshield/posts/?feedView=all
+                                        - img [ref=e358]
+                                    - link "CoilShield on Facebook" [ref=e361]:
+                                        - /url: https://www.facebook.com/CoilShield
+                                        - img [ref=e363]
+                            - generic [ref=e367]:
+                                - link "CoilShield home" [ref=e368]:
+                                    - /url: /
+                                - link "Design & Dev by Onion" [ref=e369]:
+                                    - /url: https://www.onioncreative.studio/
+    - generic:
+        - paragraph: This is text
+    - text: "* *"
+    - generic [ref=e373]:
+        - button "Menu" [ref=e374]:
+            - img [ref=e376]
+            - generic: Menu
+        - button "Inspect" [ref=e380]:
+            - img [ref=e382]
+            - generic: Inspect
+        - button "Audit" [ref=e384]:
+            - generic [ref=e385]:
+                - img [ref=e386]
+                - img [ref=e389]
+            - generic: Audit
+        - button "Settings" [ref=e392]:
+            - img [ref=e394]
+            - generic: Settings
+```

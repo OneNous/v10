@@ -1,0 +1,159 @@
+---
+interface TimelineItem {
+  year: string;
+  content: string;
+}
+
+interface Props {
+  items: TimelineItem[];
+  startYear: string;
+  endYear: string;
+}
+
+const { items, startYear, endYear } = Astro.props;
+---
+
+<script>
+  import { initTimelineHorizontalScroll } from "../../scripts/timeline-horizontal-scroll";
+
+  if (typeof window !== "undefined") {
+    // Wait for GSAP and ScrollTrigger to be available (works with both CDN and npm)
+    const initTimeline = () => {
+      if (typeof window.gsap !== "undefined" && window.ScrollTrigger) {
+        initTimelineHorizontalScroll(document);
+      } else if ((window as any).scriptsReady) {
+        // CDN scripts approach (BaseLayout)
+        (window as any).scriptsReady.then(() => {
+          setTimeout(() => {
+            initTimelineHorizontalScroll(document);
+          }, 100);
+        });
+      } else {
+        // Try again after a short delay
+        setTimeout(initTimeline, 50);
+      }
+    };
+
+    if (document.readyState === "loading") {
+      document.addEventListener("DOMContentLoaded", initTimeline);
+    } else {
+      initTimeline();
+    }
+  }
+</script>
+
+<section color-mode="dark" class="section">
+  <div color-mode="dark" class="padding-section">
+    <div class="h-h-spacer-4 hide-on-tablet"></div>
+    <div class="h-h-spacer-4 hide-on-tablet"></div>
+    <div class="sticky__trigger">
+      <div class="cards__sticky-wapper">
+        <div class="sticky__wrap">
+          <aside class="container-small flex-vertical flex-gap-2">
+            <div class="mvno__timeline">
+              <div
+                data-animate="fade-in-small"
+                class="timeline__parent perspective-top"
+              >
+                <div class="timeline__slider">
+                  <div class="swiper timneline__years-collection w-dyn-list">
+                    <div
+                      role="list"
+                      class="swiper-wrapper timeline__list w-dyn-items"
+                    >
+                      {
+                        items.map((item: TimelineItem) => (
+                          <div
+                            role="listitem"
+                            class="swiper-slide timeline__year-tiem w-dyn-item"
+                          >
+                            <div class="timeline__year">{item.year}</div>
+                          </div>
+                        ))
+                      }
+                    </div>
+                  </div>
+                  <div class="timeline__buttons">
+                    <div class="slider-related__button">
+                      <div class="slider__buttons-wrap">
+                        <button
+                          aria-label="Previous slide"
+                          class="slider-main__button-rel swiper-prev is-related"
+                        >
+                          <div class="arrow__bg"></div>
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="100%"
+                            viewBox="0 0 26 30"
+                            fill="none"
+                            class="product__slider-arrow reversed"
+                          >
+                            <path
+                              fill-rule="evenodd"
+                              clip-rule="evenodd"
+                              d="M16.3506 17.7723L0.833984 17.7723L0.833984 12.1842L16.3506 12.1842L8.69285 4.52644L12.6443 0.575031L23.8864 11.8172C25.6322 13.563 25.6323 16.3936 23.8865 18.1394L12.5437 29.4824L8.59231 25.531L16.3506 17.7723Z"
+                              fill="currentColor"></path>
+                          </svg>
+                        </button>
+                        <button
+                          aria-label="Next slide"
+                          class="slider-main__button-rel swiper-next is-related"
+                        >
+                          <div class="arrow__bg"></div>
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="100%"
+                            viewBox="0 0 26 30"
+                            fill="none"
+                            class="product__slider-arrow"
+                          >
+                            <path
+                              fill-rule="evenodd"
+                              clip-rule="evenodd"
+                              d="M16.3506 17.7723L0.833984 17.7723L0.833984 12.1842L16.3506 12.1842L8.69285 4.52644L12.6443 0.575031L23.8864 11.8172C25.6322 13.563 25.6323 16.3936 23.8865 18.1394L12.5437 29.4824L8.59231 25.531L16.3506 17.7723Z"
+                              fill="currentColor"></path>
+                          </svg>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="swiper-overlay"></div>
+                  <div class="swiper timeline__content-collection w-dyn-list">
+                    <div
+                      role="list"
+                      class="swiper-wrapper slider-new is-team-timeline w-dyn-items"
+                    >
+                      {
+                        items.map((item: TimelineItem) => (
+                          <div
+                            role="listitem"
+                            class="swiper-slide timeline__item w-dyn-item"
+                          >
+                            <h3 class="text-balance timeline-heading">
+                              {item.content}
+                            </h3>
+                          </div>
+                        ))
+                      }
+                    </div>
+                  </div>
+                  <div class="timeline__progress">
+                    <div class="swiper-pagination">
+                      <div class="timeline__progess-indiator"></div>
+                    </div>
+                    <div class="flex-between">
+                      <div class="subtitle">{startYear}</div>
+                      <div class="subtitle">{endYear}</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </div>
+    <div class="h-h-spacer-4 hide-on-tablet"></div>
+    <div class="h-h-spacer-4"></div>
+  </div>
+</section>

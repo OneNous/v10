@@ -1,0 +1,765 @@
+{
+  "seo": {
+    "title": {
+      "value": "Reflection Cards | Self Reflection Questions for Students, the Workplace, and More – Holstee",
+      "length": 92,
+      "status": "warning",
+      "message": "Title too long (92/60 chars) - may be truncated in search results"
+    },
+    "description": {
+      "value": "Holstee Reflection Cards are a fun way to spark meaningful conversations and deepen relationships with the people in your life. Every deck includes 100+ thought-provoking questions centered around mindful themes like Adventure, Creativity, and Resilience. Perfect to use with friends, family, and coworkers.",
+      "length": 307,
+      "status": "warning",
+      "message": "Description too long (307/160 chars) - may be truncated"
+    },
+    "robots": {
+      "raw": null,
+      "directives": {
+        "index": true,
+        "follow": true,
+        "noarchive": false,
+        "nosnippet": false,
+        "noimageindex": false,
+        "notranslate": false
+      }
+    },
+    "canonical": {
+      "value": "https://www.holstee.com/products/reflection-cards-conversation-questions",
+      "status": "good"
+    },
+    "viewport": {
+      "value": "width=device-width,initial-scale=1",
+      "isMobileOptimized": true
+    },
+    "charset": {
+      "value": "utf-8",
+      "isUTF8": true
+    },
+    "keywords": null,
+    "author": null,
+    "publisher": null
+  },
+  "social": {
+    "openGraph": {
+      "title": {
+        "value": "Reflection Cards | Self Reflection Questions for Students, the Workplace, and More",
+        "length": 82
+      },
+      "description": {
+        "value": "Holstee Reflection Cards are a fun way to spark meaningful conversations and deepen relationships with the people in your life. Every deck includes 100+ thought-provoking questions centered around mindful themes like Adventure, Creativity, and Resilience. Perfect to use with friends, family, and coworkers.",
+        "length": 307
+      },
+      "image": {
+        "url": "http://www.holstee.com/cdn/shop/files/RC_ProductShot.jpg?v=1742584655",
+        "width": "1600",
+        "height": "1600",
+        "alt": null
+      },
+      "url": "https://www.holstee.com/products/reflection-cards-conversation-questions",
+      "type": "product",
+      "siteName": "Holstee",
+      "locale": null
+    },
+    "twitter": {
+      "card": "summary_large_image",
+      "title": {
+        "value": "Reflection Cards | Self Reflection Questions for Students, the Workplace, and More",
+        "differentFromOG": false
+      },
+      "description": {
+        "value": "Holstee Reflection Cards are a fun way to spark meaningful conversations and deepen relationships with the people in your life. Every deck includes 100+ thought-provoking questions centered around mindful themes like Adventure, Creativity, and Resilience. Perfect to use with friends, family, and coworkers.",
+        "differentFromOG": false
+      },
+      "image": {
+        "url": null,
+        "differentFromOG": true
+      },
+      "site": null,
+      "creator": null
+    },
+    "hasSocialTags": true,
+    "completeness": 100
+  },
+  "structuredData": {
+    "jsonLd": {
+      "found": true,
+      "count": 5,
+      "blocks": [
+        {
+          "raw": "{\n    &#34;@context&#34;: &#34;http://schema.org&#34;,\n    &#34;@type&#34;: &#34;Organization&#34;,\n    &#34;name&#34;: &#34;Holstee&#34;,\n    \n      &#34;logo&#34;: &#34;https:\\/\\/www.holstee.com\\/cdn\\/shop\\/files\\/Holstee_Logo_da612d38-149e-4040-8eb1-8885dbab87f9.png?v=1733331581\\u0026width=500&#34;,\n    \n    &#34;sameAs&#34;: [\n      &#34;&#34;,\n      &#34;https:\\/\\/www.facebook.com\\/holstee&#34;,\n      &#34;https:\\/\\/www.pinterest.com\\/holstee\\/&#34;,\n      &#34;https:\\/\\/www.instagram.com\\/holstee&#34;,\n      &#34;https:\\/\\/www.tiktok.com\\/@holstee1&#34;,\n      &#34;&#34;,\n      &#34;&#34;,\n      &#34;https:\\/\\/www.youtube.com\\/user\\/holsteeTV&#34;,\n      &#34;&#34;\n    ],\n    &#34;url&#34;: &#34;https:\\/\\/www.holstee.com&#34;\n  }",
+          "parsed": null,
+          "types": [],
+          "parseError": "Expected property name or '}' in JSON at position 6 (line 2 column 5)"
+        },
+        {
+          "raw": "{&#34;@context&#34;:&#34;http:\\/\\/schema.org\\/&#34;,&#34;@id&#34;:&#34;\\/products\\/reflection-cards-conversation-questions#product&#34;,&#34;@type&#34;:&#34;ProductGroup&#34;,&#34;brand&#34;:{&#34;@type&#34;:&#34;Brand&#34;,&#34;name&#34;:&#34;Holstee&#34;},&#34;category&#34;:&#34;Card Games&#34;,&#34;description&#34;:&#34;\\n  Turn any gathering into a memorable heart-to-heart.\\n  Always have the right question, whether you want to keep it light or go deep.\\n  Strengthen your connections with psychology-backed prompts.\\n\\n\\n&#34;,&#34;hasVariant&#34;:[{&#34;@id&#34;:&#34;\\/products\\/reflection-cards-conversation-questions?variant=9016273272892#variant&#34;,&#34;@type&#34;:&#34;Product&#34;,&#34;gtin&#34;:&#34;860000509619&#34;,&#34;image&#34;:&#34;https:\\/\\/www.holstee.com\\/cdn\\/shop\\/files\\/RC_ProductShot.jpg?v=1742584655\\u0026width=1920&#34;,&#34;name&#34;:&#34;Reflection Cards - One Deck (52 Cards)&#34;,&#34;offers&#34;:{&#34;@id&#34;:&#34;\\/products\\/reflection-cards-conversation-questions?variant=9016273272892#offer&#34;,&#34;@type&#34;:&#34;Offer&#34;,&#34;availability&#34;:&#34;http:\\/\\/schema.org\\/InStock&#34;,&#34;price&#34;:&#34;22.00&#34;,&#34;priceCurrency&#34;:&#34;USD&#34;,&#34;url&#34;:&#34;https:\\/\\/www.holstee.com\\/products\\/reflection-cards-conversation-questions?variant=9016273272892&#34;},&#34;sku&#34;:&#34;C-REFCARDS-001&#34;}],&#34;name&#34;:&#34;Reflection Cards&#34;,&#34;productGroupID&#34;:&#34;760538464316&#34;,&#34;url&#34;:&#34;https:\\/\\/www.holstee.com\\/products\\/reflection-cards-conversation-questions&#34;}",
+          "parsed": null,
+          "types": [],
+          "parseError": "Expected property name or '}' in JSON at position 1 (line 1 column 2)"
+        },
+        {
+          "raw": "{\n    &#34;@context&#34;: &#34;https://schema.org&#34;,\n    &#34;@type&#34;: &#34;Organization&#34;,&#34;@id&#34;: &#34;https:\\/\\/www.holstee.com\\/#org&#34;,\n    &#34;name&#34;: &#34;Holstee&#34;,\n    &#34;url&#34;: &#34;https:\\/\\/www.holstee.com&#34;,\n    &#34;description&#34;: &#34;Join our community of lifelong learners committed to mindful growth&#34;,\n    &#34;telephone&#34;: &#34;9173360603&#34;,\n    &#34;logo&#34;: &#34;https:\\/\\/cdn.shopify.com\\/s\\/files\\/1\\/0031\\/5352\\/files\\/holstee_logo_2.png?4803&#34;,\n    &#34;image&#34;: &#34;https:\\/\\/cdn.shopify.com\\/s\\/files\\/1\\/0031\\/5352\\/files\\/holstee_logo_2.png?4803&#34;,\n    &#34;sameAs&#34;: [&#34;https:\\/\\/www.facebook.com\\/holstee&#34;,&#34;https:\\/\\/twitter.com\\/holstee&#34;,&#34;https:\\/\\/www.instagram.com\\/holstee\\/&#34;,&#34;https:\\/\\/www.pinterest.com\\/holstee\\/&#34;,&#34;https:\\/\\/www.youtube.com\\/user\\/holsteeTV&#34;,&#34;https:\\/\\/www.tiktok.com\\/@holstee1&#34;,&#34;https:\\/\\/www.facebook.com\\/holstee&#34;,&#34;https:\\/\\/www.instagram.com\\/holstee\\/&#34;,&#34;https:\\/\\/www.pinterest.com\\/holstee&#34;,&#34;https:\\/\\/www.tiktok.com\\/@holstee1&#34;,&#34;https:\\/\\/www.youtube.com\\/user\\/holsteeTV&#34;],\n    &#34;address&#34;: {\n        &#34;@type&#34;: &#34;PostalAddress&#34;,\n        &#34;streetAddress&#34;: &#34;4023 Kennett Pike #58196&#34;,\n        &#34;addressLocality&#34;: &#34;Wilmington&#34;,\n        &#34;addressRegion&#34;: &#34;Delaware&#34;,\n        &#34;postalCode&#34;: &#34;19807&#34;,\n        &#34;addressCountry&#34;: &#34;US&#34;\n    },\n   &#34;contactPoint&#34;: [\n     {\n       &#34;@type&#34;: &#34;ContactPoint&#34;,\n       &#34;telephone&#34;: &#34;9173360603&#34;,\n       &#34;email&#34;: &#34;&#34;\n     }\n    ]}",
+          "parsed": null,
+          "types": [],
+          "parseError": "Expected property name or '}' in JSON at position 6 (line 2 column 5)"
+        },
+        {
+          "raw": "{\n  &#34;@context&#34;: &#34;https://schema.org&#34;,\n  &#34;@id&#34;: &#34;https:\\/\\/www.holstee.com\\/products\\/reflection-cards-conversation-questions#json-ld-for-seo&#34;,\n  &#34;@type&#34;: &#34;ProductGroup&#34;,\n  &#34;brand&#34;: {\n    &#34;@type&#34;: &#34;Brand&#34;,\n    &#34;name&#34;: &#34;Holstee&#34;\n  },\n  &#34;productID&#34;: &#34;C-REFCARDS-001&#34;,\n  &#34;productGroupID&#34;: &#34;760538464316&#34;,\n  &#34;description&#34;: &#34;\\n  Turn any gathering into a memorable heart-to-heart.\\n  Always have the right question, whether you want to keep it light or go deep.\\n  Strengthen your connections with psychology-backed prompts.\\n\\n\\n&#34;,\n  &#34;url&#34;: &#34;https:\\/\\/www.holstee.com\\/products\\/reflection-cards-conversation-questions&#34;,\n  &#34;name&#34;: &#34;Reflection Cards&#34;,\n  &#34;image&#34;: [&#34;https:\\/\\/www.holstee.com\\/cdn\\/shop\\/files\\/RC_ProductShot.jpg?v=1742584655\\u0026width=1600&#34;,&#34;https:\\/\\/www.holstee.com\\/cdn\\/shop\\/files\\/Amazon_Update-RefCards_2.jpg?v=1742584655\\u0026width=2001&#34;,&#34;https:\\/\\/www.holstee.com\\/cdn\\/shop\\/files\\/Amazon_Update-RefCards_4.jpg?v=1742584655\\u0026width=2001&#34;,&#34;https:\\/\\/www.holstee.com\\/cdn\\/shop\\/files\\/Amazon_Update-RefCards_5.jpg?v=1742584655\\u0026width=2001&#34;,&#34;https:\\/\\/www.holstee.com\\/cdn\\/shop\\/products\\/Julieanne_RefCards_2018_3.jpg?v=1742584655\\u0026width=1200&#34;,&#34;https:\\/\\/www.holstee.com\\/cdn\\/shop\\/files\\/Amazon_Update-RefCards_6.jpg?v=1742584655\\u0026width=2001&#34;,&#34;https:\\/\\/www.holstee.com\\/cdn\\/shop\\/products\\/30-reflection-cards-deck-holstee-JUL2018-1200px.jpg?v=1742584655\\u0026width=1200&#34;,&#34;https:\\/\\/www.holstee.com\\/cdn\\/shop\\/files\\/Amazon_Update-RefCards_3.jpg?v=1742584655\\u0026width=2001&#34;],&#34;aggregateRating&#34;: {\n    &#34;@id&#34;: &#34;https:\\/\\/www.holstee.com\\/products\\/reflection-cards-conversation-questions#json-ld-for-seo-product-reviews&#34;\n  },&#34;hasVariant&#34;: [\n{\n      &#34;@id&#34;: &#34;https:\\/\\/www.holstee.com\\/products\\/reflection-cards-conversation-questions?variant=9016273272892#json-ld-for-seo-product&#34;,\n      &#34;@type&#34;: &#34;Product&#34;,\n      &#34;url&#34;: &#34;https:\\/\\/www.holstee.com\\/products\\/reflection-cards-conversation-questions?variant=9016273272892&#34;,\n      &#34;inProductGroupWithID&#34;: &#34;760538464316&#34;,\n      &#34;name&#34;: &#34;Reflection Cards One Deck (52 Cards)&#34;,\n      &#34;image&#34;: &#34;https:\\/\\/www.holstee.com\\/cdn\\/shop\\/files\\/RC_ProductShot.jpg?v=1742584655\\u0026width=1600&#34;,\n      &#34;description&#34;: &#34;\\n  Turn any gathering into a memorable heart-to-heart.\\n  Always have the right question, whether you want to keep it light or go deep.\\n  Strengthen your connections with psychology-backed prompts.\\n\\n\\n&#34;,\n      &#34;sku&#34;: &#34;C-REFCARDS-001&#34;,\n      &#34;mpn&#34;: &#34;860000509619&#34;,&#34;gtin&#34;: &#34;860000509619&#34;,&#34;gtin12&#34;: &#34;860000509619&#34;,&#34;category&#34;: &#34;Card Games&#34;,&#34;weight&#34;: {\n        &#34;@type&#34;: &#34;QuantitativeValue&#34;,\n        &#34;unitText&#34;: &#34;oz&#34;,\n        &#34;value&#34;: 4.15\n      },&#34;itemCondition&#34;: &#34;https://schema.org/NewCondition&#34;,&#34;offers&#34;: [{\n        &#34;@type&#34;: &#34;Offer&#34;,\n        &#34;@id&#34;: &#34;https:\\/\\/www.holstee.com\\/products\\/reflection-cards-conversation-questions?variant=9016273272892#json-ld-for-seo-variant&#34;,\n        &#34;name&#34;: &#34;Reflection Cards One Deck (52 Cards)&#34;,\n        &#34;price&#34;: &#34;22.0&#34;,\n        &#34;priceCurrency&#34;: &#34;USD&#34;,\n        &#34;priceValidUntil&#34;: &#34;2026-05-09&#34;,&#34;itemCondition&#34;: &#34;https://schema.org/NewCondition&#34;,\n        &#34;url&#34;: &#34;https:\\/\\/www.holstee.com\\/products\\/reflection-cards-conversation-questions?variant=9016273272892&#34;,\n        &#34;image&#34;: &#34;https:\\/\\/www.holstee.com\\/cdn\\/shop\\/files\\/RC_ProductShot.jpg?v=1742584655\\u0026width=1600&#34;,\n        &#34;sku&#34;: &#34;C-REFCARDS-001&#34;,\n        &#34;mpn&#34;: &#34;860000509619&#34;,\n        &#34;availability&#34;: &#34;https:\\/\\/schema.org\\/InStock&#34;,&#34;gtin&#34;: &#34;860000509619&#34;,&#34;gtin12&#34;: &#34;860000509619&#34;,&#34;seller&#34;: {\n          &#34;@type&#34;: &#34;Organization&#34;,\n          &#34;name&#34;: &#34;Holstee&#34;\n        }\n      }]\n    }\n\n]\n}",
+          "parsed": null,
+          "types": [],
+          "parseError": "Expected property name or '}' in JSON at position 4 (line 2 column 3)"
+        },
+        {
+          "raw": "{\n       &#34;@context&#34;: &#34;https://schema.org&#34;,\n       &#34;@id&#34;: &#34;https:\\/\\/www.holstee.com\\/products\\/reflection-cards-conversation-questions#json-ld-for-seo-product-reviews&#34;,\n       &#34;@type&#34;: &#34;AggregateRating&#34;,\n       &#34;description&#34;: &#34;stamped&#34;,\n       &#34;ratingValue&#34;: &#34;4.95901639344262&#34;,\n       &#34;ratingCount&#34;: 122\n     }",
+          "parsed": null,
+          "types": [],
+          "parseError": "Expected property name or '}' in JSON at position 9 (line 2 column 8)"
+        }
+      ]
+    },
+    "microdata": {
+      "found": false,
+      "count": 0
+    },
+    "detectedTypes": [],
+    "richResultEligibility": []
+  },
+  "localization": {
+    "htmlLang": {
+      "value": "en",
+      "languageName": "English"
+    },
+    "direction": "ltr",
+    "hreflang": {
+      "found": false,
+      "tags": [],
+      "hasXDefault": false,
+      "hasSelfReference": false,
+      "issues": []
+    }
+  },
+  "links": {
+    "total": 297,
+    "internal": {
+      "count": 41,
+      "links": [
+        {
+          "href": "#MainContent",
+          "text": "Skip to content"
+        },
+        {
+          "href": "https://www.holstee.com/collections/simplify-sale",
+          "text": "The Simplify Sale: 25-60% off select favorites →"
+        },
+        {
+          "href": "/",
+          "text": ""
+        },
+        {
+          "href": "/collections/all-product-types",
+          "text": "Shop"
+        },
+        {
+          "href": "https://www.holstee.com/pages/membership",
+          "text": "The Flourishing Life Course"
+        },
+        {
+          "href": "/search",
+          "text": ""
+        },
+        {
+          "href": "https://www.holstee.com/customer_authentication/redirect?locale=en&region_country=FR",
+          "text": "Log in"
+        },
+        {
+          "href": "/cart",
+          "text": "Cart\n\n              \n                0"
+        },
+        {
+          "href": "/",
+          "text": ""
+        },
+        {
+          "href": "/collections/all-product-types",
+          "text": "Shop"
+        },
+        {
+          "href": "https://www.holstee.com/pages/membership",
+          "text": "The Flourishing Life Course"
+        },
+        {
+          "href": "https://www.holstee.com/customer_authentication/redirect?locale=en&region_country=FR",
+          "text": "Log in"
+        },
+        {
+          "href": "/",
+          "text": "Home"
+        },
+        {
+          "href": "/collections/all",
+          "text": "All products"
+        },
+        {
+          "href": "#ProductInfo-template--25915758313764__main",
+          "text": "Skip to product information"
+        },
+        {
+          "href": "/products/reflection-cards-conversation-questions",
+          "text": "Reflection Cards"
+        },
+        {
+          "href": "mailto:help@holstee.com",
+          "text": "help@holstee.com"
+        },
+        {
+          "href": "/products/reflection-cards-for-kids",
+          "text": "Reflection Cards for Kids"
+        },
+        {
+          "href": "/pages/membership",
+          "text": "Holstee Membership"
+        },
+        {
+          "href": "https://www.holstee.com/collections/all/products/reflection-cards-conversation-questions",
+          "text": "Reflection Cards"
+        },
+        {
+          "href": "/blogs/mindful-matter",
+          "text": "Our Blog"
+        },
+        {
+          "href": "/pages/about",
+          "text": "About Us"
+        },
+        {
+          "href": "/pages/shipping-returns",
+          "text": "Shipping & Returns"
+        },
+        {
+          "href": "https://www.holstee.com/pages/about#press",
+          "text": "Press Information"
+        },
+        {
+          "href": "https://www.holstee.com/downloads",
+          "text": "Downloads"
+        },
+        {
+          "href": "/pages/become-a-holstee-affiliate",
+          "text": "Affiliate Program"
+        },
+        {
+          "href": "/pages/wholesale",
+          "text": "Wholesale & Bulk"
+        },
+        {
+          "href": "mailto:hello@holstee.com",
+          "text": "hello@holstee.com"
+        },
+        {
+          "href": "tel:1-917-336-0603",
+          "text": "(917) 336-0603"
+        },
+        {
+          "href": "/policies/terms-of-service",
+          "text": "Terms of Use"
+        },
+        {
+          "href": "/policies/privacy-policy",
+          "text": "Privacy Policy."
+        },
+        {
+          "href": "/",
+          "text": "Holstee"
+        },
+        {
+          "href": "/products/holstee-manifesto-18x24",
+          "text": ""
+        },
+        {
+          "href": "/products/holstee-manifesto-18x24",
+          "text": "Holstee Manifesto (18x24)"
+        },
+        {
+          "href": "/products/greater-good-toolkit",
+          "text": ""
+        },
+        {
+          "href": "/products/greater-good-toolkit",
+          "text": "Greater Good Toolkit"
+        },
+        {
+          "href": "/products/reflection-cards-conversation-questions",
+          "text": ""
+        },
+        {
+          "href": "/products/reflection-cards-conversation-questions",
+          "text": "Reflection Cards"
+        },
+        {
+          "href": "/collections/manifesto-inspired",
+          "text": "Manifesto Inspired"
+        },
+        {
+          "href": "/collections/card-decks",
+          "text": "Conversation Cards"
+        },
+        {
+          "href": "/collections/toolkits",
+          "text": "Deep Dive Practice Kits"
+        }
+      ]
+    },
+    "external": {
+      "count": 18,
+      "links": [
+        {
+          "href": "https://reflection.app.link/e/home/h2/holstee-inc",
+          "text": "Our Journaling App",
+          "domain": "reflection.app.link"
+        },
+        {
+          "href": "https://reflection.app.link/e/home/h2/holstee-inc",
+          "text": "Our Journaling App",
+          "domain": "reflection.app.link"
+        },
+        {
+          "href": "https://www.facebook.com/holstee",
+          "text": "Facebook",
+          "domain": "www.facebook.com"
+        },
+        {
+          "href": "https://www.instagram.com/holstee",
+          "text": "Instagram",
+          "domain": "www.instagram.com"
+        },
+        {
+          "href": "https://www.tiktok.com/@holstee1",
+          "text": "TikTok",
+          "domain": "www.tiktok.com"
+        },
+        {
+          "href": "https://www.pinterest.com/holstee/",
+          "text": "Pinterest",
+          "domain": "www.pinterest.com"
+        },
+        {
+          "href": "https://www.youtube.com/user/holsteeTV",
+          "text": "YouTube",
+          "domain": "www.youtube.com"
+        },
+        {
+          "href": "//www.facebook.com/sharer.php?u=https://www.holstee.com/products/reflection-cards-conversation-questions",
+          "text": "Share on Facebook",
+          "domain": "www.facebook.com"
+        },
+        {
+          "href": "//twitter.com/share?text=&url=https://www.holstee.com/products/reflection-cards-conversation-questions",
+          "text": "Share on X",
+          "domain": "twitter.com"
+        },
+        {
+          "href": "//pinterest.com/pin/create/button/?url=https://www.holstee.com/products/reflection-cards-conversation-questions&media=//www.holstee.com/cdn/shop/files/RC_ProductShot.jpg?crop=center&height=1024&v=1742584655&width=1024&description=",
+          "text": "Pin on Pinterest",
+          "domain": "pinterest.com"
+        },
+        {
+          "href": "https://reflection.app.link/e/home/h2/holstee-inc",
+          "text": "Reflection.app",
+          "domain": "reflection.app.link"
+        },
+        {
+          "href": "https://reflection.app.link/e/home/h2/holstee-inc",
+          "text": "Our Journaling App",
+          "domain": "reflection.app.link"
+        },
+        {
+          "href": "https://www.facebook.com/holstee",
+          "text": "Facebook",
+          "domain": "www.facebook.com"
+        },
+        {
+          "href": "https://www.instagram.com/holstee",
+          "text": "Instagram",
+          "domain": "www.instagram.com"
+        },
+        {
+          "href": "https://www.tiktok.com/@holstee1",
+          "text": "TikTok",
+          "domain": "www.tiktok.com"
+        },
+        {
+          "href": "https://www.pinterest.com/holstee/",
+          "text": "Pinterest",
+          "domain": "www.pinterest.com"
+        },
+        {
+          "href": "https://www.youtube.com/user/holsteeTV",
+          "text": "YouTube",
+          "domain": "www.youtube.com"
+        },
+        {
+          "href": "https://www.shopify.com?utm_campaign=poweredby&utm_medium=shopify&utm_source=onlinestore",
+          "text": "Ecommerce Software by Shopify",
+          "domain": "www.shopify.com"
+        }
+      ],
+      "uniqueDomains": [
+        {
+          "domain": "reflection.app.link",
+          "count": 4
+        },
+        {
+          "domain": "www.facebook.com",
+          "count": 3
+        },
+        {
+          "domain": "www.instagram.com",
+          "count": 2
+        },
+        {
+          "domain": "www.tiktok.com",
+          "count": 2
+        },
+        {
+          "domain": "www.pinterest.com",
+          "count": 2
+        },
+        {
+          "domain": "www.youtube.com",
+          "count": 2
+        },
+        {
+          "domain": "twitter.com",
+          "count": 1
+        },
+        {
+          "domain": "pinterest.com",
+          "count": 1
+        },
+        {
+          "domain": "www.shopify.com",
+          "count": 1
+        }
+      ]
+    },
+    "attributes": {
+      "nofollow": 1,
+      "sponsored": 0,
+      "ugc": 0,
+      "noreferrer": 0,
+      "noopener": 0,
+      "targetBlank": 5
+    },
+    "issues": {
+      "emptyHref": 0,
+      "javascriptVoid": 0,
+      "hashOnly": 238
+    },
+    "imageLinks": 8
+  },
+  "resources": {
+    "images": {
+      "total": 34,
+      "missingAlt": 17,
+      "lazyLoaded": 30,
+      "external": 0
+    },
+    "stylesheets": {
+      "external": 14,
+      "inline": 19,
+      "inlineSize": 59589
+    },
+    "scripts": {
+      "external": 35,
+      "inline": 40,
+      "async": 13,
+      "defer": 28,
+      "inlineSize": 90084
+    },
+    "resourceHints": {
+      "preload": 2,
+      "prefetch": 0,
+      "preconnect": 3,
+      "dnsPrefetch": 5
+    }
+  },
+  "structure": {
+    "headings": {
+      "list": [
+        {
+          "level": 2,
+          "text": "Country/region",
+          "tag": "h2"
+        },
+        {
+          "level": 1,
+          "text": "Reflection Cards",
+          "tag": "h1"
+        },
+        {
+          "level": 2,
+          "text": "Reflection Cards",
+          "tag": "h2"
+        },
+        {
+          "level": 2,
+          "text": "What You Get",
+          "tag": "h2"
+        },
+        {
+          "level": 2,
+          "text": "Why It Works",
+          "tag": "h2"
+        },
+        {
+          "level": 2,
+          "text": "How To Use It",
+          "tag": "h2"
+        },
+        {
+          "level": 2,
+          "text": "Shipping & Returns",
+          "tag": "h2"
+        },
+        {
+          "level": 3,
+          "text": "Share this product",
+          "tag": "h3"
+        },
+        {
+          "level": 3,
+          "text": "Ask a question",
+          "tag": "h3"
+        },
+        {
+          "level": 2,
+          "text": "5 Ways These Cards Will Change Your Conversations",
+          "tag": "h2"
+        },
+        {
+          "level": 3,
+          "text": "Break Through Small Talk",
+          "tag": "h3"
+        },
+        {
+          "level": 3,
+          "text": "Rediscover Your People",
+          "tag": "h3"
+        },
+        {
+          "level": 3,
+          "text": "Kick Awkward to the Curb",
+          "tag": "h3"
+        },
+        {
+          "level": 3,
+          "text": "Mindfulness, Built In",
+          "tag": "h3"
+        },
+        {
+          "level": 3,
+          "text": "Get to Know Yourself",
+          "tag": "h3"
+        },
+        {
+          "level": 2,
+          "text": "Customer Reviews",
+          "tag": "h2"
+        },
+        {
+          "level": 2,
+          "text": "Frequently Asked Questions",
+          "tag": "h2"
+        },
+        {
+          "level": 2,
+          "text": "How are Holstee Reflection Cards different from other conversation cards?",
+          "tag": "h2"
+        },
+        {
+          "level": 2,
+          "text": "What if people aren’t into it?",
+          "tag": "h2"
+        },
+        {
+          "level": 2,
+          "text": "Can I use these with people I don't know well or in casual hangouts?",
+          "tag": "h2"
+        },
+        {
+          "level": 2,
+          "text": "Are they kid-friendly?",
+          "tag": "h2"
+        },
+        {
+          "level": 2,
+          "text": "Why not just use a book of questions?",
+          "tag": "h2"
+        },
+        {
+          "level": 3,
+          "text": "Free Shipping",
+          "tag": "h3"
+        },
+        {
+          "level": 3,
+          "text": "Members Get 20%",
+          "tag": "h3"
+        },
+        {
+          "level": 3,
+          "text": "\"Love It\" Guarantee",
+          "tag": "h3"
+        },
+        {
+          "level": 3,
+          "text": "Welcome to Holstee",
+          "tag": "h3"
+        },
+        {
+          "level": 3,
+          "text": "Information",
+          "tag": "h3"
+        },
+        {
+          "level": 3,
+          "text": "Get in Touch",
+          "tag": "h3"
+        },
+        {
+          "level": 3,
+          "text": "Stay Connected",
+          "tag": "h3"
+        },
+        {
+          "level": 2,
+          "text": "Search",
+          "tag": "h2"
+        },
+        {
+          "level": 4,
+          "text": "Most searched products",
+          "tag": "h4"
+        },
+        {
+          "level": 4,
+          "text": "Most Searched Categories",
+          "tag": "h4"
+        },
+        {
+          "level": 3,
+          "text": "Manifesto Inspired",
+          "tag": "h3"
+        },
+        {
+          "level": 3,
+          "text": "Conversation Cards",
+          "tag": "h3"
+        },
+        {
+          "level": 3,
+          "text": "Deep Dive Practice Kits",
+          "tag": "h3"
+        },
+        {
+          "level": 3,
+          "text": "Reflection Cards",
+          "tag": "h3"
+        }
+      ],
+      "counts": {
+        "h1": 1,
+        "h2": 15,
+        "h3": 18,
+        "h4": 2,
+        "h5": 0,
+        "h6": 0
+      },
+      "issues": [
+        {
+          "type": "skipped_level",
+          "message": "Skipped heading level: H2 to H4"
+        }
+      ]
+    },
+    "semanticElements": {
+      "header": 1,
+      "nav": 3,
+      "main": 1,
+      "article": 0,
+      "section": 4,
+      "aside": 0,
+      "footer": 1
+    },
+    "forms": [
+      {
+        "action": "/localization",
+        "method": "POST",
+        "inputCount": 5,
+        "hasPassword": false
+      },
+      {
+        "action": "/cart/add",
+        "method": "POST",
+        "inputCount": 5,
+        "hasPassword": false
+      },
+      {
+        "action": "/cart/add",
+        "method": "POST",
+        "inputCount": 6,
+        "hasPassword": false
+      },
+      {
+        "action": "/contact#ask-question-form",
+        "method": "POST",
+        "inputCount": 9,
+        "hasPassword": false
+      },
+      {
+        "action": "/contact#ContactSubscribe-newsletter_3qCrWc",
+        "method": "POST",
+        "inputCount": 4,
+        "hasPassword": false
+      },
+      {
+        "action": "/search",
+        "method": "GET",
+        "inputCount": 2,
+        "hasPassword": false
+      },
+      {
+        "action": "/cart/add",
+        "method": "POST",
+        "inputCount": 6,
+        "hasPassword": false
+      }
+    ],
+    "tables": 0,
+    "iframes": [
+      {
+        "src": "https://www.youtube.com/embed/UBnWR28HDdU?si=-OrU1wtR3Bne22uB&",
+        "sandbox": null
+      }
+    ]
+  },
+  "security": {
+    "https": true,
+    "mixedContent": {
+      "found": false,
+      "count": 0,
+      "resources": []
+    },
+    "csp": {
+      "found": false,
+      "value": null
+    },
+    "referrerPolicy": {
+      "found": false,
+      "value": null
+    },
+    "sensitiveFormWarnings": []
+  },
+  "analyzedAt": "2026-02-08T16:29:44.910Z",
+  "sourceUrl": "https://www.holstee.com/products/reflection-cards-conversation-questions"
+}

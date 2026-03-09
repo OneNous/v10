@@ -1,0 +1,341 @@
+---
+import "@styles/global.css";
+import { ClientRouter } from "astro:transitions";
+import { siteConfig } from "@config/site";
+import type { BaseLayoutProps } from "../types/components";
+import Nav from "@components/layout/Nav.astro";
+import Hero from "@components/hero/Hero.astro";
+import LogosSection from "@components/sections/LogosSection.astro";
+import CorrosionTypesSection from "@components/sections/CorrosionTypesSection.astro";
+import ManufacturerValidationSection from "@components/sections/ManufacturerValidationSection.astro";
+import InterfaceSection from "@components/sections/InterfaceSection.astro";
+import CathodicProtectionSection from "@components/sections/CathodicProtectionSection.astro";
+import AwardsSection from "@components/sections/AwardsSection.astro";
+import CTASection from "@components/sections/CTASection.astro";
+import FeaturedProductsSection from "@components/sections/FeaturedProductsSection.astro";
+import Footer from "@components/layout/Footer.astro";
+import { getShopifyProducts } from "@utils/shopify";
+import StructuredData from "@components/shared/StructuredData.astro";
+import DemoModal from "@components/shared/DemoModal.astro";
+import Analytics from "@vercel/analytics/astro";
+import SpeedInsights from "@vercel/speed-insights/astro";
+
+interface Props extends BaseLayoutProps {}
+
+const {
+  title = siteConfig.title,
+  description = siteConfig.description,
+  showHomeContent = false,
+  mainTheme = "default",
+  ogImage = siteConfig.ogImage,
+  ogType = siteConfig.ogType,
+  twitterCard = siteConfig.twitterCard,
+  twitterImage = siteConfig.twitterImage,
+} = Astro.props;
+const mainClass =
+  mainTheme === "light" ? "main-wrapper shop-page-theme" : "main-wrapper";
+
+const featuredProducts =
+  showHomeContent && siteConfig.shopBaseUrl
+    ? await getShopifyProducts(4).catch(() => [])
+    : [];
+---
+
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content={siteConfig.themeColor} />
+    <title>{title}</title>
+    <!-- Critical CSS to prevent FOUC -->
+    <style is:inline>
+      /* Critical styles - ensure page is visible immediately */
+      /* Using dark backgrounds like reference site */
+      html {
+        margin: 0;
+        padding: 0;
+        background-color: #000;
+        min-height: 100vh;
+      }
+      body {
+        margin: 0;
+        padding: 0;
+        background-color: #22282a;
+        min-height: 100vh;
+        opacity: 1 !important;
+        visibility: visible !important;
+      }
+      .page-wrapper {
+        background-color: #000;
+        opacity: 1 !important;
+        visibility: visible !important;
+        min-height: 100vh;
+      }
+      .main-wrapper {
+        background-color: #22282a;
+        opacity: 1 !important;
+        visibility: visible !important;
+        min-height: 100vh;
+      }
+    </style>
+    <meta
+      name="description"
+      content={description.length > 150
+        ? description.substring(0, 147) + "..."
+        : description}
+    />
+    <link
+      rel="canonical"
+      href={new URL(Astro.url.pathname, siteConfig.url).href}
+    />
+
+    <!-- Favicons -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <!-- Apple Web App Meta Tags -->
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta
+      name="apple-mobile-web-app-status-bar-style"
+      content="black-translucent"
+    />
+    <meta name="apple-mobile-web-app-title" content={siteConfig.name} />
+
+    <!-- Windows Tiles -->
+    <meta name="msapplication-TileColor" content={siteConfig.themeColor} />
+    <meta name="msapplication-TileImage" content="/mstile-144x144.png" />
+    <meta name="msapplication-config" content="/browserconfig.xml" />
+
+    <!-- DNS Prefetch & Preconnect for third-party services -->
+    <link rel="dns-prefetch" href="https://fonts.googleapis.com" />
+    <link rel="dns-prefetch" href="https://www.google-analytics.com" />
+    <link rel="dns-prefetch" href="https://js-eu1.hs-scripts.com" />
+    <link rel="dns-prefetch" href="https://vercel.live" />
+    <link rel="preconnect" href={siteConfig.url} crossorigin="anonymous" />
+    <link
+      rel="preconnect"
+      href="https://js-eu1.hs-scripts.com"
+      crossorigin="anonymous"
+    />
+
+    <!-- Prefetch critical resources -->
+    <link
+      rel="prefetch"
+      href="/assets/fonts/Satoshi-Variable.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="prefetch"
+      href="/assets/fonts/et_mono.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin="anonymous"
+    />
+
+    <StructuredData type="Organization" />
+    <StructuredData type="WebSite" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content={ogType} />
+    <meta property="og:title" content={title} />
+    <meta
+      property="og:description"
+      content={description.length > 150
+        ? description.substring(0, 147) + "..."
+        : description}
+    />
+    <meta property="og:image" content={new URL(ogImage, siteConfig.url).href} />
+    <meta
+      property="og:url"
+      content={new URL(Astro.url.pathname, siteConfig.url).href}
+    />
+    <meta property="og:site_name" content={siteConfig.name} />
+    <meta property="og:locale" content="en_US" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content={twitterCard} />
+    <meta name="twitter:title" content={title} />
+    <meta
+      name="twitter:description"
+      content={description.length > 150
+        ? description.substring(0, 147) + "..."
+        : description}
+    />
+    <meta
+      name="twitter:image"
+      content={new URL(twitterImage, siteConfig.url).href}
+    />
+    {
+      siteConfig.twitterSite && (
+        <meta name="twitter:site" content={siteConfig.twitterSite} />
+      )
+    }
+    {
+      siteConfig.twitterCreator && (
+        <meta name="twitter:creator" content={siteConfig.twitterCreator} />
+      )
+    }
+
+    <!-- Google Site Verification -->
+    <meta
+      name="google-site-verification"
+      content={siteConfig.googleSiteVerification}
+    />
+
+    <!-- Font preloads for better performance -->
+    <link
+      rel="preload"
+      href={siteConfig.fonts.satoshi}
+      as="font"
+      type="font/woff2"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="preload"
+      href={siteConfig.fonts.etMono}
+      as="font"
+      type="font/woff2"
+      crossorigin="anonymous"
+    />
+
+    <!-- RSS Feed -->
+    <link
+      rel="alternate"
+      type="application/rss+xml"
+      title={`${siteConfig.name} RSS Feed`}
+      href="/rss.xml"
+    />
+
+    <!-- Alternate language (if needed in future) -->
+    <link
+      rel="alternate"
+      hreflang="en"
+      href={new URL(Astro.url.pathname, siteConfig.url).href}
+    />
+
+    <!-- Print styles are included in global.css -->
+
+    <!-- View Transitions for SPA-like navigation -->
+    <ClientRouter />
+  </head>
+  <body>
+    <noscript>
+      <style>
+        html {
+          background-color: #000 !important;
+        }
+        body {
+          background-color: #22282a !important;
+          opacity: 1 !important;
+          visibility: visible !important;
+        }
+        .page-wrapper {
+          display: block !important;
+          background-color: #000 !important;
+          opacity: 1 !important;
+        }
+        .main-wrapper {
+          opacity: 1 !important;
+          visibility: visible !important;
+          background-color: #22282a !important;
+        }
+      </style>
+      <div
+        style="padding: 2rem; text-align: center; background: #f0f0f0; border: 1px solid #ccc; margin: 2rem;"
+      >
+        <p><strong>JavaScript is disabled in your browser.</strong></p>
+        <p>
+          Some features may not work correctly. Please enable JavaScript for the
+          best experience.
+        </p>
+      </div>
+    </noscript>
+    <script
+      is:inline
+      define:vars={{
+        shopBaseUrl: siteConfig.shopBaseUrl,
+        shopAccountUrl: siteConfig.shopAccountUrl,
+      }}
+    >
+      window.__SHOP_BASE_URL__ =
+        typeof shopBaseUrl !== "undefined" && shopBaseUrl
+          ? String(shopBaseUrl)
+          : "";
+      window.__SHOP_ACCOUNT_URL__ =
+        typeof shopAccountUrl !== "undefined" && shopAccountUrl
+          ? String(shopAccountUrl)
+          : "";
+    </script>
+    <div class="page-wrapper" data-barba="wrapper">
+      <Nav transition:persist="nav" />
+      <main id="main-content" class={mainClass} transition:animate="fade">
+        <div
+          class="main-wrapper"
+          data-barba="container"
+          data-barba-namespace="global"
+        >
+          <div class="global-css w-embed">
+            <style is:inline>
+              .company_info {
+                position: absolute;
+                left: -9999px;
+                opacity: 0;
+                pointer-events: none;
+                visibility: hidden;
+              }
+            </style>
+          </div>
+          {
+            showHomeContent ? (
+              <>
+                <Hero />
+                <LogosSection />
+                <CorrosionTypesSection />
+                <ManufacturerValidationSection />
+                <InterfaceSection />
+                <CathodicProtectionSection />
+                <AwardsSection />
+                {featuredProducts.length > 0 && siteConfig.shopBaseUrl && (
+                  <FeaturedProductsSection
+                    products={featuredProducts}
+                    shopBaseUrl={siteConfig.shopBaseUrl}
+                  />
+                )}
+                <CTASection />
+              </>
+            ) : (
+              <slot />
+            )
+          }
+          <Footer />
+        </div>
+      </main>
+    </div>
+    <!-- Cursor elements for tooltip functionality -->
+    <div class="cursor__wrap" transition:persist="cursor-wrap">
+      <div id="custom__cursor" class="custom__cursor">
+        <div class="custom__cursor-img"></div>
+      </div>
+    </div>
+    <div class="cursor" transition:persist="cursor">
+      <p class="p-cursor">This is text<br /></p>
+    </div>
+    <!-- Demo Request Modal -->
+    <DemoModal />
+
+    <script>
+      import "@scripts/page-init-browser";
+    </script>
+    <Analytics />
+    <SpeedInsights />
+  </body>
+</html>

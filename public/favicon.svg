@@ -1,0 +1,6 @@
+<svg viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="CoilShield favicon">
+  <rect width="256" height="256" fill="#0a0e27"/>
+  <ellipse cx="128" cy="128" rx="90" ry="42" stroke="#66e8fa" stroke-width="8" fill="none" />
+  <ellipse cx="128" cy="128" rx="42" ry="90" stroke="#66e8fa" stroke-width="8" fill="none" transform="rotate(30 128 128)" />
+  <ellipse cx="128" cy="128" rx="42" ry="90" stroke="#66e8fa" stroke-width="8" fill="none" transform="rotate(-30 128 128)" />
+</svg>

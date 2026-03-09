@@ -1,0 +1,118 @@
+---
+interface PartnerLogo {
+  logoSrc: string;
+  logoAlt: string;
+}
+
+interface Props {
+  colorMode?: string;
+  heading: string;
+  description: string;
+  partnerLogos: PartnerLogo[];
+}
+
+const { colorMode = "grey", heading, description, partnerLogos } = Astro.props;
+---
+
+<section class="section">
+  <div color-mode={colorMode} class="padding-section">
+    <div class="h-h-spacer-8 hide-on-desktop"></div>
+    <aside class="container-small">
+      <div class="grid-1-1">
+        <div class="col-50 flex-center">
+          <div class="flex-section left-align section__item-padding">
+            <div class="flex-vertical flex-gap-1">
+              <h2
+                data-letters-slide-up=""
+                data-split-words=""
+                class="heading-style-h3"
+              >
+                {heading}
+              </h2>
+              <p line-slide-up="" data-split-words="" class="text-balance">
+                {description}
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-50">
+          <div class="partner__logos-wrap">
+            <div speed-one="" class="partner__flex">
+              <div class="partner-logos-outter w-dyn-list">
+                <div role="list" class="partner-logos w-dyn-items">
+                  {
+                    partnerLogos.map((partner: PartnerLogo) => (
+                      <div
+                        data-animate="clip-in-nb"
+                        role="listitem"
+                        class="partner__logo-single w-dyn-item"
+                      >
+                        <div class="partner__image-wrap">
+                          <img
+                            src={partner.logoSrc}
+                            loading="lazy"
+                            alt={partner.logoAlt}
+                            class="client__logo-image is-partner"
+                          />
+                        </div>
+                      </div>
+                    ))
+                  }
+                </div>
+              </div>
+            </div>
+            <div speed-two="" class="partner__flex centered hide-on-tablet">
+              <div class="partner-logos-outter w-dyn-list">
+                <div role="list" class="partner-logos w-dyn-items">
+                  {
+                    partnerLogos.map((partner: PartnerLogo) => (
+                      <div
+                        data-animate="clip-in-nb"
+                        role="listitem"
+                        class="partner__logo-single w-dyn-item"
+                      >
+                        <div class="partner__image-wrap">
+                          <img
+                            src={partner.logoSrc}
+                            loading="lazy"
+                            alt={partner.logoAlt}
+                            class="client__logo-image is-partner"
+                          />
+                        </div>
+                      </div>
+                    ))
+                  }
+                </div>
+              </div>
+            </div>
+            <div speed-three="" class="partner__flex hide-on-tablet">
+              <div class="partner-logos-outter w-dyn-list">
+                <div role="list" class="partner-logos w-dyn-items">
+                  {
+                    partnerLogos.map((partner: PartnerLogo) => (
+                      <div
+                        data-animate="clip-in-nb"
+                        role="listitem"
+                        class="partner__logo-single w-dyn-item"
+                      >
+                        <div class="partner__image-wrap">
+                          <img
+                            src={partner.logoSrc}
+                            loading="eager"
+                            alt={partner.logoAlt}
+                            class="client__logo-image is-partner"
+                          />
+                        </div>
+                      </div>
+                    ))
+                  }
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </aside>
+    <div class="h-h-spacer-8 hide-on-desktop"></div>
+  </div>
+</section>

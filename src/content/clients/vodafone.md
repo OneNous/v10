@@ -1,0 +1,8 @@
+---
+pageTitle: "Vodafone ICCP Protection Success | CoilShield Case Study"
+pageDescription: "Learn how CoilShield's ICCP systems delivered reliable HVAC protection for Vodafone's critical infrastructure."
+heroTitle: "Vodafone – ICCP Protection for Critical Infrastructure"
+thumbnailColor: "#e32429"
+---
+
+<h2>Context and Challenge</h2><p>Vodafone required absolute reliability for critical facilities, where HVAC failures could impact operations and service. The organization was experiencing coil failures that led to unplanned maintenance and cost.</p><h2>Solution</h2><p>CoilShield's ICCP systems were installed to provide professional-grade protection with real-time monitoring. The systems ensure continuous operation and visibility into protection levels across sites.</p><p>The implementation featured:</p><ul role="list"><li>ICCP systems in critical areas</li><li>Real-time monitoring for continuous protection verification</li><li>Professional installation with minimal disruption</li><li>Remote monitoring capabilities</li></ul><h2>Results and Impact</h2><p>Ongoing protection with zero coil failures in protected areas:</p><ul role="list"><li>Zero failures: No coil replacements in protected areas since installation</li><li>Cost avoidance: Significant savings in avoided replacements and service</li><li>Reliability: Peace of mind for critical infrastructure</li><li>Compliance: Maintained environmental and operational standards</li></ul><h2>Customer Testimonial</h2><p>"CoilShield's ICCP systems have delivered the reliability we need for our critical infrastructure. No failures, clear visibility, and the cost savings make it an essential investment."</p>

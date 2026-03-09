@@ -1,0 +1,116 @@
+---
+import AuthLayout from "../../layouts/AuthLayout.astro";
+import { siteConfig } from "@config/site";
+
+if (siteConfig.shopAccountUrl) {
+  return Astro.redirect(siteConfig.shopAccountUrl);
+}
+---
+
+<AuthLayout
+  title="Sign In"
+  description="Sign in to your CoilShield account to view orders and manage your profile"
+>
+  <div class="auth-card">
+    <h1>Sign in</h1>
+    <p class="auth-subtitle">Welcome back. Sign in to access your account.</p>
+
+    <form class="auth-form" id="sign-in-form">
+      <div
+        id="auth-message"
+        class="auth-error"
+        style="display: none;"
+        role="alert"
+      >
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="you@example.com"
+          required
+          autocomplete="email"
+        />
+      </div>
+
+      <div class="form-group">
+        <label for="password">Password</label>
+        <input
+          type="password"
+          id="password"
+          name="password"
+          placeholder="••••••••"
+          required
+          autocomplete="current-password"
+        />
+      </div>
+
+      <button type="submit" id="submit-btn">Sign in</button>
+    </form>
+
+    <div class="auth-divider"></div>
+
+    <p class="auth-links">
+      Don't have an account? <a href="/auth/sign-up">Sign up</a>
+      <br />
+      <a href="/auth/forgot-password">Forgot password?</a>
+    </p>
+  </div>
+
+  <script>
+    import {
+      createSupabaseClient,
+      isSupabaseConfigured,
+    } from "@utils/supabase";
+
+    const form = document.getElementById("sign-in-form") as HTMLFormElement;
+    const messageEl = document.getElementById("auth-message") as HTMLDivElement;
+    const submitBtn = document.getElementById(
+      "submit-btn",
+    ) as HTMLButtonElement;
+
+    if (form && isSupabaseConfigured()) {
+      form.addEventListener("submit", async (e) => {
+        e.preventDefault();
+        messageEl.style.display = "none";
+        messageEl.className = "auth-error";
+        submitBtn.disabled = true;
+
+        const email = (form.querySelector("#email") as HTMLInputElement).value;
+        const password = (form.querySelector("#password") as HTMLInputElement)
+          .value;
+
+        try {
+          const supabase = createSupabaseClient();
+          const { data, error } = await supabase.auth.signInWithPassword({
+            email,
+            password,
+          });
+
+          if (error) {
+            messageEl.textContent = error.message;
+            messageEl.style.display = "block";
+            submitBtn.disabled = false;
+            return;
+          }
+
+          if (data.session) {
+            window.location.href = "/account";
+          }
+        } catch (err) {
+          messageEl.textContent =
+            err instanceof Error ? err.message : "Something went wrong";
+          messageEl.style.display = "block";
+          submitBtn.disabled = false;
+        }
+      });
+    } else if (form) {
+      messageEl.textContent =
+        "Authentication is not configured. Add Supabase env variables.";
+      messageEl.style.display = "block";
+    }
+  </script>
+</AuthLayout>

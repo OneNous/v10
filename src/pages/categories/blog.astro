@@ -1,0 +1,69 @@
+---
+import { getCollection } from "astro:content";
+import type {
+  BlogPost,
+  ResourceEntry,
+  BlogPostMapping,
+} from "../../types/blog";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import ResourceTabs from "@components/blog/ResourceTabs.astro";
+import BlogHeroSlider from "@components/blog/BlogHeroSlider.astro";
+import BlogListingSection from "@components/blog/BlogListingSection.astro";
+import { getThumbnailForSlug } from "@utils/thumbnailMap";
+
+// Get all resources from Content Collections
+const allResources = await getCollection(
+  "resources",
+  ({ data }) => !data.draft && data.category === "blog",
+);
+// Sort by publish date (newest first)
+allResources.sort(
+  (a, b) => b.data.publishDate.getTime() - a.data.publishDate.getTime(),
+);
+
+// Map resources to the format expected by components
+const mapResourceToPost: BlogPostMapping = (
+  resource: ResourceEntry,
+): BlogPost => {
+  const thumbnail =
+    getThumbnailForSlug(resource.id) || `/assets/images/icons/default.svg`;
+  return {
+    slug: resource.id,
+    title: resource.data.title,
+    thumbnail: thumbnail,
+    primaryTag: resource.data.tags?.[0] || "General",
+    additionalTags: resource.data.tags?.length
+      ? resource.data.tags.length - 1
+      : 0,
+    readTime: resource.data.readTime?.toString() || "",
+    publishDate: resource.data.publishDate.toLocaleDateString("en-US", {
+      year: "numeric",
+      month: "long",
+      day: "numeric",
+    }),
+    tags: resource.data.tags || [],
+  };
+};
+
+// Featured posts for hero slider (first 5)
+const featuredPosts = allResources.slice(0, 5).map(mapResourceToPost);
+
+// All blog posts
+const allPosts = allResources.map(mapResourceToPost);
+
+// Use Content Collections data
+const finalFeaturedPosts = featuredPosts;
+const finalAllPosts = allPosts;
+---
+
+<BaseLayout
+  title="CoilShield Blog | Complete HVAC Corrosion Protection Insights"
+  description="Expert articles on electrochemical corrosion protection, marine technology for HVAC, preventing premature coil failures, and comprehensive protection solutions."
+>
+  <ResourceTabs currentTab="blog" />
+  <BlogHeroSlider
+    featuredPosts={finalFeaturedPosts}
+    heading="CoilShield Blog: Expert Insights on HVAC Protection"
+  />
+  <BlogListingSection posts={finalAllPosts} />
+</BaseLayout>

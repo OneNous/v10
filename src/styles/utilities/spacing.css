@@ -1,0 +1,48 @@
+/**
+ * Spacing utility classes
+ * Margin and padding utilities
+ */
+
+/* Margin top utilities */
+.mt-2em {
+  margin-top: 2em;
+}
+
+.mt-4em {
+  margin-top: 4em;
+}
+
+/* Margin bottom utilities */
+.mb-2em {
+  margin-bottom: 2em;
+}
+
+.mb-4em {
+  margin-bottom: 4em;
+}
+
+/* Padding utilities */
+.pt-2em {
+  padding-top: 2em;
+}
+
+.pb-2em {
+  padding-bottom: 2em;
+}
+
+/* Consistent spacing using design tokens */
+.mt-section {
+  margin-top: var(--spacing-container--spacer-3);
+}
+
+.mb-section {
+  margin-bottom: var(--spacing-container--spacer-3);
+}
+
+.pt-section {
+  padding-top: var(--spacing-container--spacer-3);
+}
+
+.pb-section {
+  padding-bottom: var(--spacing-container--spacer-3);
+}

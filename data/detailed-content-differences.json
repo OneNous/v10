@@ -1,0 +1,1028 @@
+{
+  "0": {
+    "name": "Hero",
+    "differences": ["Images: ref has 1, component has 2"],
+    "ref_content": {
+      "classes": ["section"],
+      "id": "",
+      "data_attrs": {},
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "Effortel: Pioneering the Future of Telecom",
+          "classes": ["section__heading", "text-balance"]
+        }
+      ],
+      "paragraphs": [
+        "With 15+ years of experience, Effortel is a global leader empowering all types of communication service providers (CSPs). We've successfully managed 30+ large MVNOs across 8 mobile networks."
+      ],
+      "images": [
+        {
+          "src": "https://wubflow-shield.NOCODEXPORT.DEV/66e53bf67b6fc1646ce0777e/67da9d866eab312a663221f1_About_hero.avif",
+          "alt": "",
+          "classes": ["image__full"]
+        }
+      ],
+      "buttons": [],
+      "links": [],
+      "html_structure": "<section class=\"section\" id=\"\" section=\"\" style=\"\"><div class=\"padding-section\" color-mode=\"dark\"><div class=\"spacer-4 hide-on-tablet\"></div><div class=\"spacer-8\"></div><aside class=\"container-small z-index-1\"><div class=\"flex-section is-hero centered\" data-hero=\"\" style=\"max-width:70ch\"><div class=\"flex-gap-0-25 is-hero\"><div class=\"subtitle opacity-03\">(</div><div class=\"subtitle\">+15 years of empowering CSPs</div><div class=\"subtitle opacity-03\">)</div></div><div><h1 class=\"section__heading text-balance\">Effortel: Pioneering the Future of Telecom</h1></div><p class=\"p-large text-balance\">With 15+ years of experience, Effortel is a global leader empowering all types of communication service providers (CSPs). We've successfully managed 30+ large MVNOs across 8 mobile networks.</p><div class=\"section__visual-el is__full is-hero\"><img alt=\"\" class=\"image__full\" loading=\"lazy\" parallax-hero=\"\" src=\"https://wubflow-shield.NOCODEXPORT.DEV/66e53bf67b6fc1646ce0777e/67da9d866eab312a663221f1_About_hero.avif\"/></div></div></aside></div></section>"
+    },
+    "component_content": {
+      "classes": ["section"],
+      "id": "",
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "{title}",
+          "classes": ["section__heading", "text-balance"]
+        }
+      ],
+      "paragraphs": ["{description}"],
+      "images": [
+        {
+          "src": "{graphicImageUrl}",
+          "alt": "{imageAlt}",
+          "classes": []
+        },
+        {
+          "src": "{imageUrl}",
+          "alt": "{imageAlt}",
+          "classes": ["image__full"]
+        }
+      ],
+      "buttons": [],
+      "links": [],
+      "html_structure": "<section class=\"section\" id=\"\" section=\"\" style=\"\">\n<div class=\"padding-section\" color-mode=\"dark\">\n<div class=\"spacer-4 hide-on-tablet\"></div>\n<div class=\"spacer-8\"></div>\n<aside class=\"container-small z-index-1\">\n<div class=\"flex-section is-hero centered\" data-hero=\"\" style=\"max-width:70ch\">\n<div class=\"flex-gap-0-25 is-hero\">\n<div class=\"subtitle opacity-03\">(</div>\n<div class=\"subtitle\">{subtitle}</div>\n<div class=\"subtitle opacity-03\">)</div>\n</div>\n<div>\n<h1 class=\"section__heading text-balance\">{title}</h1>\n</div>\n<p class=\"p-large text-balance\">{description}</p>\n        {graphicImageUrl ? (\n          <div class=\"section__visual-el is-graphic no-margin\">\n<div class=\"dotted-bg-wrap is-rounded\">\n<div class=\"dotted-bg\"></div>\n</div>\n<div class=\"container-small is-visual-wrap\">\n<div class=\"graphic__box\">\n<img \"(max-width:=\"\" 100vw,=\"\" 545.0208740234375px\"}=\"\" 767px)=\"\" alt=\"{imageAlt}\" loading=\"eager\" sizes=\"{graphicImageSizes\" src=\"{graphicImageUrl}\" srcset=\"{graphicImageSrcset}\" ||=\"\"/>\n</div>\n</div>\n</div>\n        ) : imageUrl ? (\n          <div class=\"section__visual-el is__full is-hero\">\n<img alt=\"{imageAlt}\" class=\"image__full\" loading=\"lazy\" parallax-hero=\"\" src=\"{imageUrl}\"/>\n</div>\n        ) : null}\n      </div>\n</aside>\n<div class=\"spacer-4 hide-on-tablet\"></div>\n</div>\n</section>"
+    }
+  },
+  "1": {
+    "name": "Timeline",
+    "differences": ["Headings: ref has 10, component has 1"],
+    "ref_content": {
+      "classes": ["section"],
+      "id": null,
+      "data_attrs": {},
+      "headings": [
+        {
+          "tag": "h3",
+          "text": "Founded in as an MVNO in joint venture with the Carrefour retailer.",
+          "classes": ["text-balance", "timeline-heading"]
+        },
+        {
+          "tag": "h3",
+          "text": "Started private-cloud based MVNE services and on-boarded our first MVNOs.",
+          "classes": ["text-balance", "timeline-heading"]
+        },
+        {
+          "tag": "h3",
+          "text": "Expanded private-cloud with multiple datacentres and geographical redundancy.",
+          "classes": ["text-balance", "timeline-heading"]
+        },
+        {
+          "tag": "h3",
+          "text": "Initiated Telco grade OSS/BSS product line R&D.",
+          "classes": ["text-balance", "timeline-heading"]
+        },
+        {
+          "tag": "h3",
+          "text": "Launched the first bank MVNO in Africa – Equitel.",
+          "classes": ["text-balance", "timeline-heading"]
+        },
+        {
+          "tag": "h3",
+          "text": "Launched “Effortel elastic” consulting professional services line of business.",
+          "classes": ["text-balance", "timeline-heading"]
+        },
+        {
+          "tag": "h3",
+          "text": "Launched AI based churn prediction platform.",
+          "classes": ["text-balance", "timeline-heading"]
+        },
+        {
+          "tag": "h3",
+          "text": "Acquired global patents for its quantum Online Charging System.",
+          "classes": ["text-balance", "timeline-heading"]
+        },
+        {
+          "tag": "h3",
+          "text": "Certified as zero net emission company.",
+          "classes": ["text-balance", "timeline-heading"]
+        },
+        {
+          "tag": "h3",
+          "text": "Launched its own sustainability MVNO – Undo Mobile in Belgium.",
+          "classes": ["text-balance", "timeline-heading"]
+        }
+      ],
+      "paragraphs": [],
+      "images": [],
+      "buttons": [
+        {
+          "text": "",
+          "href": "",
+          "classes": ["slider-main__button-rel", "swiper-prev", "is-related"]
+        },
+        {
+          "text": "",
+          "href": "",
+          "classes": ["slider-main__button-rel", "swiper-next", "is-related"]
+        }
+      ],
+      "links": [],
+      "html_structure": "<section class=\"section\" color-mode=\"dark\"><div class=\"padding-section\" color-mode=\"dark\"><div class=\"section-spacer hide-on-tablet\"></div><div class=\"spacer-4 hide-on-tablet\"></div><aside class=\"container-small flex-vertical flex-gap-2\"><div class=\"timeline__parent perspective-top\" data-trigger=\"fade-in-small\"><div class=\"timeline__slider\"><div class=\"swiper timneline__years-collection w-dyn-list\"><div class=\"swiper-wrapper timeline__list w-dyn-items\" role=\"list\"><div class=\"swiper-slide timeline__year-tiem w-dyn-item\" role=\"listitem\"><div class=\"timeline__year\">2006</div></div><div class=\"swiper-slide timeline__year-tiem w-dyn-item\" role=\"listitem\"><div class=\"timeline__year\">2008</div></div><div class=\"swiper-slide timeline__year-tiem w-dyn-item\" role=\"listitem\"><div class=\"timeline__year\">2010</div></div><div class=\"swiper-slide timeline__year-tiem w-dyn-item\" role=\"listitem\"><div class=\"timeline__year\">2012</div></div><div class=\"swiper-slide timeline__year-tiem w-dyn-item\" role=\"listitem\"><div class=\"timeline__year\">2014</div></div><div class=\"swiper-slide timeline__year-tiem w-dyn-item\" role=\"listitem\"><div class=\"timeline__year\">2016</div></div><div class=\"swiper-slide timeline__year-tiem w-dyn-item\" role=\"listitem\"><div class=\"timeline__year\">2020</div></div><div class=\"swiper-slide timeline__year-tiem w-dyn-item\" role=\"listitem\"><div class=\"timeline__year\">2021</div></div><div class=\"swiper-slide timeline__year-tiem w-dyn-item\" role=\"listitem\"><div class=\"timeline__year\">2022</div></div><div class=\"swiper-slide timeline__year-tiem w-dyn-item\" role=\"listitem\"><div class=\"timeline__year\">2023</div></div></div></div><div class=\"timeline__buttons\"><div class=\"slider-related__button\"><div class=\"slider__buttons-wrap\"><button aria-label=\"Previous slide\" class=\"slider-main__button-rel swiper-prev is-related\"><div class=\"arrow__bg\"></div><svg class=\"product__slider-arrow reversed\" fill=\"none\" viewbox=\"0 0 26 30\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\"><path clip-rule=\"evenodd\" d=\"M16.3506 17.7723L0.833984 17.7723L0.833984 12.1842L16.3506 12.1842L8.69285 4.52644L12.6443 0.575031L23.8864 11.8172C25.6322 13.563 25.6323 16.3936 23.8865 18.1394L12.5437 29.4824L8.59231 25.531L16.3506 17.7723Z\" fill=\"currentColor\" fill-rule=\"evenodd\"></path></svg></button><button aria-label=\"Next slide\" class=\"slider-main__button-rel swiper-next is-related\"><div class=\"arrow__bg\"></div><svg class=\"product__slider-arrow\" fill=\"none\" viewbox=\"0 0 26 30\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\"><path clip-rule=\"evenodd\" d=\"M16.3506 17.7723L0.833984 17.7723L0.833984 12.1842L16.3506 12.1842L8.69285 4.52644L12.6443 0.575031L23.8864 11.8172C25.6322 13.563 25.6323 16.3936 23.8865 18.1394L12.5437 29.4824L8.59231 25.531L16.3506 17.7723Z\" fill=\"currentColor\" fill-rule=\"evenodd\"></path></svg></button></div></div></div><div class=\"swiper-overlay\"></div><div class=\"swiper timeline__content-collection w-dyn-list\"><div class=\"swiper-wrapper slider-new is-team-timeline w-dyn-items\" role=\"list\"><div class=\"swiper-slide timeline__item w-dyn-item\" role=\"listitem\"><h3 class=\"text-balance timeline-heading\">Founded in as an MVNO in joint venture with the Carrefour retailer.</h3></div><div class=\"swiper-slide timeline__item w-dyn-item\" role=\"listitem\"><h3 class=\"text-balance timeline-heading\">Started private-cloud based MVNE services and on-boarded our first MVNOs.</h3></div><div class=\"swiper-slide timeline__item w-dyn-item\" role=\"listitem\"><h3 class=\"text-balance timeline-heading\">Expanded private-cloud with multiple datacentres and geographical redundancy.</h3></div><div class=\"swiper-slide timeline__item w-dyn-item\" role=\"listitem\"><h3 class=\"text-balance timeline-heading\">Initiated Telco grade OSS/BSS product line R&amp;D.</h3></div><div class=\"swiper-slide timeline__item w-dyn-item\" role=\"listitem\"><h3 class=\"text-balance timeline-heading\">Launched the first bank MVNO in Africa – Equitel.</h3></div><div class=\"swiper-slide timeline__item w-dyn-item\" role=\"listitem\"><h3 class=\"text-balance timeline-heading\">Launched “Effortel elastic” consulting professional services line of business.</h3></div><div class=\"swiper-slide timeline__item w-dyn-item\" role=\"listitem\"><h3 class=\"text-balance timeline-heading\">Launched AI based churn prediction platform.</h3></div><div class=\"swiper-slide timeline__item w-dyn-item\" role=\"listitem\"><h3 class=\"text-balance timeline-heading\">Acquired global patents for its quantum Online Charging System.</h3></div><div class=\"swiper-slide timeline__item w-dyn-item\" role=\"listitem\"><h3 class=\"text-balance timeline-heading\">Certified as zero net emission company.</h3></div><div class=\"swiper-slide timeline__item w-dyn-item\" role=\"listitem\"><h3 class=\"text-balance timeline-heading\">Launched its own sustainability MVNO – Undo Mobile in Belgium.</h3></div></div></div><div class=\"timeline__progress\"><div class=\"swiper-pagination\"><div class=\"timeline__progess-indiator\"></div></div><div class=\"flex-between\"><div clas"
+    },
+    "component_content": {
+      "classes": ["section"],
+      "id": null,
+      "headings": [
+        {
+          "tag": "h3",
+          "text": "{item.content}",
+          "classes": ["text-balance", "timeline-heading"]
+        }
+      ],
+      "paragraphs": [],
+      "images": [],
+      "buttons": [
+        {
+          "text": "",
+          "href": "",
+          "classes": ["slider-main__button-rel", "swiper-prev", "is-related"]
+        },
+        {
+          "text": "",
+          "href": "",
+          "classes": ["slider-main__button-rel", "swiper-next", "is-related"]
+        }
+      ],
+      "links": [],
+      "html_structure": "<section class=\"section\" color-mode=\"dark\">\n<div class=\"padding-section\" color-mode=\"dark\">\n<div class=\"section-spacer hide-on-tablet\"></div>\n<div class=\"spacer-4 hide-on-tablet\"></div>\n<div class=\"sticky__trigger\">\n<div class=\"cards__sticky-wapper\">\n<div class=\"sticky__wrap\">\n<aside class=\"container-small flex-vertical flex-gap-2\">\n<div class=\"mvno__timeline\">\n<div class=\"timeline__parent perspective-top\" data-trigger=\"fade-in-small\">\n<div class=\"timeline__slider\">\n<div class=\"swiper timneline__years-collection w-dyn-list\">\n<div class=\"swiper-wrapper timeline__list w-dyn-items\" role=\"list\">\n              {items.map((item) =&gt; (\n                <div class=\"swiper-slide timeline__year-tiem w-dyn-item\" role=\"listitem\">\n<div class=\"timeline__year\">{item.year}</div>\n</div>\n              ))}\n            </div>\n</div>\n<div class=\"timeline__buttons\">\n<div class=\"slider-related__button\">\n<div class=\"slider__buttons-wrap\">\n<button aria-label=\"Previous slide\" class=\"slider-main__button-rel swiper-prev is-related\">\n<div class=\"arrow__bg\"></div>\n<svg class=\"product__slider-arrow reversed\" fill=\"none\" viewbox=\"0 0 26 30\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\">\n<path clip-rule=\"evenodd\" d=\"M16.3506 17.7723L0.833984 17.7723L0.833984 12.1842L16.3506 12.1842L8.69285 4.52644L12.6443 0.575031L23.8864 11.8172C25.6322 13.563 25.6323 16.3936 23.8865 18.1394L12.5437 29.4824L8.59231 25.531L16.3506 17.7723Z\" fill=\"currentColor\" fill-rule=\"evenodd\"></path>\n</svg>\n</button>\n<button aria-label=\"Next slide\" class=\"slider-main__button-rel swiper-next is-related\">\n<div class=\"arrow__bg\"></div>\n<svg class=\"product__slider-arrow\" fill=\"none\" viewbox=\"0 0 26 30\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\">\n<path clip-rule=\"evenodd\" d=\"M16.3506 17.7723L0.833984 17.7723L0.833984 12.1842L16.3506 12.1842L8.69285 4.52644L12.6443 0.575031L23.8864 11.8172C25.6322 13.563 25.6323 16.3936 23.8865 18.1394L12.5437 29.4824L8.59231 25.531L16.3506 17.7723Z\" fill=\"currentColor\" fill-rule=\"evenodd\"></path>\n</svg>\n</button>\n</div>\n</div>\n</div>\n<div class=\"swiper-overlay\"></div>\n<div class=\"swiper timeline__content-collection w-dyn-list\">\n<div class=\"swiper-wrapper slider-new is-team-timeline w-dyn-items\" role=\"list\">\n              {items.map((item) =&gt; (\n                <div class=\"swiper-slide timeline__item w-dyn-item\" role=\"listitem\">\n<h3 class=\"text-balance timeline-heading\">{item.content}</h3>\n</div>\n              ))}\n            </div>\n</div>\n<div class=\"timeline__progress\">\n<div class=\"swiper-pagination\">\n<div class=\"timeline__progess-indiator\"></div>\n</div>\n<div class=\"flex-between\">\n<div class=\"subtitle\">{startYear}</div>\n<div class=\"subtitle\">{endYear}</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</aside>\n</div>\n</div>\n</div>\n<div class=\"spacer-4 hide-on-tablet\"></div>\n<div class=\"section-spacer\"></div>\n</div>\n</section>"
+    }
+  },
+  "2": {
+    "name": "Team",
+    "differences": [
+      "Headings: ref has 11, component has 3",
+      "Images: ref has 10, component has 1"
+    ],
+    "ref_content": {
+      "classes": ["section"],
+      "id": null,
+      "data_attrs": {},
+      "headings": [
+        {
+          "tag": "h2",
+          "text": "A Team ofVisionaryLeadersDriving Innovation",
+          "classes": ["section__heading"]
+        },
+        {
+          "tag": "h3",
+          "text": "Arkadi Panitch",
+          "classes": ["heading-style-h5"]
+        },
+        {
+          "tag": "h3",
+          "text": "Jo Claes",
+          "classes": ["heading-style-h5"]
+        },
+        {
+          "tag": "h3",
+          "text": "Martin Petkov",
+          "classes": ["heading-style-h5"]
+        },
+        {
+          "tag": "h3",
+          "text": "Laurent Bataille",
+          "classes": ["heading-style-h5"]
+        },
+        {
+          "tag": "h3",
+          "text": "Emanuil Donchev",
+          "classes": ["heading-style-h5"]
+        },
+        {
+          "tag": "h3",
+          "text": "Ofer Weingarten",
+          "classes": ["heading-style-h5"]
+        },
+        {
+          "tag": "h3",
+          "text": "Irena Tancheva",
+          "classes": ["heading-style-h5"]
+        },
+        {
+          "tag": "h3",
+          "text": "Stevan Banjac",
+          "classes": ["heading-style-h5"]
+        },
+        {
+          "tag": "h3",
+          "text": "Svetoslav Bogatinov",
+          "classes": ["heading-style-h5"]
+        },
+        {
+          "tag": "h3",
+          "text": "Daniel Jelev",
+          "classes": ["heading-style-h5"]
+        }
+      ],
+      "paragraphs": [
+        "At the heart of Effortel lies a team of seasoned professionals who bring a wealth of experience across diverse fields, including IT, finance, and telecommunications. United by a shared passion for innovation, our leaders are dedicated to driving Effortel's mission of providing cutting-edge solutions that meet the evolving needs of our clients.",
+        "After earning a PhD in High Energy Physics, Arkadi transitioned to IT, business development, and marketing. In 2005, he founded Effortel, now a global leader in MVNO and MVNE services",
+        "With two decades in finance and IT, Effortel’s CFO ensures financial growth and operational excellence. Their leadership strengthens the company’s position as a global MVNO innovator.",
+        "With 20+ years of experience in program and project management, Martin has helped Effortel reach global telco and utility providers. His expertise in BSS/OSS systems and system integration drives Effortel’s operational success.",
+        "Telco veteran with 25+ years’ experience; Effortel GM driving operational excellence, process optimization, and customer satisfaction.",
+        "Emanuil drives technological innovation at Effortel as CTO, optimizing new and existing technologies for maximum impact. With 10+ years of experience as a programmer and architect, he enhances product security and predictive analytics.",
+        "Business executive driving Effortel’s sales, partnerships, and MVNO optimization with tech-savvy leadership.",
+        "Telecom veteran with 25+ years’ expertise; Effortel PMO Director excelling in project and portfolio management.",
+        "Telco expert with a computer science background; Effortel CPO driving strategic product development and innovation.",
+        "HR expert with 17+ years of experience; Effortel HR Director fostering strong company culture and people management.",
+        "Telecom and IT expert with 30 years of experience; Effortel Operations Director overseeing complex activities."
+      ],
+      "images": [
+        {
+          "src": "https://wubflow-shield.NOCODEXPORT.DEV/66e53bf67b6fc1646ce077bb/67daa0acebf8f50c981c4955_Arkadii.avif",
+          "alt": "",
+          "classes": ["image"]
+        },
+        {
+          "src": "https://wubflow-shield.NOCODEXPORT.DEV/66e53bf67b6fc1646ce077bb/67b34307c83c6c679b1a2d7d_JoCares.avif",
+          "alt": "",
+          "classes": ["image"]
+        },
+        {
+          "src": "https://wubflow-shield.NOCODEXPORT.DEV/66e53bf67b6fc1646ce077bb/67b3430fbe7b202d2a10e6cb_Martin.avif",
+          "alt": "",
+          "classes": ["image"]
+        },
+        {
+          "src": "https://wubflow-shield.NOCODEXPORT.DEV/66e53bf67b6fc1646ce077bb/67b3435f91df7260ef1aa22d_Laurent.avif",
+          "alt": "",
+          "classes": ["image"]
+        },
+        {
+          "src": "https://wubflow-shield.NOCODEXPORT.DEV/66e53bf67b6fc1646ce077bb/67b3457bd4af2c66073a7666_Emo.avif",
+          "alt": "",
+          "classes": ["image"]
+        },
+        {
+          "src": "https://wubflow-shield.NOCODEXPORT.DEV/66e53bf67b6fc1646ce077bb/67b34586736f467d49c59cc6_Ofer.avif",
+          "alt": "",
+          "classes": ["image"]
+        },
+        {
+          "src": "https://wubflow-shield.NOCODEXPORT.DEV/66e53bf67b6fc1646ce077bb/67b3471691df7260ef1e2a67_Irena.avif",
+          "alt": "",
+          "classes": ["image"]
+        },
+        {
+          "src": "https://wubflow-shield.NOCODEXPORT.DEV/66e53bf67b6fc1646ce077bb/67b347a5e362896dfaddbdef_Stevan.avif",
+          "alt": "",
+          "classes": ["image"]
+        },
+        {
+          "src": "https://wubflow-shield.NOCODEXPORT.DEV/66e53bf67b6fc1646ce077bb/67b3471e7fd38684fc62f58f_Svetoslav.avif",
+          "alt": "",
+          "classes": ["image"]
+        },
+        {
+          "src": "https://wubflow-shield.NOCODEXPORT.DEV/66e53bf67b6fc1646ce077bb/67b3472569a54c9b494b9b13_Daniel.avif",
+          "alt": "",
+          "classes": ["image"]
+        }
+      ],
+      "buttons": [
+        {
+          "text": "",
+          "href": "",
+          "classes": ["slider-main__button-rel", "swiper-prev", "is-related"]
+        },
+        {
+          "text": "",
+          "href": "",
+          "classes": ["slider-main__button-rel", "swiper-next", "is-related"]
+        }
+      ],
+      "links": [],
+      "html_structure": "<section class=\"section\" color-mode=\"\"><div class=\"padding-section is-slider\" color-mode=\"grey\" style=\"background:\"><div class=\"section-spacer\"></div><aside class=\"container-small flex-vertical flex-gap-2\"><div class=\"container-inner\"><div class=\"flex-section\" style=\"max-width:70ch\"><div class=\"flex-gap-0-25\" data-trigger=\"stagger-subtitle\"><div class=\"subtitle opacity-03\">(</div><div class=\"subtitle\">Where Expertise Meets Passion</div><div class=\"subtitle opacity-03\">)</div></div><div class=\"flex-vertical flex-gap-1-5\" style=\"max-width:90ch\"><h2 class=\"section__heading\" letters-slide-up=\"\" split-words=\"\">A Team of <span class=\"highlight__text\">Visionary</span> <span class=\"highlight__text\">Leaders</span> Driving Innovation</h2><p class=\"p-body text-balance\" line-slide-up=\"\" split-words=\"\">At the heart of Effortel lies a team of seasoned professionals who bring a wealth of experience across diverse fields, including IT, finance, and telecommunications. United by a shared passion for innovation, our leaders are dedicated to driving Effortel's mission of providing cutting-edge solutions that meet the evolving needs of our clients.</p></div></div><div class=\"spacer-2 hide-on-tablet\"></div><div class=\"spacer-3\"></div><div class=\"slider-main_component perspective-top\" data-trigger=\"fade-in-small\"><div class=\"swiper is-team w-dyn-list\" data-cursor=\"Click / Drag\"><div class=\"swiper-wrapper slider-new is-team w-dyn-items\" role=\"list\"><div class=\"swiper-slide slider-new w-dyn-item\" role=\"listitem\"><div class=\"slide-scale\" color-mode=\"dark\"><div class=\"team_slider-inner\"><div class=\"scaler__outter\"><div class=\"blog__image-scaler is-slider-lectors\" data-swiper-parallax-x=\"7%\"><img alt=\"\" class=\"image\" loading=\"lazy\" src=\"https://wubflow-shield.NOCODEXPORT.DEV/66e53bf67b6fc1646ce077bb/67daa0acebf8f50c981c4955_Arkadii.avif\"/></div></div></div><div class=\"slider__overlay-outter\"><div class=\"slider__overlay\"></div></div><div class=\"team__icon-holder\"><svg class=\"team__question-icon\" fill=\"none\" viewbox=\"0 0 21 21\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M10.3867 20.3953V0.455261\" stroke=\"currentColor\" stroke-width=\"2\"></path><path d=\"M0.415435 10.425L20.3555 10.425\" stroke=\"currentColor\" stroke-width=\"2\"></path></svg></div><div class=\"flex__team-slide\"><h3 class=\"heading-style-h5\">Arkadi Panitch</h3><div class=\"subtitle is__team\">Founder and CEO</div><div class=\"bio__hider\"><p class=\"p-tiny is--team-slider\">After earning a PhD in High Energy Physics, Arkadi transitioned to IT, business development, and marketing. In 2005, he founded Effortel, now a global leader in MVNO and MVNE services</p></div></div></div></div><div class=\"swiper-slide slider-new w-dyn-item\" role=\"listitem\"><div class=\"slide-scale\" color-mode=\"dark\"><div class=\"team_slider-inner\"><div class=\"scaler__outter\"><div class=\"blog__image-scaler is-slider-lectors\" data-swiper-parallax-x=\"7%\"><img alt=\"\" class=\"image\" loading=\"lazy\" src=\"https://wubflow-shield.NOCODEXPORT.DEV/66e53bf67b6fc1646ce077bb/67b34307c83c6c679b1a2d7d_JoCares.avif\"/></div></div></div><div class=\"slider__overlay-outter\"><div class=\"slider__overlay\"></div></div><div class=\"team__icon-holder\"><svg class=\"team__question-icon\" fill=\"none\" viewbox=\"0 0 21 21\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M10.3867 20.3953V0.455261\" stroke=\"currentColor\" stroke-width=\"2\"></path><path d=\"M0.415435 10.425L20.3555 10.425\" stroke=\"currentColor\" stroke-width=\"2\"></path></svg></div><div class=\"flex__team-slide\"><h3 class=\"heading-style-h5\">Jo Claes</h3><div class=\"subtitle is__team\">Chief Financial Officer</div><div class=\"bio__hider\"><p class=\"p-tiny is--team-slider\">With two decades in finance and IT, Effortel’s CFO ensures financial growth and operational excellence. Their leadership strengthens the company’s position as a global MVNO innovator.</p></div></div></div></div><div class=\"swiper-slide slider-new w-dyn-item\" role=\"listitem\"><div class=\"slide-scale\" color-mode=\"dark\"><div class=\"team_slider-inner\"><div class=\"scaler__outter\"><div class=\"blog__image-scaler is-slider-lectors\" data-swiper-parallax-x=\"7%\"><img alt=\"\" class=\"image\" loading=\"lazy\" src=\"https://wubflow-shield.NOCODEXPORT.DEV/66e53bf67b6fc1646ce077bb/67b3430fbe7b202d2a10e6cb_Martin.avif\"/></div></div></div><div class=\"slider__overlay-outter\"><div class=\"slider__overlay\"></div></div><div class=\"team__icon-holder\"><svg class=\"team__question-icon\" fill=\"none\" viewbox=\"0 0 21 21\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M10.3867 20.3953V0.455261\" stroke=\"currentColor\" stroke-width=\"2\"></path><path d=\"M0.415435 10.425L20.3555 10.425\" stroke=\"currentColor\" stroke-width=\"2\"></path></svg></div><div class=\"flex__team-slide\"><h3 class=\"heading-style-h5\">Martin Petkov</h3><div class=\"subtitle is__team\">Chief Operations Officer</div><div class=\"bio__hider\"><p class=\"p-tiny is--team-slider\">With 20+ years of experience in program and project management, Martin has helped Effortel reach global telco "
+    },
+    "component_content": {
+      "classes": ["section"],
+      "id": null,
+      "headings": [
+        {
+          "tag": "h2",
+          "text": "",
+          "classes": ["section__heading"]
+        },
+        {
+          "tag": "h2",
+          "text": "{title}",
+          "classes": ["section__heading"]
+        },
+        {
+          "tag": "h3",
+          "text": "{member.name}",
+          "classes": ["heading-style-h5"]
+        }
+      ],
+      "paragraphs": ["{description}", "{member.bio}"],
+      "images": [
+        {
+          "src": "{member.imageUrl}",
+          "alt": "{member.name}",
+          "classes": ["image"]
+        }
+      ],
+      "buttons": [
+        {
+          "text": "",
+          "href": "",
+          "classes": ["slider-main__button-rel", "swiper-prev", "is-related"]
+        },
+        {
+          "text": "",
+          "href": "",
+          "classes": ["slider-main__button-rel", "swiper-next", "is-related"]
+        }
+      ],
+      "links": [],
+      "html_structure": "<section class=\"section\" color-mode=\"\">\n<div class=\"padding-section is-slider\" color-mode=\"grey\" style=\"background:\">\n<div class=\"section-spacer\"></div>\n<aside class=\"container-small flex-vertical flex-gap-2\">\n<div class=\"container-inner\">\n<div class=\"flex-section\" style=\"max-width: 70ch\">\n<div class=\"flex-gap-0-25\" data-trigger=\"stagger-subtitle\">\n<div class=\"subtitle opacity-03\">(</div>\n<div class=\"subtitle\">{subtitle}</div>\n<div class=\"subtitle opacity-03\">)</div>\n</div>\n<div class=\"flex-vertical flex-gap-1-5\" style=\"max-width: 90ch\">\n            {titleHtml ? (\n              <h2 class=\"section__heading\" letters-slide-up=\"\" set:html=\"{titleHtml}\" split-words=\"\"></h2>\n            ) : (\n              <h2 class=\"section__heading\" letters-slide-up=\"\" split-words=\"\">\n                {title}\n              </h2>\n            )}\n            <p class=\"p-body text-balance\" line-slide-up=\"\" split-words=\"\">\n              {description}\n            </p>\n</div>\n</div>\n<div class=\"spacer-2 hide-on-tablet\"></div>\n<div class=\"spacer-3\"></div>\n<div class=\"slider-main_component perspective-top\" data-trigger=\"fade-in-small\">\n<div class=\"swiper is-team w-dyn-list\" data-cursor=\"Click / Drag\">\n<div class=\"swiper-wrapper slider-new is-team w-dyn-items\" role=\"list\">\n              {members.map((member) =&gt; (\n                <div class=\"swiper-slide slider-new w-dyn-item\" role=\"listitem\">\n<div class=\"slide-scale\" color-mode=\"dark\">\n<div class=\"team_slider-inner\">\n<div class=\"scaler__outter\">\n<div class=\"blog__image-scaler is-slider-lectors\" data-swiper-parallax-x=\"7%\">\n<img alt=\"{member.name}\" class=\"image\" loading=\"lazy\" src=\"{member.imageUrl}\"/>\n</div>\n</div>\n</div>\n<div class=\"slider__overlay-outter\">\n<div class=\"slider__overlay\"></div>\n</div>\n<div class=\"team__icon-holder\">\n<svg class=\"team__question-icon\" fill=\"none\" viewbox=\"0 0 21 21\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M10.3867 20.3953V0.455261\" stroke=\"currentColor\" stroke-width=\"2\"></path>\n<path d=\"M0.415435 10.425L20.3555 10.425\" stroke=\"currentColor\" stroke-width=\"2\"></path>\n</svg>\n</div>\n<div class=\"flex__team-slide\">\n<h3 class=\"heading-style-h5\">{member.name}</h3>\n<div class=\"subtitle is__team\">{member.role}</div>\n<div class=\"bio__hider\">\n<p class=\"p-tiny is--team-slider\">{member.bio}</p>\n</div>\n</div>\n</div>\n</div>\n              ))}\n            </div>\n</div>\n<div class=\"spacer-2\"></div>\n<div class=\"slider-related__button\">\n<div class=\"slider__buttons-wrap\">\n<button aria-label=\"Previous slide\" class=\"slider-main__button-rel swiper-prev is-related\">\n<div class=\"arrow__bg\"></div>\n<svg class=\"product__slider-arrow reversed\" fill=\"none\" viewbox=\"0 0 26 30\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\">\n<path clip-rule=\"evenodd\" d=\"M16.3506 17.7723L0.833984 17.7723L0.833984 12.1842L16.3506 12.1842L8.69285 4.52644L12.6443 0.575031L23.8864 11.8172C25.6322 13.563 25.6323 16.3936 23.8865 18.1394L12.5437 29.4824L8.59231 25.531L16.3506 17.7723Z\" fill=\"currentColor\" fill-rule=\"evenodd\"></path>\n</svg>\n</button>\n<button class=\"slider-main__button-rel swiper-next is-related\">\n<div class=\"arrow__bg\"></div>\n<svg class=\"product__slider-arrow\" fill=\"none\" viewbox=\"0 0 26 30\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\">\n<path clip-rule=\"evenodd\" d=\"M16.3506 17.7723L0.833984 17.7723L0.833984 12.1842L16.3506 12.1842L8.69285 4.52644L12.6443 0.575031L23.8864 11.8172C25.6322 13.563 25.6323 16.3936 23.8865 18.1394L12.5437 29.4824L8.59231 25.531L16.3506 17.7723Z\" fill=\"currentColor\" fill-rule=\"evenodd\"></path>\n</svg>\n</button>\n</div>\n</div>\n</div>\n</div>\n</aside>\n<div class=\"section-spacer\"></div>\n</div>\n<div class=\"separator-top opacity-02\"></div>\n</section>"
+    }
+  },
+  "3": {
+    "name": "Effortel Advantage",
+    "differences": [
+      "Headings: ref has 1, component has 0",
+      "Images: ref has 2, component has 0",
+      "Buttons: ref has 2, component has 0",
+      "Links: ref has 2, component has 0"
+    ],
+    "ref_content": {
+      "classes": ["section"],
+      "id": null,
+      "data_attrs": {},
+      "headings": [
+        {
+          "tag": "h2",
+          "text": "The Effortel Advantage: Tailored Solutions for Unparalleled Success",
+          "classes": ["heading-style-h3", "text-balance"]
+        }
+      ],
+      "paragraphs": [
+        "We understand that every business is unique, which is why we offer a comprehensive suite of tailored products and services designed to accelerate your success. Whether you require strategic consulting, robust business planning, seamless technical implementation, or our innovative."
+      ],
+      "images": [
+        {
+          "src": "https://wubflow-shield.NOCODEXPORT.DEV/66e53bf67b6fc1646ce0777e/67ada90b7805c0febd0e1911_EffortelHero.avif",
+          "alt": "",
+          "classes": []
+        },
+        {
+          "src": "https://wubflow-shield.NOCODEXPORT.DEV/66e53bf67b6fc1646ce0777e/67b5f182a6a4202a7155e97a_EmsCut.avif",
+          "alt": "",
+          "classes": ["image__full", "ems__hero"]
+        }
+      ],
+      "buttons": [
+        {
+          "text": "Products",
+          "href": "/products/ems",
+          "classes": [
+            "button_main",
+            "w-variant-89a33225-078c-86ea-0ad0-d8504a3bf649",
+            "w-inline-block"
+          ]
+        },
+        {
+          "text": "Services",
+          "href": "/services",
+          "classes": [
+            "button_main",
+            "w-variant-24f63a8a-1187-7407-ddc2-12d95ab38660",
+            "w-inline-block"
+          ]
+        }
+      ],
+      "links": [
+        {
+          "text": "Products",
+          "href": "/products/ems",
+          "classes": [
+            "button_main",
+            "w-variant-89a33225-078c-86ea-0ad0-d8504a3bf649",
+            "w-inline-block"
+          ]
+        },
+        {
+          "text": "Services",
+          "href": "/services",
+          "classes": [
+            "button_main",
+            "w-variant-24f63a8a-1187-7407-ddc2-12d95ab38660",
+            "w-inline-block"
+          ]
+        }
+      ],
+      "html_structure": "<section class=\"section\"><div class=\"padding-section\" color-mode=\"dark\"><div class=\"section-spacer\"></div><div class=\"spacer-4 hide-on-tablet\"></div><aside class=\"container-small\"><div class=\"grid-1-1\" data-hero=\"\"><div class=\"col-50 is-first flex-center\"><div class=\"flex-section left-align section__item-padding-10\"><div class=\"flex-section\"><div class=\"flex-vertical flex-gap-1-5\"><div class=\"flex-gap-0-25\" data-trigger=\"stagger-subtitle\"><div class=\"subtitle opacity-03\">(</div><div class=\"subtitle\">Your Growth is Our Priority</div><div class=\"subtitle opacity-03\">)</div></div><h2 class=\"heading-style-h3 text-balance\">The Effortel Advantage: Tailored Solutions for Unparalleled Success</h2><p class=\"text-balance\">We understand that every business is unique, which is why we offer a comprehensive suite of tailored products and services designed to accelerate your success. Whether you require strategic consulting, robust business planning, seamless technical implementation, or our innovative.</p><div class=\"flex-gap-0-5 hide-on-desktop\"><a class=\"button_main w-variant-89a33225-078c-86ea-0ad0-d8504a3bf649 w-inline-block\" data-lenis=\"\" data-trigger=\"\" data-wf--button--variant=\"basic\" href=\"/products/ems\" scramble=\"\" target=\"\"><div class=\"button__text w-variant-89a33225-078c-86ea-0ad0-d8504a3bf649\">Products</div><div class=\"h-arrow-wrap w-variant-89a33225-078c-86ea-0ad0-d8504a3bf649\"><svg class=\"h-arrow-parent\" fill=\"none\" viewbox=\"0 0 9 10\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"arrow is-hidden\" fill=\"none\" viewbox=\"0 0 31 31\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\"><path clip-rule=\"evenodd\" d=\"M18.9493 17.8324L3.43262 17.8324L3.43262 12.2443L18.9493 12.2443L11.2915 4.5865L15.2429 0.63509L26.4851 11.8772C28.2309 13.6231 28.2309 16.4536 26.4851 18.1995L15.1423 29.5425L11.1909 25.5911L18.9493 17.8324Z\" fill=\"currentColor\" fill-rule=\"evenodd\"></path></svg></svg></div><div class=\"arrow-wrap w-variant-89a33225-078c-86ea-0ad0-d8504a3bf649\"><svg class=\"arrow-parent\" fill=\"none\" viewbox=\"0 0 9 10\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"arrow\" fill=\"none\" viewbox=\"0 0 31 31\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\"><path clip-rule=\"evenodd\" d=\"M18.9493 17.8324L3.43262 17.8324L3.43262 12.2443L18.9493 12.2443L11.2915 4.5865L15.2429 0.63509L26.4851 11.8772C28.2309 13.6231 28.2309 16.4536 26.4851 18.1995L15.1423 29.5425L11.1909 25.5911L18.9493 17.8324Z\" fill=\"currentColor\" fill-rule=\"evenodd\"></path></svg></svg></div></a><a class=\"button_main w-variant-24f63a8a-1187-7407-ddc2-12d95ab38660 w-inline-block\" data-lenis=\"\" data-trigger=\"\" data-wf--button--variant=\"basic_secondary\" href=\"/services\" scramble=\"\" target=\"\"><div class=\"button__text w-variant-24f63a8a-1187-7407-ddc2-12d95ab38660\">Services</div><div class=\"h-arrow-wrap w-variant-24f63a8a-1187-7407-ddc2-12d95ab38660\"><svg class=\"h-arrow-parent\" fill=\"none\" viewbox=\"0 0 9 10\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"arrow is-hidden\" fill=\"none\" viewbox=\"0 0 31 31\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\"><path clip-rule=\"evenodd\" d=\"M18.9493 17.8324L3.43262 17.8324L3.43262 12.2443L18.9493 12.2443L11.2915 4.5865L15.2429 0.63509L26.4851 11.8772C28.2309 13.6231 28.2309 16.4536 26.4851 18.1995L15.1423 29.5425L11.1909 25.5911L18.9493 17.8324Z\" fill=\"currentColor\" fill-rule=\"evenodd\"></path></svg></svg></div><div class=\"arrow-wrap w-variant-24f63a8a-1187-7407-ddc2-12d95ab38660\"><svg class=\"arrow-parent\" fill=\"none\" viewbox=\"0 0 9 10\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\"><svg class=\"arrow\" fill=\"none\" viewbox=\"0 0 31 31\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\"><path clip-rule=\"evenodd\" d=\"M18.9493 17.8324L3.43262 17.8324L3.43262 12.2443L18.9493 12.2443L11.2915 4.5865L15.2429 0.63509L26.4851 11.8772C28.2309 13.6231 28.2309 16.4536 26.4851 18.1995L15.1423 29.5425L11.1909 25.5911L18.9493 17.8324Z\" fill=\"currentColor\" fill-rule=\"evenodd\"></path></svg></svg></div></a></div><div class=\"spacer-2\"></div><div class=\"section_mobile-image\"><img alt=\"\" loading=\"lazy\" src=\"https://wubflow-shield.NOCODEXPORT.DEV/66e53bf67b6fc1646ce0777e/67ada90b7805c0febd0e1911_EffortelHero.avif\"/></div></div></div></div></div><div class=\"col-50 is__ems-hero\"><div class=\"image__wrapper is-big\"><img alt=\"\" class=\"image__full ems__hero\" loading=\"lazy\" src=\"https://wubflow-shield.NOCODEXPORT.DEV/66e53bf67b6fc1646ce0777e/67b5f182a6a4202a7155e97a_EmsCut.avif\"/></div></div></div></aside><div class=\"spacer-4 hide-on-tablet\"></div><div class=\"section-spacer\"></div></div></section>"
+    },
+    "component_content": {
+      "note": "Inline section in about.astro"
+    }
+  },
+  "5": {
+    "name": "Testimonials",
+    "differences": [
+      "Headings: ref has 5, component has 2",
+      "Images: ref has 8, component has 2",
+      "Buttons: ref has 6, component has 3",
+      "Links: ref has 8, component has 2"
+    ],
+    "ref_content": {
+      "classes": ["section"],
+      "id": "",
+      "data_attrs": {},
+      "headings": [
+        {
+          "tag": "h2",
+          "text": "Voices of Success. What do our partners say?",
+          "classes": ["section__heading", "text-balance"]
+        },
+        {
+          "tag": "h3",
+          "text": "Jack Ngare",
+          "classes": ["heading-style-h5"]
+        },
+        {
+          "tag": "h3",
+          "text": "Paulo Di Domenico",
+          "classes": ["heading-style-h5"]
+        },
+        {
+          "tag": "h3",
+          "text": "Darren Gatt",
+          "classes": ["heading-style-h5"]
+        },
+        {
+          "tag": "h3",
+          "text": "Erik Lamal",
+          "classes": ["heading-style-h5"]
+        }
+      ],
+      "paragraphs": [
+        "Effortel’s business and technical expertise have been instrumental from the beginning — when we planned to launch Equitel as Africa’s first banking MVNO in Kenya in 2012. With Effortel’s support, we developed a strategy that led to great success, with Equitel becoming Africa's largest and most successful MVNO.",
+        "We started our partnership with Effortel over a decade ago when they launched their own MVNO, Uno Mobile. We witnessed the great success of Uno Mobile, achieved thanks to Effortel’s professional expertise, and had no doubt that this was the partner we wanted to rely on for activating an MVNO on our network. Today, our partnership with Effortel is built on years of transparent, mutually beneficial professional collaboration.",
+        "Effortel’s Elastic services have helped Melita further develop its solution in Malta and enter the Italian market with its broadband offering. Effortel provides ongoing operational and professional services, enabling us to quickly hire experienced experts to support our operations in both Malta and Italy.",
+        "Effortel’s business and technological expertise helped VOO, Belgium’s leading quad-play provider, become one of Europe’s fastest-growing mobile providers. As trusted partners for over 8 years, we drive the telecom industry forward through flexible and innovative solutions for both operations and customers."
+      ],
+      "images": [
+        {
+          "src": "https://wubflow-shield.NOCODEXPORT.DEV/66e53bf67b6fc1646ce077bb/67e11c2e49ae823cec41d406_Equitel.svg",
+          "alt": "",
+          "classes": ["testimonial-logo__image"]
+        },
+        {
+          "src": "https://wubflow-shield.NOCODEXPORT.DEV/66e53bf67b6fc1646ce077bb/67e11c2565403177c4a3e05e_Ngare.webp",
+          "alt": "",
+          "classes": ["profile__photo"]
+        },
+        {
+          "src": "https://wubflow-shield.NOCODEXPORT.DEV/66e53bf67b6fc1646ce077bb/67e1162fb3c238af42e74a0f_Vodaphone.svg",
+          "alt": "",
+          "classes": ["testimonial-logo__image"]
+        },
+        {
+          "src": "https://wubflow-shield.NOCODEXPORT.DEV/66e53bf67b6fc1646ce077bb/67e1163d3d19f7265d4fde24_Paulo.webp",
+          "alt": "",
+          "classes": ["profile__photo"]
+        },
+        {
+          "src": "https://wubflow-shield.NOCODEXPORT.DEV/66e53bf67b6fc1646ce077bb/67e1215ca2f03afeb9ec5485_67a0a254d6ac41f374d53935_Melita-Logo-p-500.png",
+          "alt": "",
+          "classes": ["testimonial-logo__image"]
+        },
+        {
+          "src": "https://wubflow-shield.NOCODEXPORT.DEV/66e53bf67b6fc1646ce077bb/67e1216d106d37d977561196_DarenGatt.webp",
+          "alt": "",
+          "classes": ["profile__photo"]
+        },
+        {
+          "src": "https://wubflow-shield.NOCODEXPORT.DEV/66e53bf67b6fc1646ce077bb/67e1238a02560fa4272d81cf_vooTestim.png",
+          "alt": "",
+          "classes": ["testimonial-logo__image"]
+        },
+        {
+          "src": "https://wubflow-shield.NOCODEXPORT.DEV/66e53bf67b6fc1646ce077bb/67e120c2e5ccffa5ad695c14_Eric.webp",
+          "alt": "",
+          "classes": ["profile__photo"]
+        }
+      ],
+      "buttons": [
+        {
+          "text": "Learn more",
+          "href": "#",
+          "classes": ["button__borderless", "w-inline-block"]
+        },
+        {
+          "text": "Learn more",
+          "href": "#",
+          "classes": ["button__borderless", "w-inline-block"]
+        },
+        {
+          "text": "Learn more",
+          "href": "#",
+          "classes": ["button__borderless", "w-inline-block"]
+        },
+        {
+          "text": "Learn more",
+          "href": "#",
+          "classes": ["button__borderless", "w-inline-block"]
+        },
+        {
+          "text": "",
+          "href": "",
+          "classes": ["slider-main__button-rel", "swiper-prev", "is-related"]
+        },
+        {
+          "text": "",
+          "href": "",
+          "classes": ["slider-main__button-rel", "swiper-next", "is-related"]
+        }
+      ],
+      "links": [
+        {
+          "text": "Learn more",
+          "href": "#",
+          "classes": ["button__borderless", "w-inline-block"]
+        },
+        {
+          "text": "",
+          "href": "/clients/equitel",
+          "classes": [
+            "testimonial__slider-link",
+            "w-inline-block",
+            "w-condition-invisible"
+          ]
+        },
+        {
+          "text": "Learn more",
+          "href": "#",
+          "classes": ["button__borderless", "w-inline-block"]
+        },
+        {
+          "text": "",
+          "href": "/clients/vodafone",
+          "classes": ["testimonial__slider-link", "w-inline-block"]
+        },
+        {
+          "text": "Learn more",
+          "href": "#",
+          "classes": ["button__borderless", "w-inline-block"]
+        },
+        {
+          "text": "",
+          "href": "/clients/melita",
+          "classes": [
+            "testimonial__slider-link",
+            "w-inline-block",
+            "w-condition-invisible"
+          ]
+        },
+        {
+          "text": "Learn more",
+          "href": "#",
+          "classes": ["button__borderless", "w-inline-block"]
+        },
+        {
+          "text": "",
+          "href": "/clients/voo",
+          "classes": [
+            "testimonial__slider-link",
+            "w-inline-block",
+            "w-condition-invisible"
+          ]
+        }
+      ],
+      "html_structure": "<section class=\"section\" id=\"\" section=\"\" style=\"\"><div class=\"padding-section\" color-mode=\"dark\" padding=\"\"><div class=\"section-spacer\"></div><aside class=\"container-small\"><div><h2 class=\"section__heading text-balance\" letters-slide-up=\"\" split-words=\"\">Voices of Success. What do our partners say?</h2><div class=\"spacer-3\"></div><div class=\"spacer-2 hide-on-tablet\"></div><div class=\"simple-slider is-case-studies\"><div class=\"swiper is-simple w-dyn-list\"><div class=\"swiper-wrapper blog__grid is-slider w-dyn-items\" role=\"list\"><div class=\"swiper-slide testimonial__wrap w-dyn-item\" data-cursor=\"Coming Soon\" role=\"listitem\"><div class=\"col-50 is-study\"><div class=\"et__card is-testimonial\"><div class=\"dotted-bg-wrap is-rounded\"><div class=\"dotted-bg\"></div></div><p class=\"testimonial__text is--short\">Effortel’s business and technical expertise have been instrumental from the beginning — when we planned to launch Equitel as Africa’s first banking MVNO in Kenya in 2012. With Effortel’s support, we developed a strategy that led to great success, with Equitel becoming Africa's largest and most successful MVNO.</p><div class=\"flex-between to-bottom\"><div class=\"testim__button w-condition-invisible\"><a aria-label=\"Read More\" class=\"button__borderless w-inline-block\" href=\"#\"><div class=\"button__borderless-inner\"><svg aria-hidden=\"true\" class=\"arrow-parent\" fill=\"none\" viewbox=\"0 0 9 10\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"arrow leading\" clip-rule=\"evenodd\" d=\"M5.64487 5.99654L0.472656 5.99654L0.472656 4.13383L5.64487 4.13383L3.09228 1.58124L4.40942 0.264106L8.1568 4.01149C8.73874 4.59343 8.73875 5.53695 8.15681 6.1189L4.3759 9.8999L3.05876 8.58277L5.64487 5.99654Z\" fill=\"currentColor\" fill-rule=\"evenodd\"></path></svg><div class=\"button__text is-borderless\">Learn more</div><div class=\"borderles__underline\"></div></div></a></div><div></div><div class=\"quotes_wrap\"><svg fill=\"none\" viewbox=\"0 0 87 75\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M86.7031 0.964043L86.7031 40.2473C86.7031 62.4071 75.7007 73.7194 53.6959 74.1843L48.8145 74.1843L48.8145 55.8211L53.9283 55.5887C61.3666 55.2788 65.0857 50.5524 65.0857 41.4095L65.0857 37.6904L48.8145 37.6904L48.8145 0.964046L86.7031 0.964043ZM0.00104362 55.8211L5.11483 55.5887C12.3981 55.2788 16.0398 50.5524 16.0398 41.4095L16.0398 37.6904L0.00104204 37.6904L0.00103883 0.96405L37.8896 0.964047L37.8896 40.2473C37.8896 62.4071 26.8872 73.7194 4.88239 74.1843L0.00104523 74.1843L0.00104362 55.8211Z\" fill=\"currentColor\"></path></svg></div></div></div></div><div class=\"col-50 is-testimonial\"><div class=\"testimonial__info\"><div class=\"testimonial__top_wrap\"><div class=\"logo_wrap is-1\" style=\"background-color:#f68c31\"><img alt=\"\" class=\"testimonial-logo__image\" loading=\"lazy\" src=\"https://wubflow-shield.NOCODEXPORT.DEV/66e53bf67b6fc1646ce077bb/67e11c2e49ae823cec41d406_Equitel.svg\"/></div><div class=\"logo_wrap is-2\"><img alt=\"\" class=\"profile__photo\" loading=\"lazy\" sizes=\"100vw\" src=\"https://wubflow-shield.NOCODEXPORT.DEV/66e53bf67b6fc1646ce077bb/67e11c2565403177c4a3e05e_Ngare.webp\" srcset=\"https://wubflow-shield.NOCODEXPORT.DEV/66e53bf67b6fc1646ce077bb/67e11c2565403177c4a3e05e_Ngare-p-500.webp 500w, https://wubflow-shield.NOCODEXPORT.DEV/66e53bf67b6fc1646ce077bb/67e11c2565403177c4a3e05e_Ngare-p-800.webp 800w, https://wubflow-shield.NOCODEXPORT.DEV/66e53bf67b6fc1646ce077bb/67e11c2565403177c4a3e05e_Ngare-p-1080.webp 1080w, https://wubflow-shield.NOCODEXPORT.DEV/66e53bf67b6fc1646ce077bb/67e11c2565403177c4a3e05e_Ngare.webp 1200w\"/></div></div><div class=\"testimonial__bottom-wrap\"><h3 class=\"heading-style-h5\">Jack Ngare</h3><div class=\"flex-gap-0-25 is-testimonial-postioin\"><div class=\"subtitle is-stronger\">General Manager</div><div class=\"subtitle opacity-04\">/</div><div class=\"subtitle is-stronger\">Equitel</div></div></div></div></div><a class=\"testimonial__slider-link w-inline-block w-condition-invisible\" href=\"/clients/equitel\"></a></div><div class=\"swiper-slide testimonial__wrap w-dyn-item\" data-cursor=\"Explore\" role=\"listitem\"><div class=\"col-50 is-study\"><div class=\"et__card is-testimonial\"><div class=\"dotted-bg-wrap is-rounded\"><div class=\"dotted-bg\"></div></div><p class=\"testimonial__text is--short\">We started our partnership with Effortel over a decade ago when they launched their own MVNO, Uno Mobile. We witnessed the great success of Uno Mobile, achieved thanks to Effortel’s professional expertise, and had no doubt that this was the partner we wanted to rely on for activating an MVNO on our network. Today, our partnership with Effortel is built on years of transparent, mutually beneficial professional collaboration.</p><div class=\"flex-between to-bottom\"><div class=\"testim__button\"><a aria-label=\"Read More\" class=\"button__borderless w-inline-block\" href=\"#\"><div class=\"button__borderless-inner\"><svg aria-hidden=\"true\" class=\"arrow-parent\" fill=\"none\" viewbox=\"0 0 9 10\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\"><path class=\"arrow leadi"
+    },
+    "component_content": {
+      "classes": ["section"],
+      "id": "",
+      "headings": [
+        {
+          "tag": "h2",
+          "text": "{title}",
+          "classes": ["section__heading", "text-balance"]
+        },
+        {
+          "tag": "h3",
+          "text": "{testimonial.name}",
+          "classes": ["heading-style-h5"]
+        }
+      ],
+      "paragraphs": ["{testimonial.text}"],
+      "images": [
+        {
+          "src": "{testimonial.companyLogo}",
+          "alt": "{testimonial.company}",
+          "classes": ["testimonial-logo__image"]
+        },
+        {
+          "src": "{testimonial.profilePhoto}",
+          "alt": "{testimonial.name}",
+          "classes": ["profile__photo"]
+        }
+      ],
+      "buttons": [
+        {
+          "text": "{testimonial.linkText}",
+          "href": "{testimonial.link}",
+          "classes": ["button__borderless", "w-inline-block"]
+        },
+        {
+          "text": "",
+          "href": "",
+          "classes": ["slider-main__button-rel", "swiper-prev", "is-related"]
+        },
+        {
+          "text": "",
+          "href": "",
+          "classes": ["slider-main__button-rel", "swiper-next", "is-related"]
+        }
+      ],
+      "links": [
+        {
+          "text": "{testimonial.linkText}",
+          "href": "{testimonial.link}",
+          "classes": ["button__borderless", "w-inline-block"]
+        },
+        {
+          "text": "",
+          "href": "{testimonial.link}",
+          "classes": [
+            "testimonial__slider-link",
+            "w-inline-block",
+            "w-condition-invisible"
+          ]
+        }
+      ],
+      "html_structure": "<section class=\"section\" id=\"\" section=\"\" style=\"\">\n<div class=\"padding-section\" color-mode=\"dark\" padding=\"\">\n<div class=\"section-spacer\"></div>\n<aside class=\"container-small\">\n<div>\n<h2 class=\"section__heading text-balance\" letters-slide-up=\"\" split-words=\"\">\n          {title}\n        </h2>\n<div class=\"spacer-3\"></div>\n<div class=\"spacer-2 hide-on-tablet\"></div>\n<div class=\"simple-slider is-case-studies\">\n<div class=\"swiper is-simple w-dyn-list\">\n<div class=\"swiper-wrapper blog__grid is-slider w-dyn-items\" role=\"list\">\n              {testimonials.map((testimonial) =&gt; (\n                <div \"coming=\"\" \"explore\"=\"\" :=\"\" ?=\"\" class=\"swiper-slide testimonial__wrap w-dyn-item\" data-cursor=\"{testimonial.link\" role=\"listitem\" soon\"}=\"\">\n<div class=\"col-50 is-study\">\n<div class=\"et__card is-testimonial\">\n<div class=\"dotted-bg-wrap is-rounded\">\n<div class=\"dotted-bg\"></div>\n</div>\n<p class=\"testimonial__text is--short\">{testimonial.text}</p>\n<div class=\"flex-between to-bottom\">\n                        {testimonial.link &amp;&amp; testimonial.linkText ? (\n                          <div class=\"testim__button\">\n<a aria-label=\"Read More\" class=\"button__borderless w-inline-block\" href=\"{testimonial.link}\">\n<div class=\"button__borderless-inner\">\n<svg aria-hidden=\"true\" class=\"arrow-parent\" fill=\"none\" viewbox=\"0 0 9 10\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\">\n<path class=\"arrow leading\" clip-rule=\"evenodd\" d=\"M5.64487 5.99654L0.472656 5.99654L0.472656 4.13383L5.64487 4.13383L3.09228 1.58124L4.40942 0.264106L8.1568 4.01149C8.73874 4.59343 8.73875 5.53695 8.15681 6.1189L4.3759 9.8999L3.05876 8.58277L5.64487 5.99654Z\" fill=\"currentColor\" fill-rule=\"evenodd\"></path>\n</svg>\n<div class=\"button__text is-borderless\">{testimonial.linkText}</div>\n<div class=\"borderles__underline\"></div>\n</div>\n</a>\n</div>\n                        ) : (\n                          <div class=\"testim__button w-condition-invisible\"></div>\n                        )}\n                        <div></div>\n<div class=\"quotes_wrap\">\n<svg fill=\"none\" viewbox=\"0 0 87 75\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M86.7031 0.964043L86.7031 40.2473C86.7031 62.4071 75.7007 73.7194 53.6959 74.1843L48.8145 74.1843L48.8145 55.8211L53.9283 55.5887C61.3666 55.2788 65.0857 50.5524 65.0857 41.4095L65.0857 37.6904L48.8145 37.6904L48.8145 0.964046L86.7031 0.964043ZM0.00104362 55.8211L5.11483 55.5887C12.3981 55.2788 16.0398 50.5524 16.0398 41.4095L16.0398 37.6904L0.00104204 37.6904L0.00103883 0.96405L37.8896 0.964047L37.8896 40.2473C37.8896 62.4071 26.8872 73.7194 4.88239 74.1843L0.00104523 74.1843L0.00104362 55.8211Z\" fill=\"currentColor\"></path>\n</svg>\n</div>\n</div>\n</div>\n</div>\n<div class=\"col-50 is-testimonial\">\n<div class=\"testimonial__info\">\n<div class=\"testimonial__top_wrap\">\n<div \"\"}=\"\" :=\"\" ?=\"\" `background-color:${testimonial.companylogobg}`=\"\" class=\"logo_wrap is-1\" style=\"{testimonial.companyLogoBg\">\n<img alt=\"{testimonial.company}\" class=\"testimonial-logo__image\" loading=\"lazy\" src=\"{testimonial.companyLogo}\"/>\n</div>\n<div class=\"logo_wrap is-2\">\n<img ${testimonial.profilephoto}-p-1080.webp=\"\" ${testimonial.profilephoto}-p-800.webp=\"\" ${testimonial.profilephoto}.webp=\"\" 1080w,=\"\" 1200w`}=\"\" 500w,=\"\" 800w,=\"\" alt=\"{testimonial.name}\" class=\"profile__photo\" loading=\"lazy\" sizes=\"100vw\" src=\"{testimonial.profilePhoto}\" srcset=\"{`${testimonial.profilePhoto}-p-500.webp\"/>\n</div>\n</div>\n<div class=\"testimonial__bottom-wrap\">\n<h3 class=\"heading-style-h5\">{testimonial.name}</h3>\n<div class=\"flex-gap-0-25 is-testimonial-postioin\">\n<div class=\"subtitle is-stronger\">{testimonial.role}</div>\n<div class=\"subtitle opacity-04\">/</div>\n<div class=\"subtitle is-stronger\">{testimonial.company}</div>\n</div>\n</div>\n</div>\n</div>\n                  {testimonial.link &amp;&amp; (\n                    <a class=\"testimonial__slider-link w-inline-block w-condition-invisible\" href=\"{testimonial.link}\"></a>\n                  )}\n                </div>\n              ))}\n            </div>\n</div>\n<div class=\"spacer-2\"></div>\n<div class=\"slider-related__button\">\n<div class=\"slider__buttons-wrap\">\n<button aria-label=\"Previous slide\" class=\"slider-main__button-rel swiper-prev is-related\">\n<div class=\"arrow__bg\"></div>\n<svg class=\"product__slider-arrow reversed\" fill=\"none\" viewbox=\"0 0 26 30\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\">\n<path clip-rule=\"evenodd\" d=\"M16.3506 17.7723L0.833984 17.7723L0.833984 12.1842L16.3506 12.1842L8.69285 4.52644L12.6443 0.575031L23.8864 11.8172C25.6322 13.563 25.6323 16.3936 23.8865 18.1394L12.5437 29.4824L8.59231 25.531L16.3506 17.7723Z\" fill=\"currentColor\" fill-rule=\"evenodd\"></path>\n</svg>\n</button>\n<button aria-label=\"Next slide\" class=\"slider-main__button-rel swiper-next is-related\">\n<div class=\"arrow__bg\"></div>\n<svg class=\"product__slider-arrow\" fill=\"none\" viewbox=\"0 0 26 30\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\">\n<path clip-rule=\"evenodd\" d=\"M16.3506 17.7723L0.833984 17.7723L0.833984 12.1842L16.3506 12.1842L8.692"
+    }
+  },
+  "8": {
+    "name": "Footer",
+    "differences": [
+      "Buttons: ref has 19, component has 8",
+      "Links: ref has 21, component has 10"
+    ],
+    "ref_content": {
+      "classes": ["section", "footer"],
+      "id": "",
+      "data_attrs": {},
+      "headings": [
+        {
+          "tag": "h2",
+          "text": "",
+          "classes": ["hidden__anim"]
+        },
+        {
+          "tag": "h2",
+          "text": "Take Your Brand Mobile.",
+          "classes": ["section__heading", "text-balance"]
+        }
+      ],
+      "paragraphs": [],
+      "images": [
+        {
+          "src": "https://wubflow-shield.NOCODEXPORT.DEV/66e53bf67b6fc1646ce0777e/66e55b9f58de957ca8d85785_Effortel_logo.svg",
+          "alt": "Effortel Logo",
+          "classes": ["effortel__logo"]
+        }
+      ],
+      "buttons": [
+        {
+          "text": "Ems",
+          "href": "/products/ems",
+          "classes": ["button_dropdown", "is-footer", "w-button"]
+        },
+        {
+          "text": "Spotlight",
+          "href": "#",
+          "classes": ["button_dropdown", "is-footer", "inactive", "w-button"]
+        },
+        {
+          "text": "MVNO Launchpad",
+          "href": "/solutions/mvno-launchpad",
+          "classes": ["button_dropdown", "is-footer", "w-button"]
+        },
+        {
+          "text": "MnO",
+          "href": "/solutions/mno-mobile-network-operator",
+          "classes": ["button_dropdown", "is-footer", "w-button"]
+        },
+        {
+          "text": "Blog",
+          "href": "/categories/blog",
+          "classes": ["button_dropdown", "is-footer", "w-button"]
+        },
+        {
+          "text": "Case stuides",
+          "href": "/case-studies",
+          "classes": ["button_dropdown", "is-footer", "w-button"]
+        },
+        {
+          "text": "Events",
+          "href": "/events",
+          "classes": ["button_dropdown", "is-footer", "w-button"]
+        },
+        {
+          "text": "news",
+          "href": "/categories/news",
+          "classes": ["button_dropdown", "is-footer", "w-button"]
+        },
+        {
+          "text": "About",
+          "href": "/about",
+          "classes": ["button_dropdown", "is-footer", "w-button", "w--current"]
+        },
+        {
+          "text": "Career",
+          "href": "/career",
+          "classes": ["button_dropdown", "is-footer", "w-button"]
+        },
+        {
+          "text": "contact",
+          "href": "/contact",
+          "classes": ["button_dropdown", "is-footer", "w-button"]
+        },
+        {
+          "text": "Services",
+          "href": "/services",
+          "classes": ["button_dropdown", "is-footer", "w-button"]
+        },
+        {
+          "text": "Cookie policy",
+          "href": "/legal/cookie-policy",
+          "classes": ["button_dropdown", "is-footer", "w-button"]
+        },
+        {
+          "text": "Privacy policy",
+          "href": "/legal/privacy-policy",
+          "classes": ["button_dropdown", "is-footer", "w-button"]
+        },
+        {
+          "text": "Terms of use",
+          "href": "/legal/terms-of-use",
+          "classes": ["button_dropdown", "is-footer", "w-button"]
+        },
+        {
+          "text": "Whistleblowing",
+          "href": "/legal/whistleblowing-protection",
+          "classes": ["button_dropdown", "is-footer", "w-button"]
+        },
+        {
+          "text": "",
+          "href": "https://x.com/Effortel_",
+          "classes": ["sm__button", "w-inline-block"]
+        },
+        {
+          "text": "",
+          "href": "https://www.linkedin.com/company/effortel/posts/?feedView=all",
+          "classes": ["sm__button", "w-inline-block"]
+        },
+        {
+          "text": "",
+          "href": "https://www.facebook.com/p/Effortel-100064879564480/",
+          "classes": ["sm__button", "w-inline-block"]
+        }
+      ],
+      "links": [
+        {
+          "text": "Ems",
+          "href": "/products/ems",
+          "classes": ["button_dropdown", "is-footer", "w-button"]
+        },
+        {
+          "text": "Spotlight",
+          "href": "#",
+          "classes": ["button_dropdown", "is-footer", "inactive", "w-button"]
+        },
+        {
+          "text": "MVNO Launchpad",
+          "href": "/solutions/mvno-launchpad",
+          "classes": ["button_dropdown", "is-footer", "w-button"]
+        },
+        {
+          "text": "MnO",
+          "href": "/solutions/mno-mobile-network-operator",
+          "classes": ["button_dropdown", "is-footer", "w-button"]
+        },
+        {
+          "text": "Blog",
+          "href": "/categories/blog",
+          "classes": ["button_dropdown", "is-footer", "w-button"]
+        },
+        {
+          "text": "Case stuides",
+          "href": "/case-studies",
+          "classes": ["button_dropdown", "is-footer", "w-button"]
+        },
+        {
+          "text": "Events",
+          "href": "/events",
+          "classes": ["button_dropdown", "is-footer", "w-button"]
+        },
+        {
+          "text": "news",
+          "href": "/categories/news",
+          "classes": ["button_dropdown", "is-footer", "w-button"]
+        },
+        {
+          "text": "About",
+          "href": "/about",
+          "classes": ["button_dropdown", "is-footer", "w-button", "w--current"]
+        },
+        {
+          "text": "Career",
+          "href": "/career",
+          "classes": ["button_dropdown", "is-footer", "w-button"]
+        },
+        {
+          "text": "contact",
+          "href": "/contact",
+          "classes": ["button_dropdown", "is-footer", "w-button"]
+        },
+        {
+          "text": "Services",
+          "href": "/services",
+          "classes": ["button_dropdown", "is-footer", "w-button"]
+        },
+        {
+          "text": "Cookie policy",
+          "href": "/legal/cookie-policy",
+          "classes": ["button_dropdown", "is-footer", "w-button"]
+        },
+        {
+          "text": "Privacy policy",
+          "href": "/legal/privacy-policy",
+          "classes": ["button_dropdown", "is-footer", "w-button"]
+        },
+        {
+          "text": "Terms of use",
+          "href": "/legal/terms-of-use",
+          "classes": ["button_dropdown", "is-footer", "w-button"]
+        },
+        {
+          "text": "Whistleblowing",
+          "href": "/legal/whistleblowing-protection",
+          "classes": ["button_dropdown", "is-footer", "w-button"]
+        },
+        {
+          "text": "",
+          "href": "https://x.com/Effortel_",
+          "classes": ["sm__button", "w-inline-block"]
+        },
+        {
+          "text": "",
+          "href": "https://www.linkedin.com/company/effortel/posts/?feedView=all",
+          "classes": ["sm__button", "w-inline-block"]
+        },
+        {
+          "text": "",
+          "href": "https://www.facebook.com/p/Effortel-100064879564480/",
+          "classes": ["sm__button", "w-inline-block"]
+        },
+        {
+          "text": "",
+          "href": "/",
+          "classes": ["w-inline-block"]
+        },
+        {
+          "text": "Design & Dev byOnion",
+          "href": "https://www.onioncreative.studio/",
+          "classes": ["is-footer-link"]
+        }
+      ],
+      "html_structure": "<section class=\"section footer\" id=\"\" section=\"\" style=\"\"><div class=\"padding-section\" color-mode=\"dark\" padding=\"\"><div class=\"footer__spacer\"><div class=\"spacer-8\"></div><div class=\"spacer-4\"></div></div><div class=\"spacer-4\"><div class=\"temp__fix\"><h2 class=\"hidden__anim\" data-w-id=\"28c37b69-1a09-d96d-5de5-fa9f45cb2727\" letters-slide-up=\"\" split-words=\"\"></h2><div class=\"hidden__rive\"><div class=\"rive_wrapper is-bigger\"><div class=\"rive__bento\" data-animation-type=\"rive\" data-rive-alignment=\"center\" data-rive-artboard=\"Artboard\" data-rive-automatically-handle-events=\"false\" data-rive-autoplay=\"true\" data-rive-fit=\"contain\" data-rive-is-touch-scroll-enabled=\"false\" data-rive-state-machine=\"State Machine 1\" data-rive-url=\"https://cdn.prod.website-files.com/66e53bf67b6fc1646ce0777e/67eabe04da3f942ebdcfe3b9_home___bento___business_plan%20(1).riv\" view=\"\"><canvas style=\"height:100%;width:100%\"></canvas></div></div></div></div></div><div class=\"container-small\"><div class=\"footer__links-wrap\" data-trigger=\"stagger-smaller\"><div class=\"flex-vertical flex-gap-0-5\"><div class=\"heading-style-h6\">Products</div><div class=\"flex-vertical\"><div class=\"footer-button\" scramble=\"true\"><a class=\"button_dropdown is-footer w-button\" href=\"/products/ems\" scramble=\"\">Ems</a></div><div class=\"footer-button\" data-cursor=\"coming soon\"><a class=\"button_dropdown is-footer inactive w-button\" href=\"#\" scramble=\"\">Spotlight</a></div></div></div><div class=\"flex-vertical flex-gap-0-5\"><div class=\"heading-style-h6\">Solutions</div><div class=\"flex-vertical\"><div class=\"footer-button\" scramble=\"true\"><a class=\"button_dropdown is-footer w-button\" href=\"/solutions/mvno-launchpad\" scramble=\"\">MVNO Launchpad</a></div><div class=\"footer-button\" scramble=\"true\"><a class=\"button_dropdown is-footer w-button\" href=\"/solutions/mno-mobile-network-operator\" scramble=\"\">MnO</a></div></div></div><div class=\"flex-vertical flex-gap-0-5\"><div class=\"heading-style-h6\">Resources</div><div class=\"flex-vertical\"><div class=\"footer-button\" scramble=\"true\"><a class=\"button_dropdown is-footer w-button\" href=\"/categories/blog\" scramble=\"\">Blog</a></div><div class=\"footer-button\" scramble=\"true\"><a class=\"button_dropdown is-footer w-button\" href=\"/case-studies\" scramble=\"\">Case stuides</a></div><div class=\"footer-button\" scramble=\"true\"><a class=\"button_dropdown is-footer w-button\" href=\"/events\" scramble=\"\">Events</a></div><div class=\"footer-button\" scramble=\"true\"><a class=\"button_dropdown is-footer w-button\" href=\"/categories/news\" scramble=\"\">news</a></div></div></div><div class=\"flex-vertical flex-gap-0-5 padding-left\"><div class=\"heading-style-h6\">Main</div><div class=\"flex-vertical\"><div class=\"footer-button\" scramble=\"true\"><a aria-current=\"page\" class=\"button_dropdown is-footer w-button w--current\" href=\"/about\" scramble=\"\">About</a></div><div class=\"footer-button\" scramble=\"true\"><a class=\"button_dropdown is-footer w-button\" href=\"/career\" scramble=\"\">Career</a></div><div class=\"footer-button\" scramble=\"true\"><a class=\"button_dropdown is-footer w-button\" href=\"/contact\" scramble=\"\">contact</a></div><div class=\"footer-button\" scramble=\"true\"><a class=\"button_dropdown is-footer w-button\" href=\"/services\" scramble=\"\">Services</a></div></div></div><div class=\"flex-vertical flex-gap-0-5\"><div class=\"heading-style-h6\">Legals</div><div class=\"flex-vertical\"><div class=\"footer-button\" scramble=\"true\"><a class=\"button_dropdown is-footer w-button\" href=\"/legal/cookie-policy\" scramble=\"\">Cookie policy</a></div><div class=\"footer-button\" scramble=\"true\"><a class=\"button_dropdown is-footer w-button\" href=\"/legal/privacy-policy\" scramble=\"\">Privacy policy</a></div><div class=\"footer-button\" scramble=\"true\"><a class=\"button_dropdown is-footer w-button\" href=\"/legal/terms-of-use\" scramble=\"\">Terms of use</a></div><div class=\"footer-button\" scramble=\"true\"><a class=\"button_dropdown is-footer w-button\" href=\"/legal/whistleblowing-protection\" scramble=\"\">Whistleblowing</a></div></div></div></div></div><div class=\"spacer-10\"></div><aside class=\"container-small\"><div class=\"flex-vertical flex-gap-2\"><div class=\"grid-1-1 is-footer\"><div class=\"col-50\"><div class=\"flex-vertical\" style=\"max-width:70ch\"><h2 class=\"section__heading text-balance\" letters-slide-up=\"\" split-words=\"\">Take Your Brand Mobile.</h2></div></div><div class=\"col-50\"><div class=\"bottom__media\"><div class=\"social__m-wrap no-pad\"><div class=\"flex-gap-0-25\"><a class=\"sm__button w-inline-block\" href=\"https://x.com/Effortel_\" target=\"_blank\"><div class=\"share__url is-link\"><svg class=\"share__icon\" fill=\"none\" viewbox=\"0 0 16 17\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12.0772 2.14844H14.2323L9.50036 7.53633L15.0288 14.8451H10.6904L7.29366 10.4036L3.40501 14.8451H1.24986L6.26294 9.08241L0.96875 2.14844H5.41493L8.48368 6.20575L12.0772 2.14844ZM11.3229 13.5801H12.5176L4.78712 3.36657H3.5034L11.3229 13.5801Z\" fill=\"currentColor\"></path></svg></div></a><a class=\"sm__button w-inline-block\" href=\"http"
+    },
+    "component_content": {
+      "classes": ["section", "footer"],
+      "id": "",
+      "headings": [
+        {
+          "tag": "h2",
+          "text": "",
+          "classes": ["hidden__anim"]
+        },
+        {
+          "tag": "h2",
+          "text": "Take Your Brand Mobile.",
+          "classes": ["section__heading", "text-balance"]
+        }
+      ],
+      "paragraphs": [],
+      "images": [
+        {
+          "src": "/assets/images/logos/66e55b9f58de957ca8d85785_Effortel_logo.svg",
+          "alt": "Effortel Logo",
+          "classes": ["effortel__logo"]
+        }
+      ],
+      "buttons": [
+        {
+          "text": "{link.name}",
+          "href": "{link.href}",
+          "classes": ["{`button_dropdown"]
+        },
+        {
+          "text": "{link.name}",
+          "href": "{link.href}",
+          "classes": ["button_dropdown", "is-footer", "w-button"]
+        },
+        {
+          "text": "{link.name}",
+          "href": "{link.href}",
+          "classes": ["button_dropdown", "is-footer", "w-button"]
+        },
+        {
+          "text": "{link.name}",
+          "href": "{link.href}",
+          "classes": ["button_dropdown", "is-footer", "w-button"]
+        },
+        {
+          "text": "{link.name}",
+          "href": "{link.href}",
+          "classes": ["button_dropdown", "is-footer", "w-button"]
+        },
+        {
+          "text": "",
+          "href": "https://x.com/Effortel_",
+          "classes": ["sm__button", "w-inline-block"]
+        },
+        {
+          "text": "",
+          "href": "https://www.linkedin.com/company/effortel/posts/?feedView=all",
+          "classes": ["sm__button", "w-inline-block"]
+        },
+        {
+          "text": "",
+          "href": "https://www.facebook.com/p/Effortel-100064879564480/",
+          "classes": ["sm__button", "w-inline-block"]
+        }
+      ],
+      "links": [
+        {
+          "text": "{link.name}",
+          "href": "{link.href}",
+          "classes": ["{`button_dropdown"]
+        },
+        {
+          "text": "{link.name}",
+          "href": "{link.href}",
+          "classes": ["button_dropdown", "is-footer", "w-button"]
+        },
+        {
+          "text": "{link.name}",
+          "href": "{link.href}",
+          "classes": ["button_dropdown", "is-footer", "w-button"]
+        },
+        {
+          "text": "{link.name}",
+          "href": "{link.href}",
+          "classes": ["button_dropdown", "is-footer", "w-button"]
+        },
+        {
+          "text": "{link.name}",
+          "href": "{link.href}",
+          "classes": ["button_dropdown", "is-footer", "w-button"]
+        },
+        {
+          "text": "",
+          "href": "https://x.com/Effortel_",
+          "classes": ["sm__button", "w-inline-block"]
+        },
+        {
+          "text": "",
+          "href": "https://www.linkedin.com/company/effortel/posts/?feedView=all",
+          "classes": ["sm__button", "w-inline-block"]
+        },
+        {
+          "text": "",
+          "href": "https://www.facebook.com/p/Effortel-100064879564480/",
+          "classes": ["sm__button", "w-inline-block"]
+        },
+        {
+          "text": "",
+          "href": "/",
+          "classes": ["w-inline-block", "w--current"]
+        },
+        {
+          "text": "Design & Dev byOnion",
+          "href": "https://www.onioncreative.studio/",
+          "classes": ["is-footer-link"]
+        }
+      ],
+      "html_structure": "<section class=\"section footer\" id=\"\" section=\"\" style=\"\">\n<div class=\"padding-section\" color-mode=\"dark\" padding=\"\">\n<div class=\"footer__spacer\">\n<div class=\"spacer-8\"></div>\n<div class=\"spacer-4\"></div>\n</div>\n<div class=\"spacer-4\">\n<div class=\"temp__fix\">\n<h2 class=\"hidden__anim\" data-w-id=\"28c37b69-1a09-d96d-5de5-fa9f45cb2727\" letters-slide-up=\"\" split-words=\"\"></h2>\n<div class=\"hidden__rive\">\n<div class=\"rive_wrapper is-bigger\">\n<div class=\"rive__bento\" data-animation-type=\"rive\" data-rive-alignment=\"center\" data-rive-artboard=\"Artboard\" data-rive-automatically-handle-events=\"false\" data-rive-autoplay=\"true\" data-rive-fit=\"contain\" data-rive-is-touch-scroll-enabled=\"false\" data-rive-state-machine=\"State Machine 1\" data-rive-url=\"/assets/images/graphics/67eabe04da3f942ebdcfe3b9_home___bento___business_plan (1).riv\" view=\"\">\n<canvas style=\"height: 100%; width: 100%\"></canvas>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"container-small\">\n<div class=\"footer__links-wrap\" data-trigger=\"stagger-smaller\">\n<div class=\"flex-vertical flex-gap-0-5\">\n<div class=\"heading-style-h6\">Products</div>\n<div class=\"flex-vertical\">\n            {footerLinks.products.map((link) =&gt; (\n              <div class=\"footer-button\" scramble=\"true\">\n<a \"=\"\" \"\"}`}=\"\" :=\"\" ?=\"\" class=\"{`button_dropdown\" href=\"{link.href}\" inactive\"=\"\" is-footer=\"\" scramble=\"\" w-button${link.inactive=\"\">\n                  {link.name}\n                </a>\n</div>\n            ))}\n          </div>\n</div>\n<div class=\"flex-vertical flex-gap-0-5\">\n<div class=\"heading-style-h6\">Solutions</div>\n<div class=\"flex-vertical\">\n            {footerLinks.solutions.map((link) =&gt; (\n              <div class=\"footer-button\" scramble=\"true\">\n<a class=\"button_dropdown is-footer w-button\" href=\"{link.href}\" scramble=\"\">\n                  {link.name}\n                </a>\n</div>\n            ))}\n          </div>\n</div>\n<div class=\"flex-vertical flex-gap-0-5\">\n<div class=\"heading-style-h6\">Resources</div>\n<div class=\"flex-vertical\">\n            {footerLinks.resources.map((link) =&gt; (\n              <div class=\"footer-button\" scramble=\"true\">\n<a class=\"button_dropdown is-footer w-button\" href=\"{link.href}\" scramble=\"\">\n                  {link.name}\n                </a>\n</div>\n            ))}\n          </div>\n</div>\n<div class=\"flex-vertical flex-gap-0-5 padding-left\">\n<div class=\"heading-style-h6\">Main</div>\n<div class=\"flex-vertical\">\n            {footerLinks.main.map((link) =&gt; (\n              <div class=\"footer-button\" scramble=\"true\">\n<a class=\"button_dropdown is-footer w-button\" href=\"{link.href}\" scramble=\"\">\n                  {link.name}\n                </a>\n</div>\n            ))}\n          </div>\n</div>\n<div class=\"flex-vertical flex-gap-0-5\">\n<div class=\"heading-style-h6\">Legals</div>\n<div class=\"flex-vertical\">\n            {footerLinks.legals.map((link) =&gt; (\n              <div class=\"footer-button\" scramble=\"true\">\n<a class=\"button_dropdown is-footer w-button\" href=\"{link.href}\" scramble=\"\">\n                  {link.name}\n                </a>\n</div>\n            ))}\n          </div>\n</div>\n</div>\n</div>\n<div class=\"spacer-10\"></div>\n<aside class=\"container-small\">\n<div class=\"flex-vertical flex-gap-2\">\n<div class=\"grid-1-1 is-footer\">\n<div class=\"col-50\">\n<div class=\"flex-vertical\" style=\"max-width: 70ch\">\n<h2 class=\"section__heading text-balance\" letters-slide-up=\"\" split-words=\"\">\n                Take Your Brand Mobile.\n              </h2>\n</div>\n</div>\n<div class=\"col-50\">\n<div class=\"bottom__media\">\n<div class=\"social__m-wrap no-pad\">\n<div class=\"flex-gap-0-25\">\n<a class=\"sm__button w-inline-block\" href=\"https://x.com/Effortel_\" target=\"_blank\">\n<div class=\"share__url is-link\">\n<svg class=\"share__icon\" fill=\"none\" viewbox=\"0 0 16 17\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M12.0772 2.14844H14.2323L9.50036 7.53633L15.0288 14.8451H10.6904L7.29366 10.4036L3.40501 14.8451H1.24986L6.26294 9.08241L0.96875 2.14844H5.41493L8.48368 6.20575L12.0772 2.14844ZM11.3229 13.5801H12.5176L4.78712 3.36657H3.5034L11.3229 13.5801Z\" fill=\"currentColor\"></path>\n</svg>\n</div>\n</a>\n<a class=\"sm__button w-inline-block\" href=\"https://www.linkedin.com/company/effortel/posts/?feedView=all\" target=\"_blank\">\n<div class=\"share__url is-link\">\n<svg class=\"share__icon\" fill=\"none\" viewbox=\"0 0 16 16\" width=\"100%\" xmlns=\"http://www.w3.org/2000/svg\">\n<g clip-path=\"url(#clip0_5411_14005)\">\n<path clip-rule=\"evenodd\" d=\"M14.5133 14.5133H11.8997V9.94015C11.8997 8.68562 11.3463 7.98569 10.3538 7.98569C9.2737 7.98569 8.63271 8.71503 8.63271 9.94015V14.5133H6.01911V6.01911H8.63271V6.97433C8.63271 6.97433 9.45272 5.53544 11.3005 5.53544C13.149 5.53544 14.5133 6.66343 14.5133 8.99738V14.5133ZM3.04092 4.66063C2.15948 4.66063 1.44531 3.94062 1.44531 3.05265C1.44531 2.16533 2.15948 1.44531 3.04092 1.44531C3.9217 1.44531 4.63586 2.16533 4.63586 3.05265C4.63652 3.94062 3.9217 4.66063 3.04092 4.66063ZM1.44531 14.5133H4.71231V6.01911H1.44531V14.5133Z\" fill=\"currentColor\" fill-rule=\"evenodd\"><"
+    }
+  }
+}

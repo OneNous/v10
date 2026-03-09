@@ -1,0 +1,88 @@
+---
+import "@styles/global.css";
+import "@styles/auth.css";
+import { ClientRouter } from "astro:transitions";
+import Nav from "@components/layout/Nav.astro";
+import Footer from "@components/layout/Footer.astro";
+import Analytics from "@vercel/analytics/astro";
+import SpeedInsights from "@vercel/speed-insights/astro";
+import { siteConfig } from "@config/site";
+
+interface Props {
+  title: string;
+  description?: string;
+}
+
+const {
+  title,
+  description = "Sign in or create an account to manage your orders and profile",
+} = Astro.props;
+---
+
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#000" />
+    <title>{title} | {siteConfig.name}</title>
+    <meta name="description" content={description} />
+    <link
+      rel="canonical"
+      href={new URL(Astro.url.pathname, siteConfig.url).href}
+    />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+
+    <link
+      rel="preload"
+      href="/assets/fonts/Satoshi-Variable.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="preload"
+      href="/assets/fonts/et_mono.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin="anonymous"
+    />
+
+    <ClientRouter />
+  </head>
+  <body>
+    <div class="page-wrapper">
+      <Nav transition:persist="nav" />
+      <main
+        id="main-content"
+        class="main-wrapper auth-page"
+        role="main"
+        transition:animate="fade"
+      >
+        <slot />
+      </main>
+      <Footer transition:persist="footer" />
+    </div>
+    <!-- Reference cursor (same as BaseLayout – works on all pages) -->
+    <div class="cursor__wrap" transition:persist="cursor-wrap">
+      <div id="custom__cursor" class="custom__cursor">
+        <div class="custom__cursor-img"></div>
+      </div>
+    </div>
+    <div class="cursor" transition:persist="cursor">
+      <p class="p-cursor">This is text<br /></p>
+    </div>
+
+    <script>
+      import "../scripts/page-init-browser";
+    </script>
+    <Analytics />
+    <SpeedInsights />
+  </body>
+</html>

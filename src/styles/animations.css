@@ -1,0 +1,101 @@
+/**
+ * Astro-owned animation-related styles.
+ * Replaces webflow-animations.css when Webflow is removed.
+ * Phase 6 – Step 17. GSAP/Lenis remain driven by JS; this is CSS only.
+ */
+
+/* Hero – visible by default; GSAP handles reveal */
+[data-hero] {
+  opacity: 1;
+  visibility: visible;
+}
+
+[data-hero].show {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* Stagger – content visible; GSAP sets initial state via JS */
+[data-animate="stagger"] > * {
+  opacity: 1;
+}
+
+/* Nav inner – perspective and initial transform for animation */
+.nav__inner {
+  perspective: 1500px;
+}
+
+.nav__inner > * {
+  transform: translateY(-170%);
+}
+
+.nav__inner > .dropdown__wrapper {
+  transform: translateX(-50%) translateY(-170%);
+}
+
+/* Fade-in-small */
+[data-animate="fade-in-small"] {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* MVNO hero – ensure cards visible */
+.section.mvno_hero [data-animate=""] {
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+.section.mvno_hero .cs__card.is_sticky-card {
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+/* Clip-in */
+[data-animate="clip-in"] {
+  clip-path: inset(50% round 36px);
+}
+
+/* Split text – visible by default; SplitType/GSAP handle reveal */
+html:not(.w-editor) [split-words],
+html:not(.w-editor) [split-lines],
+html:not(.w-editor) [split-chars] {
+  visibility: visible;
+}
+
+/* Line (text animation wrapper) */
+.line {
+  overflow: hidden;
+  perspective: 1500px;
+  perspective-origin: 0 0;
+  padding-bottom: 0.2em;
+  margin-top: -0.2em;
+  transform: perspective(1500px) translateY(0.2em);
+}
+
+@media screen and (min-width: var(--bp-tablet-min)) {
+  .flex-section.centered .flex-vertical {
+    align-items: center;
+  }
+}
+
+/* Lenis smooth scroll */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+.lenis.lenis-smooth iframe {
+  pointer-events: none;
+}

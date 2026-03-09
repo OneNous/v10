@@ -1,0 +1,124 @@
+---
+// CoilShield Key Insights Section
+import { keyInsightsSacrificialAnode } from "@data/keyInsights";
+---
+
+<section data-section="" id="" style="" class="section">
+  <div color-mode="dark" data-padding="" class="padding-section">
+    <div class="h-h-spacer-4"></div>
+    <aside class="container-small">
+      <div class="flex-section">
+        <div class="flex-vertical flex-gap-1 centered max-w-70ch">
+          <h2 data-letters-slide-up="" data-split-words="">Key Insights:</h2>
+        </div>
+      </div>
+      <div class="h-h-spacer-4"></div>
+      <div data-animate="fade-in-small" class="cards__wrapper perspective-top">
+        <div class="cards__holder">
+          {
+            keyInsightsSacrificialAnode.map((insight, index) => {
+              const graphClass =
+                index === 1 ? "is-2" : index === 2 ? "is-3" : "";
+              return (
+                <div id="" color-mode="" class="cs__card insights-card">
+                  <div class="key__h-wrap">
+                    <h3 class="heading-style-h5">{insight.title}</h3>
+                  </div>
+                  <div
+                    class={`key__graph-wrap${graphClass ? ` ${graphClass}` : ""}`}
+                  >
+                    <div class="key__heading-hider">
+                      <div class="key__number__wrap">
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="100%"
+                          viewBox="0 0 9 10"
+                          fill="none"
+                          class="key__arrow-wrap"
+                        >
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="100%"
+                            viewBox="0 0 31 31"
+                            fill="none"
+                            class="key__arrow"
+                          >
+                            <path
+                              fill-rule="evenodd"
+                              clip-rule="evenodd"
+                              d="M18.3583 11.665L18.3583 27.1816L12.7702 27.1816L12.7701 11.665L5.11238 19.3228L1.16097 15.3714L12.4031 4.1292C14.149 2.38338 16.9795 2.38336 18.7253 4.12917L30.0684 15.4719L26.117 19.4233L18.3583 11.665Z"
+                              fill="currentColor"
+                            />
+                          </svg>
+                        </svg>
+                        <div class="heading-style-h1 key__number">
+                          {insight.metric}
+                        </div>
+                      </div>
+                    </div>
+                    <div
+                      class={`key__graph${graphClass ? ` ${graphClass}` : ""}`}
+                    >
+                      <button aria-label="Read More" class="key__more-info">
+                        <div class="key__more-info-inner">
+                          <div class="subtitle is-text-800">Read More</div>
+                          <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            width="100%"
+                            viewBox="0 0 21 21"
+                            fill="none"
+                            class="key__plus"
+                          >
+                            <path
+                              d="M10.3867 20.3953V0.455261"
+                              stroke="currentColor"
+                              stroke-width="2"
+                            />
+                            <path
+                              d="M0.415435 10.425L20.3555 10.425"
+                              stroke="currentColor"
+                              stroke-width="2"
+                            />
+                          </svg>
+                        </div>
+                      </button>
+                    </div>
+                  </div>
+                  <div class="key__description">
+                    <div class="key__description__inner">
+                      <p class="p-small max-w-60ch text-balance key__description-text">
+                        {insight.description}
+                      </p>
+                      <button aria-label="Close" class="key__close-wrap">
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          width="100%"
+                          viewBox="0 0 21 21"
+                          fill="none"
+                          class="key__close"
+                        >
+                          <path
+                            d="M10.3867 20.3953V0.455261"
+                            stroke="currentColor"
+                            stroke-width="2"
+                          />
+                          <path
+                            d="M0.415435 10.425L20.3555 10.425"
+                            stroke="currentColor"
+                            stroke-width="2"
+                          />
+                        </svg>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              );
+            })
+          }
+        </div>
+      </div>
+    </aside>
+    <div class="h-h-spacer-8"></div>
+    <div class="h-h-spacer-4"></div>
+  </div>
+</section>

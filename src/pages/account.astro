@@ -1,0 +1,534 @@
+---
+export const prerender = false;
+
+/**
+ * Account Page – dual auth
+ *
+ * 1. Shopify-only: when shopify_customer_token cookie is present,
+ *    show Shopify customer info + orders. No Supabase needed.
+ * 2. Supabase fallback: existing auth flow for Supabase users.
+ */
+import AuthLayout from "../layouts/AuthLayout.astro";
+import { siteConfig } from "@config/site";
+import { getCustomer } from "@utils/shopify-customer";
+
+if (siteConfig.shopAccountUrl) {
+  return Astro.redirect(siteConfig.shopAccountUrl);
+}
+
+const COOKIE_NAME = "shopify_customer_token";
+
+function parseCookie(header: string, name: string): string | null {
+  const match = header.match(
+    new RegExp("(?:^|;\\s*)" + encodeURIComponent(name) + "=([^;]*)"),
+  );
+  return match ? decodeURIComponent(match[1]) : null;
+}
+
+const cookieHeader = Astro.request.headers.get("cookie") || "";
+const shopifyToken = parseCookie(cookieHeader, COOKIE_NAME);
+
+let shopifyCustomer: Awaited<ReturnType<typeof getCustomer>> = null;
+if (shopifyToken) {
+  shopifyCustomer = await getCustomer(shopifyToken);
+}
+
+const isShopifyAuth = !!shopifyCustomer;
+---
+
+<AuthLayout
+  title="My Account"
+  description="Manage your profile and view orders"
+>
+  <div class="auth-card" style="max-width: 600px;">
+    <div
+      style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem;"
+    >
+      <h1 style="margin: 0;">My Account</h1>
+      <button
+        type="button"
+        id="sign-out-btn"
+        data-auth-mode={isShopifyAuth ? "shopify" : "supabase"}
+        style="padding: 0.5rem 1rem; font-size: 0.875rem; background: rgba(255,255,255,0.1); color: #fff; border: 1px solid rgba(255,255,255,0.2); border-radius: 6px; cursor: pointer;"
+      >
+        Sign out
+      </button>
+    </div>
+
+    {
+      isShopifyAuth ? (
+        <div id="shopify-account">
+          <section style="margin-bottom: 2rem;">
+            <h2 style="font-size: 1rem; font-weight: 600; color: rgba(255,255,255,0.9); margin-bottom: 1rem;">
+              Profile
+            </h2>
+            <p style="color: rgba(255,255,255,0.7); margin: 0;">
+              {shopifyCustomer!.displayName ||
+                `${shopifyCustomer!.firstName || ""} ${shopifyCustomer!.lastName || ""}`.trim() ||
+                "Customer"}
+            </p>
+            <p style="color: rgba(255,255,255,0.5); margin: 0.25rem 0 0 0; font-size: 0.9rem;">
+              {shopifyCustomer!.email}
+            </p>
+            {shopifyCustomer!.phone && (
+              <p style="color: rgba(255,255,255,0.5); margin: 0.25rem 0 0 0; font-size: 0.9rem;">
+                {shopifyCustomer!.phone}
+              </p>
+            )}
+          </section>
+
+          <div class="auth-divider" />
+
+          <section style="margin-bottom: 2rem;">
+            <h2 style="font-size: 1rem; font-weight: 600; color: rgba(255,255,255,0.9); margin-bottom: 1rem;">
+              Orders
+            </h2>
+            <div id="shopify-orders-list" />
+            <p
+              id="shopify-orders-status"
+              style="color: rgba(255,255,255,0.6); font-size: 0.9rem; margin: 0;"
+            >
+              Loading orders…
+            </p>
+          </section>
+        </div>
+      ) : (
+        <div>
+          <div
+            id="account-loading"
+            style="color: rgba(255,255,255,0.6); margin-bottom: 1.5rem;"
+          >
+            Loading...
+          </div>
+
+          <div id="account-content" style="display: none;">
+            <section style="margin-bottom: 2rem;">
+              <h2 style="font-size: 1rem; font-weight: 600; color: rgba(255,255,255,0.9); margin-bottom: 1rem;">
+                Profile
+              </h2>
+              <p
+                id="user-email"
+                style="color: rgba(255,255,255,0.7); margin: 0;"
+              />
+              <p
+                id="user-name"
+                style="color: rgba(255,255,255,0.7); margin: 0.5rem 0 0 0;"
+              />
+              <button
+                type="button"
+                id="edit-profile-btn"
+                style="margin-top: 1rem; padding: 0.5rem 1rem; font-size: 0.875rem; background: rgba(255,255,255,0.1); color: #fff; border: 1px solid rgba(255,255,255,0.2); border-radius: 6px; cursor: pointer;"
+              >
+                Edit profile
+              </button>
+              <div id="profile-form" style="display: none; margin-top: 1rem;">
+                <input
+                  type="text"
+                  id="profile-phone"
+                  placeholder="Phone"
+                  style="width: 100%; padding: 0.5rem; margin-bottom: 0.5rem; border-radius: 6px; border: 1px solid rgba(255,255,255,0.2); background: rgba(0,0,0,0.3); color: #fff;"
+                />
+                <input
+                  type="text"
+                  id="profile-company"
+                  placeholder="Company"
+                  style="width: 100%; padding: 0.5rem; margin-bottom: 0.5rem; border-radius: 6px; border: 1px solid rgba(255,255,255,0.2); background: rgba(0,0,0,0.3); color: #fff;"
+                />
+                <label style="display: flex; align-items: center; gap: 0.5rem; color: rgba(255,255,255,0.7); margin-bottom: 0.5rem;">
+                  <input type="checkbox" id="profile-newsletter" />
+                  <span>Newsletter</span>
+                </label>
+                <button
+                  type="button"
+                  id="save-profile-btn"
+                  style="padding: 0.5rem 1rem; font-size: 0.875rem; background: var(--theme-color, #66e8fa); color: #000; border: none; border-radius: 6px; cursor: pointer; font-weight: 600;"
+                >
+                  Save
+                </button>
+                <p
+                  id="profile-save-status"
+                  style="margin-top: 0.5rem; font-size: 0.875rem; color: rgba(255,255,255,0.6);"
+                />
+              </div>
+            </section>
+
+            <div class="auth-divider" />
+
+            <section style="margin-bottom: 2rem;">
+              <h2 style="font-size: 1rem; font-weight: 600; color: rgba(255,255,255,0.9); margin-bottom: 1rem;">
+                Notifications
+              </h2>
+              <div
+                id="notifications-list"
+                style="max-height: 200px; overflow-y: auto;"
+              />
+              <p
+                id="notifications-empty"
+                style="color: rgba(255,255,255,0.5); font-size: 0.9rem; margin: 0;"
+              >
+                No notifications yet.
+              </p>
+            </section>
+
+            <div class="auth-divider" />
+
+            <section style="margin-bottom: 2rem;">
+              <h2 style="font-size: 1rem; font-weight: 600; color: rgba(255,255,255,0.9); margin-bottom: 1rem;">
+                Shopify Orders
+              </h2>
+              <p
+                id="shopify-status"
+                style="color: rgba(255,255,255,0.6); font-size: 0.9rem; margin: 0;"
+              >
+                Connect your Shopify account to view orders. Orders from your
+                email will be synced automatically.
+              </p>
+              <div id="orders-list" style="margin-top: 1rem;" />
+            </section>
+
+            <div class="auth-divider" />
+
+            <section>
+              <h2 style="font-size: 1rem; font-weight: 600; color: rgba(255,255,255,0.9); margin-bottom: 1rem;">
+                Sync with Shopify
+              </h2>
+              <p style="color: rgba(255,255,255,0.6); font-size: 0.9rem; margin-bottom: 1rem;">
+                Sync your customer data and order history from Shopify.
+              </p>
+              <button
+                type="button"
+                id="sync-btn"
+                style="padding: 0.75rem 1.5rem; font-size: 0.9rem; background: var(--theme-color, #66e8fa); color: #000; border: none; border-radius: 8px; cursor: pointer; font-weight: 600;"
+              >
+                Sync now
+              </button>
+              <p
+                id="sync-status"
+                style="margin-top: 0.75rem; font-size: 0.875rem; color: rgba(255,255,255,0.6);"
+              />
+            </section>
+          </div>
+        </div>
+      )
+    }
+  </div>
+
+  <script>
+    import { logger } from "@utils/logger";
+
+    const signOutBtn = document.getElementById(
+      "sign-out-btn",
+    ) as HTMLButtonElement | null;
+    const authMode = signOutBtn?.getAttribute("data-auth-mode");
+
+    if (authMode === "shopify") {
+      // ── Shopify account flow ──────────────────────────────
+      signOutBtn?.addEventListener("click", async () => {
+        try {
+          await fetch("/api/shopify/customer-logout", {
+            method: "POST",
+            credentials: "include",
+          });
+        } catch (err) {
+          logger.error("Shopify sign-out error:", err);
+        }
+        window.location.href = "/auth/shopify-sign-in";
+      });
+
+      // Attempt to load orders from the Admin API sync endpoint
+      (async () => {
+        const listEl = document.getElementById("shopify-orders-list");
+        const statusEl = document.getElementById("shopify-orders-status");
+
+        try {
+          const res = await fetch("/api/shopify/sync");
+          const data = await res.json();
+
+          if (res.ok && data.orders?.length) {
+            if (statusEl) statusEl.style.display = "none";
+            if (listEl) {
+              listEl.innerHTML = data.orders
+                .map(
+                  (o: { name: string; total: string; createdAt: string }) =>
+                    `<div style="padding: 1rem; background: rgba(255,255,255,0.05); border-radius: 8px; margin-bottom: 0.5rem;">
+                    <strong>${o.name}</strong> - ${o.total}<br>
+                    <small style="color: rgba(255,255,255,0.5);">${new Date(o.createdAt).toLocaleDateString()}</small>
+                  </div>`,
+                )
+                .join("");
+            }
+          } else {
+            if (statusEl)
+              statusEl.textContent =
+                data.error ||
+                "No orders found. Admin API may not be configured.";
+          }
+        } catch {
+          if (statusEl) statusEl.textContent = "Could not load orders.";
+        }
+      })();
+    } else {
+      // ── Supabase account flow ─────────────────────────────
+      import("@utils/supabase").then(
+        async ({ createSupabaseClient, isSupabaseConfigured }) => {
+          const {
+            fetchNotifications,
+            markNotificationRead,
+            initNotificationsSubscription,
+          } = await import("@scripts/notifications-subscribe");
+
+          const loadingEl = document.getElementById("account-loading");
+          const contentEl = document.getElementById("account-content");
+          const userEmailEl = document.getElementById("user-email");
+          const userNameEl = document.getElementById("user-name");
+          const ordersListEl = document.getElementById("orders-list");
+          const shopifyStatusEl = document.getElementById("shopify-status");
+          const syncBtn = document.getElementById(
+            "sync-btn",
+          ) as HTMLButtonElement | null;
+          const syncStatusEl = document.getElementById("sync-status");
+          const editProfileBtn = document.getElementById("edit-profile-btn");
+          const profileForm = document.getElementById("profile-form");
+          const profilePhone = document.getElementById(
+            "profile-phone",
+          ) as HTMLInputElement | null;
+          const profileCompany = document.getElementById(
+            "profile-company",
+          ) as HTMLInputElement | null;
+          const profileNewsletter = document.getElementById(
+            "profile-newsletter",
+          ) as HTMLInputElement | null;
+          const saveProfileBtn = document.getElementById(
+            "save-profile-btn",
+          ) as HTMLButtonElement | null;
+          const profileSaveStatus = document.getElementById(
+            "profile-save-status",
+          );
+          const notificationsList =
+            document.getElementById("notifications-list");
+          const notificationsEmpty = document.getElementById(
+            "notifications-empty",
+          );
+
+          let unsubscribeNotifications: (() => void) | null = null;
+
+          function renderNotifications(
+            items: {
+              id: string;
+              title: string;
+              body: string | null;
+              link_url: string | null;
+              read_at: string | null;
+              created_at: string;
+            }[],
+          ) {
+            if (!notificationsList || !notificationsEmpty) return;
+            notificationsEmpty.style.display =
+              items.length === 0 ? "block" : "none";
+            notificationsList.innerHTML = items
+              .map(
+                (n) =>
+                  `<div class="notification-item" data-id="${n.id}" style="padding: 0.75rem; background: rgba(255,255,255,0.05); border-radius: 8px; margin-bottom: 0.5rem; ${n.read_at ? "opacity: 0.7;" : ""}">
+                  <strong style="display: block;">${n.title}</strong>
+                  ${n.body ? `<p style="margin: 0.25rem 0 0 0; font-size: 0.9rem;">${n.body}</p>` : ""}
+                  ${n.link_url ? `<a href="${n.link_url}" style="font-size: 0.85rem; color: var(--theme-color); margin-top: 0.5rem; display: block;">View</a>` : ""}
+                  <small style="color: rgba(255,255,255,0.5);">${new Date(n.created_at).toLocaleString()}</small>
+                </div>`,
+              )
+              .join("");
+            notificationsList
+              .querySelectorAll(".notification-item")
+              .forEach((el) => {
+                el.addEventListener("click", () => {
+                  const id = (el as HTMLElement).dataset.id;
+                  if (id) markNotificationRead(id);
+                });
+              });
+          }
+
+          async function loadProfile(
+            supabase: ReturnType<typeof createSupabaseClient>,
+          ) {
+            const { data } = await supabase
+              .from("profiles")
+              .select("phone, company, newsletter_opt_in")
+              .single();
+            if (data && profilePhone) profilePhone.value = data.phone || "";
+            if (data && profileCompany)
+              profileCompany.value = data.company || "";
+            if (data && profileNewsletter)
+              profileNewsletter.checked = !!data.newsletter_opt_in;
+          }
+
+          async function loadAccount() {
+            if (!isSupabaseConfigured()) {
+              if (loadingEl) loadingEl.textContent = "Auth not configured.";
+              return;
+            }
+
+            let supabase;
+            try {
+              supabase = createSupabaseClient();
+            } catch {
+              if (loadingEl)
+                loadingEl.textContent = "Auth configuration error.";
+              return;
+            }
+
+            const {
+              data: { session },
+            } = await supabase.auth.getSession();
+
+            if (!session) {
+              window.location.href = "/auth/sign-in";
+              return;
+            }
+
+            if (loadingEl) loadingEl.style.display = "none";
+            if (contentEl) contentEl.style.display = "block";
+
+            if (userEmailEl)
+              userEmailEl.textContent = session.user?.email || "";
+            if (userNameEl) {
+              const name =
+                session.user?.user_metadata?.full_name ||
+                session.user?.user_metadata?.name;
+              userNameEl.textContent = name ? `Name: ${name}` : "";
+            }
+
+            await loadProfile(supabase);
+
+            const notifs = await fetchNotifications();
+            renderNotifications(notifs);
+
+            if (session.user?.id) {
+              unsubscribeNotifications = initNotificationsSubscription(
+                session.user.id,
+                async () => {
+                  const current = await fetchNotifications();
+                  renderNotifications(current);
+                },
+              );
+            }
+
+            try {
+              const res = await fetch("/api/shopify/sync", {
+                headers: { Authorization: `Bearer ${session.access_token}` },
+              });
+              const data = await res.json();
+
+              if (res.ok && data.orders?.length) {
+                if (shopifyStatusEl) shopifyStatusEl.textContent = "";
+                if (ordersListEl) {
+                  ordersListEl.innerHTML = data.orders
+                    .map(
+                      (o: { name: string; total: string; createdAt: string }) =>
+                        `<div style="padding: 1rem; background: rgba(255,255,255,0.05); border-radius: 8px; margin-bottom: 0.5rem;">
+                      <strong>${o.name}</strong> - ${o.total}<br>
+                      <small style="color: rgba(255,255,255,0.5);">${new Date(o.createdAt).toLocaleDateString()}</small>
+                    </div>`,
+                    )
+                    .join("");
+                }
+              } else if (data.error) {
+                if (shopifyStatusEl) shopifyStatusEl.textContent = data.error;
+              }
+            } catch {
+              if (shopifyStatusEl)
+                shopifyStatusEl.textContent =
+                  "Shopify sync requires Admin API configuration.";
+            }
+          }
+
+          signOutBtn?.addEventListener("click", async () => {
+            unsubscribeNotifications?.();
+            const supabase = createSupabaseClient();
+            await supabase.auth.signOut();
+            window.location.href = "/auth/sign-in";
+          });
+
+          editProfileBtn?.addEventListener("click", () => {
+            if (profileForm)
+              profileForm.style.display =
+                profileForm.style.display === "none" ? "block" : "none";
+          });
+
+          saveProfileBtn?.addEventListener("click", async () => {
+            if (!saveProfileBtn || !profileSaveStatus) return;
+            const supabase = createSupabaseClient();
+            const {
+              data: { user },
+            } = await supabase.auth.getUser();
+            if (!user) return;
+            saveProfileBtn.disabled = true;
+            profileSaveStatus.textContent = "Saving...";
+            const { error } = await supabase
+              .from("profiles")
+              .update({
+                phone: profilePhone?.value || null,
+                company: profileCompany?.value || null,
+                newsletter_opt_in: profileNewsletter?.checked ?? false,
+                updated_at: new Date().toISOString(),
+              })
+              .eq("id", user.id);
+            if (error) {
+              profileSaveStatus.textContent = "Error: " + error.message;
+            } else {
+              profileSaveStatus.textContent = "Saved.";
+              if (profileForm) profileForm.style.display = "none";
+            }
+            saveProfileBtn.disabled = false;
+          });
+
+          syncBtn?.addEventListener("click", async () => {
+            if (!syncStatusEl || !syncBtn) return;
+            syncBtn.disabled = true;
+            syncStatusEl.textContent = "Syncing...";
+
+            const supabase = createSupabaseClient();
+            const {
+              data: { session },
+            } = await supabase.auth.getSession();
+
+            if (!session) {
+              syncStatusEl.textContent = "Please sign in again.";
+              syncBtn.disabled = false;
+              return;
+            }
+
+            try {
+              const fullName =
+                session.user?.user_metadata?.full_name ||
+                session.user?.user_metadata?.name;
+              const res = await fetch("/api/shopify/sync", {
+                method: "POST",
+                headers: {
+                  Authorization: `Bearer ${session.access_token}`,
+                  "Content-Type": "application/json",
+                },
+                body: JSON.stringify({
+                  action: "sync",
+                  full_name: fullName || undefined,
+                }),
+              });
+              const data = await res.json();
+
+              if (res.ok) {
+                syncStatusEl.textContent = data.message || "Sync complete.";
+                loadAccount();
+              } else {
+                syncStatusEl.textContent = data.error || "Sync failed.";
+              }
+            } catch {
+              syncStatusEl.textContent =
+                "Sync failed. Check Shopify Admin API configuration.";
+            }
+            syncBtn.disabled = false;
+          });
+
+          loadAccount();
+        },
+      );
+    }
+  </script>
+</AuthLayout>

@@ -1,0 +1,114 @@
+---
+/**
+ * AstroImage Component
+ * Uses Astro's built-in image optimization via astro:assets
+ * Supports both local assets and remote URLs with proper optimization
+ */
+import { Image } from "astro:assets";
+import type { ImageMetadata } from "astro";
+
+interface Props {
+  /** Image source - can be imported asset or URL string */
+  src: ImageMetadata | string;
+  /** Alt text for accessibility */
+  alt: string;
+  /** Width in pixels (required for imported assets) */
+  width?: number;
+  /** Height in pixels */
+  height?: number;
+  /** Loading strategy */
+  loading?: "lazy" | "eager";
+  /** Decoding strategy */
+  decoding?: "async" | "auto" | "sync";
+  /** CSS class */
+  class?: string;
+  /** Image format - defaults to webp for optimization */
+  format?: "webp" | "avif" | "png" | "jpg" | "jpeg" | "gif" | "svg";
+  /** Quality 1-100 */
+  quality?: number;
+  /** Sizes attribute for responsive images */
+  sizes?: string;
+  /** Multiple widths for srcset generation */
+  widths?: number[];
+  /** Fetchpriority hint */
+  fetchpriority?: "high" | "low" | "auto";
+}
+
+const {
+  src,
+  alt,
+  width,
+  height,
+  loading = "lazy",
+  decoding = "async",
+  class: className = "",
+  format = "webp",
+  quality = 80,
+  sizes,
+  widths,
+  fetchpriority,
+} = Astro.props;
+
+// Determine if src is an imported asset or a URL string
+const isRemote = typeof src === "string";
+
+// For remote URLs, we use regular img tag with proper attributes
+// For imported assets, we use Astro's Image component with optimization
+---
+
+{
+  isRemote ? (
+    <img
+      src={src as string}
+      alt={alt}
+      width={width}
+      height={height}
+      loading={loading}
+      decoding={decoding}
+      class={className}
+      fetchpriority={fetchpriority}
+      sizes={sizes}
+      {...(widths && widths.length > 0
+        ? {
+            srcset: widths.map((w: number) => `${src}?w=${w} ${w}w`).join(", "),
+          }
+        : {})}
+    />
+  ) : width && height ? (
+    <Image
+      src={src as ImageMetadata}
+      alt={alt}
+      width={width}
+      height={height}
+      loading={loading}
+      decoding={decoding}
+      class={className}
+      format={format}
+      quality={quality}
+      sizes={sizes}
+    />
+  ) : width ? (
+    <Image
+      src={src as ImageMetadata}
+      alt={alt}
+      width={width}
+      loading={loading}
+      decoding={decoding}
+      class={className}
+      format={format}
+      quality={quality}
+      sizes={sizes}
+    />
+  ) : (
+    <Image
+      src={src as ImageMetadata}
+      alt={alt}
+      loading={loading}
+      decoding={decoding}
+      class={className}
+      format={format}
+      quality={quality}
+      sizes={sizes}
+    />
+  )
+}

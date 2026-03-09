@@ -1,0 +1,116 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import ProductDetailHero from "@components/hero/ProductDetailHero.astro";
+const desktopImg = "/assets/images/graphics/67ad353039721b53f07513d7_RealTime.avif";
+import IconCardsSection from "@components/sections/IconCardsSection.astro";
+import BlogContentSection from "../../../components/blog/BlogContentSection.astro";
+import CTASection from "@components/sections/CTASection.astro";
+
+const iconCardItems = [
+  {
+    iconSrc: "/assets/images/icons/6752eb8f589e8997cda73fcb_Casg.svg",
+    heading: "<strong>Step 1: Locate Suction Line</strong>",
+    description:
+      "Identify the large copper suction line—the cold pipe that carries refrigerant vapor from the evaporator to the outdoor unit. This line is accessible without disassembling the air handler.",
+  },
+  {
+    iconSrc: "/assets/images/icons/67923643d633590d315d72a7_Scheduler.svg",
+    heading: "<strong>Step 2: Clean Attachment Point</strong>",
+    description:
+      "Clean the attachment point on the suction line to ensure good electrical contact. No special surface preparation needed—just ensure the area is clean and dry.",
+  },
+  {
+    iconSrc: "/assets/images/icons/67923077a621bdd956c6f30a_System.svg",
+    heading: "<strong>Step 3: Install Anode Clamp</strong>",
+    description:
+      "Clamp the magnesium anode directly to the suction line using the provided stainless steel clamp. Tighten securely to ensure good metallic contact. No brazing or welding required.",
+  },
+  {
+    iconSrc: "/assets/images/icons/67923077e7daac26e6f8720f_UsersThree.svg",
+    heading: "<strong>Step 4: Verify Installation</strong>",
+    description:
+      "Verify the anode is securely attached and in good contact with the suction line. For ICCP systems, connect power and verify monitoring system operation.",
+  },
+];
+
+const content = `
+<h2>Installation Guide</h2>
+
+<p>CoilShield installation is straightforward for any qualified HVAC technician. The system installs on the <strong>suction line</strong>—the large copper pipe that carries cold refrigerant vapor from your evaporator coil back to the outdoor unit.</p>
+
+<h3>Why the Suction Line?</h3>
+
+<p>The suction line is the ideal installation point because it is:</p>
+
+<ul role="list">
+<li><strong>Accessible:</strong> No need to disassemble the air handler</li>
+<li><strong>In direct metallic contact:</strong> Connected to the evaporator coil</li>
+<li><strong>Cold and wet:</strong> Covered in condensation during operation, providing the electrolyte needed for protection</li>
+</ul>
+
+<h3>Installation Requirements</h3>
+
+<p><strong>Sacrificial Anode Systems:</strong></p>
+<ul role="list">
+<li>No electrical work required</li>
+<li>No refrigerant handling required</li>
+<li>No system modifications</li>
+<li>Installation time: 15-20 minutes</li>
+<li>Can be done during routine maintenance</li>
+</ul>
+
+<p><strong>ICCP Systems:</strong></p>
+<ul role="list">
+<li>Requires electrical connection (120V or 240V)</li>
+<li>Professional installation recommended</li>
+<li>Controller mounting required</li>
+<li>Reference electrode installation</li>
+<li>Installation time: 2-4 hours</li>
+</ul>
+
+<h3>Installation Steps for Sacrificial Anode Systems</h3>
+
+<ol role="list">
+<li><strong>Locate the suction line</strong> - The large copper pipe exiting the air handler, typically 3/8" to 7/8" diameter</li>
+<li><strong>Clean attachment point</strong> - Ensure the area where the clamp will attach is clean and dry</li>
+<li><strong>Position anode</strong> - Place the magnesium anode so it will be covered by condensate during operation</li>
+<li><strong>Attach clamp</strong> - Secure the stainless steel clamp firmly to ensure good electrical contact</li>
+<li><strong>Verify contact</strong> - Ensure the anode is in good metallic contact with the suction line</li>
+</ol>
+
+<h3>After Installation</h3>
+
+<p>Once installed, CoilShield protection activates automatically when the system operates and condensation forms. No adjustment needed. No maintenance required except eventual anode replacement (typically 10+ years for sacrificial systems).</p>
+
+<p><strong>The system is self-regulating:</strong> Protection is active when the coil is wet (when corrosion can occur) and inactive when dry (when corrosion cannot occur).</p>
+`;
+---
+
+<BaseLayout
+  title="Installation Guide | How CoilShield Works"
+  description="Step-by-step installation guide for CoilShield protection systems. Learn how to install sacrificial anode and ICCP systems on your HVAC coil suction line."
+>
+  <ProductDetailHero
+    backLink="/products/ems"
+    backLinkText="return to overview"
+    title="Installation Guide"
+    description="Step-by-step instructions for installing CoilShield protection systems on your HVAC equipment"
+    desktopImage={desktopImg}
+    mobileImage="/assets/images/icons/67ad3754c8025e1491019e53_RealMobile.svg"
+    imageAlt="CoilShield Installation"
+  />
+
+  <IconCardsSection
+    heading="Installation Steps"
+    iconCardItems={iconCardItems}
+  />
+
+  <BlogContentSection content={content} />
+
+  <CTASection
+    heading="Ready to install CoilShield protection?"
+    description="Contact us today to learn more about installation requirements and find a qualified HVAC professional in your area."
+    buttonText="Contact Us"
+    buttonLink="/contact"
+  />
+</BaseLayout>

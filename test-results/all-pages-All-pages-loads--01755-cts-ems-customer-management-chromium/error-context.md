@@ -1,0 +1,234 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+    - generic [ref=e2]:
+        - banner:
+            - navigation "Main navigation":
+                - generic [ref=e4]:
+                    - link "CoilShield logo CoilShield" [ref=e5]:
+                        - /url: /
+                        - generic [ref=e6]:
+                            - img "CoilShield logo" [ref=e7]
+                            - generic [ref=e11]: CoilShield
+                    - generic [ref=e12]:
+                        - button "How It Works" [ref=e13]:
+                            - generic [ref=e14]: How It Works
+                            - img [ref=e16]
+                        - button "Products" [ref=e18]:
+                            - generic [ref=e19]: Products
+                            - img [ref=e21]
+                        - button "resources" [ref=e23]:
+                            - generic [ref=e24]: resources
+                            - img [ref=e26]
+                        - link "Shop" [ref=e28]:
+                            - /url: https://shop.coil-shield.com/collections/all
+                            - generic [ref=e29]: Shop
+                    - generic [ref=e30]:
+                        - link "Shopping cart" [ref=e31]:
+                            - /url: https://shop.coil-shield.com/cart
+                            - img [ref=e32]
+                        - link "Account" [ref=e34]:
+                            - /url: https://shop.coil-shield.com/account
+                            - img [ref=e35]
+                - generic [ref=e39]:
+                    - link "Return to top" [ref=e40]:
+                        - /url: "#"
+                        - img [ref=e42]
+                    - button "How It Works" [ref=e44]:
+                        - generic [ref=e45]: How It Works
+                        - img [ref=e47]
+                    - button "Products" [ref=e49]:
+                        - generic [ref=e50]: Products
+                        - img [ref=e52]
+                    - button "resources" [ref=e54]:
+                        - generic [ref=e55]: resources
+                        - img [ref=e57]
+                    - link "Shop" [ref=e59]:
+                        - /url: https://shop.coil-shield.com/collections/all
+                        - generic [ref=e60]: Shop
+        - main [ref=e62]:
+            - complementary [ref=e67]:
+                - generic [ref=e68]:
+                    - generic [ref=e71]:
+                        - link "return to overview" [ref=e72]:
+                            - /url: /products/ems
+                            - generic [ref=e73]: return to overview
+                            - img [ref=e75]:
+                                - img [ref=e76]
+                            - img [ref=e79]:
+                                - img [ref=e80]
+                        - generic [ref=e82]:
+                            - heading "Coil Failure Modes" [level=1] [ref=e83]
+                            - paragraph [ref=e84]: Understanding why coils fail and how different corrosion mechanisms threaten your HVAC system
+                    - img "Coil Corrosion and Failure Modes" [ref=e87]
+            - complementary [ref=e94]:
+                - heading "Types of Coil Corrosion" [level=2] [ref=e97]
+            - complementary [ref=e109]:
+                - generic [ref=e111]:
+                    - generic [ref=e113]:
+                        - heading "Understanding Coil Failure Modes" [level=2] [ref=e114]
+                        - paragraph [ref=e115]: Modern evaporator coils face multiple corrosion threats that can lead to premature failure. Understanding these failure modes helps explain why CoilShield protection is essential.
+                        - 'heading "Galvanic Corrosion: The Primary Threat" [level=3] [ref=e116]'
+                        - paragraph [ref=e117]: When copper and aluminum are in contact in the presence of an electrolyte (like condensate water), they form a galvanic cell—essentially, a battery. Current flows. Electrons move. And the aluminum—being more "active" electrochemically—corrodes preferentially to protect the more "noble" copper.
+                        - paragraph [ref=e118]:
+                            - strong [ref=e119]: Your coil is literally eating itself at every copper-to-aluminum joint, every hour it operates.
+                        - paragraph [ref=e120]:
+                            - text: "From the Carrier/Bryant Installation Manual:"
+                            - emphasis [ref=e121]: '"Take precautions to ensure Aluminum tubes do not come in direct contact or allow for condensate run off with a dissimilar metal. Dissimilar metals can cause galvanic corrosion and possible premature failure."'
+                        - 'heading "Formicary Corrosion: The Hidden Destroyer" [level=3] [ref=e122]'
+                        - paragraph [ref=e123]: Formicary corrosion creates microscopic tunnels through aluminum fins. Often caused by acidic compounds from household products (cleaning agents, adhesives, building materials), formicary corrosion can progress undetected until failure occurs. The name comes from the ant-farm-like tunnels it creates through the material.
+                        - heading "How Thin Is the Line Between Working and Leaking?" [level=3] [ref=e124]
+                        - paragraph [ref=e125]:
+                            - text: "The Carrier 37MHRAQ mini-split specification lists evaporator tube wall thickness:"
+                            - strong [ref=e126]: 0.24mm (0.00945 inches)
+                            - text: —less than 1/100th of an inch. That's all that separates your refrigerant from your living room. Corrosion doesn't need to eat through much material to cause a catastrophic failure.
+                        - heading "Environmental Accelerators" [level=3] [ref=e127]
+                        - paragraph [ref=e128]: "While all coils face electrochemical corrosion, certain environments dramatically accelerate the process:"
+                        - list [ref=e129]:
+                            - listitem [ref=e130]:
+                                - strong [ref=e131]: "Coastal areas:"
+                                - text: Salt air increases conductivity of condensate
+                            - listitem [ref=e132]:
+                                - strong [ref=e133]: "Pool facilities:"
+                                - text: Chlorine vapor is extremely corrosive
+                            - listitem [ref=e134]:
+                                - strong [ref=e135]: "Agricultural operations:"
+                                - text: Ammonia and fertilizers accelerate corrosion
+                            - listitem [ref=e136]:
+                                - strong [ref=e137]: "Industrial environments:"
+                                - text: Chemical exposure destroys coils rapidly
+                        - paragraph [ref=e138]: These environments often have warranty exclusions, leaving you without manufacturer protection when failures occur.
+                    - generic [ref=e140]:
+                        - generic [ref=e141]:
+                            - generic [ref=e142]: in this article
+                            - generic [ref=e143]:
+                                - generic [ref=e144]: "00"
+                                - generic [ref=e145]: "%"
+                        - generic [ref=e150]:
+                            - generic [ref=e151]: share
+                            - generic [ref=e152]:
+                                - generic [ref=e153]:
+                                    - generic "Share in X" [ref=e154]:
+                                        - img [ref=e156]
+                                    - generic "Share in Linkedin" [ref=e158]:
+                                        - img [ref=e160]
+                                    - generic "Share in Facebook" [ref=e163]:
+                                        - img [ref=e165]
+                                    - button "Share buttons" [ref=e168]:
+                                        - generic [ref=e170]:
+                                            - img [ref=e172]
+                                            - img [ref=e179]
+                                - button "Copy URL" [ref=e182]:
+                                    - generic [ref=e185]:
+                                        - img [ref=e187]
+                                        - img [ref=e192]
+            - generic:
+                - generic:
+                    - complementary:
+                        - generic [ref=e196]:
+                            - generic [ref=e197]:
+                                - heading "Prevention Beats Replacement. Every Single Time." [level=2] [ref=e199]
+                                - paragraph [ref=e200]:
+                                    - text: Your air conditioning system is essential infrastructure. Not optional. Not a luxury. Essential. When your coil fails—and eventually, without protection, it will—you face significant out-of-pocket costs ($850-$2,400 even with warranty), days or weeks without cooling, and disruption to your work and family's comfort. Or you can prevent all of that.
+                                    - strong [ref=e201]: "CoilShield: Because your comfort shouldn't depend on luck."
+                            - link "Shop Systems" [ref=e202]:
+                                - /url: /services
+                                - img [ref=e204]
+                                - generic [ref=e207]: Shop Systems
+                                - img [ref=e209]
+            - contentinfo [ref=e211]:
+                - generic [ref=e212]:
+                    - generic [ref=e216]:
+                        - generic:
+                            - heading [level=2]
+                    - generic [ref=e218]:
+                        - generic [ref=e219]:
+                            - generic [ref=e220]: How It Works
+                            - generic [ref=e221]:
+                                - link "Overview" [ref=e223]:
+                                    - /url: /products/ems
+                                - link "Coil Failure Modes" [ref=e225]:
+                                    - /url: /products/ems/customer-management
+                                - link "Protection Principles" [ref=e227]:
+                                    - /url: /products/ems/product-resource-management
+                                - link "Installation Guide" [ref=e229]:
+                                    - /url: /products/ems/real-time-service-management-control
+                                - link "Technical Specs" [ref=e231]:
+                                    - /url: /products/ems/third-party-integration
+                                - link "Maintenance & Care" [ref=e233]:
+                                    - /url: /products/ems/maintenance
+                        - generic [ref=e234]:
+                            - generic [ref=e235]: Products
+                            - generic [ref=e236]:
+                                - link "Sacrificial Anode" [ref=e238]:
+                                    - /url: /solutions/sacrificial-anode
+                                - link "ICCP Device" [ref=e240]:
+                                    - /url: /solutions/iccp-device
+                                - link "Shop" [ref=e242]:
+                                    - /url: https://shop.coil-shield.com/collections/all
+                        - generic [ref=e243]:
+                            - generic [ref=e244]: Resources
+                            - generic [ref=e245]:
+                                - link "Blog" [ref=e247]:
+                                    - /url: /categories/blog
+                                - link "Reviews" [ref=e249]:
+                                    - /url: /case-studies
+                                - link "FAQ" [ref=e251]:
+                                    - /url: /faq
+                                - link "Newsletter" [ref=e253]:
+                                    - /url: https://shop.coil-shield.com/contact
+                        - generic [ref=e254]:
+                            - generic [ref=e255]: Company
+                            - generic [ref=e256]:
+                                - link "About" [ref=e258]:
+                                    - /url: /about
+                                - link "Contact" [ref=e260]:
+                                    - /url: /contact
+                        - generic [ref=e261]:
+                            - generic [ref=e262]: Legal
+                            - generic [ref=e263]:
+                                - link "Cookie policy" [ref=e265]:
+                                    - /url: /legal/cookie-policy
+                                - link "Privacy policy" [ref=e267]:
+                                    - /url: /legal/privacy-policy
+                                - link "Terms of use" [ref=e269]:
+                                    - /url: /legal/terms-of-use
+                                - link "Sitemap" [ref=e271]:
+                                    - /url: /sitemap
+                    - complementary [ref=e273]:
+                        - generic [ref=e274]:
+                            - generic [ref=e275]:
+                                - heading "Protect Your HVAC Investment." [level=2] [ref=e278]
+                                - generic [ref=e282]:
+                                    - link "CoilShield on X" [ref=e283]:
+                                        - /url: https://x.com/CoilShield
+                                        - img [ref=e285]
+                                    - link "CoilShield on LinkedIn" [ref=e287]:
+                                        - /url: https://www.linkedin.com/company/coilshield/posts/?feedView=all
+                                        - img [ref=e289]
+                                    - link "CoilShield on Facebook" [ref=e292]:
+                                        - /url: https://www.facebook.com/CoilShield
+                                        - img [ref=e294]
+                            - generic [ref=e298]:
+                                - link "CoilShield home" [ref=e299]:
+                                    - /url: /
+                                - link "Design & Dev by Onion" [ref=e300]:
+                                    - /url: https://www.onioncreative.studio/
+    - generic:
+        - paragraph: This is text
+    - text: "* *"
+    - generic [ref=e304]:
+        - button "Menu" [ref=e305]:
+            - img [ref=e307]
+            - generic: Menu
+        - button "Inspect" [ref=e311]:
+            - img [ref=e313]
+            - generic: Inspect
+        - button "Audit" [ref=e315]:
+            - img [ref=e317]
+            - generic: Audit
+        - button "Settings" [ref=e320]:
+            - img [ref=e322]
+            - generic: Settings
+```

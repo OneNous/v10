@@ -1,0 +1,33 @@
+---
+import { getCollection } from "astro:content";
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import CaseStudyHero from "@components/blog/CaseStudyHero.astro";
+import BlogContentSection from "@components/blog/BlogContentSection.astro";
+
+export async function getStaticPaths() {
+  const clients = await getCollection("clients", ({ data }) => !data.draft);
+  return clients.map((client) => ({
+    params: { slug: client.id },
+    props: { client },
+  }));
+}
+
+const { client } = Astro.props;
+const { Content } = await client.render();
+---
+
+<BaseLayout
+  title={client.data.pageTitle}
+  description={client.data.pageDescription}
+>
+  <CaseStudyHero
+    backLink="/case-studies"
+    backLinkText="case studies"
+    title={client.data.heroTitle}
+    thumbnailColor={client.data.thumbnailColor}
+  />
+
+  <BlogContentSection>
+    <Content />
+  </BlogContentSection>
+</BaseLayout>

@@ -1,0 +1,142 @@
+---
+import Tag from "@components/shared/Tag.astro";
+
+interface Props {
+  featuredPosts: Array<{
+    slug: string;
+    title: string;
+    thumbnail: string;
+    thumbnailAlt?: string;
+    primaryTag: string;
+    additionalTags?: number;
+    readTime: string;
+    publishDate: string;
+  }>;
+  heading?: string;
+}
+
+const { featuredPosts, heading = "Insights & Trends" } = Astro.props;
+---
+
+<section color-mode="dark" class="section">
+  <div style="background: var(--color--faded)" class="padding-section">
+    <aside class="container-small">
+      <div data-resources="hero-slider" data-hero="" class="container-inner">
+        <div class="flex-section">
+          <h1 class="heading-style-h1 text-balance">{heading}</h1>
+          <div class="h-h-spacer-2"></div>
+          <div class="simple-slider">
+            <div class="swiper blog__slider-wrap w-dyn-list">
+              <div
+                role="list"
+                class="swiper-wrapper blog__grid is-slider w-dyn-items"
+              >
+                {
+                  featuredPosts.map((post: (typeof featuredPosts)[number]) => (
+                    <div
+                      role="listitem"
+                      class="swiper-slide blog__large-slider w-dyn-item"
+                    >
+                      <div
+                        data-blog-card-variant="full"
+                        class="blog__wrapper w-variant-088f83df-084e-5883-d6f2-a041fb1731bc"
+                      >
+                        <a
+                          href={`/resources/${post.slug}`}
+                          class="blog__link w-inline-block"
+                        />
+                        <div class="blog__thumb w-variant-088f83df-084e-5883-d6f2-a041fb1731bc is-event">
+                          <img
+                            loading="lazy"
+                            src={post.thumbnail}
+                            alt={post.thumbnailAlt || post.title}
+                            class="blog__thumbnail"
+                            width="800"
+                            height="600"
+                          />
+                          <div class="blog__overlay" />
+                        </div>
+                        <div class="blog-content w-variant-088f83df-084e-5883-d6f2-a041fb1731bc">
+                          <div class="flex-gap-0-25">
+                            <Tag
+                              variant="primary"
+                              text={post.primaryTag}
+                              scramble
+                            />
+                            {post.additionalTags && post.additionalTags > 0 && (
+                              <Tag
+                                variant="secondary"
+                                count={post.additionalTags}
+                              />
+                            )}
+                          </div>
+                          <h2
+                            fs-cmsfilter-field="heading"
+                            class="blog__heading w-variant-088f83df-084e-5883-d6f2-a041fb1731bc text-balance clamp-4lines"
+                          >
+                            {post.title}
+                          </h2>
+                          <div class="flex-vertical margin__top-auto">
+                            <div class="flex-gap-0-25 opacity-40">
+                              <p class="p-small">{post.readTime}</p>
+                              <p class="p-small">min</p>
+                            </div>
+                            <p class="p-small">{post.publishDate}</p>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  ))
+                }
+              </div>
+            </div>
+            <div class="h-h-spacer-2"></div>
+            <div class="slider-related__button">
+              <div class="slider__buttons-wrap">
+                <button
+                  aria-label="Previous slide"
+                  class="slider-main__button-rel swiper-prev is-related"
+                >
+                  <div class="arrow__bg"></div>
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="100%"
+                    viewBox="0 0 26 30"
+                    fill="none"
+                    class="product__slider-arrow reversed"
+                  >
+                    <path
+                      fill-rule="evenodd"
+                      clip-rule="evenodd"
+                      d="M16.3506 17.7723L0.833984 17.7723L0.833984 12.1842L16.3506 12.1842L8.69285 4.52644L12.6443 0.575031L23.8864 11.8172C25.6322 13.563 25.6323 16.3936 23.8865 18.1394L12.5437 29.4824L8.59231 25.531L16.3506 17.7723Z"
+                      fill="currentColor"></path>
+                  </svg>
+                </button>
+                <button
+                  aria-label="Next slide"
+                  class="slider-main__button-rel swiper-next is-related"
+                >
+                  <div class="arrow__bg"></div>
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="100%"
+                    viewBox="0 0 26 30"
+                    fill="none"
+                    class="product__slider-arrow"
+                  >
+                    <path
+                      fill-rule="evenodd"
+                      clip-rule="evenodd"
+                      d="M16.3506 17.7723L0.833984 17.7723L0.833984 12.1842L16.3506 12.1842L8.69285 4.52644L12.6443 0.575031L23.8864 11.8172C25.6322 13.563 25.6323 16.3936 23.8865 18.1394L12.5437 29.4824L8.59231 25.531L16.3506 17.7723Z"
+                      fill="currentColor"></path>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </aside>
+    <div class="h-h-spacer-8"></div>
+  </div>
+</section>

@@ -1,0 +1,16 @@
+﻿
+>       .sticky__trigger {
+          grid-column-gap: 16px;
+          grid-row-gap: 16px;
+          border-radius: 10px;
+          grid-template-rows: auto auto;
+          grid-template-columns: 1fr 1fr;
+          grid-auto-columns: 1fr;
+          justify-content: flex-start;
+          align-items: flex-start;
+          width: 100%;
+          height: 160vw;
+          display: block;
+        }
+
+

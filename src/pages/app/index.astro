@@ -1,0 +1,157 @@
+---
+/**
+ * Shopify app home – loads in the app iframe when merchants open the app in Admin.
+ * application_url in shopify.app.toml can point here (e.g. https://coilshield.com/app)
+ * or to the site root; this page is the dedicated app UI.
+ */
+import "@styles/global.css";
+import { siteConfig } from "@config/site";
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CoilShield App</title>
+  </head>
+  <body
+    style="margin: 0; font-family: system-ui, sans-serif; background: #f6f6f7; min-height: 100vh;"
+  >
+    <div style="max-width: 800px; margin: 0 auto; padding: 2rem;">
+      <header style="margin-bottom: 2rem;">
+        <h1 style="font-size: 1.5rem; font-weight: 700; color: #0f172a;">
+          CoilShield
+        </h1>
+        <p style="color: #64748b; margin: 0.25rem 0 0;">
+          App dashboard for {siteConfig.name}
+        </p>
+      </header>
+
+      <section
+        id="store-stats-section"
+        style="background: #fff; border-radius: 8px; padding: 1.5rem; margin-bottom: 1.5rem; box-shadow: 0 1px 3px rgba(0,0,0,0.06);"
+      >
+        <h2 style="font-size: 1rem; font-weight: 600; margin: 0 0 0.75rem;">
+          Store snapshot
+        </h2>
+        <div
+          id="store-stats"
+          style="min-height: 2rem; color: #475569; font-size: 0.875rem;"
+        >
+          <span aria-live="polite">Loading…</span>
+        </div>
+      </section>
+
+      <section
+        style="background: #fff; border-radius: 8px; padding: 1.5rem; margin-bottom: 1.5rem; box-shadow: 0 1px 3px rgba(0,0,0,0.06);"
+      >
+        <h2 style="font-size: 1rem; font-weight: 600; margin: 0 0 0.75rem;">
+          Quick links
+        </h2>
+        <ul style="margin: 0; padding-left: 1.25rem;">
+          <li style="margin-bottom: 0.5rem;">
+            <a
+              href={siteConfig.shopBaseUrl
+                ? `${siteConfig.shopBaseUrl}/collections/all`
+                : "/shop"}
+              style="color: #2563eb;">Shop</a
+            > – Storefront and products
+          </li>
+          <li style="margin-bottom: 0.5rem;">
+            <a
+              href={siteConfig.shopAccountUrl || "/account"}
+              style="color: #2563eb;">Account</a
+            > – {
+              siteConfig.shopAccountUrl
+                ? "Customer login and orders on the store"
+                : "Orders and Shopify sync (when signed in)"
+            }
+          </li>
+          <li style="margin-bottom: 0.5rem;">
+            <a
+              href={siteConfig.shopifyStoreUrl
+                ? `${siteConfig.shopifyStoreUrl}/admin`
+                : "#"}
+              target="_blank"
+              rel="noopener"
+              style="color: #2563eb;">Shopify Admin</a
+            > – Orders, products, theme
+          </li>
+          <li>
+            <a
+              href={siteConfig.shopifyStoreUrl
+                ? `${siteConfig.shopifyStoreUrl}/admin/reports`
+                : "#"}
+              target="_blank"
+              rel="noopener"
+              style="color: #2563eb;">Analytics & reports</a
+            > – Dashboard and reports in Admin
+          </li>
+        </ul>
+      </section>
+
+      <section
+        style="background: #fff; border-radius: 8px; padding: 1.5rem; margin-bottom: 1.5rem; box-shadow: 0 1px 3px rgba(0,0,0,0.06);"
+      >
+        <h2 style="font-size: 1rem; font-weight: 600; margin: 0 0 0.75rem;">
+          Theme extension
+        </h2>
+        <p style="margin: 0; color: #475569; font-size: 0.875rem;">
+          <strong>CoilShield badge</strong> (section block) and <strong
+            >CoilShield</strong
+          > (app embed) are in the theme editor. Go to <strong
+            >Online Store → Themes → Customize</strong
+          >, then add a block from Apps or enable the CoilShield app embed in
+          Theme settings.
+        </p>
+      </section>
+
+      <section
+        style="background: #fff; border-radius: 8px; padding: 1.5rem; box-shadow: 0 1px 3px rgba(0,0,0,0.06);"
+      >
+        <h2 style="font-size: 1rem; font-weight: 600; margin: 0 0 0.75rem;">
+          Admin UI extension
+        </h2>
+        <p style="margin: 0; color: #475569; font-size: 0.875rem;">
+          On <strong>Product details</strong> in Shopify Admin, merchants can add
+          and pin the <strong>CoilShield</strong> block to show CoilShield info per
+          product.
+        </p>
+      </section>
+    </div>
+    <script>
+      (function () {
+        const el = document.getElementById("store-stats");
+        if (!el) return;
+        fetch("/api/shopify/stats")
+          .then(function (r) {
+            return r.json();
+          })
+          .then(function (data) {
+            if (data.configured === false) {
+              el.textContent =
+                "Admin API not configured (set PUBLIC_SHOPIFY_STORE_DOMAIN and SHOPIFY_ADMIN_ACCESS_TOKEN).";
+              return;
+            }
+            if (data.error) {
+              el.textContent = "Error: " + String(data.error);
+              return;
+            }
+            el.textContent = "";
+            var strong = document.createElement("strong");
+            strong.textContent = data.shopName || "Store";
+            el.appendChild(strong);
+            el.appendChild(
+              document.createTextNode(
+                " – " + (data.ordersCount ?? 0) + " orders",
+              ),
+            );
+          })
+          .catch(function () {
+            el.textContent = "Could not load store stats.";
+          });
+      })();
+    </script>
+  </body>
+</html>

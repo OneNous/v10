@@ -1,0 +1,10 @@
+# Theme app extension for CoilShield (v10.2)
+# Merchants add blocks in theme editor: Online Store → Themes → Customize → Add block → CoilShield
+# https://shopify.dev/docs/apps/build/online-store/theme-app-extensions
+
+
+uid = "78e2415a-c010-fca9-8094-b211c922ded3c5526d8d"
+
+
+type = "theme"
+name = "CoilShield"

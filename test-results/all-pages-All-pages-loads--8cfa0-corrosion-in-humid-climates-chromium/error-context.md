@@ -1,0 +1,274 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+    - generic [ref=e2]:
+        - banner:
+            - navigation "Main navigation":
+                - generic [ref=e4]:
+                    - link "CoilShield logo CoilShield" [ref=e5]:
+                        - /url: /
+                        - generic [ref=e6]:
+                            - img "CoilShield logo" [ref=e7]
+                            - generic [ref=e11]: CoilShield
+                    - generic [ref=e12]:
+                        - button "How It Works" [ref=e13]:
+                            - generic [ref=e14]: How It Works
+                            - img [ref=e16]
+                        - button "Products" [ref=e18]:
+                            - generic [ref=e19]: Products
+                            - img [ref=e21]
+                        - button "resources" [ref=e23]:
+                            - generic [ref=e24]: resources
+                            - img [ref=e26]
+                        - link "Shop" [ref=e28]:
+                            - /url: https://shop.coil-shield.com/collections/all
+                            - generic [ref=e29]: Shop
+                    - generic [ref=e30]:
+                        - link "Shopping cart" [ref=e31]:
+                            - /url: https://shop.coil-shield.com/cart
+                            - img [ref=e32]
+                        - link "Account" [ref=e34]:
+                            - /url: https://shop.coil-shield.com/account
+                            - img [ref=e35]
+                - generic [ref=e39]:
+                    - link "Return to top" [ref=e40]:
+                        - /url: "#"
+                        - img [ref=e42]
+                    - button "How It Works" [ref=e44]:
+                        - generic [ref=e45]: How It Works
+                        - img [ref=e47]
+                    - button "Products" [ref=e49]:
+                        - generic [ref=e50]: Products
+                        - img [ref=e52]
+                    - button "resources" [ref=e54]:
+                        - generic [ref=e55]: resources
+                        - img [ref=e57]
+                    - link "Shop" [ref=e59]:
+                        - /url: https://shop.coil-shield.com/collections/all
+                        - generic [ref=e60]: Shop
+        - main [ref=e62]:
+            - complementary [ref=e67]:
+                - generic [ref=e68]:
+                    - generic [ref=e69]:
+                        - link "blog" [ref=e72]:
+                            - /url: /categories/blog
+                            - generic [ref=e73]: blog
+                            - img [ref=e75]:
+                                - img [ref=e76]
+                            - img [ref=e79]:
+                                - img [ref=e80]
+                        - generic [ref=e82]:
+                            - button "Share icons" [ref=e83]:
+                                - generic "Share in X" [ref=e84]:
+                                    - img [ref=e86]
+                                - generic "Share in Likedin" [ref=e88]:
+                                    - img [ref=e90]
+                                - generic "Share in Facebook" [ref=e93]:
+                                    - img [ref=e95]
+                                - generic [ref=e100]:
+                                    - img [ref=e102]
+                                    - img [ref=e109]
+                            - button "Copy URL" [ref=e112]:
+                                - generic [ref=e115]:
+                                    - img [ref=e117]
+                                    - img [ref=e122]
+                    - 'heading "HVAC Corrosion in Humid Climates: Why More Condensation Means Faster Failure" [level=1] [ref=e127]'
+                    - generic [ref=e129]:
+                        - generic [ref=e130]:
+                            - generic [ref=e131]: "7"
+                            - generic [ref=e132]: min read
+                        - generic [ref=e133]: /
+                        - generic [ref=e134]: March 24, 2025
+            - complementary [ref=e145]:
+                - generic [ref=e147]:
+                    - generic [ref=e149]:
+                        - heading "Humidity Accelerates Corrosion" [level=2] [ref=e150]
+                        - paragraph [ref=e151]: Houston, Miami, New Orleans, Atlanta, Tampa—anywhere with high humidity means more condensation, more electrolyte, more corrosion current. Systems run more hours, produce more condensate, and corrode faster.
+                        - heading "Why Humid Climates Are More Aggressive" [level=2] [ref=e152]
+                        - paragraph [ref=e153]: "High humidity creates the perfect conditions for accelerated corrosion:"
+                        - list [ref=e154]:
+                            - listitem [ref=e155]:
+                                - strong [ref=e156]: "More Condensation:"
+                                - text: Higher humidity means more water vapor in the air, which means more condensate on your evaporator coil
+                            - listitem [ref=e157]:
+                                - strong [ref=e158]: "More Electrolyte:"
+                                - text: More condensate means more electrolyte available for galvanic corrosion reactions
+                            - listitem [ref=e159]:
+                                - strong [ref=e160]: "Longer Operating Hours:"
+                                - text: Systems in humid climates run more hours to maintain comfort, producing more condensate
+                            - listitem [ref=e161]:
+                                - strong [ref=e162]: "Continuous Wet Conditions:"
+                                - text: Coils stay wet longer, providing more time for corrosion to occur
+                            - listitem [ref=e163]:
+                                - strong [ref=e164]: "Temperature Cycles:"
+                                - text: High humidity combined with temperature swings creates wet/dry cycles that accelerate corrosion
+                        - heading "The Chemistry of High Humidity" [level=2] [ref=e165]
+                        - paragraph [ref=e166]: "In humid climates, your evaporator coil is constantly covered in condensate. This condensate contains:"
+                        - list [ref=e167]:
+                            - listitem [ref=e168]: Dissolved carbon dioxide (making it slightly acidic)
+                            - listitem [ref=e169]: Dissolved oxygen (enabling oxidation reactions)
+                            - listitem [ref=e170]: Dust, pollen, and particulates
+                            - listitem [ref=e171]: Volatile organic compounds from household products
+                        - paragraph [ref=e172]: This creates an active electrochemical environment that accelerates all forms of corrosion—galvanic, formicary, and acidic attack.
+                        - heading "Real-World Impact" [level=2] [ref=e173]
+                        - paragraph [ref=e174]: "Systems in humid climates typically experience:"
+                        - list [ref=e175]:
+                            - listitem [ref=e176]:
+                                - strong [ref=e177]: Faster coil failure
+                                - text: compared to dry climates
+                            - listitem [ref=e178]:
+                                - strong [ref=e179]: More frequent maintenance
+                                - text: requirements
+                            - listitem [ref=e180]:
+                                - strong [ref=e181]: Higher operating costs
+                                - text: from extended runtime
+                            - listitem [ref=e182]:
+                                - strong [ref=e183]: Increased risk of warranty claims
+                                - text: due to accelerated corrosion
+                        - heading "The CoilShield Solution" [level=2] [ref=e184]
+                        - paragraph [ref=e185]: CoilShield's cathodic protection provides continuous protection regardless of humidity levels. Our systems activate automatically when the coil is wet—which is exactly when corrosion occurs.
+                        - paragraph [ref=e186]: Whether you're in Houston's 90% summer humidity or Miami's year-round moisture, CoilShield protects your coils from accelerated corrosion.
+                        - heading "Prevention Beats Replacement" [level=2] [ref=e187]
+                        - paragraph [ref=e188]: Don't wait for high humidity to accelerate your coil's corrosion. Protect it now with CoilShield's proven cathodic protection technology.
+                        - paragraph [ref=e189]:
+                            - strong [ref=e190]: Learn more about CoilShield protection for humid climates today.
+                        - generic [ref=e191]:
+                            - paragraph [ref=e192]: Was this helpful?
+                            - generic [ref=e193]:
+                                - button "Yes" [ref=e194]
+                                - button "No" [ref=e195]
+                    - generic [ref=e197]:
+                        - generic [ref=e198]:
+                            - generic [ref=e199]: in this article
+                            - generic [ref=e200]:
+                                - generic [ref=e201]: "00"
+                                - generic [ref=e202]: "%"
+                        - generic [ref=e205]:
+                            - link "Humidity Accelerates Corrosion" [ref=e207]:
+                                - /url: "#humidity-accelerates-corrosion"
+                            - link "Why Humid Climates Are More Aggressive" [ref=e209]:
+                                - /url: "#why-humid-climates-are-more-aggressive"
+                            - link "The Chemistry of High Humidity" [ref=e211]:
+                                - /url: "#the-chemistry-of-high-humidity"
+                            - link "Real-World Impact" [ref=e213]:
+                                - /url: "#real-world-impact"
+                            - link "The CoilShield Solution" [ref=e215]:
+                                - /url: "#the-coilshield-solution"
+                            - link "Prevention Beats Replacement" [ref=e217]:
+                                - /url: "#prevention-beats-replacement"
+                        - generic [ref=e220]:
+                            - generic [ref=e221]: share
+                            - generic [ref=e222]:
+                                - generic [ref=e223]:
+                                    - generic "Share in X" [ref=e224]:
+                                        - img [ref=e226]
+                                    - generic "Share in Linkedin" [ref=e228]:
+                                        - img [ref=e230]
+                                    - generic "Share in Facebook" [ref=e233]:
+                                        - img [ref=e235]
+                                    - button "Share buttons" [ref=e238]:
+                                        - generic [ref=e240]:
+                                            - img [ref=e242]
+                                            - img [ref=e249]
+                                - button "Copy URL" [ref=e252]:
+                                    - generic [ref=e255]:
+                                        - img [ref=e257]
+                                        - img [ref=e262]
+            - contentinfo [ref=e266]:
+                - generic [ref=e267]:
+                    - generic [ref=e271]:
+                        - generic:
+                            - heading [level=2]
+                    - generic [ref=e273]:
+                        - generic [ref=e274]:
+                            - generic [ref=e275]: How It Works
+                            - generic [ref=e276]:
+                                - link "Overview" [ref=e278]:
+                                    - /url: /products/ems
+                                - link "Coil Failure Modes" [ref=e280]:
+                                    - /url: /products/ems/customer-management
+                                - link "Protection Principles" [ref=e282]:
+                                    - /url: /products/ems/product-resource-management
+                                - link "Installation Guide" [ref=e284]:
+                                    - /url: /products/ems/real-time-service-management-control
+                                - link "Technical Specs" [ref=e286]:
+                                    - /url: /products/ems/third-party-integration
+                                - link "Maintenance & Care" [ref=e288]:
+                                    - /url: /products/ems/maintenance
+                        - generic [ref=e289]:
+                            - generic [ref=e290]: Products
+                            - generic [ref=e291]:
+                                - link "Sacrificial Anode" [ref=e293]:
+                                    - /url: /solutions/sacrificial-anode
+                                - link "ICCP Device" [ref=e295]:
+                                    - /url: /solutions/iccp-device
+                                - link "Shop" [ref=e297]:
+                                    - /url: https://shop.coil-shield.com/collections/all
+                        - generic [ref=e298]:
+                            - generic [ref=e299]: Resources
+                            - generic [ref=e300]:
+                                - link "Blog" [ref=e302]:
+                                    - /url: /categories/blog
+                                - link "Reviews" [ref=e304]:
+                                    - /url: /case-studies
+                                - link "FAQ" [ref=e306]:
+                                    - /url: /faq
+                                - link "Newsletter" [ref=e308]:
+                                    - /url: https://shop.coil-shield.com/contact
+                        - generic [ref=e309]:
+                            - generic [ref=e310]: Company
+                            - generic [ref=e311]:
+                                - link "About" [ref=e313]:
+                                    - /url: /about
+                                - link "Contact" [ref=e315]:
+                                    - /url: /contact
+                        - generic [ref=e316]:
+                            - generic [ref=e317]: Legal
+                            - generic [ref=e318]:
+                                - link "Cookie policy" [ref=e320]:
+                                    - /url: /legal/cookie-policy
+                                - link "Privacy policy" [ref=e322]:
+                                    - /url: /legal/privacy-policy
+                                - link "Terms of use" [ref=e324]:
+                                    - /url: /legal/terms-of-use
+                                - link "Sitemap" [ref=e326]:
+                                    - /url: /sitemap
+                    - complementary [ref=e328]:
+                        - generic [ref=e329]:
+                            - generic [ref=e330]:
+                                - heading "Protect Your HVAC Investment." [level=2] [ref=e333]
+                                - generic [ref=e337]:
+                                    - link "CoilShield on X" [ref=e338]:
+                                        - /url: https://x.com/CoilShield
+                                        - img [ref=e340]
+                                    - link "CoilShield on LinkedIn" [ref=e342]:
+                                        - /url: https://www.linkedin.com/company/coilshield/posts/?feedView=all
+                                        - img [ref=e344]
+                                    - link "CoilShield on Facebook" [ref=e347]:
+                                        - /url: https://www.facebook.com/CoilShield
+                                        - img [ref=e349]
+                            - generic [ref=e353]:
+                                - link "CoilShield home" [ref=e354]:
+                                    - /url: /
+                                - link "Design & Dev by Onion" [ref=e355]:
+                                    - /url: https://www.onioncreative.studio/
+    - generic:
+        - paragraph: This is text
+    - text: "* *"
+    - generic [ref=e359]:
+        - button "Menu" [ref=e360]:
+            - img [ref=e362]
+            - generic: Menu
+        - button "Inspect" [ref=e366]:
+            - img [ref=e368]
+            - generic: Inspect
+        - button "Audit" [ref=e370]:
+            - generic [ref=e371]:
+                - img [ref=e372]
+                - img [ref=e375]
+            - generic: Audit
+        - button "Settings" [ref=e378]:
+            - img [ref=e380]
+            - generic: Settings
+```

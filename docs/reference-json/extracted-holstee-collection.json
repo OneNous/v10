@@ -1,0 +1,25 @@
+{
+  "blocks": [
+    {
+      "data": {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Holstee",
+            "item": "https://www.holstee.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Shop All Holstee Products"
+          }
+        ]
+      },
+      "type": "application/ld+json"
+    }
+  ],
+  "parseErrors": []
+}

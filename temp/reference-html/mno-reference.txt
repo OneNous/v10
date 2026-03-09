@@ -1,0 +1,11 @@
+﻿
+        .rive_wrapper.is-stack,
+        .rive_wrapper.is-slider {
+          height: 100%;
+          padding-top: 0%;
+        }
+>       .rive_wrapper.is-mno {
+          padding-top: 122%;
+        }
+
+

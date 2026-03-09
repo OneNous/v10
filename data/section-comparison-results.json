@@ -1,0 +1,67 @@
+{
+  "about": {
+    "ref_count": 9,
+    "astro_count": 1,
+    "differences": {
+      "missing_sections": [
+        {
+          "index": 1,
+          "ref_heading": "Founded in as an MVNO in joint venture with the Carrefour retailer.",
+          "ref_classes": ["section"]
+        },
+        {
+          "index": 2,
+          "ref_heading": "A Team ofVisionaryLeadersDriving Innovation",
+          "ref_classes": ["section"]
+        },
+        {
+          "index": 3,
+          "ref_heading": "The Effortel Advantage: Tailored Solutions for Unparalleled Success",
+          "ref_classes": ["section"]
+        },
+        {
+          "index": 4,
+          "ref_heading": "Empowering Your Business with Unmatched Agility and Efficiency",
+          "ref_classes": ["section"]
+        },
+        {
+          "index": 5,
+          "ref_heading": "Voices of Success. What do our partners say?",
+          "ref_classes": ["section"]
+        },
+        {
+          "index": 6,
+          "ref_heading": "Recognized for Excellence in BSS/OSS and MVNE Solutions",
+          "ref_classes": ["section", "overlapping"]
+        },
+        {
+          "index": 7,
+          "ref_heading": "Ready to transform your telecomm business?",
+          "ref_classes": ["section", "is-cta"]
+        },
+        {
+          "index": 8,
+          "ref_heading": "",
+          "ref_classes": ["section", "footer"]
+        }
+      ],
+      "extra_sections": [],
+      "section_differences": [
+        {
+          "index": 0,
+          "type": "headings",
+          "ref": ["Effortel: Pioneering the Future of Telecom"],
+          "astro": [
+            "The Effortel Advantage: Tailored Solutions for Unparalleled Success"
+          ]
+        },
+        {
+          "index": 0,
+          "type": "image_count",
+          "ref_count": 1,
+          "astro_count": 2
+        }
+      ]
+    }
+  }
+}

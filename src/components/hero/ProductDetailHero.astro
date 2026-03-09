@@ -1,0 +1,176 @@
+---
+import { Image } from "astro:assets";
+import type { ImageMetadata } from "astro";
+
+interface Props {
+  backLink: string;
+  backLinkText: string;
+  title: string;
+  description: string;
+  desktopImage: ImageMetadata | string;
+  mobileImage?: ImageMetadata | string;
+  imageAlt?: string;
+}
+
+const {
+  backLink,
+  backLinkText,
+  title,
+  description,
+  desktopImage,
+  mobileImage,
+  imageAlt = "",
+} = Astro.props;
+
+const isDesktopImageMetadata =
+  typeof desktopImage === "object" && "src" in desktopImage;
+const isMobileImageMetadata =
+  mobileImage && typeof mobileImage === "object" && "src" in mobileImage;
+---
+
+<section class="section">
+  <div color-mode="dark" class="padding-section">
+    <div class="h-h-spacer-4"></div>
+    <div class="h-h-spacer-4"></div>
+    <aside class="container-small">
+      <div data-hero="" class="grid-1-1">
+        <div class="col-50 is-first flex-center">
+          <div class="flex-section left-align section__item-padding">
+            <div class="flex-section">
+              <a
+                target=""
+                data-scramble=""
+                data-animate=""
+                data-lenis=""
+                data-button-variant="simple_leading"
+                href={backLink}
+                class="button_main w-variant-13a3c97f-b111-8dfb-cab1-6d75476f5d6b w-inline-block"
+              >
+                <div
+                  class="button__text w-variant-13a3c97f-b111-8dfb-cab1-6d75476f5d6b"
+                >
+                  {backLinkText}
+                </div>
+                <div
+                  class="h-arrow-wrap w-variant-13a3c97f-b111-8dfb-cab1-6d75476f5d6b"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="100%"
+                    viewBox="0 0 9 10"
+                    fill="none"
+                    class="h-arrow-parent"
+                  >
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="100%"
+                      viewBox="0 0 31 31"
+                      fill="none"
+                      class="arrow w-variant-13a3c97f-b111-8dfb-cab1-6d75476f5d6b is-hidden"
+                    >
+                      <path
+                        fill-rule="evenodd"
+                        clip-rule="evenodd"
+                        d="M12.2783 12.9366L27.7949 12.9366L27.7949 18.5248L12.2783 18.5248L19.936 26.1825L15.9846 30.134L4.74248 18.8918C2.99666 17.146 2.99664 14.3154 4.74245 12.5696L16.0852 1.22656L20.0366 5.17797L12.2783 12.9366Z"
+                        fill="currentColor"></path>
+                    </svg>
+                  </svg>
+                </div>
+                <div
+                  class="arrow-wrap w-variant-13a3c97f-b111-8dfb-cab1-6d75476f5d6b"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="100%"
+                    viewBox="0 0 9 10"
+                    fill="none"
+                    class="arrow-parent"
+                  >
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="100%"
+                      viewBox="0 0 31 31"
+                      fill="none"
+                      class="arrow w-variant-13a3c97f-b111-8dfb-cab1-6d75476f5d6b"
+                    >
+                      <path
+                        fill-rule="evenodd"
+                        clip-rule="evenodd"
+                        d="M12.2783 12.9366L27.7949 12.9366L27.7949 18.5248L12.2783 18.5248L19.936 26.1825L15.9846 30.134L4.74248 18.8918C2.99666 17.146 2.99664 14.3154 4.74245 12.5696L16.0852 1.22656L20.0366 5.17797L12.2783 12.9366Z"
+                        fill="currentColor"></path>
+                    </svg>
+                  </svg>
+                </div>
+              </a>
+              <div class="flex-vertical flex-gap-1-5">
+                <h1 class="heading-style-h1 text-balance">{title}</h1>
+                <p class="text-balance">{description}</p>
+                <div class="hide-on-desktop"></div>
+                {
+                  mobileImage && isMobileImageMetadata ? (
+                    <div class="section_mobile-image is-ems">
+                      <Image
+                        src={mobileImage as ImageMetadata}
+                        alt={imageAlt || "Product illustration"}
+                        loading="eager"
+                        decoding="async"
+                        widths={[400, 800]}
+                        sizes="(max-width: 767px) 100vw, 400px"
+                        format="webp"
+                        quality={80}
+                      />
+                    </div>
+                  ) : mobileImage ? (
+                    <div class="section_mobile-image is-ems">
+                      <img
+                        src={mobileImage as string}
+                        loading="eager"
+                        decoding="async"
+                        alt={imageAlt || "Product illustration"}
+                        width="800"
+                        height="600"
+                      />
+                    </div>
+                  ) : null
+                }
+                <div class="h-h-spacer-2 hide-on-desktop"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-50 is__ems-hero">
+          <div class="image__wrapper is-big">
+            {isDesktopImageMetadata ? (
+              <Image
+                src={desktopImage as ImageMetadata}
+                alt={imageAlt || "Product illustration"}
+                class="image__full ems__hero"
+                loading="eager"
+                decoding="async"
+                fetchpriority="high"
+                widths={[600, 1024, 1200]}
+                sizes="(max-width: 1024px) 100vw, 600px"
+                format="webp"
+                quality={80}
+              />
+            ) : (
+              <img
+                src={desktopImage as string}
+                alt={imageAlt || "Product illustration"}
+                class="image__full ems__hero"
+                loading="eager"
+                decoding="async"
+                fetchpriority="high"
+                width="1200"
+                height="800"
+              />
+            )}
+          </div>
+        </div>
+      </div>
+    </aside>
+    <div class="h-h-spacer-4">
+      <div class="h-h-spacer-4 hide-on-tablet"></div>
+    </div>
+  </div>
+</section>

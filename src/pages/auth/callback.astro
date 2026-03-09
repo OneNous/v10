@@ -1,0 +1,70 @@
+---
+import AuthLayout from "../../layouts/AuthLayout.astro";
+import { siteConfig } from "@config/site";
+
+if (siteConfig.shopAccountUrl) {
+  return Astro.redirect(siteConfig.shopAccountUrl);
+}
+---
+
+<AuthLayout title="Confirming" description="Completing your sign in">
+  <div class="auth-card">
+    <h1>Confirming your sign in...</h1>
+    <p class="auth-subtitle">
+      Please wait while we complete the authentication.
+    </p>
+    <p
+      id="callback-status"
+      style="color: rgba(255,255,255,0.6); font-size: 0.9rem;"
+    >
+      Processing...
+    </p>
+  </div>
+
+  <script>
+    import {
+      createSupabaseClient,
+      isSupabaseConfigured,
+    } from "@utils/supabase";
+
+    const statusEl = document.getElementById("callback-status");
+
+    async function handleCallback() {
+      if (!isSupabaseConfigured()) {
+        window.location.href = "/auth/sign-in";
+        return;
+      }
+
+      try {
+        const supabase = createSupabaseClient();
+
+        // Supabase redirects with hash params; client parses them and updates session
+        await new Promise((r) => setTimeout(r, 100));
+
+        const {
+          data: { session },
+          error,
+        } = await supabase.auth.getSession();
+
+        if (error) {
+          if (statusEl) statusEl.textContent = "Error: " + error.message;
+          setTimeout(() => {
+            window.location.href = "/auth/sign-in";
+          }, 2000);
+          return;
+        }
+
+        if (session) {
+          if (statusEl) statusEl.textContent = "Success! Redirecting...";
+          window.location.href = "/account";
+        } else {
+          window.location.href = "/auth/sign-in";
+        }
+      } catch {
+        window.location.href = "/auth/sign-in";
+      }
+    }
+
+    handleCallback();
+  </script>
+</AuthLayout>

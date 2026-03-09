@@ -1,0 +1,100 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import ProductDetailHero from "@components/hero/ProductDetailHero.astro";
+const desktopImg = "/assets/images/graphics/67ad39b58b4a2b05b52f2aaa_Customers.avif";
+const mobileImg = "/assets/images/graphics/67adaeb36d1c26f058557939_customMobile.avif";
+import IconCardsSection from "@components/sections/IconCardsSection.astro";
+import BlogContentSection from "../../../components/blog/BlogContentSection.astro";
+import CTASection from "@components/sections/CTASection.astro";
+
+const iconCardItems = [
+  {
+    iconSrc: "/assets/images/icons/679230ec95d2ef235050f1ca_UserSwitch.svg",
+    heading: "<strong>Galvanic Corrosion</strong>",
+    description:
+      "When copper and aluminum meet in the presence of moisture, an electrochemical reaction rapidly destroys the aluminum. Your coil corrodes at every copper-to-aluminum joint.",
+  },
+  {
+    iconSrc: "/assets/images/icons/67a504c8ad1ced94c077c942_Interaction.svg",
+    heading: "<strong>Formicary Corrosion</strong>",
+    description:
+      "Acidic compounds from household products create microscopic tunnels through aluminum fins. Often undetectable until failure occurs.",
+  },
+  {
+    iconSrc: "/assets/images/icons/6792270cc2fb450b26af0f76_HandCoins.svg",
+    heading: "<strong>Electrochemical Corrosion</strong>",
+    description:
+      "Condensate water acts as an electrolyte, enabling oxidation reactions that weaken coil material over time.",
+  },
+  {
+    iconSrc: "/assets/images/icons/67923077a621bdd956c6f30a_System.svg",
+    heading: "<strong>Environmental Corrosion</strong>",
+    description:
+      "Coastal salt air, pool chlorine, agricultural chemicals, and industrial pollutants accelerate corrosion beyond normal rates.",
+  },
+];
+
+const content = `
+<h2>Understanding Coil Failure Modes</h2>
+
+<p>Modern evaporator coils face multiple corrosion threats that can lead to premature failure. Understanding these failure modes helps explain why CoilShield protection is essential.</p>
+
+<h3>Galvanic Corrosion: The Primary Threat</h3>
+
+<p>When copper and aluminum are in contact in the presence of an electrolyte (like condensate water), they form a galvanic cell—essentially, a battery. Current flows. Electrons move. And the aluminum—being more "active" electrochemically—corrodes preferentially to protect the more "noble" copper.</p>
+
+<p><strong>Your coil is literally eating itself at every copper-to-aluminum joint, every hour it operates.</strong></p>
+
+<p>From the Carrier/Bryant Installation Manual: <em>"Take precautions to ensure Aluminum tubes do not come in direct contact or allow for condensate run off with a dissimilar metal. Dissimilar metals can cause galvanic corrosion and possible premature failure."</em></p>
+
+<h3>Formicary Corrosion: The Hidden Destroyer</h3>
+
+<p>Formicary corrosion creates microscopic tunnels through aluminum fins. Often caused by acidic compounds from household products (cleaning agents, adhesives, building materials), formicary corrosion can progress undetected until failure occurs. The name comes from the ant-farm-like tunnels it creates through the material.</p>
+
+<h3>How Thin Is the Line Between Working and Leaking?</h3>
+
+<p>The Carrier 37MHRAQ mini-split specification lists evaporator tube wall thickness: <strong>0.24mm (0.00945 inches)</strong>—less than 1/100th of an inch. That's all that separates your refrigerant from your living room. Corrosion doesn't need to eat through much material to cause a catastrophic failure.</p>
+
+<h3>Environmental Accelerators</h3>
+
+<p>While all coils face electrochemical corrosion, certain environments dramatically accelerate the process:</p>
+
+<ul role="list">
+<li><strong>Coastal areas:</strong> Salt air increases conductivity of condensate</li>
+<li><strong>Pool facilities:</strong> Chlorine vapor is extremely corrosive</li>
+<li><strong>Agricultural operations:</strong> Ammonia and fertilizers accelerate corrosion</li>
+<li><strong>Industrial environments:</strong> Chemical exposure destroys coils rapidly</li>
+</ul>
+
+<p>These environments often have warranty exclusions, leaving you without manufacturer protection when failures occur.</p>
+`;
+---
+
+<BaseLayout
+  title="Coil Failure Modes | How CoilShield Works"
+  description="Learn about the different types of corrosion that cause HVAC coil failures: galvanic corrosion, formicary corrosion, electrochemical corrosion, and environmental factors."
+>
+  <ProductDetailHero
+    backLink="/products/ems"
+    backLinkText="return to overview"
+    title="Coil Failure Modes"
+    description="Understanding why coils fail and how different corrosion mechanisms threaten your HVAC system"
+    desktopImage={desktopImg}
+    mobileImage={mobileImg}
+    imageAlt="Coil Corrosion and Failure Modes"
+  />
+
+  <IconCardsSection
+    heading="Types of Coil Corrosion"
+    iconCardItems={iconCardItems}
+  />
+
+  <BlogContentSection content={content} />
+
+  <CTASection
+    heading="Ready to protect your HVAC system?"
+    description="Contact us today to learn more about CoilShield protection systems and how they prevent all forms of coil corrosion."
+    buttonText="Contact Us"
+    buttonLink="/contact"
+  />
+</BaseLayout>
